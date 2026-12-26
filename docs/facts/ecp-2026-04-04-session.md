@@ -11,14 +11,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Not for outside use (status: stated): The label is used inconsistently.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-20 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Not for outside use (status: stated): The label is used inconsistently.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Внутреннее: метка используется непоследовательно.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-ecp-2026-04-04-session.session-2026-04-04"></a>
 <a id="ecp-2026-04-04-session.session-2026-04-04"></a>
@@ -27,8 +27,9 @@ Not for outside use (status: stated): The label is used inconsistently.
 
 Not for outside use (status: open): The ECP-2026-04-04 label is used inconsistently across sources.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-04-04 · checked 2026-11-19 · external: no
+- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-04-04 · checked 2026-12-25 · external: no
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): The ECP-2026-04-04 label is used inconsistently across sources.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Внутреннее: метка ECP-2026-04-04 используется в источниках непоследовательно.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Метка ECP-2026-04-04 используется в источниках непоследовательно.
+- **Replaces:** `ecp-2026-04-04-session.session-2026-04-04@2026-04-04`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —

@@ -9,9 +9,17 @@ metadata:
   visibility: public
 sources:
   s-ecfa7bbb155e9eb5c84b69d89820cbf4d572dc744625e9605e69ace0436089e0: sources/ecosystem-map/docs/ECOSYSTEM.md:159
+  s-8450e02cf400b4be5870b41e52c392a1959a632bc4b49bf0da8482968c343feb: sources/ecosystem-map/docs/ECOSYSTEM.md:164
+  s-99fca69e8b4064d13d236260164c5ab448f0c397498d242e8c9bddff94f3b44f: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.ru.md:27
+  s-fc4811eb3dc7cf62038f57562809fcb6237369bd786e4b0040b410f3dba32035: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:135
+  s-f7998338cb9a172623ba56311ad400896c13c65419c29330c7cff31b06f6fdf4: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:3
+  s-8a80703e58185031f6abf9b7297ecbece43d9f420f00e6e072580e5abfb53b84: sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:5
+  s-523f0435dfb16074b07395907805f629053ebafa4c1d4d64ce56597551456ed1: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md:107
+  s-9f553826296827ac5443b3fc51b852cd534bfac5f6a2997f31a375f98ae6ba38: sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p30
+  s-b7bd61164d1a68c3f6998d73b5b41d09a5a07bcb0e2a1c5bba269ebb80ea565c: sources/ecosystem-map/docs/ECOSYSTEM.md:156
 statements:
 - id: school-media-journal.flows-evidence
-  revision: b386c968045ef466bf60ff278b5787a334f37d142cfcf9265897b3f3a31a640c
+  revision: 80f9b085c89199393bbd27eb1f2e81b43ad00f8e327d2102845b4e8812329d5c
   order:
   - id
   - claim
@@ -25,31 +33,98 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - also
+  - note
   assertion:
-    claim: Of the cross-links between media, school and journal, only the media-to-bot call-to-action is shown by article
-      text; the account link, journal links from media and school-to-study biodata are claims without evidence.
+    claim: 'Cross-links between media, school and journal that the texts themselves show include: media to the Arcanum12th
+      bot (dream-dictionary article, Russian text), media to a school course page (ASRP.art article), media to ASRP.science
+      (one interview), school to ASRP.science (Docling lesson), school to ASRP.media (crystals lesson) and journal to the
+      Arcanum12th platform (article 10.66082/asrp-2026-002, reference 99). The ecosystem page, checked on 17 November 2026,
+      marks as NOT VERIFIED the single account for every service and the collection of raw biological data from students that
+      feeds publications.'
     status: open
     external: 'no'
-    say_en: Say which links are shown and which are plans.
-    say_ru: Говорить, какие связи показаны, а какие — планы.
+    say_en: 'Texts of ASRP''s media, school and journal show only individual cross-links: for example, one ASRP.media article
+      links to the Arcanum12th bot, one to a school course, and one journal article cites the school''s platform. A single
+      account for every service, and the use of students'' biological data in publications, are marked as not verified on
+      the ecosystem page (checked on 17 November 2026); do not present them as working.'
+    say_ru: 'Тексты медиа, школы и журнала ASRP показывают только отдельные перекрёстные ссылки: например, одна статья ASRP.media
+      ведёт в бот Arcanum12th, одна — на курс школы, а одна статья журнала ссылается на платформу школы. Единый аккаунт для
+      всех сервисов и использование биологических данных учеников в публикациях на странице экосистемы (проверка 17 ноября
+      2026 года) помечены как непроверенные; не представлять их как работающие.'
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-12-21'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: school-media-journal.flows-evidence@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-ecfa7bbb155e9eb5c84b69d89820cbf4d572dc744625e9605e69ace0436089e0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-8450e02cf400b4be5870b41e52c392a1959a632bc4b49bf0da8482968c343feb
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-99fca69e8b4064d13d236260164c5ab448f0c397498d242e8c9bddff94f3b44f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-fc4811eb3dc7cf62038f57562809fcb6237369bd786e4b0040b410f3dba32035
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f7998338cb9a172623ba56311ad400896c13c65419c29330c7cff31b06f6fdf4
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-8a80703e58185031f6abf9b7297ecbece43d9f420f00e6e072580e5abfb53b84
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-523f0435dfb16074b07395907805f629053ebafa4c1d4d64ce56597551456ed1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9f553826296827ac5443b3fc51b852cd534bfac5f6a2997f31a375f98ae6ba38
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b7bd61164d1a68c3f6998d73b5b41d09a5a07bcb0e2a1c5bba269ebb80ea565c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
-checksum: da8bb27402a74e8d21c95ca3c8c528bc768f39f14356ed1e56bca01a4886e63c
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Only the media-to-bot call-to-action" and "journal links ... without evidence" were wrong:
+      article texts also link media to a school course and to the journal, the school to the journal and to media, and the
+      journal cites the platform; references to those texts and to ECOSYSTEM.md:164 added, as_of 2026-11-20 → 2026-12-25.
+      Also: The say lines now name the links that the texts show and the two claims that the ecosystem page marks NOT VERIFIED;
+      before, they only told the reader to separate shown links from plans without saying which is which. A reference was
+      added for the date of the page check.'
+checksum: 9cbd190e6fc5b92ecff077f346eee863f8d43574e041320e4bf593619202c4e7

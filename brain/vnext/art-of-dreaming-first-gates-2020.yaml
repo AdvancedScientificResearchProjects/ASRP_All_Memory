@@ -13,10 +13,16 @@ sources:
   s-325395f7ddde5493d5becfa0a2403a6ba3e3e4b22bbb869b60247d79a8870046: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:1
   s-bf2d369fffd7fce5d624961b8ef2909eda2797a982c2c8b59a877ef6dcebd995: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:237
   s-e1ffc96a70ba9371a6e8bf27e70cdc82b6b9e14ab9fdc18748c05ebff7aba1f6: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:3
+  s-9508fe03d40251f637fa3a2b12452110e6ec3ed26f3e75f4244b4e880c13545d: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:1
+  s-90bb7743c84d29b221fd3a9fe5f2bb73bee266bc1234de7dc1b2f6b33a6f486c: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:161
+  s-9d237199723672b952166a1bf5749e6666ea26313f3d0e08b5c226b56516b912: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml:8
   s-165c88e6048b11afbafa9dfc9b7e502ac8e9030514fa7fd29803acba1c540262: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml:13
   s-0aecb043d5936486610d0b1c6e695fdbc08ccdcc8deaaa8e86768daa6d488c4b: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/metadata.yaml:13
   s-579fea784e06ae143e8fc7672486b443e8c2d639e55e50db1568b978c9bbc9af: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/metadata.yaml:13
   s-e1b65c0ab9318f94a15fe046712006080583f6804c8b61f364ad9c13b37ec4fe: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:130
+  s-547254a45bdfdccfe852f28cfee2ade784e07ddb8958a39b455771d6866fb83b: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/metadata.yaml:13
+  s-9caf9df3778098d959b33cb0b9df91936424e43b1d79c4959c30bbe06bf406c6: sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/metadata.yaml:13
+  s-c739bc6d724a14c6809b6bff02204af67045a8684ce27e586c8017c3feb56b0a: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/metadata.yaml:13
   s-87abb5e8e168417e6265e6a6ea79561e0f37c4fe25509761ddbffdd9371b222a: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:9
   s-34c8c51b17235d9fb9fa79941997a7df5c818d164d5a2458383e1ae7a43750ec: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:7
   s-0924d757d0fbaa3cca3b8f4bbf012f113e46c1e2b72ba825ce8a1194374a97f6: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:114
@@ -40,7 +46,8 @@ sources:
   s-ea21bb424812b7f4c6ef4e3e3fa62b8abe4c174eb9aab60b6cb29a10dab4c9a7: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:101
   s-988efa7a528f9474bc5e210be566b311d1d416a37dfc859aa60f9764a33b4c46: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:121
   s-0d62108b3164319189a97122dd337bcdad889546358ee8211e526488dfa3358d: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:127
-  s-a6ae43688e0023f2930bb339ec5bf7c8df4642584b5fab6f2936965e81b98a52: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:132
+  s-0f8de4e64bfe9a52da91f8a07d73d433628c06e1aaf8484d781fd5f5b7b091ae: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:129-133
+  s-4618d4067da643016aaf86efadb02ab319c29960d398e46629f25b89a84ddc33: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/metadata.yaml:8
   s-b59bece7d958e0cb9579fca5d838958a7bfa70b99d02bfa72b0df1b5e8162d6f: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:219
   s-8f80be127e8a5765dd791fc0a31851fa66747c0003fa5cd994eb5212ee644aab: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:235
   s-201eff91345d4957f826001ec40d2915877b4b81c23ad22f4b2803a86bd1507f: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:107
@@ -49,22 +56,32 @@ sources:
   s-be76f60d17deac7114af1ddd5c4056957dbaf0b9b5ef15e9fdccbbc6c02fa979: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:33
   s-61810fe353de930da35f51913e1d480984ea92cf3939075b088d206eaf82ff64: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:57
   s-1e076dd14d1e1f79c34bab3321753595d993a2330572fb23bcdf9515ccd0576f: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:155
+  s-60b78c8349acd63d31326c000a3e4364b4b64e55c9a98186515bdeef64e32eb3: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:165
   s-4f60b774b32d2f096e5941ffe05b1581128671f40754a8c49961f600a9cb6568: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:183
+  s-4f76209b7fdd5b4c69a2e2ed5cb6a1262896cc4749645768d75444470d52270e: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:195
   s-4e0b4bbb4b8a2c0ab1dbc4a1eabafa61033ee24eca7b88a9136bdaccf5321849: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:85
+  s-a71e4d080283e6cbe5d5e3cfdc59a55a7f21132ccfa01ac0839ebfdb71ed3f72: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:89
+  s-0aeb9ce4f85f54d544fa4961d92898fa5e7c62d8593f444f1dcdb47000df34c0: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:93
+  s-ef0a033f1a4c7c6ba6686a16eeab0cbafc4b5fe5a825f6445f7d6524eb382501: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:129
   s-e9dd736ed44c745d3a05c4d9883464d0616746d7779b48253151f469ef0fc891: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:233
+  s-b2855b273897c947f603e123272861689e1e6f13f9bab15e73332adb0c64daaf: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:17
   s-68ea04aebc495356ed41c1fdfa596ff68da6ef620886cb48c004d0666ba35c5b: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:59
   s-6c2a128b3c77d178353cc70546022cfb2b6b62b19a8d19a774ef9b3e14321b10: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:133
   s-1ccb34d1a5bd6e5b9fcb09cbd18a94a2381498b34743f68403ac12a2809f9caf: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:23
   s-c92748c58828e5c86acb929feb8c3ae56e770882b310ace9ec2ab46e2a117edb: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:31
+  s-ec3cd5b9f2d5837e8c5d1a2bf0fe5d34bd688d9b8b7f1a43a79511f20680cd18: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/metadata.yaml:8
   s-da76cecaa8e7b9853754a45c44223a4a17b8b3c2b4153e6bd17e75182e4b700b: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:61
-  s-d183b5a9f20c12a2feaaa0079959a932980db0ceb5d51007ca69de9cec8c4986: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:47
+  s-3a423407b74bc8c9223854fffcbd5a2408b8742f841d9d79367ec56045d30596: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:51
   s-480749a099a6a1393df7d247555dc57f9dbe54a74be278be41071695e83d841a: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:33
   s-e674de348c47a10f2342d52cf4abaaf588ee85f991ae4122e95c8c234e798287: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:39
   s-02e791ec8546a96b7d92f6e8ea7f64e31c2bf765d13087625b957d2fd2e7e215: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:45
   s-b788cc7ba2cd40926e7eaf38d529a936f4fa4407b38dad2310eb6a437f3085c4: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:43
   s-e0311f62c2ea891da68373cf968b900e89805865b77c3c4b6a6bdb4f3d73931e: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:65
   s-96e75696d1f057d538a6f5cf53af8f3f506560012c6fcb2cd1b2208950ca7be7: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:468
+  s-1efb8e61f30ad384f9be41f1a8a71bdd15a2b299cb5190f93f0d02ff7feb2f41: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:532
   s-947bfc5ba1a47c2e9308581fb6244b1fb2fb1bfe035089e416d539a2becb998e: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:11
+  s-d421acd68aa1c4cc037764905d8469e73e9763bd339f9887e2fb087c7fb8d3cc: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/metadata.yaml:8
+  s-dc2eae3f50714ced8544cdaa9a868a2ce56ef5384ec9be8a61ab5b6bd9b51da6: https://www.frontiersin.org/articles/10.3389/fncom.2017.00048/full
   s-541ad7d32ad9888d63f743ed000ee7f5ef5d76707a8a301a31a75ef0993bae93: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:375
   s-f7d6a0e32266d2a603bc4daa6a9d6b2d65ef4bec2c15a24625d621026e557867: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:77
   s-955583bd542e6ac985b3897e89624e52d1c04da6402922ffc3245a364726bcff: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:117
@@ -93,7 +110,7 @@ sources:
   s-5e17b077f3815f381f161a39512ae72211253de386b5b9a339f0a580d9bc3cf2: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:69
 statements:
 - id: art-of-dreaming-first-gates-2020.course-shape
-  revision: 29ffdcf07d6acab9f8ea4c3f7932d3e45debeb8567b2a49e30a9f6f01b42d4ca
+  revision: 9e3857c6e04cf8e2b033340c33497bf48e7dbae80b2891ebc5ea8904b02338c3
   order:
   - id
   - claim
@@ -108,21 +125,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group
+    claim: 'The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group
       classes on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures
-      are numbered by cycle, four cycles as inferred from a closing lecture in the fourth (first lecture of the first cycle
-      "What are dreams", second lecture of the second cycle "Cocoon" and "Assembly point", a closing lecture of the fourth
-      cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact.
+      are numbered by cycle (first lecture of the first cycle "What are dreams", second lecture of the second cycle "Cocoon"
+      and "Assembly point", a closing lecture of the fourth cycle on the pineal gland). The school''s article on the pandemic
+      (2020-10-09) gives the total: "a total of six cycles in the course or six weekends". Prices quoted in the fragments
+      differ (1.00 and 2.00 XAU) and are not a memory fact.'
     status: proven
     external: caveat
-    say_en: Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the lecture
-      numbering suggests four cycles.
-    say_ru: Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; по
-      нумерации лекций циклов было четыре.
+    say_en: Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the school's
+      article of 9 October 2020 counts six cycles, one per weekend.
+    say_ru: Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; статья
+      школы от 9 октября 2020 года насчитывает шесть циклов, по одному на выходные.
   qualifiers:
     as_of: '2020-11-14'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: art-of-dreaming-first-gates-2020.course-shape@2020-11-14
@@ -131,42 +150,63 @@ statements:
     source:
       source_id: s-9866464b537a12978c76aa4b2b85af3f40aa1372b08070cc282538543515b4f0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-918ff0478e9797ceeeefedb1130832cf9f41eb304df85f18825d51d6ffb04ecf
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-325395f7ddde5493d5becfa0a2403a6ba3e3e4b22bbb869b60247d79a8870046
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-bf2d369fffd7fce5d624961b8ef2909eda2797a982c2c8b59a877ef6dcebd995
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e1ffc96a70ba9371a6e8bf27e70cdc82b6b9e14ab9fdc18748c05ebff7aba1f6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9508fe03d40251f637fa3a2b12452110e6ec3ed26f3e75f4244b4e880c13545d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-90bb7743c84d29b221fd3a9fe5f2bb73bee266bc1234de7dc1b2f6b33a6f486c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9d237199723672b952166a1bf5749e6666ea26313f3d0e08b5c226b56516b912
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Four cycles as inferred" removed: the school''s article dated 2020-10-09 gives "a total
+      of six cycles in the course or six weekends", while a fragment places the closing lecture in the fourth cycle; both
+      are now stated, with pointers to that article (:161) and to the title of "Cocoon" (:1).'
 - id: art-of-dreaming-first-gates-2020.fragments-on-hub
-  revision: facf01c8375003b2d6545f9e55bd33eeca403f44ad1a30105f34f5f1f68d4a76
+  revision: 6004c9a2b6f7308e96b46563b0c680e6727b78a2c3c5bcdca2f219bfd477bcb2
   order:
   - id
   - claim
@@ -185,7 +225,7 @@ statements:
   assertion:
     claim: 'Six lessons on the school hub carry the course id aac1c47f-...: "What are dreams" (2020-11-14, RU only), "Assembly
       point" (2020-11-07, RU only), "What is Cocoon" (2021-03-15), "Eleven or all twelve dimensions of your consciousness",
-      "Adrenochrome or how to become a superhuman", and "Consciousness, access to the subconscious and direct control of the
+      "Adrenochrome, or how to become a superhuman", and "Consciousness access to the subconscious and direct control of the
       body". Dates are hub publish dates; one of them, "What are dreams", says it was first published on Medium.'
     status: proven
     external: caveat
@@ -193,7 +233,7 @@ statements:
     say_ru: На сайте школы опубликованы шесть фрагментов лекций курса по сновидениям 2020 года.
   qualifiers:
     as_of: '2021-03-15'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: art-of-dreaming-first-gates-2020.fragments-on-hub@2021-03-15
@@ -202,35 +242,55 @@ statements:
     source:
       source_id: s-165c88e6048b11afbafa9dfc9b7e502ac8e9030514fa7fd29803acba1c540262
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-0aecb043d5936486610d0b1c6e695fdbc08ccdcc8deaaa8e86768daa6d488c4b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-579fea784e06ae143e8fc7672486b443e8c2d639e55e50db1568b978c9bbc9af
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e1b65c0ab9318f94a15fe046712006080583f6804c8b61f364ad9c13b37ec4fe
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-547254a45bdfdccfe852f28cfee2ade784e07ddb8958a39b455771d6866fb83b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9caf9df3778098d959b33cb0b9df91936424e43b1d79c4959c30bbe06bf406c6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c739bc6d724a14c6809b6bff02204af67045a8684ce27e586c8017c3feb56b0a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: only one of the six texts states a first publication.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-24: only one of the six texts states a first publication. New version 2026-12-25: References
+      added for the three lessons that had none (Eleven, Adrenochrome, Consciousness), and two titles brought to the literal
+      form of the hub: "Consciousness, access" → "Consciousness access", "Adrenochrome or" → "Adrenochrome, or".'
 - id: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim
   revision: ef15aed48fa73f380aa78c4092a480974be09b50bfe504b2eb200b975c8c80e8
   order:
@@ -269,16 +329,16 @@ statements:
     source:
       source_id: s-87abb5e8e168417e6265e6a6ea79561e0f37c4fe25509761ddbffdd9371b222a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-34c8c51b17235d9fb9fa79941997a7df5c818d164d5a2458383e1ae7a43750ec
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -290,7 +350,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits
-  revision: 2a512dcec9fe654f6a1653c6e5cef853138ac4ea3aa1609713bcc96065e648f0
+  revision: aad37bb6869171d21f2ecd8b75175f1be5f3d4efac94340412f9f2a97997c68c
   order:
   - id
   - claim
@@ -306,58 +366,61 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'The lecture retells Soviet rabbit experiments attributed to V.P. Perov (1965-1967, published 1978 and 1984 in
-      "Electromagnetic fields in the biosphere", vol. 1): inductor and percipient rabbits 7 km apart, each trial split into
-      15 periods ordered by lot, 35 trials and 535 periods in the control series, one of six algorithms classifying more than
-      70% of periods correctly (chance stated as one in a billion), and a calculated signal power of about 10^-11 mW at 30
-      m wavelength for one bit per second. The numbers are as given by the lecture from secondary books; the primary publication
-      was not opened.'
+    claim: 'The lecture retells Soviet rabbit experiments attributed to V.P. Perov (1965-1967; published in 1978 and again
+      in 1984, the second time in vol. 1 of the collective book "Electromagnetic fields in the biosphere"): inductor and percipient
+      rabbits 7 km apart, each trial split into 15 periods ordered by lot, 35 trials and 535 periods in the control series,
+      one of six algorithms classifying more than 70% of periods correctly (chance stated as one in a billion), and a calculated
+      signal power printed in the lecture as "10–11 мВт" (mW) at a wavelength of about 30 m for one bit per second. That the
+      print stands for 10^-11 mW is a reading, not the lecture''s text: the lecture only calls such a power negligible. The
+      numbers are as given by the lecture and do not fully agree with each other (35 trials of 15 periods would be 525, not
+      535); the primary publications were not opened.'
     status: stated
     external: 'no'
-    say_en: The 2020 lecture leans on Soviet animal experiments reported in popular books; they are history of the idea, not
-      evidence ASRP can vouch for.
-    say_ru: Лекция 2020 года опирается на советские опыты на животных, известные по популярным книгам; это история идеи, а
-      не доказательство, за которое ASRP может поручиться.
+    say_en: The 2020 lecture leans on Soviet animal experiments as it retells them; the original publications were not opened.
+      They are history of the idea, not evidence ASRP can vouch for.
+    say_ru: Лекция 2020 года опирается на советские опыты на животных в собственном пересказе; исходные публикации не открывались.
+      Это история идеи, а не доказательство, за которое ASRP может поручиться.
   qualifiers:
     as_of: '2020-11-14'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits@2020-11-14
   measurement: {}
   evidence:
     source:
       source_id: s-0924d757d0fbaa3cca3b8f4bbf012f113e46c1e2b72ba825ce8a1194374a97f6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-0f158a1602a73fb09ce2feecf3c96b00afcdfaebdb22b66f7b49577bb17783da
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-bd2fe8f70f0f79e779f8ca97883db1cecd6df39a74c5c0c7d86c17a7ebd3b59d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-90198028aa4ff18ea2e5814efe337356b3acc0a3a65870091b756c7d9c98b7b0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-0df3ac6a5cf9b0092e713b2f2514d7ae3c416aa467f616317b4996b4476486cf
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -367,9 +430,14 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Only the 1984 publication is tied to vol. 1 of the book, not the 1978 one; "from secondary
+      books" / "reported in popular books" removed, because for the Perov experiments the lecture names a collective volume.
+      The lecture''s own figures do not multiply out (35 trials of 15 periods give 525, it says 535). Also: The power "about
+      10^-11 mW" is brought to the print of the lecture, "10–11 мВт" (:124), with 10^-11 marked as a reading; the mismatch
+      35 × 15 = 525 against 535 is moved from the note into the claim; say_en and say_ru carry no numbers and stay.'
 - id: art-of-dreaming-first-gates-2020.dreams-lecture-sources
-  revision: c33ddd1b71449bf0e52a01045f05aa1b68d2421c34f66f289d7ad743c0059b71
+  revision: c70f54574faa65617376a7fa81cb9db04f32efaf0a66bc3c34711536bef13343
   order:
   - id
   - claim
@@ -384,81 +452,88 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'The lecture "What are dreams" builds on: J. Wojciechowski, "Radioelectronic toys" (Russian edition 1978; sections
       15.7 and 15.8 on bionic navigation and biological communication); Vinokurov and Gurtovoy, "Psychotronic war"; L. Watson,
       "Supernature"; M. Ebon, "Psychic warfare: threat or illusion?" (1983); Kaznacheev and Mikhailova, "Ultra-weak emissions
-      in intercellular interactions" (1981); a 2011 Channel One TV programme on animals. The submarine "Nautilus" rabbit story
-      is retold with animal killing described.'
+      in intercellular interactions" (1981); a 2011 Channel One TV programme on animals. The lecture refers to the "Nautilus"
+      submarine telepathy story and, in connection with it, retells reports of Soviet telepathy experiments with rabbits and
+      a submarine, with animal killing described.'
     status: proven
     external: 'no'
-    say_en: The lecture's sources are popular and parapsychology books of the 1970s-80s.
-    say_ru: Источники лекции - популярные и парапсихологические книги 1970-80-х годов.
+    say_en: The lecture draws on popular and parapsychology books, a 1981 book on ultra-weak emissions in intercellular interactions
+      and a 2011 TV programme.
+    say_ru: Лекция опирается на популярные и парапсихологические книги, книгу 1981 года о сверхслабых излучениях в межклеточных
+      взаимодействиях и телепередачу 2011 года.
   qualifiers:
     as_of: '2020-11-14'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.dreams-lecture-sources@2020-11-14
   measurement: {}
   evidence:
     source:
       source_id: s-da4f075d66a5af274cfbc7d26e0646f679b280dbd1b95a72d389a78678285810
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-be876bbe97c0e4c732c7c70f9912af5ed448fe11215db05bd45fc199de710720
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-21d579109fb66f89a5a65d6ae10f74c3b723edab760434c8b1d022baccce0da1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-58770674a4eaf7f5e9752625946eeeb3ea3fad1175bc49df04a463f05b208c2e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-94f64f10c871f4144eccc8329b1e9ab088b1bf65bef532e2b2e709e883ba4afe
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-5b63ffd932083c2b812a77d21f3b6022a8a69af5fd6c846e7a4140cd3b769957
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-c1485e813b84f8a4ca2a3febd3140fe9ff1d10de7ef6e1e3feaf708ba6adc86a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-b2ea4966684d43461d26f74a96b8dac76896b48e5291f6cc85d1acc228fefee7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The rabbits belong to the Soviet experiments, not to the "Nautilus" story; in say_* "books
+      of the 1970s-80s" is removed, because the lecture also uses a 2011 TV programme and "Psychotronic war" is listed elsewhere
+      as a 1993 book.'
 - id: art-of-dreaming-first-gates-2020.assembly-point-thesis
-  revision: b0bcb41c9d882b11ab413e7fda3ba987eb0f40604a01aebcd9aee2a86b253f2d
+  revision: ddc446b1258a2484d5f00b2121dca8863b9148501dafca801f1f1da7bc033979
   order:
   - id
   - claim
@@ -473,6 +548,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'The lecture "Assembly point" explains the term through the camera obscura: perception is assembled through a small
       opening that shows only a fragment of the whole; "the assembly point works like the hole of a camera obscura, only the
@@ -480,45 +556,47 @@ statements:
       "picture of the world").'
     status: proven
     external: caveat
-    say_en: 'The school''s lecture explains the "assembly point" with a camera obscura: we see only the part of the world
-      our viewpoint lets through.'
-    say_ru: 'Лекция школы объясняет «точку сборки» через камеру-обскуру: мы видим только ту часть мира, которую пропускает
-      наша точка зрения.'
+    say_en: 'The school''s lecture "Assembly point" compares the "assembly point" to the hole of a camera obscura: by its
+      account, a person sees only the part of reality that the position of this point lets through.'
+    say_ru: 'Лекция школы «Точка сборки» сравнивает «точку сборки» с отверстием камеры-обскуры: согласно лекции, человек видит
+      лишь ту часть реальности, которую пропускает положение этой точки.'
   qualifiers:
     as_of: '2020-11-07'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.assembly-point-thesis@2020-11-07
   measurement: {}
   evidence:
     source:
       source_id: s-f3e6ba3de2fbf15472ff891a54cc3806cd6a367a9c3eb67f1858ff04f181f433
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-cf0ca9965cb717e05010e9148e955f84c92e6070492221d56d8c5ff9c53b9b43
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e9ad30bb48cedc5e1edf6883a4c6a22863cab91eeed5c25fb0596b2323f6255a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_*: "our viewpoint" / «наша точка зрения» (also "opinion") -> the position of the assembly
+      point, as the lecture says, with the statement attributed to the lecture.'
 - id: art-of-dreaming-first-gates-2020.assembly-point-degrees
-  revision: ebdf7997765126111020662f3636397607ba0be3d0aa686129dd85764159dead
+  revision: d65cf3845bc09d7ca29c6d960461f5885b7fe9f37365c6b83edf15e2ac851bca
   order:
   - id
   - claim
@@ -534,61 +612,70 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'The lecture distinguishes degrees of shift: a slight shift changes opinions and is "easily achieved" through another
-      person or even food; a stronger shift changes how the everyday world is seen and is linked to psychoactive substances;
-      a very strong "shift" is said to move a person into another world; madness is "random and uncontrolled" shift, magic
-      is "conscious and controlled management" of it. Three kinds of attention are listed after Castaneda, the second with
-      "up to 600 positions".'
+    claim: 'The lecture "Assembly Point" (course "The Art of Dreaming", "First Gates", hub date 2020-11-07) distinguishes
+      degrees of shift: a slight shift changes opinions and is "easily achieved" through another person or even food; a stronger
+      shift changes how the everyday world is seen and is linked to psychoactive substances; a very strong "shift" is said
+      to move a person into another world; madness is "random and uncontrolled" shift, magic is "conscious and controlled
+      management" of it. Three kinds of attention are then listed, the second with "up to 600 positions".'
     status: stated
     external: caveat
-    say_en: The lecture treats everyday changes of viewpoint and altered states as one scale of "shift".
-    say_ru: Лекция рассматривает повседневную смену точки зрения и изменённые состояния как одну шкалу «сдвига».
+    say_en: The 2020 Arcanum12th school lecture "Assembly Point" treats everyday changes of viewpoint and altered states as
+      degrees of one "shift" of the assembly point.
+    say_ru: Лекция школы Arcanum12th «Точка сборки» (2020) рассматривает повседневную смену точки зрения и изменённые состояния
+      как степени одного «смещения» точки сборки.
   qualifiers:
     as_of: '2020-11-07'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.assembly-point-degrees@2020-11-07
   measurement: {}
   evidence:
     source:
       source_id: s-61abcd660b7135a02164c24db8ce1dcb716288965d0c447c312e5e840bc9f171
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-64ecdb96b7e763401bc7c44289fef9f30e6298a2de9b58acc2954aaf34bc55fa
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-ea21bb424812b7f4c6ef4e3e3fa62b8abe4c174eb9aab60b6cb29a10dab4c9a7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-988efa7a528f9474bc5e210be566b311d1d416a37dfc859aa60f9764a33b4c46
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-0d62108b3164319189a97122dd337bcdad889546358ee8211e526488dfa3358d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-    - source_id: s-a6ae43688e0023f2930bb339ec5bf7c8df4642584b5fab6f2936965e81b98a52
+    - source_id: s-0f8de4e64bfe9a52da91f8a07d73d433628c06e1aaf8484d781fd5f5b7b091ae
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4618d4067da643016aaf86efadb02ab319c29960d398e46629f25b89a84ddc33
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -598,9 +685,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The lecture is now named and dated in claim and say_*; "listed after Castaneda" -> "then
+      listed", since the list itself does not name him; pointer content.ru.md:132 -> 129-133 (all three kinds of attention).'
 - id: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity
-  revision: 2c916666fa2f3f0e37c6ee918bcbd965991353e506c556c57fd55339040a520d
+  revision: c6181391f8306b01f39168a8d359844e8dcc45537f3e4efb0e9863f8fbb1ae7f
   order:
   - id
   - claim
@@ -615,11 +704,13 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'The lecture names "fragmentarity": after a strong shift the previous world and perception become unavailable and
-      only a memory remains "or not even memories, if memory is not trained enough"; in sleep, lucid dreaming, deep meditation
-      or under psychotropic substances a person "may lose full self-identification together with memories" because of breaks
-      in awareness, memory and perception.'
+      only a memory remains "or not even memories, if memory is not trained enough"; in certain strong altered states, such
+      as sleep, lucid dreaming, deep meditation or the action of strong psychotropic substances, and in any other state that
+      causes a strong shift of the assembly point, a person may lose full self-identification together with the memories of
+      life before the shift, because of breaks in awareness, memory and perception.'
     status: proven
     external: caveat
     say_en: A 2020 lecture says that after a strong "assembly point" shift even memories of the previous world may be gone
@@ -628,7 +719,7 @@ statements:
       если память недостаточно тренирована.
   qualifiers:
     as_of: '2020-11-07'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity@2020-11-07
@@ -637,22 +728,25 @@ statements:
     source:
       source_id: s-b59bece7d958e0cb9579fca5d838958a7bfa70b99d02bfa72b0df1b5e8162d6f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8f80be127e8a5765dd791fc0a31851fa66747c0003fa5cd994eb5212ee644aab
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Claim narrowed to the source: "in sleep ... or under psychotropic substances" -> "in certain
+      strong altered states ... under strong psychotropic substances", and the lost memories are those of the life before
+      the shift; say_* unchanged.'
 - id: art-of-dreaming-first-gates-2020.assembly-point-substances
   revision: 0cff896f296c661faafa873c733d5c553616947f73b540bd6e4e5c022c9f736c
   order:
@@ -722,7 +816,7 @@ statements:
     note: 'New version 2026-12-24 (medical safety review of the list of changes): both wordings state that these are the lecture''s
       unreferenced claims and not medical advice.'
 - id: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy
-  revision: fcbbbb3e11bc2e4e7faab78c573aefca670d84b9bde285592ea456f5092e756e
+  revision: df8d624c6c0103cbfaae55931656b08611d3aca9b9583f7ded8e627ed8dd85ef
   order:
   - id
   - claim
@@ -737,6 +831,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: About half of the lecture is a Wikipedia-linked tour of the camera obscura in history (Mozi, Ibn al-Haytham, Roger
       Bacon) and of extra dimensions (Kaluza 1919, Klein 1926, string theory, Calabi-Yau, branes), ending in the analogy "like
@@ -744,55 +839,86 @@ statements:
       derivation.
     status: proven
     external: caveat
-    say_en: The lecture uses optics and extra-dimension physics as analogies for perception.
-    say_ru: Лекция использует оптику и физику дополнительных измерений как аналогии восприятия.
+    say_en: The lecture "Assembly point" from the course "The Art of Dreaming" compares its "assembly point" with the hole
+      of a camera obscura and with a gravitating mass, and retells the physics of extra dimensions alongside; these are analogies,
+      not a derivation.
+    say_ru: Лекция «Точка сборки» из курса «Искусство сновидения» сравнивает «точку сборки» с отверстием камеры-обскуры и
+      с гравитационной массой и попутно пересказывает физику дополнительных измерений; это аналогии, а не вывод.
   qualifiers:
     as_of: '2020-11-07'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy@2020-11-07
   measurement: {}
   evidence:
     source:
       source_id: s-62888d259e6e0be0e2ba22d454cc07e65eeb12dede5f2bcb3dbf095b118ecc48
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-be76f60d17deac7114af1ddd5c4056957dbaf0b9b5ef15e9fdccbbc6c02fa979
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-61810fe353de930da35f51913e1d480984ea92cf3939075b088d206eaf82ff64
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-1e076dd14d1e1f79c34bab3321753595d993a2330572fb23bcdf9515ccd0576f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-60b78c8349acd63d31326c000a3e4364b4b64e55c9a98186515bdeef64e32eb3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-4f60b774b32d2f096e5941ffe05b1581128671f40754a8c49961f600a9cb6568
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4f76209b7fdd5b4c69a2e2ed5cb6a1262896cc4749645768d75444470d52270e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f3e6ba3de2fbf15472ff891a54cc3806cd6a367a9c3eb67f1858ff04f181f433
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-325395f7ddde5493d5becfa0a2403a6ba3e3e4b22bbb869b60247d79a8870046
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_*: "The lecture uses optics and extra-dimension physics as analogies for perception"
+      -> the lecture is named, and the two comparisons it makes (camera obscura, gravitating mass) are separated from its
+      survey of extra dimensions; pointers added for Klein 1926 (:165), Calabi-Yau and branes (:195), the camera obscura comparison
+      (:79) and the title (:1).'
 - id: art-of-dreaming-first-gates-2020.assembly-point-castaneda
-  revision: 4666f49e8d3a2e88684735fa73b04f5e07f763ea0ac5f171ae347a1e6a29c0e3
+  revision: 32a53f73156be3ff909498045988f6a650e3c3d1b6d889c548aa5ba0c5d9d44e
   order:
   - id
   - claim
@@ -807,55 +933,86 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The assembly-point and cocoon lectures quote Carlos Castaneda at length ("The Wheel of Time", "The Power of Silence",
-      "The Eagle's Gift") and take the terms assembly point, cocoon, first/second/third attention and nagual from him; the
-      quotations are third-party copyrighted text.
+      "The Eagle's Gift"). The first explains the assembly point "according to Castaneda"; the second says that the term cocoon
+      became widely used after his works spread. The assembly-point lecture also uses first, second and third attention without
+      naming Castaneda at that place, and nagual, which it attributes to the tradition of North American Indians. The quotations
+      are third-party text marked © Carlos Castaneda.
     status: proven
     external: 'no'
-    say_en: The dreaming course borrows its key terms from Castaneda's books.
-    say_ru: Ключевые термины курса по сновидениям взяты из книг Кастанеды.
+    say_en: Two lectures of the dreaming course quote Castaneda's books and refer to him when they introduce the assembly
+      point and the cocoon.
+    say_ru: Две лекции курса по сновидениям цитируют книги Кастанеды и ссылаются на него, когда вводят «точку сборки» и «кокон».
   qualifiers:
-    as_of: '2020-11-07'
-    checked: '2026-11-21'
+    as_of: '2021-03-15'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.assembly-point-castaneda@2020-11-07
   measurement: {}
   evidence:
     source:
       source_id: s-4e0b4bbb4b8a2c0ab1dbc4a1eabafa61033ee24eca7b88a9136bdaccf5321849
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-a71e4d080283e6cbe5d5e3cfdc59a55a7f21132ccfa01ac0839ebfdb71ed3f72
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0aeb9ce4f85f54d544fa4961d92898fa5e7c62d8593f444f1dcdb47000df34c0
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ef0a033f1a4c7c6ba6686a16eeab0cbafc4b5fe5a825f6445f7d6524eb382501
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
     - source_id: s-e9dd736ed44c745d3a05c4d9883464d0616746d7779b48253151f469ef0fc891
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b2855b273897c947f603e123272861689e1e6f13f9bab15e73332adb0c64daaf
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-68ea04aebc495356ed41c1fdfa596ff68da6ef620886cb48c004d0666ba35c5b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-6c2a128b3c77d178353cc70546022cfb2b6b62b19a8d19a774ef9b3e14321b10
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The lectures do not take all these terms from Castaneda: nagual is attributed to North
+      American Indians, the three attentions carry no attribution to him; references for the terms added; as_of 2020-11-07
+      -> 2021-03-15, the date of the later (cocoon) lecture.'
 - id: art-of-dreaming-first-gates-2020.cocoon-thesis
-  revision: 1b127d26a36f94171925977acd656d781c294964e564b89d9f1f89310c0002e8
+  revision: ed497a64c6ccc0779d01979b33443d34293747c85049e267a7c9aaae35708a13
   order:
   - id
   - claim
@@ -871,37 +1028,46 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The lecture "What is Cocoon" says every object has an egg-shaped energy structure woven of threads that fill the
-      universe; a living object's cocoon is mobile and has an assembly point, an inanimate object's cocoon is static; the
-      world "consists of unevenly distributed information in space" whose density gradient forms the threads.
+      universe; a living object's cocoon is mobile and has an assembly point, an inanimate object's cocoon is static (it does
+      not change or changes extremely slowly) and has none; the world "consists of unevenly distributed information in space"
+      whose density gradient forms the threads.
     status: stated
     external: caveat
-    say_en: In the school's 2020 picture the world is unevenly distributed information, and a living being differs from an
-      object by having a movable point of perception.
-    say_ru: В картине школы 2020 года мир - неравномерно распределённая информация, а живое отличается от предмета подвижной
-      точкой восприятия.
+    say_en: The lecture "What is Cocoon" (text of 2021-03-15, from the school's dreaming course) teaches that the world consists
+      of unevenly distributed information and that a living being differs from an inanimate object by a mobile "cocoon" with
+      an "assembly point".
+    say_ru: Лекция «Что такое Кокон» (текст от 15.03.2021, из курса школы по сновидениям) учит, что мир состоит из неравномерно
+      распределённой информации, а живое отличается от неживого подвижным «коконом» с «точкой сборки».
   qualifiers:
     as_of: '2021-03-15'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.cocoon-thesis@2021-03-15
   measurement: {}
   evidence:
     source:
       source_id: s-1ccb34d1a5bd6e5b9fcb09cbd18a94a2381498b34743f68403ac12a2809f9caf
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-c92748c58828e5c86acb929feb8c3ae56e770882b310ace9ec2ab46e2a117edb
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ec3cd5b9f2d5837e8c5d1a2bf0fe5d34bd688d9b8b7f1a43a79511f20680cd18
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -911,9 +1077,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_*: "2020" -> 2021-03-15 (hub card and the archived Medium page), "movable point of
+      perception" -> a mobile "cocoon" with an "assembly point"; claim: an inanimate cocoon "is static" -> "does not change
+      or changes extremely slowly"; date pointer added.'
 - id: art-of-dreaming-first-gates-2020.cocoon-seven-bodies
-  revision: d468e15b8f0e6714625a850c1e7aa2ea9885bacc32db86c48c807a265cd55154
+  revision: 3849ee9dcf4ae5c7847a27e2e88b5e3aa9578e0d12394dd0479e9424c8034d89
   order:
   - id
   - claim
@@ -928,6 +1097,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The cocoon lecture says a person is "seven subtle-multidimensional bodies" (six subtle plus the physical), the
       bodies from Anahata to Sahasrara forming the "monad"; it refers to the author's tarot book and Udemy tarot course for
@@ -935,47 +1105,57 @@ statements:
       (Saint Petersburg).
     status: proven
     external: caveat
-    say_en: The dreaming course shares its model of the person with the school's tarot course.
-    say_ru: Модель человека в курсе по сновидениям общая с курсом школы по таро.
+    say_en: The lecture "What is Cocoon" from the course "The Art of Dreaming" describes a person as seven "subtle-multidimensional
+      bodies", one of them the physical body, and refers to the author's tarot course on Udemy for the same model.
+    say_ru: Лекция «Что такое Кокон» из курса «Искусство сновидения» описывает человека как семь «тонких-многомерных тел»,
+      одно из которых физическое, и ссылается на ту же модель в курсе автора по таро на Udemy.
   qualifiers:
     as_of: '2021-03-15'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.cocoon-seven-bodies@2021-03-15
   measurement: {}
   evidence:
     source:
       source_id: s-c92748c58828e5c86acb929feb8c3ae56e770882b310ace9ec2ab46e2a117edb
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-da76cecaa8e7b9853754a45c44223a4a17b8b3c2b4153e6bd17e75182e4b700b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-    - source_id: s-d183b5a9f20c12a2feaaa0079959a932980db0ceb5d51007ca69de9cec8c4986
+    - source_id: s-3a423407b74bc8c9223854fffcbd5a2408b8742f841d9d79367ec56045d30596
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-480749a099a6a1393df7d247555dc57f9dbe54a74be278be41071695e83d841a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9508fe03d40251f637fa3a2b12452110e6ec3ed26f3e75f4244b4e880c13545d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_*: the unnamed "dreaming course" and "model of the person" are now named by lecture,
+      course and content; pointer for "Tarot as a science" (Saint Petersburg) :47 -> :51, title pointer :1 added.'
 - id: art-of-dreaming-first-gates-2020.cocoon-channels
   revision: 112b4f6b23123779cd6a2725564576410defa854dd530017749bbf4ab40dc077
   order:
@@ -1028,7 +1208,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis
-  revision: 82c38a737567ff21b41ad164ff5ddb219a98b94ff57189545ac769789c2cf03f
+  revision: 27266d067b66c32551289a35ccceaa38fc3f96d2b865cff661f8f75c195d8447
   order:
   - id
   - claim
@@ -1044,51 +1224,73 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The lecture "Eleven or all twelve dimensions of your consciousness" (hub date 2020-09-28, 560 lines) starts from
-      the Blue Brain result in Frontiers in Computational Neuroscience (structures of up to 11 dimensions in a simulated cortical
-      column) and itself explains that "dimension" there is a mathematical term for how many elements each element is connected
-      to; it then presents the pineal gland as "the organ of multidimensional perception" and DMT made in REM sleep as the
-      key to dreaming.
+      the Blue Brain paper in Frontiers in Computational Neuroscience, which it retells as structures of up to 11 dimensions
+      in a model of a cortical column (the paper itself reports directed simplices of dimensions up to 6 or 7), and itself
+      explains that "dimension" there is a mathematical term for how many elements each element is connected to; it then calls
+      the pineal gland "the Organ of Multidimensional Perception", says that DMT is synthesised most actively in that gland
+      during REM sleep, and reports an assumption that DMT "may play a key role in the occurrence of dreams".
     status: stated
     external: caveat
-    say_en: A 2020 dreaming lecture links dreams to the pineal gland and to brain-network mathematics; the brain-network paper
-      it cites is about connectivity, not about extra dimensions of space.
-    say_ru: Лекция о сновидениях 2020 года связывает сны с эпифизом и математикой нейронных сетей; цитируемая работа - о связности,
-      а не о дополнительных измерениях пространства.
+    say_en: The 2020 Arcanum12th school lecture "Eleven or all twelve dimensions of your consciousness" starts from a brain-network
+      paper and reports an assumption that links dreams to the pineal gland; the paper it cites is about connectivity, not
+      about extra dimensions of space.
+    say_ru: Лекция школы Arcanum12th 2020 года «Одиннадцать или всё двенадцать измерений Вашего сознания» начинает с работы
+      о сетях нейронов мозга и пересказывает предположение, связывающее сны с эпифизом; цитируемая работа — о связности, а
+      не о дополнительных измерениях пространства.
   qualifiers:
     as_of: '2020-09-28'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis@2020-09-28
   measurement: {}
   evidence:
     source:
       source_id: s-b788cc7ba2cd40926e7eaf38d529a936f4fa4407b38dad2310eb6a437f3085c4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-e0311f62c2ea891da68373cf968b900e89805865b77c3c4b6a6bdb4f3d73931e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-96e75696d1f057d538a6f5cf53af8f3f506560012c6fcb2cd1b2208950ca7be7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-1efb8e61f30ad384f9be41f1a8a71bdd15a2b299cb5190f93f0d02ff7feb2f41
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-947bfc5ba1a47c2e9308581fb6244b1fb2fb1bfe035089e416d539a2becb998e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d421acd68aa1c4cc037764905d8469e73e9763bd339f9887e2fb087c7fb8d3cc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-dc2eae3f50714ced8544cdaa9a868a2ce56ef5384ec9be8a61ab5b6bd9b51da6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1098,9 +1300,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: DMT "as the key to dreaming" -> a reported assumption that DMT "may play a key role" (content.en.md:532
+      added); "up to 11 dimensions" is now attributed to the lecture, since the cited paper reports dimensions up to 6 or
+      7; say_* name the lecture.'
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology
-  revision: 5e60ac26f1b8c3c9ff28b5edf8b619b37462d9e1f491986f51fde2e99fcc296d
+  revision: 1f00249f94c54c813b439e85846ce41707ef1486624ae19288a0e35aea8e827c
   order:
   - id
   - claim
@@ -1116,11 +1321,11 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'The lecture gives a long textbook-style account of the pineal gland: size not above 10x6x3 mm, melatonin made
       at night from tryptophan via serotonin, "a short light pulse is sufficient" to interrupt melatonin production, peak
-      secretion at puberty and decline with age. These parts are ordinary physiology retold with links mostly to encyclopedia
-      pages.'
+      secretion at puberty and decline with age. The links in these passages go mostly to encyclopedia pages.'
     status: stated
     external: caveat
     say_en: A 2020 school lecture on the pineal gland says a brief light pulse is enough to interrupt melatonin production.
@@ -1128,7 +1333,7 @@ statements:
       выработку мелатонина.
   qualifiers:
     as_of: '2020-09-28'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology@2020-09-28
@@ -1137,34 +1342,34 @@ statements:
     source:
       source_id: s-541ad7d32ad9888d63f743ed000ee7f5ef5d76707a8a301a31a75ef0993bae93
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-f7d6a0e32266d2a603bc4daa6a9d6b2d65ef4bec2c15a24625d621026e557867
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-955583bd542e6ac985b3897e89624e52d1c04da6402922ffc3245a364726bcff
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-67b94b292c0c311fecafd729eec80195c019129b7cf31663dd33f9b491ef738f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-3b2dc1fd744189a044fb211ed56d221b86c0d75f517c6d6b83ab52d457cd7db0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1174,7 +1379,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Removed the judgement ''ordinary physiology'': the lecture''s puberty peak contradicts
+      a published review (PubMed 9441513), now named and cited; quotable lines unchanged.'
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
   revision: 6921e1cbacd0205ba98dfea7c69a03f787123c587e8583edb323f52291b00946
   order:
@@ -1529,4 +1736,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: 2034d2ccf3b98cd73bf224960f9a7e29733672529b1318f98656e767e0280adb
+checksum: e85f3f46d5cc14d09a2d66621de41063acb7014659fe493e176e039fa3a07ced

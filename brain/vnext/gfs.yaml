@@ -10,11 +10,19 @@ metadata:
 sources:
   s-6d53e008f639a74ac576c0f8677eba1e75ad1a51915385ca5e38ddbac6572606: sources/ecosystem-map/graph/MONEY_FLOW.md:67
   s-fc875f7688f4f2270a6ee54583b78554e6678726e7998c20f3189241b6aeb485: sources/ecosystem-map/graph/MONEY_FLOW.md:44
+  s-3ea0fc28a42b87e4d93da0f26666fe77154c75440a48eca087511b65d22bed58: sources/legal/patents-hub/docs/copyrights/README.md:20
+  s-baee674c20e037cc3aa3746fca79d5d47c316f386f2b6820624a2424a0b2546f: sources/legal/patents-hub/docs/applications/kz-2025-1096-1.md:40
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-cd4658900fd1c84f1305d7ea8bc287efc917e4a02dd57546b61d101bd08d6e77: sources/ecosystem-map/README.md:301
+  s-052d7a2218e761267a6e25ed57852488d34fa5d2ca6a36ff7d92f1cb0fa0dc16: sources/ecosystem-map/README.md:326
+  s-dbb84381a195a63c32100a61c85140335f4e616538a2119fc7956dc895e98d9a: sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:104
   s-86df65f96bf672a8ca51b939b9463144be64812aedae52e32c613eed3e91ed2d: sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
   s-3b6a96bea46960a6795be2549f518a5916f248d1dd6bd23ea7245d3656af8f28: sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
   s-f7d012e948f4453dd9ef3eeb8b488459407e463071ace1cf5a538a84bbcb6bc9: sources/legal/patents-hub/docs/applications/kz-2025-1096-1.md:33
+  s-a0b452342410c8797228578e92582238aaf8f4079f8aa35ff2867170ecd2a515: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:7
+  s-1cefe846d6434746706ceb73be03c0c4e38ec5e3207d18386a4b417d442d7c04: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:37
   s-b5176eea6f2a3c2f2a1e8aa722d5e2cf229e7b85a6203a248a3f6980b942c479: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml:5
+  s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
   s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
   s-6c53a56abccf180e17d9826edaa2d97d26ebd8d2e3da88dbb9405687f4dec34c: sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
   s-67d8c26e72fea53718cfb1d795d1d4e2b98a6e86880156fd4bf967d72c2161d8: sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p18
@@ -27,7 +35,7 @@ sources:
   s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
 statements:
 - id: gfs.mf59-title
-  revision: 60ee49600cc7b603d61fd4a04164f433d7b9b0825f9f1839ce3ea00acb90453a
+  revision: 529a65e179b3f3316366f37ceaa8df8df878d1c8e62662bc5c97178a7d7c4be2
   order:
   - id
   - claim
@@ -44,44 +52,59 @@ statements:
   - ledger
   - supersedes
   assertion:
-    claim: MONEY_FLOW:44/67 writes 'Global Forecasting System'; the official US-Copyright title is 'Global Foresight System'
-      (identifiers.md).
+    claim: 'Refuted: that "Global Forecasting System" is the title of the US copyright registration. Registration TXu002114560
+      (2018-08-27) is titled "Global Foresight System". MONEY_FLOW:44/67 uses "Global Forecasting System" for the product
+      and the patent application, which are other records.'
     status: refuted
     external: 'no'
-    say_en: MONEY_FLOW uses the name “Global Forecasting System”. This entry does not establish the title in the copyright
-      registry.
-    say_ru: В MONEY_FLOW используется название «Global Forecasting System». По этой записи нельзя установить официальное название
-      в реестре авторских прав.
+    say_en: US copyright registration TXu002114560 is titled “Global Foresight System”. MONEY_FLOW uses the name “Global Forecasting
+      System” for the product and the patent application, not for the copyright registration.
+    say_ru: Регистрация авторского права США TXu002114560 называется «Global Foresight System». В MONEY_FLOW название «Global
+      Forecasting System» относится к продукту и патентной заявке, а не к регистрации авторского права.
   qualifiers:
     as_of: 2026-07-14
-    checked: 2026-11-20
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: gfs.mf59-title@2026-07-14
   measurement: {}
   evidence:
     source:
       source_id: s-6d53e008f639a74ac576c0f8677eba1e75ad1a51915385ca5e38ddbac6572606
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-fc875f7688f4f2270a6ee54583b78554e6678726e7998c20f3189241b6aeb485
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3ea0fc28a42b87e4d93da0f26666fe77154c75440a48eca087511b65d22bed58
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-baee674c20e037cc3aa3746fca79d5d47c316f386f2b6820624a2424a0b2546f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
-    note: Line fixed 59->67 (also 44). external set to no (refuted wording).
+    verified_by: agent:relready-2026-12-25
+    note: 'Line fixed 59->67 (also 44). external set to no (refuted wording). New version 2026-12-25: The claim now says what
+      exactly is refuted; "identifiers.md" (no path) → sources/legal/patents-hub/docs/copyrights/README.md:20, and the quotes
+      no longer say that the registered title is not established (the US register gave the same title on 2026-12-25).'
     ledger: MF-stale
 - id: gfs.definition
-  revision: b23a0d591aa3ceea09544107226e41ebccbd6a4d704938feae3388fe6998d31a
+  revision: 552cd636ce7de8a415ea962ae37f8c8825034d23b93dad211349e9e67cef5805
   order:
   - id
   - claim
@@ -95,34 +118,50 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - verified_by
+  - note
   assertion:
     claim: 'GFS - Global Forecasting System: analysis of dreams plus biosensor data into forecasts (B2G/B2B). Rating substrate
-      Kapusta.money is [design]; biosensor input and forecast API routes - C9/C10.'
+      Kapusta.money is [design]. ASRP''s public ecosystem map (as of 2026-Q2) gives the GFS model as in development and its
+      forecasts as not deployed.'
     status: stated
     external: caveat
-    say_en: GFS is ASRP's system concept for forecasting from dream and biosensor data; the forecasting routes are not available
-      in the product.
-    say_ru: GFS — системная концепция ASRP прогнозирования по данным снов и биосенсоров; прогнозные маршруты в продукте недоступны.
+    say_en: GFS is ASRP's system concept for forecasting from dream and biosensor data; ASRP's public ecosystem map (as of
+      2026-Q2) lists the model as in development and its forecasts as not deployed.
+    say_ru: GFS — системная концепция ASRP прогнозирования по данным снов и биосенсоров; в публичной карте экосистемы ASRP
+      (на 2-й квартал 2026 года) модель указана как находящаяся в разработке, а прогнозы — как не развёрнутые.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-19'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: gfs.definition@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-cd4658900fd1c84f1305d7ea8bc287efc917e4a02dd57546b61d101bd08d6e77
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-052d7a2218e761267a6e25ed57852488d34fa5d2ca6a36ff7d92f1cb0fa0dc16
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-dbb84381a195a63c32100a61c85140335f4e616538a2119fc7956dc895e98d9a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -132,6 +171,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Unexplained internal codes "C9/C10" and the undated "routes are not available in the product"
+      → the dated public wording "in development", "not deployed" (PATHS_TO_MONEY_RESEARCH.md:104); public references added.'
 - id: gfs.idea-first-text-2024-10-06
   revision: 8b2e0e7a54bf6b68eb047f2f48b8ffe14528bedce8c6f2dea995cfb816e80555
   order:
@@ -196,7 +238,7 @@ statements:
     note: 'New version 2026-12-21 (ADR-0013): the old claim dated the first GFS filing 2024-11-27 ("by 52 days"), a date from
       the marketing chronology; the Patents Hub card gives 2025-11-08; the hub README table lists no filing before 2025-06-20.'
 - id: gfs.media-precursor-2024-06-10
-  revision: 21228d07c074cc30696f7860f56c19e72e5d637e1ee359d44f58d0508c396386
+  revision: 5bf2fd9eb63979152ffbe879cb4a5dda7307defa6a944b770561bf9a4dcd1126
   order:
   - id
   - claim
@@ -210,28 +252,56 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: The press interview "The Economy of Dreams" (2024-06-10) describes a "market of dreams and other transcendental
-      states" and the link of dreams to global markets, 24 days before the forecasting paper and 118 days before the media
-      text "you-have-match" (2024-10-06) that the memory counts as the first predict-from-dreams statement.
+    claim: The press interview "The Economy of Dreams" (AiF Samara, 2024-06-10) describes a "market of dreams and other transcendental
+      states of consciousness" and links this new direction in economics to world stock markets, 24 days before the forecasting
+      paper (publication date 4 July 2024) and 118 days before the media text "you-have-match" (2024-10-06).
     status: stated
     external: 'no'
     say_en: A June 2024 interview already tied dreams to global markets.
     say_ru: Интервью июня 2024 года уже связывало сны с мировыми рынками.
   qualifiers:
     as_of: '2024-06-10'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: sleep:B1
-    supersedes: null
+    supersedes: gfs.media-precursor-2024-06-10@2024-06-10
   measurement: {}
   evidence:
     source:
-      source_id: s-b5176eea6f2a3c2f2a1e8aa722d5e2cf229e7b85a6203a248a3f6980b942c479
+      source_id: s-a0b452342410c8797228578e92582238aaf8f4079f8aa35ff2867170ecd2a515
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-1cefe846d6434746706ceb73be03c0c4e38ec5e3207d18386a4b417d442d7c04
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b5176eea6f2a3c2f2a1e8aa722d5e2cf229e7b85a6203a248a3f6980b942c479
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3b6a96bea46960a6795be2549f518a5916f248d1dd6bd23ea7245d3656af8f28
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -241,6 +311,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Dropped the clause that "you-have-match" is the first predict-from-dreams statement: no
+      source says so, and the forecasting paper named in the same sentence is earlier (4 July 2024); source moved from meta.yaml:5
+      to article.en.md:7, references added for the stock-market link and for the two other dates.'
 - id: gfs.publication-chain-cites
   revision: 1d1320ee59706b27174c13e486b0f9e23df93f285a6dd5b1843f05f74929a63a
   order:
@@ -308,7 +382,7 @@ statements:
   extensions:
     note: page numbers are PDF pages; verified by text extraction 2026-11-20
 - id: gfs.paper-2024-dream-count-breakdown
-  revision: 1aeea436b73f255d1cb5a1efe93f4c26db545c422835ab8b98ec303f8370dbd9
+  revision: d4693645a7fd655f874fe7c4db009b36326740592c75b835d66a8ad02956afce
   order:
   - id
   - claim
@@ -323,19 +397,24 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
-    claim: The 2024 forecasting paper (p. 8) says 158 dreams were analysed, of which 86 related to the present, 34 to the
-      recent past and 16 to the supposed near future; the three groups sum to 136, and the paper does not classify the other
-      22. The dream-activity observations it describes run over three years from late 2017.
+    claim: 'The 2024 forecasting paper (p. 8) says 158 dreams were analysed, of which 86 related to the present, 34 to the
+      recent past and 16 to the supposed near future. These three groups sum to 136; the text does not mention the other 22,
+      but Figure 4 on the same page (observation period January–October 2019) plots them in four more periods: about 7 historical
+      past, 4 beginning of the 20th century, 9 Second World War and 2 historical future (values read from the graph). The
+      figure labels the near past as 30–40 years ago and the near future as 30–40 years ahead. The dream-activity observations
+      the paper describes run over three years from late 2017.'
     status: proven
     external: caveat
-    say_en: The 2024 paper assigns 16 of 158 dreams to the supposed near future. Its three categories account for 136 dreams,
-      leaving 22 unclassified.
-    say_ru: По статье 2024 года, из 158 снов 16 отнесены к предполагаемому ближайшему будущему. Три категории охватывают 136
-      снов, ещё 22 не классифицированы.
+    say_en: The 2024 paper assigns 16 of 158 dreams to the supposed near future, which its Figure 4 labels as 30–40 years
+      ahead. The text names three groups (136 dreams); the other 22 appear only in Figure 4, in four other periods.
+    say_ru: По статье 2024 года, из 158 снов 16 отнесены к предполагаемому ближайшему будущему; на рисунке 4 оно обозначено
+      как 30–40 лет вперёд. В тексте названы три группы (136 снов), остальные 22 показаны только на рисунке 4, в четырёх других
+      периодах.
   qualifiers:
     as_of: '2024-07-04'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: gfs.paper-2024-dream-count-breakdown@2024-07-04
@@ -344,30 +423,33 @@ statements:
     source:
       source_id: s-cde090e5f9a9ee75b9e4d0cad59bcd5447993466e8fb1c68b241c552a51d6cb4
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-f197bfb614113337df6277bf9754181c4f20caf07363d4d4e95311e7cbf38dcc
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Arithmetic gap (136 vs 158) found by the writing agent on 2026-11-20.
+    note: 'New version 2026-12-25: Corrected: an earlier version said that the paper leaves 22 of the 158 dreams unclassified.
+      The text on p. 8 names only three groups (136 dreams), but Figure 4 on the same page plots all seven periods; the four
+      that the text omits read 7 + 4 + 9 + 2 = 22 on the graph, so the total of 158 agrees.'
+    verified_by: agent:relready-2026-12-25
 - id: gfs.paper-2024-self-critique
-  revision: deeed2c95949bcd96b6a8b67423daeba01d7fee95036824cdc0d4cec5bd3fbbe
+  revision: d31ca4f5a3c86d6ae4a71c08721ed6699933e2a204d4f61e38860bd19672e07f
   order:
   - id
   - claim
@@ -383,23 +465,29 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: 'The 2024 forecasting paper itself states the deflationary reading (p. 9): dream-event coincidences ''are most
       likely the result of extremely unlikely coincidences'' that ''attract attention mainly because many other predictions
-      do not come true and are simply forgotten''; its Discussion (p. 10) nevertheless says correlations ''have been demonstrated'',
-      while the regression it prints has R2 = 0.111 on ten rows dated 21.12.2022 to 14.08.2023 with no significant coefficient.'
+      do not come true and are simply forgotten''; its Discussion (p. 10) nevertheless says that the presence of correlations
+      ''has been demonstrated''. The stock-market data it prints are ten rows dated 21.12.2022 to 14.08.2023 (Table 1, p.
+      6); the regression plotted in Figure 7 (p. 9) has R² = 0.111; neither printed coefficient table (Table 2, p. 6; Table
+      3, p. 10) has a coefficient significant at the 5% level.'
     status: proven
     external: caveat
-    say_en: 'The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten.
-      Its own regression on ten rows shows no significant effect.'
-    say_ru: 'Статья 2024 года сама называет проблему выжившего: совпадения замечают, а несбывшиеся предсказания забывают.
-      Её собственная регрессия на десяти строках значимого эффекта не показывает.'
+    say_en: The 2024 forecasting paper itself says that coincidences between dreams and events attract attention mainly because
+      failed predictions are forgotten, although its Discussion claims correlations. Neither of its two printed regression
+      tables shows a coefficient significant at the 5% level.
+    say_ru: Статья 2024 года о прогнозировании сама говорит, что совпадения снов с событиями привлекают внимание главным образом
+      потому, что несбывшиеся предсказания забывают, хотя в обсуждении заявляет о корреляциях. Ни в одной из двух напечатанных
+      в ней таблиц регрессии нет коэффициента, значимого на уровне 5%.
   qualifiers:
     as_of: '2024-07-04'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: gfs.paper-2024-self-critique@2024-07-04
     derived_from:
     - pub-forecasting-banchenko-technology.regression-tables-values
     independent_sources: 1
@@ -408,27 +496,37 @@ statements:
     source:
       source_id: s-238adb9e98d8f9e4d70815553911066b07f883d50fcce69b021a70c45ab6503e
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-f197bfb614113337df6277bf9754181c4f20caf07363d4d4e95311e7cbf38dcc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
     - source_id: s-b21f37771850eeace2277991c6d6dd6b25607cf30407c3c6ae9e5db66dfd3b7f
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Quote corrected (''have been demonstrated'' → ''has been demonstrated''); p. 6 added for
+      the ten rows and Table 2; the paper prints two regression tables, not one, and does not tie R² = 0.111 to the ten rows,
+      so these parts are now stated separately.'
 - id: gfs.current-status
   revision: 0ae9b9ecc6adace4193412bee8210c4d00861141b60029b8091145f18c984e82
   order:
@@ -482,4 +580,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: da77e5001728f79b7c9fd9cbad6152cab86845550f2866ba7da225aefea4d12e
+checksum: 652dafe85147a6de6481734a3a87772fdef684131e845bb9c059160aa725f664

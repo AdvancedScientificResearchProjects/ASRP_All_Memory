@@ -12,6 +12,7 @@ sources:
   s-c2f53cd9cf382336cbd65dd0955233ee80aa7e5d529a7060bd29433e95e648cd: sources/press/press-mentions/study-of-clear-dreams-in-russia/article.en.md:9-13
   s-808190fbdda2bd669f639a40fe2aeeb5ae9767f5b075ac3571a81f87eace660c: sources/press/press-mentions/study-of-clear-dreams-in-russia/meta.yaml:11
   s-15d6fb0179821ec217a1c525f8a42f4accd608d879de27e873c864b1347ee88f: sources/press/press-mentions/study-of-clear-dreams-in-russia/meta.yaml:15
+  s-db9eb83f97ecc54963e6ba7d800bfb78be0acec9112435886499705c8a9fb150: https://samara.aif.ru/society/v_rossii_budut_izuchat_osoznannye_sny
 statements:
 - id: press-2022-02-22-future-belongs-to-dreams.what
   revision: 9e73741ae3cb56d001332ab46648c7686f197261dd02b03b4aa6d94911ebfe85
@@ -59,7 +60,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18
-  revision: 464607d72bfdc8497399668bc4d16dc628ed21de5af20c112d3292a97eddd112
+  revision: daf6869623a9ab58aaec5ed26e0bf1df890d6a8d1ac34a63c78971beb34832a8
   order:
   - id
   - claim
@@ -79,17 +80,21 @@ statements:
   assertion:
     claim: A separate archive item dated 2022-01-18, "Lucid Dreams Will Be Studied in Russia", says the RAS institute laboratory
       head and Denis Banchenko "agreed to conduct a joint scientific experiment", that he "will allocate money for research
-      from his own funds", and that the launch "will be accompanied by the release of" an NFT token; the archive links it
-      to the same AiF URL only as a PROBABLE match needing manual check.
+      from his own funds", and that the launch "will be accompanied by the release of" an NFT token. The archive card links
+      it to an AiF Samara page dated 2022-02-22 only as a "Probable match, not confirmed by a text comparison"; the AiF Samara
+      page of 2022-01-18 with the same title and text is at samara.aif.ru/society/v_rossii_budut_izuchat_osoznannye_sny (read
+      2026-12-25).
     status: stated
     external: 'no'
-    say_en: An item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and
-      that Banchenko would fund it. The outcome is not documented; the original URL is only a probable match.
-    say_ru: В заметке от 18.01.2022 сказано, что заведующий лабораторией института РАН и Банченко договорились о совместном
-      эксперименте и что Банченко выделит на него средства. Результат не задокументирован; исходный URL — лишь вероятное совпадение.
+    say_en: An AiF Samara item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment
+      and that Banchenko would fund it. The outcome is not documented; the URL in the archive card leads to a different article,
+      and the original page was found on 25 December 2026.
+    say_ru: В заметке «АиФ — Самара» от 18.01.2022 сказано, что заведующий лабораторией института РАН и Банченко договорились
+      о совместном эксперименте и что Банченко выделит на него средства. Результат не задокументирован; адрес в карточке архива
+      ведёт на другую статью, исходная страница найдена 25.12.2026.
   qualifiers:
     as_of: '2022-01-18'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18@2022-01-18
@@ -100,20 +105,26 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-808190fbdda2bd669f639a40fe2aeeb5ae9767f5b075ac3571a81f87eace660c
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-15d6fb0179821ec217a1c525f8a42f4accd608d879de27e873c864b1347ee88f
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-db9eb83f97ecc54963e6ba7d800bfb78be0acec9112435886499705c8a9fb150
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -123,7 +134,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:5-9 -> article.en.md:9-13 New version 2026-12-21 (round
-      4 narrowing): say marked as the item''s own statement.'
-checksum: b3f63fa1f949c7609324ef5b9872fc56eb207459d79bac45fc9b3288999ffc05
+      4 narrowing): say marked as the item''s own statement. New version 2026-12-25: "PROBABLE match needing manual check"
+      -> "Probable match, not confirmed by a text comparison" (the card''s current words), and the original AiF Samara page
+      of 2022-01-18 is now cited, so the original URL is no longer only a probable match.'
+checksum: 455717c48be4acd122d615f81534b4d3ea9e1c0e0529dc25ae699969c08674b2

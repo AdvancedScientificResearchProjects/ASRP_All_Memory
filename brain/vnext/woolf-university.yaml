@@ -11,7 +11,7 @@ sources:
   s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
 statements:
 - id: woolf-university.partner-collaborations-page
-  revision: d444f12b055d3f2f6519dfe3eeeba52539befaf6d6b36a6c6e58556084037fa2
+  revision: 99dcb32050100694c7851890fd42a80e20fc6461e98c7672495e53bcdd9946cf
   order:
   - id
   - claim
@@ -25,26 +25,29 @@ statements:
   - say_ru
   - supersedes
   - verified_by
+  - note
   assertion:
-    claim: Woolf University (education / accreditation) is listed as a partner on the collaborations page; the repo 'woolf'
-      is a dump of vendored external projects (code) and is NOT part of memory; the partnership is recorded here.
+    claim: Woolf University is listed on the ASRP collaborations page, which describes it as a blockchain-accredited university
+      platform and says that ASRP has collaborated with Woolf in educational and research initiatives.
     status: stated
     external: caveat
-    say_en: Woolf University is listed as a collaboration partner on the ASRP site.
-    say_ru: Woolf University указан как партнёр на сайте ASRP.
+    say_en: The ASRP collaborations page lists Woolf University and says that ASRP has collaborated with it in educational
+      and research initiatives (page read on 25 December 2026). This is ASRP's own statement.
+    say_ru: На странице коллабораций ASRP указан Woolf University и сказано, что ASRP взаимодействовала с ним в образовательных
+      и исследовательских инициативах (страница прочитана 25 декабря 2026 года). Это заявление самой ASRP.
   qualifiers:
-    as_of: '2026-11-19'
-    checked: '2026-11-20'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: woolf-university.partner-collaborations-page@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -54,5 +57,7 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-    verified_by: provenance-auditor
-checksum: 4a639acb581b45495fb1aed9ded675ed6b9c210b10ba15e9010ad9806c46db7d
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Statement about a repository "woolf" removed (not in the cited source); "partner" → the
+      literal wording of the page, "has collaborated with Woolf"; page re-read 2026-12-25.'
+checksum: 684c010d7308668c9d3e171b0216c2b716236650272ec30b37c1bea5bec619fb

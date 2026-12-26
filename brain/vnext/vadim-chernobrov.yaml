@@ -9,9 +9,11 @@ metadata:
   visibility: public
 sources:
   s-b581c1236063ed77288f7d724fb36cc1555e491a6516c93ac6008818d2c7dd67: sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/README.md:224
+  s-82598b76eecb0d92a33001d3d6846faf782e35ad09a0bfcbe811328736754217: sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/articles/articles_and_patent.md:345
+  s-64ecab35059430154c2968914629946c318d773647acb35858893fee93e7c58a: sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/articles/articles_and_patent.md:350
 statements:
 - id: vadim-chernobrov.ru-patent-2003110067
-  revision: 4dbf891ee3fe02b341fccb712f8d3a84bd34cbbbc4df3293a7134d566cd52a53
+  revision: f7989e14689b7881c12f2bdfb0dddbe3bfe1c8eaa1825fd571fab8b0e5c9962b
   order:
   - id
   - claim
@@ -23,15 +25,21 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: Chernobrov RU patent application 2003110067 was discontinued (2005) and not granted; this is an archive statement.
+    claim: RU patent application 2003110067, which names A. V. Frolov and V. A. Chernobrov as inventors, was discontinued
+      (2005) and not granted; this is an archive statement.
     status: proven
     external: caveat
-    say_en: According to the archive, proceedings on Chernobrov's RU application 2003110067 ended in 2005 without a grant.
-    say_ru: По архиву, делопроизводство по заявке Черноброва RU 2003110067 прекращено в 2005 году, патент не выдан.
+    say_en: According to the archive, proceedings on RU application 2003110067, which names Frolov and Chernobrov as inventors,
+      ended in 2005 without a grant.
+    say_ru: По архиву, делопроизводство по заявке RU 2003110067, где изобретателями указаны Фролов и Чернобров, прекращено
+      в 2005 году, патент не выдан.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: vadim-chernobrov.ru-patent-2003110067@2026-11-20
   measurement: {}
@@ -39,12 +47,29 @@ statements:
     source:
       source_id: s-b581c1236063ed77288f7d724fb36cc1555e491a6516c93ac6008818d2c7dd67
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-82598b76eecb0d92a33001d3d6846faf782e35ad09a0bfcbe811328736754217
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-64ecab35059430154c2968914629946c318d773647acb35858893fee93e7c58a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: ca940829781460d9eab07b1c4359491a44afdd8e11a0da456e071f3ac45ae60a
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The application is no longer called Chernobrov''s own: the archive names two inventors,
+      Frolov and Chernobrov (articles_and_patent.md:345, added); the line on the legal status (:350) is added. The status
+      of the application is not changed.'
+checksum: 6ab062f2c0a63398b7d744cc3927e711febf5d36bb6b695da1a6302c898b92ad

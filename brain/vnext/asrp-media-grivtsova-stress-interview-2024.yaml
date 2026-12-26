@@ -10,14 +10,19 @@ metadata:
 sources:
   s-279f09c7b7f0baba56106f3293c1b4ec9bf01862fa4df875e0dc18cf05e52ffe: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:308-312
   s-f07824dac1aa263b98377121a31786ec6019667cb5bd5e971c6182e61aa17135: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/metadata.yaml:11
-  s-6868e10c639d7accaadc91ca8dbbdc91accf18b61455b48b28dc5118fc5c1ae4: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:272-280
-  s-9e9fc30fc4dad55b6755bc498d4445cc50cf06c6b662a386dc6e42ea0e05ac28: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:292-294
+  s-2c2bf4c1fa389bc2b2445e521bb14c373d87f00aad76c28b135d08bc0da16cf6: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:77
+  s-b5dae7f534c01555eb5264589e52c4dd4183bba45542a78a05077d5620b3b5de: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:174
+  s-fcefaf57a618353e2eaa6fd189b662f1b0ae9ab42da644b10622cd1dbf9c0648: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:274-282
+  s-e092c82fc2c267725754d8743bf1f4742c99fb693a3c715069dab4ef2afffde6: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:292
+  s-151b92e3babdd293f8b0e885b97181576393e2b865585d54598c0d15cce06b4f: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/metadata.yaml:33-34
+  s-d1ee4e1828cc53d477f317eb66ebd5e1b7311f0a5227ca302cfb0ecf87ae641c: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:272-282
   s-cd4eb127578d8c48cda08fc0029387d8701a20387793179d03c85477b9fca417: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:21
+  s-c0e19404acdf15f29f9ac8b7f4880af97be7d27e263ab9d35ecd3b3feff50853: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:290-294
   s-944fd0c4a0b0c82596ca3da23369614678d7e3607f271f6f67b73c14da466fac: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:198
   s-2c4d56a18edbd05ac5f039fa42bc86cb0712151df51385e1194cd02bdcb13ec1: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:204
 statements:
 - id: asrp-media-grivtsova-stress-interview-2024.what
-  revision: c4b6fed602285043ee8b16ba85892e80b2217c1a2dc20feb063a97fbe60eb2b4
+  revision: 512b418a69fbef43945a6d8cb5836caa23c5f42c10042d595326d813c73f434d
   order:
   - id
   - claim
@@ -35,17 +40,17 @@ statements:
   - note
   assertion:
     claim: 'Long interview with publication_date 2024-12-26 with the head of a Tomsk centre that offers "neurotraining with
-      alpha rhythm" (individually selected binaural-beat tracks after EEG); bylines: two ASRP.media authors, translation and
-      editing Mykhailo Kapustin.'
+      alpha rhythm" (binaural rhythms with individually selected frequencies, after EEG diagnostics); bylines: two ASRP.media
+      authors, translation and editing Mykhailo Kapustin.'
     status: proven
     external: caveat
-    say_en: In December 2024 ASRP.media published an interview with the author of a binaural-beat stress method used alongside
-      the lucid-dream induction programme.
-    say_ru: В декабре 2024 года ASRP.media опубликовало интервью с автором метода работы со стрессом на бинауральных ритмах,
-      который применяется вместе с программой индукции осознанных снов.
+    say_en: In December 2024 ASRP.media published an interview with the author of a binaural-rhythm method for working with
+      stress; the interviewee says that the Banchenko algorithm for inducing lucid dreams includes this method.
+    say_ru: В декабре 2024 года ASRP.media опубликовало интервью с автором метода работы со стрессом на бинауральных ритмах;
+      по словам автора метода, алгоритм Банченко для вызывания осознанных снов включает этот метод.
   qualifiers:
     as_of: '2024-12-26'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: asrp-media-grivtsova-stress-interview-2024.what@2024-12-26
@@ -56,23 +61,56 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-f07824dac1aa263b98377121a31786ec6019667cb5bd5e971c6182e61aa17135
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2c2bf4c1fa389bc2b2445e521bb14c373d87f00aad76c28b135d08bc0da16cf6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b5dae7f534c01555eb5264589e52c4dd4183bba45542a78a05077d5620b3b5de
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-fcefaf57a618353e2eaa6fd189b662f1b0ae9ab42da644b10622cd1dbf9c0648
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e092c82fc2c267725754d8743bf1f4742c99fb693a3c715069dab4ef2afffde6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-151b92e3babdd293f8b0e885b97181576393e2b865585d54598c0d15cce06b4f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: the interview does not call itself a companion of the journal paper.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-24: the interview does not call itself a companion of the journal paper. New version 2026-12-25:
+      The link with the lucid-dream programme is now given as the interviewee''s words, not as a fact; "tracks" → "rhythms
+      with individually selected frequencies" as in the source; pointers added for the programme (77), Tomsk (174), the method
+      (274-282), the link (292) and authorship (metadata.yaml:33-34).'
 - id: asrp-media-grivtsova-stress-interview-2024.method-described
-  revision: cb27527bdbb14ca439e8801668bb70a55160c23da283235d1c2ece318de19faf
+  revision: f08ff60d0118aadb85556ad6c1ac80bb872ad318bf38fc693631bd14f8308d66
   order:
   - id
   - claim
@@ -87,6 +125,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'Method as described: EEG diagnostics to find individual frequency characteristics; manual selection of sinusoidal
       binaural rhythms to raise alpha power (8-13 Hz) in occipital leads; sessions of 30 minutes, "30 to 60 or more" sessions;
@@ -100,18 +140,25 @@ statements:
       утверждение автора по собственной практике, контролируемых исследований не приведено.
   qualifiers:
     as_of: '2024-12-26'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-grivtsova-stress-interview-2024.method-described@2024-12-26
   measurement: {}
   evidence:
     source:
-      source_id: s-6868e10c639d7accaadc91ca8dbbdc91accf18b61455b48b28dc5118fc5c1ae4
+      source_id: s-d1ee4e1828cc53d477f317eb66ebd5e1b7311f0a5227ca302cfb0ecf87ae641c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-cd4eb127578d8c48cda08fc0029387d8701a20387793179d03c85477b9fca417
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -121,9 +168,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer 272-280 → 272-282, so that it takes in the preliminary EEG diagnostics, and line
+      21 added for the 8-13 Hz alpha range; the text is unchanged.'
 - id: asrp-media-grivtsova-stress-interview-2024.link-to-induction
-  revision: 9106423a943fd878b4a66d95860673230db15292ded2f776bd0ddbd15bd7679b
+  revision: 1c49359080d0fdfbbd0bf1e31ee016f9ad87710565e39683a889816ac358b4ec
   order:
   - id
   - claim
@@ -138,29 +187,32 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: She says stress management is part of the extended induction programme because "excessive tension can hinder the
-      achievement of the necessary level of awareness during sleep".
+    claim: In an ASRP.media interview Irina Grivtsova says that stress management is an important part of preparing for lucid
+      dreams in the Banchenko algorithm, which includes her methodology, because "excessive tension can hinder the achievement
+      of the necessary level of awareness during sleep".
     status: stated
     external: caveat
-    say_en: In the extended induction programme a stress-relief stage comes first, on the reasoning that tension makes awareness
-      in sleep harder (author's rationale).
-    say_ru: 'В расширенной программе индукции первой идёт стадия снятия стресса: напряжение мешает осознанности во сне (обоснование
-      автора).'
+    say_en: In an ASRP.media interview Irina Grivtsova says that stress management is an important part of preparing for lucid
+      dreams in the Banchenko algorithm, on the reasoning that excessive tension can hinder awareness during sleep (her own
+      rationale).
+    say_ru: 'В интервью ASRP.media Ирина Гривцова говорит, что управление стрессом — важная часть подготовки к осознанным
+      снам в алгоритме Банченко: чрезмерное напряжение может мешать осознанности во сне (это её собственное обоснование).'
   qualifiers:
     as_of: '2024-12-26'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-grivtsova-stress-interview-2024.link-to-induction@2024-12-26
   measurement: {}
   evidence:
     source:
-      source_id: s-9e9fc30fc4dad55b6755bc498d4445cc50cf06c6b662a386dc6e42ea0e05ac28
+      source_id: s-c0e19404acdf15f29f9ac8b7f4880af97be7d27e263ab9d35ecd3b3feff50853
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -170,9 +222,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Removed "a stress-relief stage comes first" and "extended": the interview says only that
+      stress management is an important part of the process; the speaker is named; source lines 292-294 → 290-294.'
 - id: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors
-  revision: a2c9785d9122a933b47c226398071e8d4be8109f6e720867f7b5f45ebba42eda
+  revision: 0d709377b567e3f7ba6cea2c7fa5b3f794d91f8ba52e950de90cfd57ef46b916
   order:
   - id
   - claim
@@ -190,43 +244,50 @@ statements:
   - origin
   - note
   assertion:
-    claim: 'The sleep-physiology passage contains statements that conflict with standard sleep neurophysiology: it calls sleep
-      spindles "alpha waves of 12-14 Hz" (spindles are sigma-band activity), dates Berger''s first human EEG to 1928 (recorded
-      1924, published 1929) and says the brain "functions at a frequency of 20 Hz". The corrections come from general neurophysiology
-      and are not sourced in this record.'
+    claim: 'Two statements in the interview conflict, as worded, with standard neurophysiology: the sleep passage calls sleep
+      spindles "alpha waves of 12-14 Hz" (spindles are sigma-band activity), and the earlier passage on stress says the human
+      brain "functions at a frequency of 20 Hz", calling these beta rhythms of a person who "is actively thinking and solving
+      problems" (20 Hz is not a general frequency of the brain). The sleep passage also dates "the EEG of a sleeping person"
+      done by H. Berger to 1928; it does not call it the first human EEG (recorded 1924, published 1929), so this date needs
+      checking and is not counted as an error. The corrections come from general neurophysiology and are not sourced in this
+      record.'
     status: stated
     external: 'no'
-    say_en: The sleep-phase passage of this interview has statements that conflict with standard sleep science (spindle band,
-      Berger's date, a "20 Hz" brain); the corrections are not sourced here, so do not reuse the passage without correction.
-    say_ru: В отрывке о фазах сна из этого интервью есть утверждения, расходящиеся с общепринятой наукой о сне (диапазон веретён,
-      дата Бергера, мозг «на 20 Гц»); поправки здесь не подкреплены источником, поэтому отрывок без исправления не использовать.
+    say_en: 'This interview has two statements that conflict, as worded, with standard neurophysiology: the spindle band in
+      the sleep passage and a brain that "functions at a frequency of 20 Hz" in the stress passage. Its 1928 date for Berger''s
+      EEG of a sleeping person needs checking. The corrections are not sourced here, so do not reuse these statements without
+      correction.'
+    say_ru: 'В этом интервью два утверждения в таком виде расходятся с общепринятой нейрофизиологией: диапазон сонных веретён
+      в отрывке о сне и мозг, который «функционирует с частотой 20 Гц», в отрывке о стрессе. Дату 1928 год для ЭЭГ спящего
+      человека, сделанной Бергером, нужно проверить. Поправки здесь не подкреплены источником, поэтому эти утверждения без
+      исправления не использовать.'
   qualifiers:
     as_of: '2024-12-26'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors@2026-11-21
+    supersedes: asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors@2024-12-26
   measurement: {}
   evidence:
     source:
       source_id: s-cd4eb127578d8c48cda08fc0029387d8701a20387793179d03c85477b9fca417
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-944fd0c4a0b0c82596ca3da23369614678d7e3607f271f6f67b73c14da466fac
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-2c4d56a18edbd05ac5f039fa42bc86cb0712151df51385e1194cd02bdcb13ec1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -236,8 +297,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:21-208 -> content.en.md:21 New version 2026-12-21 (round
       4 narrowing): caveat restored: the three statements are at :21, :198, :204; the corrections need primary neurophysiology
-      sources.'
-checksum: a7bafd42f9bddaa0aa44b7b30e15c5fbe31001c6ceb2bab5df2ed31842ed5aef
+      sources. New version 2026-12-25: The interview dates "the EEG of a sleeping person" by Berger to 1928, not the first
+      human EEG, so the date is no longer listed as an established error; the "20 Hz" sentence is placed in the stress passage
+      (line 21) with its beta-rhythm wording, not in the sleep passage.'
+checksum: ec1f60039f8fe53df61b252e96118150c6d02bf6b47ecc96f65f572ca222b726

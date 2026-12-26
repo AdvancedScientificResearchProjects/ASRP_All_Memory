@@ -47,30 +47,77 @@ sources:
   s-aa81e8f1e1331684054f6a3a2a2d66cf76db66e41a973e55e9f26761f7b9c78a: sources/press/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/meta.yaml:13
   s-85efd4a4a13894f8b5402edb2eaf974b781bae1db9ca251bda8a0b0f71b12362: sources/press/press-mentions/how-lucid-dream-research-shapes-ideas-of-consciousness/meta.yaml:5
   s-60c87d9f7d7803515598fa6b56d71410b92be36f03ee35ef4d3e6dfdf15d7aa9: sources/press/press-mentions/how-lucid-dream-research-shapes-ideas-of-consciousness/meta.yaml:13
-  s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89: sources/press/knowledge/manifest.yaml:4
-  s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be: sources/press/knowledge/README.md:1
+  s-1e311ded77ca666e789c00f670a0f5e1fccdfcc09b0616ec543a889441113332: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/manifest.yaml#L4-L15
+  s-aeee464e355f5c3cfeaf15e1a66ab4abbd41b7bbdef38a40840ac37c16b4770a: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/findings
+  s-c8d32bd358e6047e57145805ddaa46d5ac65d5fbf75c5d2d6d9393a5d995104c: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/sources.yaml
+  s-e56b9ed66d902c1e504eaa898c7af2d3649f1fcc8702592e93e60413c145ac42: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/README.md#L28
   s-1d9d9761590200265febdeddf16a67acb66693b63ca66205cb5cb5b7176008c4: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/documents
+  s-9ce3108a686d9d32780080f67047ef39e617cd96620af2d470af97e4f1aae67e: sources/press/knowledge/runs/run-press-1001.yaml:46-60
+  s-bf1a33993ea096e3911138a78d6ce2ed67d8dc21841b971daf34ad6de68335f7: sources/press/knowledge/README.md:39
+  s-118078ef89ac6b61981467a8a8e09ad6da2b46b55b4b64aaa370d3de974ab141: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/7bfc845dceb9ae0836f20b8b7b178e04a597dab3/knowledge/manifest.yaml#L4-L15
+  s-1fc9da328583b83c0e8a65388dfd26379fcbc8a9488f63fa2455bfd545ea600d: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/7bfc845dceb9ae0836f20b8b7b178e04a597dab3/knowledge/README.md#L11-L16
+  s-f639af13784edd52f9ea46fe13fa8f1f7d75d26b0df4598cf4ce71730f81dcf9: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/7bfc845dceb9ae0836f20b8b7b178e04a597dab3/knowledge/findings
+  s-717863d8aadff6a081ba65698be2307598ef0182348bfeddc0ed99f9a67d6651: sources/press/knowledge/README.md:32
+  s-b91620e8a2d09fca874fc9aee15c0200b046a474b0bb2ede2effec2ac4d68178: sources/press/knowledge/README.md:14
   s-9531a03cfc0d0022d5d592fdf6a9b6efe993366ebacb34841cb6e65ec473694e: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/7bfc845dceb9ae0836f20b8b7b178e04a597dab3/knowledge/documents
   s-46718361cebe7a19d17710106ce84f10fb4fdb75798559c0ad8be247697aba08: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/documents
+  s-576b5198abe1616cd7173bef0619ee4cb3dbf26f4a41558c4270a907d718d52f: sources/press/knowledge/hub.md:189-190
+  s-bd8c840edb56f2c2f2c4ad81ffbba307bdf0524976085a4149dabb3a5de15d81: sources/press/knowledge/hub.md:205
+  s-1009e7132c183e84a35a43e30e2abb6e284cc8179c27ddfe73fedc881bd2796b: sources/press/knowledge/findings/will-brainwave-synchronization-allow-for-shared-dreaming.yaml:128-131
+  s-68ae19338fa893f58552eadb58bc04e6fc2ce6aa12e335ef675c46fb3f2aa598: sources/press/knowledge/README.md:7
+  s-111cee470525be4fdf9e578b197ef329fba7cbe681976a30d3c540e2d2c9ee98: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/a170b6561a0ded71593f3697ac75309aa8873d49/knowledge/manifest.yaml
+  s-d3712b6a0103c8290b9a86980b9ef0e6fe582b5955beb357c9bd31ddcf9f7efd: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a170b6561a0ded71593f3697ac75309aa8873d49/knowledge
+  s-1b4ecd793b145b2e5a9db0c7afdea74de08a2c9a1b24afc898aaf668563f8c99: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a170b6561a0ded71593f3697ac75309aa8873d49/knowledge/findings
+  s-cccd73c6ce2d4e298989140e232aa140ada9b9191c8b2ac92e76b9c688f2790e: sources/press/knowledge/runs/run-press-spot-1219.yaml:71-80
   s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a170b6561a0ded71593f3697ac75309aa8873d49/knowledge/documents
   s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/4c0ae33a28c6fa9d5fdf042672dd4c6d2a6223ad/knowledge/documents
+  s-d6d7637f7d3d6a1d6903f26c965a0c0f77298b4be81dfd66c6fbdfa481721532: sources/press/knowledge/hub.md:8
   s-2400e616499b7e30855a86103c9fa9275ed3626f34f5e4a62eeba1322dc97153: sources/press/knowledge/claims.yaml:1
   s-bca0034eec57304b3431a6d00771942d7b1002e3928e88961e90cd58d3787705: sources/press/knowledge/claims.yaml:49
   s-3132a4ec2645d85b8a544338f499ce1712e329cd05ea36e4e0cb0cd17b9cbde7: sources/press/knowledge/claims.yaml:93
-  s-a5a58ac0f3850f4955272080b2607195e6546b26f722dd87a75edab47ce7b352: sources/press/knowledge/claims.yaml:135
+  s-637627ce47da76ffce1dcad01554784d8de51db06a6d8e854f470c5e07c734c4: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:25
+  s-7742c5729e2591006333df120501d6c4a51fcadb5ae6cddaa36736cb30412d6e: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:27
   s-cde47ccef38e2d466d1b42d7da665e92e4e9e797568f9688b3ccec6001c8a3d8: sources/press/knowledge/claims.yaml:306
-  s-5bba032d21dd7b0d2b190ed878c69bcc6c43117ff1e742319a398df8aac77fca: sources/press/knowledge/claims.yaml:348
+  s-bc7b0a7deba898eeaebdfe45c842d52299c6a207f86b7a13a6c4668ca9cf8243: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:15
+  s-32ef209a695e6f1d045b348125e1e165f923127f0ceed59f7f7295f63ef1f97b: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:31
+  s-dd94ad06625d204e0dd04c1e7a1f13cfa35ae61766ca354e990ec7dcfec2b8b9: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md:35
+  s-949e7eeff6b7521d3290aa7b18eb337de61c4b7981999a7a16ed03ce93195d59: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:47
+  s-82e74cdf5849e81a18fab7eb18423d8dd8363a1cb65fd237d563525f83b5db79: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:69
+  s-d3be83c7ec32fb5e24aa4387accd1a1755b39cc5e7712a1a7f4c009566e9a621: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:113
+  s-1a1859107c0a8b1f6e53ecf53cb08517bd1ad680158970ee2203d0214ac66b5b: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:115
   s-676b9316ce60f205dcf31f6c56783b85a5b05c028144b99071d65c1286fe65b9: sources/press/knowledge/claims.yaml:393
   s-b29f1eb0bd067be824e0ff99324c95186b3f010857c39b0907b9d6c32548ee81: sources/press/knowledge/claims.yaml:439
   s-5eb789fea9ecfcc97b8fc4014d6d0da4e00dd1e9a8e5b91a943cdb4385898536: sources/press/knowledge/claims.yaml:478
   s-661d9dee0885a1bf1537a98e1e7f9700ee6511912948269664d82d2efed41bf8: sources/press/knowledge/claims.yaml:520
+  s-f2b5e0c2b1e24eac65035d3110320433181b2b15bfcaaa3a7507fee0cb7e0b86: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:49
+  s-2591c24dbcc4c70c7138fdb938d4edab22ddb494158ade337f85f8f5e3da80db: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:63
+  s-0e99f89ff4664fa2d1cc8a00a075398bb38c1018d29f05e595e39f306131a75d: sources/press/press-mentions/how-to-learn-lucid-dreaming/article.en.md:42
+  s-7214f4061975b84172374ade89f2c4b002fc43da98c0be064f3c646cf1e7988d: sources/press/press-mentions/how-to-learn-lucid-dreaming/article.en.md:48
+  s-dc1a1036b2e7172a44ff2a0634ea0fefdb25523f3691f701b0a6c9b5220a22ce: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md:21
   s-e56a2388a3ab5edef5f42a56412db686254f6365aac62058de2be056ccde8375: sources/press/knowledge/claims.yaml:565
   s-af7133769c465812d1b7acf13fa0caa1b1d48b6ef83299691281813388f36578: sources/press/knowledge/claims.yaml:683
+  s-cb50972fc625e8d798207258b400aa5aa9d760502cc49cb4c23f33400e0018b8: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:19
+  s-443b95fa56e3c3983c4c093aa3c41a5455b9553d31096dc114330ceb4e790a50: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:35
+  s-9123a8aedf994a9bdb048a4cd615bebf8c7004c2b47c6941320ec00993968593: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52
   s-883c72fbc39e29ff6db9e86976536c746a2b0372ff1dc33f22279bcf1223572e: sources/press/knowledge/claims.yaml:967
   s-df21d2b6f37bec236604847dc88f6ca7ca13d2f6c567bfb3ef945eba5f8b45bf: sources/press/knowledge/claims.yaml:1051
-  s-e3743b0ffc2c50f4d0962fd851107181771f07d080c58f93a14c55b2b2cd0fab: sources/press/knowledge/claims.yaml:1115
+  s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
+  s-6da7629f66004db0f4ccc2071a4558b2a2fc8ac4042b57d00ed480a3558b3448: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:41
+  s-2e20340a5237b9096322568f96bfa0ecb925cba1477bbe1954d4c0d2792ca2b1: https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii
+  s-9f3b0051e11c45a899895114e9aa8d536e08b2115a5dc9516d7f9c8bd67a5439: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:9
+  s-09ba8627071140cf8d0c7964396acd29b13460ce1529ef2708320bb1c0fb559d: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:19
+  s-d326336f468668abf7464db83e69425bfdf1c4e2da151d3047d3deb56a92236d: sources/ecosystem-map/knowledge/findings/whitepaper-readme.yaml:1277
   s-7b4a83cfaac093f4d1fb1429e45940f94b054fab13fa0ce3bb9d70e2711234fb: sources/press/knowledge/claims.yaml:1245
+  s-7a8ff9cea0e306a4acbdc65a1b393e3664180b7ead2391945e7899473bc322c0: sources/press/knowledge/sources.yaml:232-253
+  s-18a0a50e0e806aa573f297a216f30d5371cb921701dcadc4c33bd3339e4b0217: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:19
+  s-4403e8ac39bbdc525913fee9e979317d8282f74e63df8bbf179ac06bdac2d2c2: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/meta.yaml:5
+  s-04b129e9af2a4877aaa5cd541ac391bc7ac3cc8167d69d21fb8a65827ae354ce: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:13
+  s-b454b0c8fa64d36eb932ae88f79bfa273f3bbebf9104cb0063be89ae3a8d4413: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/meta.yaml:5
+  s-60f208a0a3a6047e3e61a4dfd074ea5f70ff5f28ad9b8c43a38a97b40716e780: sources/press/press-mentions/how-does-sleep-quality-affect-health/meta.yaml:5
+  s-1ce1f0d59ef2b0bde23ba35141d979ab3fefdfc05b2da024057a2503e782cdb8: sources/research-hub/knowledge/sources.yaml:101-116
   s-0d138bac9f2be3769e719b452b642042d0e649079542f3978d823135d7df6318: sources/press/knowledge/claims.yaml:1744
+  s-6ed34ea75564a8964390bb1e1f68736c90c0e0c5e2fa1787d87f544831b75407: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md:52-54
+  s-bb116424b9cd85ddf3377c7b5bb49e25d2ffcd27a6b588d02b7f5745f0faf2ba: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:113
   s-5257f03a0665a4fac6eb93b3c825b218da4d3f78bd999a0642ffe46d1d93e3b4: sources/press/knowledge/claims.yaml:1897
 statements:
 - id: asrp-press.forbes-column-names-asrp-2026-02-26
@@ -796,7 +843,7 @@ statements:
       publisher: dzen.ru
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - id: asrp-press.k-corpus-2026-12-12
-  revision: 9962653abcb658d168f31d6c1af42dc025a311168c64923abb9a0cd40bf61c31
+  revision: 6641f2c3ef8596b4327dc288e3f37b1ce7194be378bf22e7f2b2a255bb681b1b
   order:
   - id
   - claim
@@ -811,32 +858,47 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'Knowledge corner press (standard 1.2, content hub): 28 document records, 822 findings (core 161, raw 661; record
-      status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved 76, probable 20,
-      unresolved 88; 190 before merging duplicates), 20 run records.'
+    claim: 'Knowledge corner press (standard 1.2, content hub), as of 2026-12-12: 28 document records, 822 findings (core
+      161, raw 661; record status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved
+      76, probable 20, unresolved 88; 190 before merging duplicates), 20 run records.'
     status: stated
     external: 'no'
-    say_en: 'Knowledge corner press (standard 1.2, content hub): 28 document records, 822 findings (core 161, raw 661; record
-      status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved 76, probable 20,
-      unresolved 88; 190 before merging duplicates), 20 run records.'
-    say_ru: 'Уголок знаний press (стандарт 1.2, контент-хаб): записей документов 28, выводов 822 (ядро 161, сырьё 661; статус
-      записи proven 411, stated 259, open 152; основа own-text 503, study-text 319), источников 184 (опознано 76, вероятно
-      20, не опознано 88; до слияния дублей 190), записей прогонов 20.'
+    say_en: 'Knowledge corner press (standard 1.2, content hub), as of 2026-12-12: 28 document records, 822 findings (core
+      161, raw 661; record status proven 411, stated 259, open 152; basis own-text 503, study-text 319), 184 sources (resolved
+      76, probable 20, unresolved 88; 190 before merging duplicates), 20 run records.'
+    say_ru: 'Уголок знаний press (стандарт 1.2, контент-хаб), на 12.12.2026: записей документов 28, выводов 822 (ядро 161,
+      сырьё 661; статус записи proven 411, stated 259, open 152; основа own-text 503, study-text 319), источников 184 (опознано
+      76, вероятно 20, не опознано 88; до слияния дублей 190), записей прогонов 20.'
   qualifiers:
     as_of: '2026-12-12'
-    checked: '2026-12-12'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-12
-    supersedes: asrp-press.k-corpus@2026-12-09
+    supersedes: asrp-press.k-corpus-2026-12-12@2026-12-12
   measurement: {}
   evidence:
     source:
-      source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+      source_id: s-1e311ded77ca666e789c00f670a0f5e1fccdfcc09b0616ec543a889441113332
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-aeee464e355f5c3cfeaf15e1a66ab4abbd41b7bbdef38a40840ac37c16b4770a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-c8d32bd358e6047e57145805ddaa46d5ac65d5fbf75c5d2d6d9393a5d995104c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -846,12 +908,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    note: 'New version: the corner grew after the 2026-12-09 import (old: Knowledge corner press (standard 1.2, content hub):
-      23 document records, 483 findings (cor...). Counted with tools/import_corners.py content_corner() over corner branch
-      feat/knowledge-corner at a767ced; the generated block in this file is left as it was until the next full re-import.
-      Corner is agent-made and agent-verified (ADR-0006 D8). The corner hub text still shows 483 findings, E0 384, E1 99 (knowledge/hub.md:18-19).'
+    note: 'New version 2026-12-25: New version: the corner grew after the 2026-12-09 import; the counts were taken from the
+      press knowledge corner at commit a767ced (2026-12-12), and the corner is agent-made and agent-verified. At that commit
+      the corner''s hub text (knowledge/hub.md:18-19) still showed the older counts: 483 findings, E0 384, E1 99.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.k-evidence-2026-12-12
-  revision: f35c0bb5d3af0e637202d397372cc10bae75c06d5a075ac4489b9fd5b5bdd4f1
+  revision: 7093604fd7ca017273751868f8cd6bf767bcb5ec1f669c005ed2109e74eac419
   order:
   - id
   - claim
@@ -866,29 +928,38 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'Findings of press by evidence level: E0 630, E1 192; core 161 by level E0 120, E1 41, by basis own-text 93, study-text
-      68. In a content hub `proven` on own-text means only that the document says it.'
+    claim: 'Findings of press by evidence level, as of 2026-12-12: E0 630, E1 192; core 161 by level E0 120, E1 41, by basis
+      own-text 93, study-text 68. In a content hub `proven` on own-text means only that the document says it.'
     status: stated
     external: 'no'
-    say_en: 'Findings of press by evidence level: E0 630, E1 192; core 161 by level E0 120, E1 41, by basis own-text 93, study-text
-      68. In a content hub `proven` on own-text means only that the document says it.'
-    say_ru: 'Выводы press по уровню опоры: E0 630, E1 192; ядро 161 по уровню E0 120, E1 41, по основе own-text 93, study-text
-      68. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+    say_en: 'Findings of press by evidence level, as of 2026-12-12: E0 630, E1 192; core 161 by level E0 120, E1 41, by basis
+      own-text 93, study-text 68. In a content hub `proven` on own-text means only that the document says it.'
+    say_ru: 'Выводы press по уровню опоры на 12.12.2026: E0 630, E1 192; ядро 161 по уровню E0 120, E1 41, по основе own-text
+      93, study-text 68. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
   qualifiers:
     as_of: '2026-12-12'
-    checked: '2026-12-12'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-12
-    supersedes: asrp-press.k-evidence@2026-12-09
+    supersedes: asrp-press.k-evidence-2026-12-12@2026-12-12
   measurement: {}
   evidence:
     source:
-      source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+      source_id: s-aeee464e355f5c3cfeaf15e1a66ab4abbd41b7bbdef38a40840ac37c16b4770a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    also:
+    - source_id: s-e56b9ed66d902c1e504eaa898c7af2d3649f1fcc8702592e93e60413c145ac42
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -901,7 +972,11 @@ statements:
     note: 'New version: the corner grew after the 2026-12-09 import (old: Findings of press by evidence level: E0 384, E1
       99; core 152 by level E0 113, E1 39, by ba...). Counted with tools/import_corners.py content_corner() over corner branch
       feat/knowledge-corner at a767ced; the generated block in this file is left as it was until the next full re-import.
-      Corner is agent-made and agent-verified (ADR-0006 D8).'
+      Corner is agent-made and agent-verified (ADR-0006 D8). New version 2026-12-25: All counts confirmed by a recount of
+      knowledge/findings at press commit a767ced (2026-12-12); the text is now dated. Pointer knowledge/README.md:1 (a navigation
+      line) → the findings folder and README line 28 at that commit; later corrections changed the current counts to E0 684,
+      E1 191.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.k-bridges-2026-12-13
   revision: f752f12568ccc8d4244af4941e2d5d7d3265b61f1eb6f26dd22a84d2572c004c
   order:
@@ -960,7 +1035,7 @@ statements:
       -> https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/documents.
       Recount at a767ced on 2026-12-21: 28 records, 45 links from 17 documents, pass 11, pending 17; all breakdowns match.'
 - id: asrp-press.k-checks-2026-12-13
-  revision: 6fbf894c971ba69a4908a472a9509c907e84d27b0e8abe3443ebbfa3189546c5
+  revision: 01013061cc6bc6f50778ecb462ecac697b641fc97ac728b7433e7475980ee247
   order:
   - id
   - claim
@@ -975,29 +1050,50 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'press checks the repository''s own statements against outside sources in 16 findings: consistent 8, unconfirmed
-      8 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
+    claim: 'Snapshot of the press knowledge corner at commit a767ced (2026-12-12): 16 claim-check findings compare statements
+      made in the archived press pieces with sources; result: consistent 8, unconfirmed 8 (these 8 are "partly" verdicts,
+      stored as unconfirmed because the closed list had no such value). Funding, valuation and legal-entity content was removed
+      from the corner in a privacy sweep.'
     status: stated
     external: 'no'
-    say_en: 'press checks the repository''s own statements against outside sources in 16 findings: consistent 8, unconfirmed
-      8 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
-    say_ru: 'press сверяет собственные утверждения репозитория с внешними источниками в 16 выводах: consistent 8, unconfirmed
-      8 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
+    say_en: 'Snapshot of the press knowledge corner at commit a767ced (2026-12-12): 16 claim-check findings compare statements
+      made in the archived press pieces with sources; result: consistent 8, unconfirmed 8 (these 8 are "partly" verdicts,
+      stored as unconfirmed because the closed list had no such value). Funding, valuation and legal-entity content was removed
+      from the corner in a privacy sweep.'
+    say_ru: 'Снимок уголка знаний press на коммите a767ced (12.12.2026): 16 выводов-проверок сравнивают утверждения из материалов
+      архива прессы с источниками; итог: согласуется (consistent) 8, не подтверждено (unconfirmed) 8 (это 8 вердиктов «частично»,
+      записанных как unconfirmed, потому что в закрытом списке не было такого значения). Сведения о финансировании, оценке
+      стоимости и юрлицах удалены из уголка при чистке приватных данных.'
   qualifiers:
-    as_of: '2026-12-13'
-    checked: '2026-12-13'
+    as_of: '2026-12-12'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-13
-    supersedes: null
+    supersedes: asrp-press.k-checks-2026-12-13@2026-12-13
   measurement: {}
   evidence:
     source:
-      source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+      source_id: s-aeee464e355f5c3cfeaf15e1a66ab4abbd41b7bbdef38a40840ac37c16b4770a
       relation: cited
-      support: not_supported
+      support: partial
       availability: available
-      inferred: null
+      inferred: true
+      level: LEVEL_U
+    also:
+    - source_id: s-9ce3108a686d9d32780080f67047ef39e617cd96620af2d470af97e4f1aae67e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bf1a33993ea096e3911138a78d6ce2ed67d8dc21841b971daf34ad6de68335f7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1011,9 +1107,14 @@ statements:
       after the 2026-12-09 import); ''partly'' readings are stored as unconfirmed with a partly note until the schema has
       a partly value (owner/proposals/deep-study-2026-12-12.md, 4.5). Counted with tools/import_corners.py content_corner()
       over corner branch feat/knowledge-corner at a767ced; the generated block in this file is left as it was until the next
-      full re-import. Corner is agent-made and agent-verified (ADR-0006 D8).'
+      full re-import. Corner is agent-made and agent-verified (ADR-0006 D8). New version 2026-12-25: Dated in the text and
+      explained: the 8 "unconfirmed" are "partly" verdicts, stored as "partly" since commit 4e3b4d2 (2026-12-13). The checks
+      concern statements of the archived press pieces, not of the repository itself; pointer README.md:1 (navigation line)
+      -> finding files at a767ced and the run record; the reference to standard 1.2 A11 is removed, as the cited files do
+      not carry it.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.k-corpus-2026-12-19
-  revision: 2034055ac93f0c111ab476691ac6e5761a2075f748711b3f7fb33aa3cd07ea2e
+  revision: cdd9f96c4a7756ef40aba554d468cb34e7d22e060885e562193e1412baf25177
   order:
   - id
   - claim
@@ -1028,32 +1129,41 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'Knowledge corner press (standard 1.2, content hub): 55 document records, 875 findings (core 161, raw 714; record
-      status proven 411, stated 287, open 177; basis own-text 549, study-text 326), 188 sources (resolved 84, probable 31,
-      unresolved 73; 194 before merging duplicates), 23 run records.'
+    claim: 'Snapshot of 19 December 2026 (commit 7bfc845). Knowledge corner press (standard 1.2, content hub): 55 document
+      records, 875 findings (core 161, raw 714; record status proven 411, stated 287, open 177; basis own-text 549, study-text
+      326), 188 sources (resolved 84, probable 31, unresolved 73; 194 before merging duplicates), 23 run records.'
     status: stated
     external: 'no'
-    say_en: 'Knowledge corner press (standard 1.2, content hub): 55 document records, 875 findings (core 161, raw 714; record
-      status proven 411, stated 287, open 177; basis own-text 549, study-text 326), 188 sources (resolved 84, probable 31,
-      unresolved 73; 194 before merging duplicates), 23 run records.'
-    say_ru: 'Уголок знаний press (стандарт 1.2, контент-хаб): записей документов 55, выводов 875 (ядро 161, сырьё 714; статус
-      записи proven 411, stated 287, open 177; основа own-text 549, study-text 326), источников 188 (опознано 84, вероятно
-      31, не опознано 73; до слияния дублей 194), записей прогонов 23.'
+    say_en: 'Snapshot of 19 December 2026 (commit 7bfc845). Knowledge corner press (standard 1.2, content hub): 55 document
+      records, 875 findings (core 161, raw 714; record status proven 411, stated 287, open 177; basis own-text 549, study-text
+      326), 188 sources (resolved 84, probable 31, unresolved 73; 194 before merging duplicates), 23 run records.'
+    say_ru: 'Снимок на 19 декабря 2026 года (коммит 7bfc845). Уголок знаний press (стандарт 1.2, контент-хаб): записей документов
+      55, выводов 875 (ядро 161, сырьё 714; статус записи proven 411, stated 287, open 177; основа own-text 549, study-text
+      326), источников 188 (опознано 84, вероятно 31, не опознано 73; до слияния дублей 194), записей прогонов 23.'
   qualifiers:
     as_of: '2026-12-19'
-    checked: '2026-12-19'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-19
-    supersedes: asrp-press.k-corpus-2026-12-12@2026-12-12
+    supersedes: asrp-press.k-corpus-2026-12-19@2026-12-19
   measurement: {}
   evidence:
     source:
-      source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
+      source_id: s-118078ef89ac6b61981467a8a8e09ad6da2b46b55b4b64aaa370d3de974ab141
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-1fc9da328583b83c0e8a65388dfd26379fcbc8a9488f63fa2455bfd545ea600d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1065,9 +1175,13 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     note: 'New version: the corner grew after the 2026-12-12 count (old: 28 document records, 822 findings); its manifest
       now says 55 documents, 875 findings, and the files agree. Counted with tools/import_corners.py content_corner() over
-      press corner main at 7bfc845 (ASRP_ASRP.press_Documents PR #3). Corner is agent-made and agent-verified (ADR-0006 D8).'
+      press corner main at 7bfc845 (ASRP_ASRP.press_Documents PR #3). Corner is agent-made and agent-verified (ADR-0006 D8).
+      New version 2026-12-25: Dated in the text and pointed to the counted commit: sources/press/knowledge/manifest.yaml:4
+      -> manifest.yaml at 7bfc845, plus the README of that commit for the basis and source splits; at the pinned version e4d10bb
+      the finding files give stated 288 and open 176, while the manifest there still shows 287 and 177.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.k-evidence-2026-12-19
-  revision: 5878ad293668c954f35e7bc27d4f26af6b651f227d12dfd5bc62ab9e20d8521d
+  revision: f0774627459f99219c2f44353cee1a212d736c8e951144b861a81d8c74840268
   order:
   - id
   - claim
@@ -1082,6 +1196,8 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'Findings of press by evidence level: E0 684, E1 191; core 161 by level E0 123, E1 38, by basis own-text 93, study-text
       68. In a content hub `proven` on own-text means only that the document says it.'
@@ -1093,18 +1209,31 @@ statements:
       68. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
   qualifiers:
     as_of: '2026-12-19'
-    checked: '2026-12-19'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-19
-    supersedes: asrp-press.k-evidence-2026-12-12@2026-12-12
+    supersedes: asrp-press.k-evidence-2026-12-19@2026-12-19
   measurement: {}
   evidence:
     source:
-      source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+      source_id: s-f639af13784edd52f9ea46fe13fa8f1f7d75d26b0df4598cf4ce71730f81dcf9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    also:
+    - source_id: s-717863d8aadff6a081ba65698be2307598ef0182348bfeddc0ed99f9a67d6651
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b91620e8a2d09fca874fc9aee15c0200b046a474b0bb2ede2effec2ac4d68178
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1114,11 +1243,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    note: 'New version: the corner grew (old: E0 630, E1 192; core 161 by level E0 120, E1 41). Counted with tools/import_corners.py
-      content_corner() over press corner main at 7bfc845 (ASRP_ASRP.press_Documents PR #3). Corner is agent-made and agent-verified
-      (ADR-0006 D8).'
+    note: 'New version 2026-12-25: The corner had 822 findings (E0 630, E1 192; core 161: E0 120, E1 41); it grew to 875 on
+      2026-12-14, and on 2026-12-19 a spot check lowered three core findings from E1 to E0. Counted from the findings files
+      at commit 7bfc845; the records were made and checked by AI agents, not by people.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.k-bridges-2026-12-19
-  revision: f762cb624024e815175480278d9f0a3147ea9ef609377a597b2b72e300f4be23
+  revision: 78094c57d0cfa4ef98d8052ca7b1f070587f5366064532a3cc4c52beeefb409c
   order:
   - id
   - claim
@@ -1134,39 +1264,40 @@ statements:
   - supersedes
   - origin
   - also
+  - verified_by
   assertion:
-    claim: 'At press corner snapshot 7bfc845 (2026-12-19), document records of press hold no links to research (links_research
-      is empty in all 55 records); document records verified: pass 38, pending 17. Later the same day, at 1aa6154, document
-      records hold research links again.'
+    claim: 'At press corner snapshot 7bfc845 (2026-12-19), the links_research field is empty in all 55 document records of
+      press; 24 of them hold 34 links to research in another field, links_other_hubs. Document records verified: pass 38,
+      pending 17. Later the same day, at 1aa6154, the 34 links stand in links_research.'
     status: stated
     external: 'no'
-    say_en: 'At press corner snapshot 7bfc845 (2026-12-19), document records of press hold no links to research (links_research
-      is empty in all 55 records); document records verified: pass 38, pending 17. Later the same day, at 1aa6154, document
-      records hold research links again.'
-    say_ru: 'На снимке уголка press 7bfc845 (19.12.2026) записи документов press не содержат связей с исследованиями (links_research
-      пуст во всех 55 записях); проверка записей документов: pass 38, pending 17. Позже в тот же день, на 1aa6154, связи с
-      исследованиями в записях снова есть.'
+    say_en: 'At press corner snapshot 7bfc845 (2026-12-19), the links_research field is empty in all 55 document records of
+      press; 24 of them hold 34 links to research in another field, links_other_hubs. Document records verified: pass 38,
+      pending 17. Later the same day, at 1aa6154, the 34 links stand in links_research.'
+    say_ru: 'На снимке уголка press 7bfc845 (19.12.2026) поле links_research пусто во всех 55 записях документов press; в
+      24 из них 34 связи с исследованиями записаны в другом поле, links_other_hubs. Проверка записей документов: pass 38,
+      pending 17. Позже в тот же день, на 1aa6154, эти 34 связи стоят в links_research.'
   qualifiers:
     as_of: '2026-12-19'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-19
-    supersedes: asrp-press.k-bridges-2026-12-13@2026-12-13
+    supersedes: asrp-press.k-bridges-2026-12-19@2026-12-19
   measurement: {}
   evidence:
     source:
       source_id: s-9531a03cfc0d0022d5d592fdf6a9b6efe993366ebacb34841cb6e65ec473694e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-46718361cebe7a19d17710106ce84f10fb4fdb75798559c0ad8be247697aba08
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1176,16 +1307,14 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    note: 'New version: the earlier 45 research links (17 documents) are no longer in the document records of the corner main
-      (old: relation same_topic 24, explains 9, qualifies 9, disputed_by 2, hypothesis_source 1). Why is not stated in the
-      corner; ask the corner owner before relying on either count. Counted with tools/import_corners.py content_corner() over
-      press corner main at 7bfc845 (ASRP_ASRP.press_Documents PR #3). Corner is agent-made and agent-verified (ADR-0006 D8).
-      New version 2026-12-21 (round 4 not_supported recheck): the claim is tied to snapshot 7bfc845 of 2026-12-19; main at
-      1aa6154 the same day holds research links again (34 links in 24 documents, recounted by astra and dev over the 55 knowledge/documents
-      YAML). Pointer: sources/press/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml:1 -> catalogue
-      tree at 7bfc845 [also tree at 1aa6154].'
+    note: 'New version 2026-12-25: The earlier version said that the document records held no links to research at 7bfc845.
+      The links_research field was empty there, but 34 research links stood in 24 records in the field links_other_hubs; at
+      1aa6154 the same 34 links stand in links_research. Both snapshots were recounted over the 55 document records. An older
+      count of 45 research links in 17 documents belongs to an earlier version of the records; the reason for the difference
+      is not stated there. The records were made and checked by agents.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.k-checks-2026-12-19
-  revision: 4056804c0a1ef4869627b53fba63a809adbad68092884e461f56cdeea0b7bf1d
+  revision: 8d963a25ff18a1b820208239c938dbeee3ff261cc24a0082866fe20c4e71559a
   order:
   - id
   - claim
@@ -1200,29 +1329,62 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'press checks the repository''s own statements against outside sources in 16 findings: consistent 8, partly 8 (standard
-      1.2 A11). Money and legal-entity statements of the repository are not recorded.'
+    claim: 'The press knowledge corner holds 16 source checks with a result, in which statements retold in archived press
+      pieces are compared with the sources behind them: consistent 8 (the hub page calls them ''supported''), partly 8 (standard
+      1.2). Eight of the 16, including 7 of the 8 consistent ones, concern ASRP''s own synchronisation preprint, which is
+      not an independent source. Funding, valuation and legal-entity content was removed from the corner.'
     status: stated
     external: 'no'
-    say_en: 'press checks the repository''s own statements against outside sources in 16 findings: consistent 8, partly 8
-      (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
-    say_ru: 'press сверяет собственные утверждения репозитория с внешними источниками в 16 выводах: consistent 8, partly 8
-      (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
+    say_en: 'The press knowledge corner holds 16 source checks with a result, in which statements retold in archived press
+      pieces are compared with the sources behind them: consistent 8, partly 8 (standard 1.2). Eight of the 16, including
+      7 of the 8 consistent ones, concern ASRP''s own synchronisation preprint, which is not an independent source. Funding,
+      valuation and legal-entity content was removed from the corner.'
+    say_ru: 'В уголке знаний press 16 проверок с результатом, где утверждения, пересказанные в архивных публикациях, сверены
+      с их источниками: consistent 8, partly 8 (стандарт 1.2). Восемь из 16, в том числе 7 из 8 consistent, касаются препринта
+      самого ASRP о синхронизации, а это не независимый источник. Сведения о финансировании, оценке стоимости и юрлицах из
+      уголка удалены.'
   qualifiers:
     as_of: '2026-12-19'
-    checked: '2026-12-19'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-19
-    supersedes: asrp-press.k-checks-2026-12-13@2026-12-13
+    supersedes: asrp-press.k-checks-2026-12-19@2026-12-19
   measurement: {}
   evidence:
     source:
-      source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
+      source_id: s-576b5198abe1616cd7173bef0619ee4cb3dbf26f4a41558c4270a907d718d52f
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-bd8c840edb56f2c2f2c4ad81ffbba307bdf0524976085a4149dabb3a5de15d81
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-1009e7132c183e84a35a43e30e2abb6e284cc8179c27ddfe73fedc881bd2796b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-68ae19338fa893f58552eadb58bc04e6fc2ce6aa12e335ef675c46fb3f2aa598
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bf1a33993ea096e3911138a78d6ce2ed67d8dc21841b971daf34ad6de68335f7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1232,113 +1394,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    note: 'New version: after ADR-0008 A13 the corner records ''partly'' as its own result (old: consistent 8, unconfirmed
-      8 with a partly note). Counted with tools/import_corners.py content_corner() over press corner main at 7bfc845 (ASRP_ASRP.press_Documents
-      PR #3). Corner is agent-made and agent-verified (ADR-0006 D8).'
+    note: 'New version 2026-12-25: The checks compare statements retold in press pieces with their sources, not the repository''s
+      own statements; half of them concern ASRP''s own preprint. ''Partly'' is counted as its own result (an earlier version
+      counted those 8 as unconfirmed). Another 82 checked attributions of the same reading were not checkable and are not
+      among the 16. The records are made and checked by AI agents, not by people.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.k-corpus
-  revision: 902d06ac990d487ab924ee3587508b1bbb4ca514b6a2b8b0f6d357085c2da8a6
-  order:
-  - id
-  - claim
-  - source
-  - say_en
-  - say_ru
-  - note
-  - status
-  - provenance
-  - as_of
-  - checked
-  - external
-  - supersedes
-  - origin
-  assertion:
-    claim: 'Knowledge corner press (standard 1.2, content hub): 55 document records, 875 findings (core 161, raw 714; record
-      status proven 411, stated 287, open 177; basis own-text 549, study-text 326), 188 sources (resolved 84, probable 31,
-      unresolved 73; 194 before merging duplicates), 22 run records.'
-    status: stated
-    external: 'no'
-    say_en: 'Knowledge corner press (standard 1.2, content hub): 55 document records, 875 findings (core 161, raw 714; record
-      status proven 411, stated 287, open 177; basis own-text 549, study-text 326), 188 sources (resolved 84, probable 31,
-      unresolved 73; 194 before merging duplicates), 22 run records.'
-    say_ru: 'Уголок знаний press (стандарт 1.2, контент-хаб): записей документов 55, выводов 875 (ядро 161, сырьё 714; статус
-      записи proven 411, stated 287, open 177; основа own-text 549, study-text 326), источников 188 (опознано 84, вероятно
-      31, не опознано 73; до слияния дублей 194), записей прогонов 22.'
-  qualifiers:
-    as_of: '2026-12-09'
-    checked: '2026-12-09'
-  provenance:
-    origin: agent:2026-12-09
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-04ec298ad85a385b4939eebb0267ae588d6109f871d431be66ec9eb9775a1c89
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is
-      agent-made and agent-verified (ADR-0006 D8).
-    provenance:
-      author: unknown
-      publisher: unknown
-      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- id: asrp-press.k-evidence
-  revision: ffe512818306a28ef67d3c6e3546e7830d02c4878f4fbf9ad8db928080ceb5fc
-  order:
-  - id
-  - claim
-  - source
-  - say_en
-  - say_ru
-  - note
-  - status
-  - provenance
-  - as_of
-  - checked
-  - external
-  - supersedes
-  - origin
-  assertion:
-    claim: 'Findings of press by evidence level: E0 681, E1 194; core 161 by level E0 120, E1 41, by basis own-text 93, study-text
-      68. In a content hub `proven` on own-text means only that the document says it.'
-    status: stated
-    external: 'no'
-    say_en: 'Findings of press by evidence level: E0 681, E1 194; core 161 by level E0 120, E1 41, by basis own-text 93, study-text
-      68. In a content hub `proven` on own-text means only that the document says it.'
-    say_ru: 'Выводы press по уровню опоры: E0 681, E1 194; ядро 161 по уровню E0 120, E1 41, по основе own-text 93, study-text
-      68. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
-  qualifiers:
-    as_of: '2026-12-09'
-    checked: '2026-12-09'
-  provenance:
-    origin: agent:2026-12-09
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
-    provenance:
-      author: unknown
-      publisher: unknown
-      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- id: asrp-press.k-bridges
-  revision: 1c4a5aac5996e6fa1d371b5eabe2a937f526f885f32bc475f11099d66059c7a3
+  revision: 3cf0c0ffb6593077691151253f38d196bde1b39e52634b2a0eb6d1748ec6eb77
   order:
   - id
   - claim
@@ -1354,42 +1416,180 @@ statements:
   - supersedes
   - origin
   - also
+  - verified_by
   assertion:
-    claim: 'Snapshot of press corner main at a170b65 (2026-12-14): document records of press hold 53 links to research from
-      24 documents (relation same_topic 30, explains 10, qualifies 10, disputed_by 2, hypothesis_source 1; strength thematic
-      43, direct 10; target corners research-hub 53); document records verified: pass 38, pending 17. The earlier snapshot
-      of 2026-12-09 (4c0ae33) had 33 links from 13 documents, pass 11, pending 12.'
+    claim: 'Snapshot of 14 December 2026 (commit a170b65). Knowledge corner press (standard 1.2, content hub): 55 document
+      records, 875 findings (core 161, raw 714; record status proven 411, stated 287, open 177; basis own-text 549, study-text
+      326), 188 sources (resolved 84, probable 31, unresolved 73; 194 before merging duplicates), 22 run records.'
     status: stated
     external: 'no'
-    say_en: 'Snapshot of press corner main at a170b65 (2026-12-14): document records of press hold 53 links to research from
-      24 documents (relation same_topic 30, explains 10, qualifies 10, disputed_by 2, hypothesis_source 1; strength thematic
-      43, direct 10; target corners research-hub 53); document records verified: pass 38, pending 17. The earlier snapshot
-      of 2026-12-09 (4c0ae33) had 33 links from 13 documents, pass 11, pending 12.'
-    say_ru: 'Снимок уголка press (main, a170b65, 14.12.2026): записи документов press содержат связей с исследованиями 53
-      из 24 документов (отношение same_topic 30, explains 10, qualifies 10, disputed_by 2, hypothesis_source 1; сила thematic
-      43, direct 10; уголки-цели research-hub 53); проверка записей документов: pass 38, pending 17. На более раннем снимке
-      09.12.2026 (4c0ae33) было 33 связи из 13 документов, pass 11, pending 12.'
+    say_en: 'Snapshot of 14 December 2026 (commit a170b65). Knowledge corner press (standard 1.2, content hub): 55 document
+      records, 875 findings (core 161, raw 714; record status proven 411, stated 287, open 177; basis own-text 549, study-text
+      326), 188 sources (resolved 84, probable 31, unresolved 73; 194 before merging duplicates), 22 run records.'
+    say_ru: 'Снимок на 14 декабря 2026 года (коммит a170b65). Уголок знаний press (стандарт 1.2, контент-хаб): записей документов
+      55, выводов 875 (ядро 161, сырьё 714; статус записи proven 411, stated 287, open 177; основа own-text 549, study-text
+      326), источников 188 (опознано 84, вероятно 31, не опознано 73; до слияния дублей 194), записей прогонов 22.'
   qualifiers:
     as_of: '2026-12-14'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: asrp-press.k-corpus@2026-12-09
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-111cee470525be4fdf9e578b197ef329fba7cbe681976a30d3c540e2d2c9ee98
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-d3712b6a0103c8290b9a86980b9ef0e6fe582b5955beb357c9bd31ddcf9f7efd
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    note: 'Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is
+      agent-made and agent-verified (ADR-0006 D8). New version 2026-12-25: Date corrected 2026-12-09 → 2026-12-14 and stated
+      in the text: these counts are those of commit a170b65 (recounted from documents/, findings/, sources.yaml and runs/
+      there; its manifest agrees), while commit 4c0ae33 of 2026-12-09 had 23 document records and 483 findings; pointer sources/press/knowledge/manifest.yaml:4
+      (now 23 runs) → the manifest at a170b65. The corner is agent-made and agent-verified (ADR-0006 D8).'
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
+- id: asrp-press.k-evidence
+  revision: 08f8f390fec3472e12483697887556880600d14e3c11688b57941046ac7d0a52
+  order:
+  - id
+  - claim
+  - source
+  - say_en
+  - say_ru
+  - note
+  - status
+  - provenance
+  - as_of
+  - checked
+  - external
+  - supersedes
+  - origin
+  - also
+  - verified_by
+  assertion:
+    claim: 'Findings of press by evidence level on 2026-12-14 (875 findings), before the spot check of 2026-12-19 lowered
+      three core findings from E1 to E0: E0 681, E1 194; core 161 by level E0 120, E1 41, by basis own-text 93, study-text
+      68. In a content hub `proven` on own-text means only that the document says it.'
+    status: stated
+    external: 'no'
+    say_en: 'Findings of press by evidence level on 2026-12-14 (875 findings), before the spot check of 2026-12-19 lowered
+      three core findings from E1 to E0: E0 681, E1 194; core 161 by level E0 120, E1 41, by basis own-text 93, study-text
+      68. In a content hub `proven` on own-text means only that the document says it.'
+    say_ru: 'Выводы press по уровню опоры на 14.12.2026 (875 выводов), до выборочной проверки 19.12.2026, которая снизила
+      три вывода ядра с E1 до E0: E0 681, E1 194; ядро 161 по уровню E0 120, E1 41, по основе own-text 93, study-text 68.
+      В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+  qualifiers:
+    as_of: '2026-12-14'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:2026-12-09
+    supersedes: asrp-press.k-evidence@2026-12-09
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-1b4ecd793b145b2e5a9db0c7afdea74de08a2c9a1b24afc898aaf668563f8c99
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    also:
+    - source_id: s-717863d8aadff6a081ba65698be2307598ef0182348bfeddc0ed99f9a67d6651
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-cccd73c6ce2d4e298989140e232aa140ada9b9191c8b2ac92e76b9c688f2790e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1. New version 2026-12-25: Date 2026-12-09
+      → 2026-12-14: the corner had 483 findings on 2026-12-09, and the counts of this fact are those of commit a170b65 of
+      2026-12-14 (repeated 2026-12-25); the state after the spot check is in asrp-press.k-evidence-2026-12-19. Pointer README.md:1
+      → the findings folder at that commit.'
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
+- id: asrp-press.k-bridges
+  revision: 01b15870b7aad69318c85f707d285d51bfe36ea0737e8620f8c840b3036251a2
+  order:
+  - id
+  - claim
+  - source
+  - say_en
+  - say_ru
+  - note
+  - status
+  - provenance
+  - as_of
+  - checked
+  - external
+  - supersedes
+  - origin
+  - also
+  - verified_by
+  assertion:
+    claim: 'Snapshot of the press corner at a170b65 (2026-12-14, branch feat/knowledge-corner): document records of press
+      hold 53 links to research from 24 documents (relation same_topic 30, explains 10, qualifies 10, disputed_by 2, hypothesis_source
+      1; strength thematic 43, direct 10; target corners research-hub 53); document records verified: pass 38, pending 17.
+      The earlier snapshot of 2026-12-09 (4c0ae33) had 33 links from 13 documents, pass 11, pending 12.'
+    status: stated
+    external: 'no'
+    say_en: 'Snapshot of the press corner at a170b65 (2026-12-14, branch feat/knowledge-corner): document records of press
+      hold 53 links to research from 24 documents (relation same_topic 30, explains 10, qualifies 10, disputed_by 2, hypothesis_source
+      1; strength thematic 43, direct 10; target corners research-hub 53); document records verified: pass 38, pending 17.
+      The earlier snapshot of 2026-12-09 (4c0ae33) had 33 links from 13 documents, pass 11, pending 12.'
+    say_ru: 'Снимок уголка press (a170b65, 14.12.2026, ветка feat/knowledge-corner): записи документов press содержат связей
+      с исследованиями 53 из 24 документов (отношение same_topic 30, explains 10, qualifies 10, disputed_by 2, hypothesis_source
+      1; сила thematic 43, direct 10; уголки-цели research-hub 53); проверка записей документов: pass 38, pending 17. На более
+      раннем снимке 09.12.2026 (4c0ae33) было 33 связи из 13 документов, pass 11, pending 12.'
+  qualifiers:
+    as_of: '2026-12-14'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:2026-12-09
+    supersedes: asrp-press.k-bridges@2026-12-14
   measurement: {}
   evidence:
     source:
       source_id: s-58ebef632ba69d9fd06fcd15b504be6b1c823519956141a3542d21f2b52f50f7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-1314b04a9b5008fa51ddaad660426b3b23d797996562fa4f9bc23daf62ec03fd
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1399,13 +1599,16 @@ statements:
       these record-level links stay in the corner. New version 2026-12-21 (round 4 not_supported recheck): the 53 links belong
       to the separate snapshot of 2026-12-14 (a170b65), not to 2026-12-09; the earlier snapshot 4c0ae33 had 33 links from
       13 documents, pass 11, pending 12 (not replaced). Recounted 2026-12-21, all breakdowns match. Pointer: sources/press/knowledge/documents/4-future-technologies-that-will-change-the-world.yaml:1
-      -> catalogue tree at a170b65.'
+      -> catalogue tree at a170b65. New version 2026-12-25: Branch corrected: main -> feat/knowledge-corner; a170b65 is a
+      commit of pull request #3, merged into main only on 2026-12-19. All counts recounted 2026-12-25 at both commits and
+      unchanged.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.k-checks
-  revision: efa5aad2bba03257e482d67962b066d13e9bd4e3940e62bf8d1383826ac930bb
+  revision: 2c0983346acb8b33727cb1829cd8c80c98d72e228f460c84d17673c8569a39b4
   order:
   - id
   - claim
@@ -1420,88 +1623,126 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'press checks the repository''s own statements against outside sources in 16 findings: consistent 8, partly 8 (standard
-      1.2 A11). Money and legal-entity statements of the repository are not recorded.'
+    claim: 'Snapshot of the press knowledge corner at commit a170b65 (2026-12-14): 16 claim-check findings compare statements
+      made in the archived press pieces with sources; result: consistent 8, partly 8. Funding, valuation and legal-entity
+      content was removed from the corner in a privacy sweep.'
     status: stated
     external: 'no'
-    say_en: 'press checks the repository''s own statements against outside sources in 16 findings: consistent 8, partly 8
-      (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
-    say_ru: 'press сверяет собственные утверждения репозитория с внешними источниками в 16 выводах: consistent 8, partly 8
-      (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
+    say_en: 'Snapshot of the press knowledge corner at commit a170b65 (2026-12-14): 16 claim-check findings compare statements
+      made in the archived press pieces with sources; result: consistent 8, partly 8. Funding, valuation and legal-entity
+      content was removed from the corner in a privacy sweep.'
+    say_ru: 'Снимок уголка знаний press на коммите a170b65 (14.12.2026): 16 выводов-проверок сравнивают утверждения из материалов
+      архива прессы с источниками; итог: согласуется (consistent) 8, частично (partly) 8. Сведения о финансировании, оценке
+      стоимости и юрлицах удалены из уголка при чистке приватных данных.'
   qualifiers:
-    as_of: '2026-12-09'
-    checked: '2026-12-09'
+    as_of: '2026-12-14'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: asrp-press.k-checks@2026-12-09
   measurement: {}
   evidence:
     source:
-      source_id: s-8dfb8a1602c54c107a17dd686233f5da96e264e8fbb86cbfe8227d2edb9192be
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    note: 'Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13).'
-    provenance:
-      author: unknown
-      publisher: unknown
-      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-- id: asrp-press.k-claims
-  revision: ce0387e1a46c0be6a22ecbe9d76ace08d0a096c7a56f6c2b54314f8c000d33c3
-  order:
-  - id
-  - claim
-  - source
-  - say_en
-  - say_ru
-  - note
-  - status
-  - provenance
-  - as_of
-  - checked
-  - external
-  - supersedes
-  - origin
-  assertion:
-    claim: 'Hub claim registry of press: 48 claims; 29 passed the semantic check by a second agent, 19 failed and stay open;
-      memory holds 17 passing claims as facts and routes 12 to the owner (commerce, money, IP, legal, people).'
-    status: stated
-    external: 'no'
-    say_en: 'Hub claim registry of press: 48 claims; 29 passed the semantic check by a second agent, 19 failed and stay open;
-      memory holds 17 passing claims as facts and routes 12 to the owner (commerce, money, IP, legal, people).'
-    say_ru: 'Реестр утверждений хаба press: утверждений 48; смысловую проверку вторым агентом прошли 29, не прошли 19 (остаются
-      open); в памяти фактами — 17, владельцу — 12 (коммерция, деньги, ИС, юридическое, люди).'
-  qualifiers:
-    as_of: '2026-12-09'
-    checked: '2026-12-09'
-  provenance:
-    origin: agent:2026-12-09
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-2400e616499b7e30855a86103c9fa9275ed3626f34f5e4a62eeba1322dc97153
+      source_id: s-1b4ecd793b145b2e5a9db0c7afdea74de08a2c9a1b24afc898aaf668563f8c99
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: true
+      level: LEVEL_U
+    also:
+    - source_id: s-9ce3108a686d9d32780080f67047ef39e617cd96620af2d470af97e4f1aae67e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bf1a33993ea096e3911138a78d6ce2ed67d8dc21841b971daf34ad6de68335f7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Open (failed) claims are leads, not findings; they are never imported.
+    note: 'Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13). New version
+      2026-12-25: Date 2026-12-09 -> 2026-12-14: the corner had no check records on 2026-12-09 (4c0ae33), and "partly" has
+      been stored since 2026-12-13 (4e3b4d2). The checks concern statements of the archived press pieces, not of the repository
+      itself; pointer README.md:1 (navigation line) -> finding files at a170b65 and the run record; the reference to standard
+      1.2 A11 is removed, as the cited files do not carry it.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
+- id: asrp-press.k-claims
+  revision: f9532bdb71b2dc51b7cecf9bff2ec03121a823602184df304afe2d395022dd07
+  order:
+  - id
+  - claim
+  - source
+  - say_en
+  - say_ru
+  - note
+  - status
+  - provenance
+  - as_of
+  - checked
+  - external
+  - supersedes
+  - origin
+  - also
+  - verified_by
+  assertion:
+    claim: 'Hub claim registry of press, as of 2026-12-09: 48 claims; 29 passed the semantic check by a second agent, 19 failed
+      and stay open; memory holds 17 passing claims as facts and routes 12 to the owner (commerce, money, IP, legal, people).'
+    status: stated
+    external: 'no'
+    say_en: 'Hub claim registry of press, as of 2026-12-09: 48 claims; 29 passed the semantic check by a second agent, 19
+      failed and stay open; memory holds 17 passing claims as facts and routes 12 to the owner (commerce, money, IP, legal,
+      people).'
+    say_ru: 'Реестр утверждений хаба press на 2026-12-09: утверждений 48; смысловую проверку вторым агентом прошли 29, не
+      прошли 19 (остаются open); в памяти 17 прошедших записаны фактами, 12 переданы владельцу (коммерция, деньги, интеллектуальная
+      собственность, право, люди).'
+  qualifiers:
+    as_of: '2026-12-09'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:2026-12-09
+    supersedes: asrp-press.k-claims@2026-12-09
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-d6d7637f7d3d6a1d6903f26c965a0c0f77298b4be81dfd66c6fbdfa481721532
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-2400e616499b7e30855a86103c9fa9275ed3626f34f5e4a62eeba1322dc97153
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    note: 'Corrected 2026-12-25: the date of the counts is now in the text, and the source is the hub map line that states
+      48, 29 and 19, with the registry as the second reference. The split into 17 facts and 12 claims passed to the owner
+      is not in the press hub: 17 is counted in this memory, and 12 is the remainder of the 29. Open (failed) claims are leads,
+      not findings; they are never imported.'
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.kc-retina-light-melatonin-chain
   revision: b26dd7537d47c24350ac085c9588629916c333f678ed10d923e0d8f9d1e8ff58
   order:
@@ -1609,7 +1850,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - id: asrp-press.kc-incandescent-lamp-basis-shifts
-  revision: 52bdc8e9f6bbe631356c5fb39fcb555b1e528b89c85e2bd82fc40e75d86f4426
+  revision: 196fbc31514622035e4fe755da254dc4968f352cf7e86635cb5eddd473da0b15
   order:
   - id
   - claim
@@ -1624,43 +1865,57 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: The statement that the tungsten incandescent lamp is the only artificial light with a smooth, near-solar spectrum
-      appears in 2022 as general knowledge and in 2024 as a result of studies by Banchenko and colleagues; the studies are
-      not named in either.
+    claim: In an interview of 2022-12 Banchenko says, naming no study, that of the available artificial light sources only
+      tungsten incandescent lamps have a smooth spectrum relatively close to sunlight. An article of 2024-01 says that he
+      and his colleagues did research in which they noted the advantages of that lamp, and calls its spectrum smooth and close
+      to sunlight compared with other artificial sources; it does not say "only" and does not name the research.
     status: stated
     external: 'no'
-    say_en: The statement that the tungsten incandescent lamp is the only artificial light with a smooth, near-solar spectrum
-      appears in 2022 as general knowledge and in 2024 as a result of studies by Banchenko and colleagues; the studies are
-      not named in either.
-    say_ru: Утверждение, что лампа накаливания с вольфрамовой нитью — единственный искусственный свет с ровным, близким к
-      солнечному спектром, в 2022 году подано как общее знание, а в 2024 — как результат исследований Банченко и коллег; исследования
-      не названы ни там, ни там.
+    say_en: In an interview of 2022-12 Banchenko says, naming no study, that of the available artificial light sources only
+      tungsten incandescent lamps have a smooth spectrum relatively close to sunlight. An article of 2024-01 says that he
+      and his colleagues did research in which they noted the advantages of that lamp, and calls its spectrum smooth and close
+      to sunlight compared with other artificial sources; it does not say "only" and does not name the research.
+    say_ru: В интервью 2022-12 Банченко говорит, не называя исследований, что из доступных искусственных источников света
+      лишь лампы накаливания с вольфрамовой нитью имеют плавный спектр, относительно близкий к солнечному. В статье 2024-01
+      сказано, что он с коллегами проводил исследования, в которых они отметили преимущества такой лампы, а её спектр назван
+      плавным и близким к солнечному относительно других искусственных источников; слова «лишь» там нет, исследования не названы.
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: asrp-press.kc-incandescent-lamp-basis-shifts@2026-12-09
   measurement: {}
   evidence:
     source:
-      source_id: s-a5a58ac0f3850f4955272080b2607195e6546b26f722dd87a75edab47ce7b352
+      source_id: s-637627ce47da76ffce1dcad01554784d8de51db06a6d8e854f470c5e07c734c4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-7742c5729e2591006333df120501d6c4a51fcadb5ae6cddaa36736cb30412d6e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim press:c-incandescent-lamp-basis-shifts (2 member findings; verified by agent:sonnet:run-press-0702). A
-      statement about what the corpus says, not about whether it is true.
+    note: 'New version 2026-12-25: Corrects hub claim press:c-incandescent-lamp-basis-shifts (2 member findings), which wrongly
+      extends the word "only" to the 2024 article; the text here follows the two articles. A statement about what the corpus
+      says, not about whether it is true.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.kc-sleep-as-health-lever
   revision: dc5f993ce3a40df0e16ecdf5e371adc6ffb1b4bf8709a57ec57887da0f262f0a
   order:
@@ -1714,7 +1969,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - id: asrp-press.kc-own-team-studies-unnamed
-  revision: ba2d7979d30f8b779db59581becce01dd4194e4fb22636c019372f17c4b33c83
+  revision: 7fba3ac138034d4ef6a72042386733412ec1aba7de17514b18674d7a5b447d34
   order:
   - id
   - claim
@@ -1729,43 +1984,99 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'When Banchenko supports a sleep or dream statement with his team''s work, the work is not identifiable: an unnamed
-      recent team study, unnamed lamp studies, an SPCN 2022 report without a link, a confirmed cocoa hypothesis without data
-      and a forthcoming joint study with Grivtsova.'
+    claim: 'In three press pieces (2022-12, 2024-01, 2024-06) five of Banchenko''s references to his team''s work on sleep
+      or dreams carry no title or link, so the work cannot be identified from the text: an unnamed recent team study, unnamed
+      lamp studies, an SPCN 2022 report without a link, a confirmed cocoa hypothesis without data and a forthcoming joint
+      work with Grivtsova. Some other references in the same pieces are identifiable: the 2024-01 article links the team''s
+      paper in Brain and Nerves (10.15761/JBN.1000134), and the 2024-06 interview names and links the dream-synchronisation
+      study.'
     status: stated
     external: 'no'
-    say_en: 'When Banchenko supports a sleep or dream statement with his team''s work, the work is not identifiable: an unnamed
-      recent team study, unnamed lamp studies, an SPCN 2022 report without a link, a confirmed cocoa hypothesis without data
-      and a forthcoming joint study with Grivtsova.'
-    say_ru: 'Когда Банченко подкрепляет утверждение о сне или снах работой своей команды, эту работу нельзя идентифицировать:
-      неназванное недавнее исследование команды, неназванные исследования ламп, доклад на SPCN 2022 без ссылки, «подтверждённая»
-      гипотеза о какао без данных и готовящаяся совместная работа с Гривцовой.'
+    say_en: 'In three press pieces (2022-12, 2024-01, 2024-06) five of Banchenko''s references to his team''s work on sleep
+      or dreams carry no title or link, so the work cannot be identified from the text: an unnamed recent team study, unnamed
+      lamp studies, an SPCN 2022 report without a link, a confirmed cocoa hypothesis without data and a forthcoming joint
+      work with Grivtsova. Some other references in the same pieces are identifiable: the 2024-01 article links the team''s
+      paper in Brain and Nerves (10.15761/JBN.1000134), and the 2024-06 interview names and links the dream-synchronisation
+      study.'
+    say_ru: 'В трёх материалах прессы (2022-12, 2024-01, 2024-06) пять упоминаний Банченко о работах его команды о сне или
+      снах даны без названия и ссылки, поэтому работу нельзя идентифицировать по тексту: неназванное недавнее исследование
+      команды, неназванные исследования ламп, доклад на SPCN 2022 без ссылки, «подтверждённая» гипотеза о какао без данных
+      и готовящаяся совместная работа с Гривцовой. Некоторые другие упоминания в тех же материалах можно идентифицировать:
+      статья 2024-01 даёт ссылку на статью команды в Brain and Nerves (10.15761/JBN.1000134), а интервью 2024-06 называет
+      исследование синхронизации сновидений и даёт на него ссылку.'
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: asrp-press.kc-own-team-studies-unnamed@2026-12-09
   measurement: {}
   evidence:
     source:
-      source_id: s-5bba032d21dd7b0d2b190ed878c69bcc6c43117ff1e742319a398df8aac77fca
+      source_id: s-bc7b0a7deba898eeaebdfe45c842d52299c6a207f86b7a13a6c4668ca9cf8243
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-7742c5729e2591006333df120501d6c4a51fcadb5ae6cddaa36736cb30412d6e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-32ef209a695e6f1d045b348125e1e165f923127f0ceed59f7f7295f63ef1f97b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-dd94ad06625d204e0dd04c1e7a1f13cfa35ae61766ca354e990ec7dcfec2b8b9
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-949e7eeff6b7521d3290aa7b18eb337de61c4b7981999a7a16ed03ce93195d59
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-82e74cdf5849e81a18fab7eb18423d8dd8363a1cb65fd237d563525f83b5db79
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d3be83c7ec32fb5e24aa4387accd1a1755b39cc5e7712a1a7f4c009566e9a621
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-1a1859107c0a8b1f6e53ecf53cb08517bd1ad680158970ee2203d0214ac66b5b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim press:c-own-team-studies-unnamed (5 member findings; verified by agent:sonnet:run-press-0702). A statement
-      about what the corpus says, not about whether it is true.
+    note: 'New version 2026-12-25: Corrects hub claim press:c-own-team-studies-unnamed (5 member findings), which wrongly
+      says that none of the team''s work can be identified; the text here follows the three articles. A statement about what
+      the corpus says, not about whether it is true.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.kc-lucid-dreaming-learnable-skill
   revision: fa67cf7cb807c9196171b69b8f94ecb136ebec8cb151964ab855c7154cb98e2a
   order:
@@ -1931,7 +2242,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - id: asrp-press.kc-lucid-dream-risk-stances
-  revision: bc92800b85fe26a7b83ac9b2ba1549f7354ffcc190c8df2b2f864f586812780c
+  revision: 45d10b57cd7bfa00779873848b633b4372e3496e732f2a14be228bda98c33f01
   order:
   - id
   - claim
@@ -1946,46 +2257,86 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'On the safety of lucid-dream practice the corpus holds different stances, not a contradiction: one piece prints
-      two experts who disagree (no harm vs possible mental disorders), Banchenko calls the field serious and dangerous beyond
-      a threshold, a laboratory employee limits the waking technique, and a market digest warns against self-experiment with
-      drugs and herbs.'
+      two experts who disagree (the practice does no harm, though one should not get carried away, vs it can provoke mental
+      disorders in people with an unstable psyche), Banchenko calls the field serious and dangerous beyond a threshold, a
+      laboratory employee limits the waking technique, and a market digest says drugs or plant substances may have side effects
+      and should be agreed with a doctor, and does not encourage self-experiments.'
     status: stated
     external: 'no'
     say_en: 'On the safety of lucid-dream practice the corpus holds different stances, not a contradiction: one piece prints
-      two experts who disagree (no harm vs possible mental disorders), Banchenko calls the field serious and dangerous beyond
-      a threshold, a laboratory employee limits the waking technique, and a market digest warns against self-experiment with
-      drugs and herbs.'
+      two experts who disagree (the practice does no harm, though one should not get carried away, vs it can provoke mental
+      disorders in people with an unstable psyche), Banchenko calls the field serious and dangerous beyond a threshold, a
+      laboratory employee limits the waking technique, and a market digest says drugs or plant substances may have side effects
+      and should be agreed with a doctor, and does not encourage self-experiments.'
     say_ru: 'О безопасности практики осознанных снов в корпусе разные позиции, а не противоречие: один материал печатает двух
-      экспертов, которые расходятся (вреда нет — возможны психические расстройства), Банченко называет область серьёзной и
-      опасной за определённым порогом, сотрудница лаборатории ограничивает технику пробуждения, а обзор рынка предостерегает
-      от самоэкспериментов с препаратами и травами.'
+      экспертов, которые расходятся (по словам одного, практика не приносит вреда, но увлекаться не стоит; по словам другого,
+      у людей с неустойчивой психикой она может спровоцировать психические расстройства), Банченко называет область серьёзной
+      и опасной за определённым порогом, сотрудница лаборатории ограничивает технику пробуждения, а обзор рынка говорит, что
+      препараты и растительные вещества могут иметь побочные эффекты и требуют согласования с врачом, и не призывает к самостоятельным
+      экспериментам.'
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: asrp-press.kc-lucid-dream-risk-stances@2026-12-09
   measurement: {}
   evidence:
     source:
       source_id: s-661d9dee0885a1bf1537a98e1e7f9700ee6511912948269664d82d2efed41bf8
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-f2b5e0c2b1e24eac65035d3110320433181b2b15bfcaaa3a7507fee0cb7e0b86
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2591c24dbcc4c70c7138fdb938d4edab22ddb494158ade337f85f8f5e3da80db
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0e99f89ff4664fa2d1cc8a00a075398bb38c1018d29f05e595e39f306131a75d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7214f4061975b84172374ade89f2c4b002fc43da98c0be064f3c646cf1e7988d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-dc1a1036b2e7172a44ff2a0634ea0fefdb25523f3691f701b0a6c9b5220a22ce
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim press:c-lucid-dream-risk-stances (5 member findings; verified by agent:sonnet:run-press-0702). A statement
-      about what the corpus says, not about whether it is true.
+    note: 'Hub claim press:c-lucid-dream-risk-stances (5 member findings; verified by agent:sonnet:run-press-0702). A statement
+      about what the corpus says, not about whether it is true. New version 2026-12-25: The two expert opinions and the digest
+      are brought to the words of the articles: the condition "in people with an unstable psyche" and the caution "one should
+      not get carried away" were missing, and "warns against" → "does not encourage". The articles are added as references.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.kc-dreams-carry-hidden-information
   revision: 9a41b7b08df2648c4a29d806c9fc7c29c99f0ac21f043708a19b6ac8021085f4
   order:
@@ -2044,7 +2395,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:fullcheck-2026-12-24
 - id: asrp-press.kc-who-leads-the-field
-  revision: 20789d7ed95dbad2eff918ff948c9661d90427d51c2ed0a7a9070acc278875c6
+  revision: 0eaeda1da5d44377b8fffcb40809ff6e62b43a20542cd3397ac026751be1a5a7
   order:
   - id
   - claim
@@ -2059,46 +2410,71 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'Where the field is led differs by topic, without contradiction: Banchenko says Russia has no large official dream
-      research unlike the USA (2021) and that Japan, the USA and Europe lead (2021); in 2024 French researchers led, then
-      the USA, with others catching up; but in wireless neurointerfaces and biological communication he says Russia holds
-      primacy (2021).'
+      research unlike the USA (2021) and that Japan, the USA and Europe lead (2021); in a 2024 interview he says that French
+      researchers held the lead for a long time, that it later passed to the USA, and that others are trying to catch up;
+      but in wireless neurointerfaces and biological communication he says Russia holds primacy in fundamental research (2021).'
     status: stated
     external: 'no'
     say_en: 'Where the field is led differs by topic, without contradiction: Banchenko says Russia has no large official dream
-      research unlike the USA (2021) and that Japan, the USA and Europe lead (2021); in 2024 French researchers led, then
-      the USA, with others catching up; but in wireless neurointerfaces and biological communication he says Russia holds
-      primacy (2021).'
+      research unlike the USA (2021) and that Japan, the USA and Europe lead (2021); in a 2024 interview he says that French
+      researchers held the lead for a long time, that it later passed to the USA, and that others are trying to catch up;
+      but in wireless neurointerfaces and biological communication he says Russia holds primacy in fundamental research (2021).'
     say_ru: 'Кто лидирует, зависит от темы, и противоречия здесь нет: Банченко говорит, что в России нет крупных официальных
-      исследований снов в отличие от США (2021) и что лидируют Япония, США и Европа (2021); в 2024 году — что лидировали французы,
-      затем США, а другие догоняют; но в беспроводных нейроинтерфейсах и биологической связи, по его словам, первенство у
-      России (2021).'
+      исследований снов в отличие от США (2021) и что лидируют Япония, США и Европа (2021); в интервью 2024 года — что французские
+      исследователи долго удерживали лидерство, позже оно перешло к США, а другие пытаются догнать; но в беспроводных нейроинтерфейсах
+      и биологической связи, по его словам, первенство в фундаментальных исследованиях у России (2021).'
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: asrp-press.kc-who-leads-the-field@2026-12-09
   measurement: {}
   evidence:
     source:
       source_id: s-af7133769c465812d1b7acf13fa0caa1b1d48b6ef83299691281813388f36578
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-cb50972fc625e8d798207258b400aa5aa9d760502cc49cb4c23f33400e0018b8
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-443b95fa56e3c3983c4c093aa3c41a5455b9553d31096dc114330ceb4e790a50
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9123a8aedf994a9bdb048a4cd615bebf8c7004c2b47c6941320ec00993968593
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim press:c-who-leads-the-field (4 member findings; verified by agent:sonnet:run-press-0702). A statement
-      about what the corpus says, not about whether it is true.
+    note: 'Hub claim press:c-who-leads-the-field (4 member findings; verified by agent:sonnet:run-press-0702). A statement
+      about what the corpus says, not about whether it is true. New version 2026-12-25: "in 2024 French researchers led" →
+      a 2024 interview says they led for a long time and the lead later passed to the USA (2024 is the year of the interview,
+      not of the lead); the primacy of Russia is limited to fundamental research, as in the source; references to the three
+      interviews added.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.kc-finland-diet-story-unreferenced
   revision: de5ea94e17b3e102edf8f27484e910affdfb9c9108d4752276e58a76c3f070d3
   order:
@@ -2154,7 +2530,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - id: asrp-press.kc-dream-sync-lucid-result-diverges
-  revision: 47aede9ab702f29abc0b67a7d64da430a3b461fce5fff3cf2b9bafab19dc31b3
+  revision: 8148797afd5a226f55be05ca00f73b74fef506116d87276186473f72c2947f14
   order:
   - id
   - claim
@@ -2170,6 +2546,7 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - also
   assertion:
     claim: 'On lucid dreams the retellings diverge: the 2023 column says dreams synchronised ''including lucid dreams'', while
       the 2024 news item says the number of lucid dreams did not increase, as the study reports (62 to 48). The two statements
@@ -2184,7 +2561,7 @@ statements:
       быть верны одновременно, поэтому это расхождение акцентов, а не противоречие.'
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
     supersedes: null
@@ -2193,77 +2570,32 @@ statements:
     source:
       source_id: s-df21d2b6f37bec236604847dc88f6ca7ca13d2f6c567bfb3ef945eba5f8b45bf
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    note: Hub claim press:c-dream-sync-lucid-result-diverges (2 member findings; verified by agent:sonnet:run-press-0702).
-      A statement about what the corpus says, not about whether it is true. Member count corrected 2026-12-24.
-    provenance:
-      author: unknown
-      publisher: unknown
-      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:fullcheck-2026-12-24
-- id: asrp-press.kc-dream-ai-model-accuracy-claimed
-  revision: 3f328271a77e7973227db61b2b36b2bf429c0b55b2206b9c2912d1d33921dd79
-  order:
-  - id
-  - claim
-  - source
-  - say_en
-  - say_ru
-  - note
-  - status
-  - provenance
-  - as_of
-  - checked
-  - external
-  - supersedes
-  - origin
-  - verified_by
-  assertion:
-    claim: 'ASRP''s AI dream-matching model is presented as accurate without any figure: ''unique'' and ''indispensable''
-      (2023-06), ''statistically significant increase in accuracy'' and ''recognises matches with high accuracy'' (2023-09),
-      and as having identified common elements in the whole group''s dreams (2024-06). The research corners record its code,
-      data and hold-out check as unpublished.'
-    status: stated
-    external: 'no'
-    say_en: ASRP press texts call the AI dream-matching model accurate (2023-2024) but give no figure; its code, data and
-      hold-out check are not published.
-    say_ru: Пресс-тексты ASRP называют модель ИИ для сопоставления снов точной (2023-2024), но не дают цифр; её код, данные
-      и проверка на отложенной выборке не опубликованы.
-  qualifiers:
-    as_of: '2026-12-09'
-    checked: '2026-12-24'
-  provenance:
-    origin: agent:2026-12-09
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-e3743b0ffc2c50f4d0962fd851107181771f07d080c58f93a14c55b2b2cd0fab
+    also:
+    - source_id: s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim press:c-dream-ai-model-accuracy-claimed (5 member findings; verified by agent:sonnet:run-press-0702).
-      A statement about what the corpus says, not about whether it is true. Member count corrected 2026-12-24.
+    note: 'Hub claim press:c-dream-sync-lucid-result-diverges (2 member findings; verified by agent:sonnet:run-press-0702).
+      A statement about what the corpus says, not about whether it is true. Member count corrected 2026-12-24. New version
+      2026-12-25: Added the study PDF, page 9, as the reference for "62 to 48", which the cited registry record does not carry;
+      the text is unchanged.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:fullcheck-2026-12-24
-- id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
-  revision: 3a281a8c3f645a6f5932474b962cd5d63f774f30489c7ddd1da2c3ca18e66e2c
+    verified_by: agent:relready-2026-12-25
+- id: asrp-press.kc-dream-ai-model-accuracy-claimed
+  revision: d511ba28714e97915e37b8ad7a35243d23ba2fc9576ca27c164aa5685f0b9baf
   order:
   - id
   - claim
@@ -2279,50 +2611,196 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - also
   assertion:
-    claim: 'One ASRP paper, the Banchenko Algorithm study, is the corpus''s most-used source (4 documents) and is cited for
-      different results: programmers led in entering lucid dreams and had longer, brighter dreams (2023-09), it is the basis
-      of the AI dream ecosystem (2023-06), and pineal calcification is the main cause of sleep disorder in healthy elderly
-      people (2024-01). The research hub records the paper as an induction study of 18 volunteers with 11 dropouts and self-report.'
+    claim: 'ASRP''s AI dream-matching model is praised in press texts without any figure: ''unique'' and ''indispensable''
+      (2023-06), ''a statistically significant increase in accuracy'' and able to ''recognize matches between dreams with
+      high accuracy'' (2023-10), and as having identified common elements in the whole group''s dreams (2024-06). The research
+      corners record its code, data and hold-out check as unpublished.'
     status: stated
     external: 'no'
-    say_en: 'One ASRP paper, the Banchenko Algorithm study, is the corpus''s most-used source (4 documents) and is cited for
-      different results: programmers led in entering lucid dreams and had longer, brighter dreams (2023-09), it is the basis
-      of the AI dream ecosystem (2023-06), and pineal calcification is the main cause of sleep disorder in healthy elderly
-      people (2024-01). The research hub records the paper as an induction study of 18 volunteers with 11 dropouts and self-report.'
-    say_ru: 'Одна статья ASRP — исследование «Алгоритм Банченко» — самый используемый источник корпуса (4 документа), и на
-      неё ссылаются ради разных результатов: программисты лидировали во входе в осознанные сны и видели более длинные и яркие
-      сны (2023-09); она — основа ИИ-экосистемы для снов (2023-06); кальцификация шишковидной железы — главная причина нарушений
-      сна у относительно здоровых пожилых (2024-01). Хаб исследований фиксирует статью как исследование индукции на 18 добровольцах,
-      11 из которых выбыли, с самоотчётом.'
+    say_en: 'Press texts by ASRP and an interview praise the AI dream-matching model without giving a figure: ''unique'' and
+      ''indispensable'' (June 2023), ''a statistically significant increase in accuracy'' and ''high accuracy'' (October 2023),
+      common elements found in the dreams of the whole group (June 2024). The research corners record its code, data and hold-out
+      check as unpublished.'
+    say_ru: 'Пресс-тексты ASRP и интервью хвалят модель ИИ для сопоставления снов, не приводя цифр: «уникальная» и «незаменимый
+      инструмент» (июнь 2023), «статистически значимое увеличение точности» и «высокая точность» (октябрь 2023), общие элементы
+      в снах всей группы (июнь 2024). По записям исследовательских уголков, её код, данные и проверка на отложенной выборке
+      не опубликованы.'
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: asrp-press.kc-dream-ai-model-accuracy-claimed@2026-12-09
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-6da7629f66004db0f4ccc2071a4558b2a2fc8ac4042b57d00ed480a3558b3448
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-2e20340a5237b9096322568f96bfa0ecb925cba1477bbe1954d4c0d2792ca2b1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9f3b0051e11c45a899895114e9aa8d536e08b2115a5dc9516d7f9c8bd67a5439
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-09ba8627071140cf8d0c7964396acd29b13460ce1529ef2708320bb1c0fb559d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d3be83c7ec32fb5e24aa4387accd1a1755b39cc5e7712a1a7f4c009566e9a621
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d326336f468668abf7464db83e69425bfdf1c4e2da151d3047d3deb56a92236d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    note: 'New version 2026-12-25: Based on hub claim press:c-dream-ai-model-accuracy-claimed (5 member findings), but reworded
+      from the articles themselves; the accuracy article is dated 2023-10 by the publisher''s page (2023-10-05), while the
+      archive card says 2023-09-05. A statement about what the corpus says, not about whether it is true.'
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
+- id: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things
+  revision: 2ed04a5e8c84a9636ab14482898c7ceac7f872e8bc572871a44bc024c2c892d5
+  order:
+  - id
+  - claim
+  - source
+  - say_en
+  - say_ru
+  - note
+  - status
+  - provenance
+  - as_of
+  - checked
+  - external
+  - supersedes
+  - origin
+  - verified_by
+  - also
+  assertion:
+    claim: 'One ASRP paper, the Banchenko Algorithm study, was the press corpus''s most-used source as of 9 December 2026
+      (4 documents) and is cited for different results: programmers were among the leaders in entering lucid dreams and had
+      longer, brighter dreams (2023-10), it is the basis of the AI dream ecosystem (2023-06), and pineal calcification is
+      the main cause of sleep disorder in relatively healthy elderly people (2024-01). The research hub records the paper
+      as an induction study of 18 volunteers with 11 dropouts and self-report.'
+    status: stated
+    external: 'no'
+    say_en: 'One ASRP paper, the Banchenko Algorithm study, was the press corpus''s most-used source as of 9 December 2026
+      (4 documents) and is cited for different results: programmers were among the leaders in entering lucid dreams and had
+      longer, brighter dreams (2023-10), it is the basis of the AI dream ecosystem (2023-06), and pineal calcification is
+      the main cause of sleep disorder in relatively healthy elderly people (2024-01). The research hub records the paper
+      as an induction study of 18 volunteers with 11 dropouts and self-report.'
+    say_ru: 'Одна статья ASRP — исследование «Алгоритм Банченко» — на 9 декабря 2026 года была самым используемым источником
+      корпуса прессы (4 документа), и на неё ссылаются ради разных результатов: программисты были среди лидеров по входу в
+      осознанные сны и видели более длинные и яркие сны (2023-10); она — основа ИИ-экосистемы для снов (2023-06); кальцификация
+      шишковидной железы — главная причина нарушений сна у относительно здоровых пожилых (2024-01). Хаб исследований фиксирует
+      статью как исследование индукции на 18 добровольцах, 11 из которых выбыли, с самоотчётом.'
+  qualifiers:
+    as_of: '2026-12-09'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:2026-12-09
+    supersedes: asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things@2026-12-09
   measurement: {}
   evidence:
     source:
       source_id: s-7b4a83cfaac093f4d1fb1429e45940f94b054fab13fa0ce3bb9d70e2711234fb
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-7a8ff9cea0e306a4acbdc65a1b393e3664180b7ead2391945e7899473bc322c0
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-18a0a50e0e806aa573f297a216f30d5371cb921701dcadc4c33bd3339e4b0217
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4403e8ac39bbdc525913fee9e979317d8282f74e63df8bbf179ac06bdac2d2c2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-04b129e9af2a4877aaa5cd541ac391bc7ac3cc8167d69d21fb8a65827ae354ce
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b454b0c8fa64d36eb932ae88f79bfa273f3bbebf9104cb0063be89ae3a8d4413
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-32ef209a695e6f1d045b348125e1e165f923127f0ceed59f7f7295f63ef1f97b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-60f208a0a3a6047e3e61a4dfd074ea5f70ff5f28ad9b8c43a38a97b40716e780
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-1ce1f0d59ef2b0bde23ba35141d979ab3fefdfc05b2da024057a2503e782cdb8
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim press:c-banchenko-algorithm-paper-cited-for-different-things (5 member findings; verified by agent:sonnet:run-press-0702).
-      A statement about what the corpus says, not about whether it is true. Member count corrected 2026-12-24.
+    note: 'Hub claim press:c-banchenko-algorithm-paper-cited-for-different-things (5 member findings; verified by agent:sonnet:run-press-0702).
+      A statement about what the corpus says, not about whether it is true. Member count corrected 2026-12-24. New version
+      2026-12-25: 2023-09 → 2023-10 (page datePublished 2023-10-02); "programmers led" → "were among the leaders" and "healthy"
+      → "relatively healthy", as in the articles; the count is dated 9 December 2026, since a record added later also names
+      this source; references added for each article and for the research-hub record.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:fullcheck-2026-12-24
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.kc-soviet-psi-tradition-as-basis
-  revision: a94b6eacc4e6efc5a4ceb88957a4bed2ad0e835f9dba1f9a327bf7dc713518ce
+  revision: dccd79e1c48d2ace8932aa2633681edde81982d5ee3d0a9b6e143b429e437ea8
   order:
   - id
   - claim
@@ -2337,46 +2815,64 @@ statements:
   - external
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'Banchenko''s psi and neurointerface statements rest on a Soviet and Russian tradition of named but unopened works:
-      rabbit ''telepathy'' experiments (1965-1967, published 1978 and 1984), a 1981 book on ultra-weak emissions registered
-      as a discovery, and Ministry of Defence journal articles of 2019; he also claims personal use of ''metacontact'' with
-      no details.'
+      rabbit ''telepathy'' experiments (1965-1967, published 1978 and 1984), results said to be registered as a discovery
+      and published in a 1981 book on ultra-weak emissions, and Ministry of Defence journal articles of 2019; he also claims
+      personal use of ''metacontact'' with no details.'
     status: stated
     external: 'no'
     say_en: 'Banchenko''s psi and neurointerface statements rest on a Soviet and Russian tradition of named but unopened works:
-      rabbit ''telepathy'' experiments (1965-1967, published 1978 and 1984), a 1981 book on ultra-weak emissions registered
-      as a discovery, and Ministry of Defence journal articles of 2019; he also claims personal use of ''metacontact'' with
-      no details.'
+      rabbit ''telepathy'' experiments (1965-1967, published 1978 and 1984), results said to be registered as a discovery
+      and published in a 1981 book on ultra-weak emissions, and Ministry of Defence journal articles of 2019; he also claims
+      personal use of ''metacontact'' with no details.'
     say_ru: 'Утверждения Банченко о пси и нейроинтерфейсах опираются на советскую и российскую традицию названных, но не открытых
-      работ: опыты по «телепатии» с кроликами (1965–1967, опубликованы в 1978 и 1984), книга 1981 года о сверхслабых излучениях,
-      зарегистрированная как открытие, и статьи журналов Министерства обороны 2019 года; он также заявляет о личном применении
-      «метаконтакта» без подробностей.'
+      работ: опыты по «телепатии» с кроликами (1965–1967, опубликованы в 1978 и 1984), результаты, которые, по его словам,
+      зарегистрированы как открытие и опубликованы в книге 1981 года о сверхслабых излучениях, и статьи журналов Министерства
+      обороны 2019 года; он также заявляет о личном применении «метаконтакта» без подробностей.'
   qualifiers:
     as_of: '2026-12-09'
-    checked: '2026-12-09'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-09
-    supersedes: null
+    supersedes: asrp-press.kc-soviet-psi-tradition-as-basis@2026-12-09
   measurement: {}
   evidence:
     source:
       source_id: s-0d138bac9f2be3769e719b452b642042d0e649079542f3978d823135d7df6318
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-6ed34ea75564a8964390bb1e1f68736c90c0e0c5e2fa1787d87f544831b75407
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bb116424b9cd85ddf3377c7b5bb49e25d2ffcd27a6b588d02b7f5745f0faf2ba
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Hub claim press:c-soviet-psi-tradition-as-basis (6 member findings; verified by agent:sonnet:run-press-0702). A
-      statement about what the corpus says, not about whether it is true.
+    note: 'Hub claim press:c-soviet-psi-tradition-as-basis (6 member findings; verified by agent:sonnet:run-press-0702). A
+      statement about what the corpus says, not about whether it is true. New version 2026-12-25: Corrected what was registered
+      as a discovery: the 1981 book → the results of the works, which the article says were published in that book; the two
+      articles behind the hub card are now cited.'
     provenance:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
 - id: asrp-press.kc-implicit-science-catch-all
   revision: 2d19d243ab8f51b56397d739361ab210ed49860b48b90f3cb7a402479538901a
   order:
@@ -2417,9 +2913,9 @@ statements:
     source:
       source_id: s-5257f03a0665a4fac6eb93b3c825b218da4d3f78bd999a0642ffe46d1d93e3b4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2433,4 +2929,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     verified_by: agent:fullcheck-2026-12-24
-checksum: d4134a41cc7fd53776ad7ab4e9054463dfd376ea3b7e131a4170bdf3333d2b46
+checksum: 0f1fa6530c667d85bb14ffcbb828c39bebd9103acf3a88f0bf5462df2c9d8002

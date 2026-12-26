@@ -15,9 +15,11 @@ sources:
   s-74e28d181a0f543b0762a437aae908aa5fda931de91372d91a4f2a8ff9bac28e: ext/ASRP_Courses_Catalog/data/courses/extrasensory.yaml:41
   s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
   s-7b5c041d67b66cbc1fc290ae598aff7abd375e3437fb53b053b5c28ed68e61f6: ext/ASRP_Courses_Catalog/data/courses/extrasensory.yaml:31
+  s-efba8d54b269d656577143314a3c3313a504b295771a991b257b6f2c20fb1d78: ext/ASRP_Courses_Catalog/metadata.yaml:77
+  s-e5ad6566df45ba5ec1eb16e80b07114791c75b757ad8eef6bb5d3c967d771e47: ext/ASRP_Courses_Catalog/metadata.yaml:82
 statements:
 - id: extrasensory.public-catalog-entry-2026-12-21
-  revision: 18820b217d78195bb1d02787500f5c83fe30c753c7acdd05b0fcd43cf1c6624f
+  revision: 1166f55863dfd39278427b014bf44894e9f9e88132d7ecde6d376d923e724669
   order:
   - id
   - claim
@@ -32,68 +34,82 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: 'ASRP_Courses_Catalog lists the course "Neuroengineering: extrasensory perception course (full title on the school
       site)" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric
       and health); per the school page it is a multi-module programme (9 modules, 40 lessons).'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (9 modules); details and purchase on
-      the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method,
-      and is not medical advice.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (9 модулей); подробности и покупка - на сайте школы. Курс
-      подаётся как практика и авторский подход школы, а не научно подтверждённый метод; это не медицинская рекомендация.
+    say_en: As of 21 Dec 2026 the extrasensory perception course of the Arcanum12th school is on sale on the school website
+      (9 modules); details and purchase on the school site. The ASRP course catalog describes it as practice and the school's
+      author's approach, not a scientifically confirmed method; it is not medical advice.
+    say_ru: На 21.12.2026 курс экстрасенсорного восприятия школы Arcanum12th продаётся на сайте школы (9 модулей); подробности
+      и покупка — на сайте школы. Каталог курсов ASRP описывает его как практику и авторский подход школы, а не научно подтверждённый
+      метод; это не медицинская рекомендация.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: extrasensory.public-catalog-entry-2026-12-21@2026-12-21
   measurement: {}
   evidence:
     source:
       source_id: s-e238cb777cf05c34d5845d259a2a70acaf3fa738211a6454d90a5a05472e4feb
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-5dd41bd8ad7844d4f31352f98e425853ac162fffb50d79f2cf4145900e88e673
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-2559571c9ddd21ae57234a002a61d244877fed0638abd868ef5d9dbf03ce9212
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e056cfe30e6c7d4ebf556e6db897ba2c026180609c74c84759fe6200048a55b8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-74e28d181a0f543b0762a437aae908aa5fda931de91372d91a4f2a8ff9bac28e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-7b5c041d67b66cbc1fc290ae598aff7abd375e3437fb53b053b5c28ed68e61f6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-efba8d54b269d656577143314a3c3313a504b295771a991b257b6f2c20fb1d78
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e5ad6566df45ba5ec1eb16e80b07114791c75b757ad8eef6bb5d3c967d771e47
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -101,5 +117,9 @@ statements:
   extensions:
     note: 'New version 2026-12-21 (round 4 narrowing): health frame: "not medical advice" added to both languages. Review
       fixes (PR #89): also catalog :31 (audience note, not medical advice); same-day re-edit of a version created today: supersedes
-      left empty. pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 05b481a6b37353abc542c9a8dc1aad2a32b65758134578e8e1990372599a797e
+      left empty. pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25:
+      Say_* now name the course and attribute the ''not a scientifically confirmed method'' framing to the ASRP catalog, not
+      to an unnamed presenter; the catalog lines with that framing added (metadata.yaml:77, :82). CHANGELOG.md:31 is kept:
+      it is right at the pinned commit d08cf18.'
+    verified_by: agent:relready-2026-12-25
+checksum: fd24eff8eac510cc775b6d5a9fd2e4de0e0702070cb463a5525b1e0d6572ab9b

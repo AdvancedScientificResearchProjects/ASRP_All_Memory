@@ -15,7 +15,7 @@ No verified state: the project reports crystals booked with shipment pending (ow
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L46
 - **Say (EN):** No verified state: the project reports crystals booked with shipment pending (owner-stated, not verified); no delivery is documented.
 - **Говорить (RU):** Проверенного состояния нет: проект сообщает о заказанных кристаллах, отгрузка впереди (со слов владельца, не проверено); поставка не задокументирована.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22
 
 <a id="f-daat-crystal.definition"></a>
 <a id="daat-crystal.definition"></a>
@@ -31,4 +31,4 @@ DAAT Crystal: product name of a 'crystal' based on FBHFS; the stack crystal + In
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** DAAT Crystal is a product concept announced on the website; it is not a verified product.
 - **Говорить (RU):** DAAT Crystal — продуктовая концепция с сайта; не подтверждённый продукт.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

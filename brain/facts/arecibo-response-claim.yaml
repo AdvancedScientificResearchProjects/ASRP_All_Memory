@@ -65,8 +65,9 @@ facts:
   supersedes: null
   origin: agent:bio-2026-11-20
 - id: arecibo-response-claim.silicon-life-link
-  claim: In part ten the author ties the reply (human-like molecular structure, different DNA spiral) to silicon-based life
-    research from 1969.
+  claim: In part ten the author sets the reply, which he presents as a message from another civilization (molecular structure
+    identical to the human one, a different DNA spiral), next to theories of silicon-hydrogen life and to research, dated
+    1969 in the text, on the role of silicon in carbon-based life.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:17
@@ -74,9 +75,13 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:5
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:11
   as_of: '2021-06-30'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: He links the reply to silicon-biology research.
-  say_ru: Он связывает ответ с исследованиями кремниевой биологии.
-  supersedes: null
+  say_en: He sets the reply next to theories of silicon-based life and to 1969 research on silicon in carbon-based life.
+  say_ru: Он ставит ответ рядом с теориями кремниевой жизни и с исследованием 1969 года о роли кремния в углеродной жизни.
+  supersedes: arecibo-response-claim.silicon-life-link@2021-06-30
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: "Silicon-based life research from 1969" corrected: the 1969 work named in the text is about
+    silicon in carbon-based life, silicon-hydrogen life is mentioned apart as theories without a date; "human-like" → "identical
+    to the human one", as in the text.'

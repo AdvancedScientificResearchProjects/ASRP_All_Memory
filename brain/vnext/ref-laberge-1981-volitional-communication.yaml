@@ -9,9 +9,12 @@ metadata:
   visibility: public
 sources:
   s-c01e487ef9c15aaefd8afaf51fc44e837737a542ed009a46defd038f981ddb6c: https://doi.org/10.2466/pms.1981.52.3.727
+  s-854266437a306acf78e24a92507115931f6498f1a5770eb9c62711b7aeb53446: https://doi.org/10.1055/s-0043-1776749
+  s-703151ed38918ab16a7791b1d25f9141beebdc9f67d9eb1cf745e8aa92a56ee3: https://doi.org/10.1093/sleep/32.9.1191
+  s-99f84ac5cb4decdc389be7dd831119a5ab88b3151d6a4da6caa8774db94a9dc2: https://doi.org/10.1017/s0140525x00574020
 statements:
 - id: ref-laberge-1981-volitional-communication.record
-  revision: fc5ad6066f86fe5203c4f549a7db55c4a963e29232b460179a54bb697e59281f
+  revision: 4ffc11a0c50a7a00ae9dbb8402ec1ba346623adda28eae8f8c0f91bc8f60f98a
   order:
   - id
   - claim
@@ -25,6 +28,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref: Perceptual and Motor Skills 52(3):727-732, June 1981 (author spelled "La Berge" in the record); 176
       citing works in Crossref on 2026-11-20. The abstract was not opened in this check; the title states the finding (lucid
@@ -32,29 +36,30 @@ statements:
     status: proven
     external: caveat
     say_en: 'External reference: LaBerge et al. 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727.'
-    say_ru: 'Внешняя работа: LaBerge и др., 1981, Percept. Mot. Skills 52:727.'
+    say_ru: 'Внешняя работа: LaBerge и др., 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-laberge-1981-volitional-communication.record@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-c01e487ef9c15aaefd8afaf51fc44e837737a542ed009a46defd038f981ddb6c
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_ru now gives the same DOI as say_en (10.2466/pms.1981.52.3.727); nothing else changed.'
 - id: ref-laberge-1981-volitional-communication.asrp-use
-  revision: c1c23651d6f55117ff3a3caec49ee0e1f8623d85f2caca71e0723ed1de1283bd
+  revision: e0ab70776559443de28407b0bb16447bcab72dd8d8bc59e2c8d8ac0d6e985d65
   order:
   - id
   - claim
@@ -69,29 +74,54 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: The crowdfunding dreams dossier lists "LaBerge 1980/1981" in the course reading list (dreams-A-science.md:100).
-      It is the primary experiment behind the sentence "lucid dreaming is a state verified in the laboratory"; campaign pages
-      currently cite LaBerge 2000 and Voss 2009 for that sentence, which are a commentary and a later EEG study. The 1981
-      paper is the better citation for the eye-signal method.
+    claim: 'La Berge et al. 1981 reports that lucid dreaming was verified for 5 selected subjects, who signaled that they
+      knew they were dreaming during unequivocal REM sleep. For the statement that lucid dreaming has been verified in this
+      way, it is a primary report, though not the earliest: a 2023 article in Sleep Science names Hearne (1978) as the first
+      to confirm lucid dreaming under laboratory conditions, by observing pre-agreed eyelid movements. ASRP''s crowdfunding
+      campaign pages cite LaBerge 2000 (a three-page article) and Voss 2009 (a later EEG study) on lucid dreaming as a laboratory
+      subject and do not cite the 1981 paper there (closed ASRP materials, as of 2026-11-20).'
     status: stated
     external: caveat
-    say_en: For "verified in the laboratory", cite LaBerge et al. 1981.
-    say_ru: Для «подтверждено в лаборатории» ссылаться на LaBerge и др., 1981.
+    say_en: For the statement that lucid dreaming was verified by signals given during REM sleep, cite La Berge et al. 1981
+      (5 selected subjects).
+    say_ru: Для утверждения, что осознанные сновидения подтверждены сигналами, поданными во время REM-сна, ссылаться на La
+      Berge и др., 1981 (5 отобранных испытуемых).
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-laberge-1981-volitional-communication.asrp-use@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-c01e487ef9c15aaefd8afaf51fc44e837737a542ed009a46defd038f981ddb6c
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-854266437a306acf78e24a92507115931f6498f1a5770eb9c62711b7aeb53446
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-703151ed38918ab16a7791b1d25f9141beebdc9f67d9eb1cf745e8aa92a56ee3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-99f84ac5cb4decdc389be7dd831119a5ab88b3151d6a4da6caa8774db94a9dc2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -101,5 +131,15 @@ statements:
       author: Stephen P. La Berge; Lynn E. Nagel; William C. Dement; Vincent P. Zarcone
       publisher: SAGE Publications
       archive: unknown
-    verified_by: agent:memory-verify-2026-11-21
-checksum: 85793839a7b9b491895ce662aa6ba0896b003e8958dce6f2996941a6bf525757
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The sentence quoted as campaign wording was removed, because the campaign text does not
+      say it in those words; the dossier line reference (the dossier could not be opened) and "eye-signal method" (the abstract
+      speaks only of signals) were also removed; the 1981 result now carries its condition, 5 selected subjects in REM sleep,
+      and references for Voss 2009, LaBerge 2000 and the closed materials were added. New version 2026-12-25: The sentence
+      quoted as campaign wording was removed, because the campaign text does not say it in those words; the dossier line reference
+      (the dossier could not be opened) and "eye-signal method" (the abstract speaks only of signals) were also removed; the
+      1981 result now carries its condition, 5 selected subjects in REM sleep, and references for Voss 2009, LaBerge 2000
+      and the closed materials were added. Also: "The primary report" → "a primary report, though not the earliest": an article
+      of 2023 credits Hearne (1978) with the first laboratory confirmation; its DOI is added. New version 2026-12-26: The
+      reference to closed materials is removed: it had no entry in the list of closed sources.'
+checksum: 38d4dd3fdadee62c75d72c2081d6f2befb45794d082096c5bed1de826ebee63a

@@ -19,7 +19,7 @@ The channel inventory lists X (Twitter) @ASRPtech as active, for announcements; 
 - **Say (EN):** ASRP has an X account meant for announcements; whether it is active is not established.
 - **Говорить (RU):** У ASRP есть аккаунт в X для анонсов; активен ли он, не установлено.
 - **Replaces:** `x-asrptech.announcements@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-x-asrptech.current-status"></a>
 <a id="x-asrptech.current-status"></a>
@@ -33,4 +33,4 @@ Activity not established: the channel inventory lists it as active, but the auto
 - **State of the source** https://x.com/ASRPtech: not checked automatically
 - **Say (EN):** Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates.
 - **Говорить (RU):** Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей, ни дат.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22

@@ -3,45 +3,78 @@ visibility: public
 facts:
 - id: mental-object.definition
   claim: 'Mental Object: a stable neural pattern extracted from a state of consciousness, classified by AI and tokenised on
-    a quantum-resistant ledger (QRL); substrate of ASRP.exchange / stock.asrp. [design] - not implemented in code (claims-ledger
-    C14).'
+    a quantum-resistant ledger (QRL); by design, the asset to be traded on ASRP.exchange / stock.asrp. [design] - not implemented
+    in code.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-12-25'
   external: caveat
   say_en: Mental Object is a design concept (a neural pattern tokenised on a ledger); it is not implemented.
   say_ru: Mental Object — проектная концепция (нейропаттерн, токенизируемый в реестре); не реализована.
-  supersedes: null
-- id: mental-object.first-appearance
-  claim: 'Earliest located use of the term in the corpus: ASRPART interview dated 2024-12-18, describing a mental object attached
-    to a physical carrier (a mandala, a canvas); the same interview cites the GMS/GFS whitepaper (dated 2025-01 elsewhere),
-    so their order is open. Earlier 2023 texts are not in the pinned sources.'
-  status: proven
-  source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:25
+  supersedes: mental-object.definition@2026-11-19
   also:
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:160
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:166
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: "substrate of ASRP.exchange / stock.asrp" replaced by "the asset to be traded on": the ecosystem
+    map describes a tokenised asset traded on the marketplace; two public references added, an internal row number that readers
+    cannot open removed.'
+- id: mental-object.first-appearance
+  claim: 'Earliest use of the term located in ASRP''s public sources as of 2026-12-25: the OSF preprint of the GMS/GFS paper
+    (published 2024-10-07), which says "A mental object is a form-stable and content-stable creation that can be perceived
+    by other subjects" (PDF p. 16). The ASRPART interview dated 2024-12-18 comes later: it describes a mental object attached
+    to a physical carrier (a mandala, a canvas) and names a preprint of the same title.'
+  status: proven
+  source: https://osf.io/yq5wt
+  also:
+  - https://osf.io/download/f7xyc/
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:25
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:29
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:63
   - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml:11
-  as_of: '2024-12-18'
-  checked: '2026-12-24'
+  as_of: '2024-10-07'
+  checked: '2026-12-25'
   external: caveat
-  say_en: "The earliest located use of Mental Object is in the interview dated 18 December 2024. Its order relative to the cited white paper is unresolved. Earlier 2023 texts are outside the sample."
-  say_ru: "Самое раннее найденное употребление Mental Object — в интервью от 18.12.2024. Порядок относительно цитируемого whitepaper не установлен, ранние тексты 2023 года в выборке отсутствуют."
+  say_en: The earliest use of "mental object" located in ASRP's public sources as of 25 December 2026 is in the GMS/GFS preprint
+    published on OSF on 7 October 2024. The ASRP.art interview of 18 December 2024 uses the term later and names a preprint
+    of the same title. Earlier texts that were not located may exist.
+  say_ru: Самое раннее употребление термина «ментальный объект» (mental object), найденное в открытых источниках ASRP на 25
+    декабря 2026 года, — в препринте GMS/GFS, опубликованном на OSF 7 октября 2024 года. Интервью об ASRP.art от 18 декабря
+    2024 года использует термин позже и называет препринт с тем же названием. Возможны и более ранние тексты, которые не найдены.
   supersedes: mental-object.first-appearance@2024-12-18
   origin: sleep:B2
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Earliest located use moved from the ASRPART interview (2024-12-18) to the OSF preprint of
+    the GMS/GFS paper (2024-10-07), which already defines the term; "their order is open" and "earlier 2023 texts are not
+    in the pinned sources" removed as untrue; source content.en.md:25 -> https://osf.io/yq5wt.'
 - id: mental-object.first-in-papers
-  claim: The term Mental Objects first appears in the GMS/GFS whitepaper (keywords, p2), published 2025-01-23; the three earlier
-    papers (2023 market, 2024 forecasting, 2024 dream synchronisation) and the 2024 stress paper contain no occurrence of
-    "mental object" or QRL.
+  claim: 'Among the ASRP papers checked, the term Mental Objects first appears in the GMS/GFS whitepaper: OSF preprint published
+    2024-10-07 (tag; described on p16), journal version published 2025-01-23 (keywords, p2). A full-text search on 2026-12-25
+    found no occurrence of "mental object" or QRL in the other five papers checked: 2023 lucid dreaming induction, 2023 market,
+    2024 dream synchronisation, 2024 forecasting and 2024 stress.'
   status: proven
   source: sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p2
   also:
   - closed ASRP materials
-  as_of: '2025-01-23'
-  checked: '2026-11-20'
+  - https://api.osf.io/v2/preprints/yq5wt/
+  - https://osf.io/download/f7xyc/
+  - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p1
+  - https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Mental Object is a 2025 whitepaper concept.
-  say_ru: Mental Object - понятие white paper 2025 года.
-  supersedes: null
+  say_en: Among the ASRP papers checked on 25 December 2026, the term "Mental Objects" first appears in the GMS/GFS whitepaper
+    (preprint October 2024, journal version January 2025).
+  say_ru: Среди статей ASRP, проверенных 25 декабря 2026 года, термин «ментальные объекты» (Mental Objects) впервые появляется
+    в whitepaper GMS/GFS (препринт — октябрь 2024 года, журнальная версия — январь 2025 года).
+  supersedes: mental-object.first-in-papers@2025-01-23
   origin: sleep:B1
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: First appearance corrected from the journal date 2025-01-23 to the OSF preprint of the same
+    whitepaper published 2024-10-07; "three earlier papers" replaced by a named list that includes the 2023 lucid dreaming
+    induction paper; the full text of the 2023 market paper was opened at the publisher on 2026-12-25 and has no occurrence.'

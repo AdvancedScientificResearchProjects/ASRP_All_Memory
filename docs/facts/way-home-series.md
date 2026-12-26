@@ -9,16 +9,17 @@ Around these facts: [definition](../../pages/definitions.md#article-series-how-i
 
 ### `way-home-series.author-byline`
 
-The text credits the author of the articles (photo and hashtags) as 'Lord Banchenko Denis Yurievich'; the metadata field author_id is empty.
+In parts two, eight and nine a photo caption names the author of the articles as 'Lord Banchenko Denis Yurievich', and the hashtags include #LordDenisBanchenko; the metadata field author_id is empty.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-08 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2021-06-23 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L70
-- **Say (EN):** Photos in the series are credited to Denis Y. Banchenko.
-- **Говорить (RU):** Фотографии в серии подписаны Денисом Юрьевичем Банченко.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L72
+- **Say (EN):** In the series "How I found my way home", photo captions in parts two, eight and nine name Denis Yurievich Banchenko as the author of the articles.
+- **Говорить (RU):** В серии «Как я нашёл дорогу домой» подписи к фото во второй, восьмой и девятой частях называют автором статей Дениса Юрьевича Банченко.
+- **Replaces:** `way-home-series.author-byline@2021-06-08`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-way-home-series.cited-en-wikipedia-pages-missing"></a>
 <a id="way-home-series.cited-en-wikipedia-pages-missing"></a>
@@ -27,27 +28,29 @@ The text credits the author of the articles (photo and hashtags) as 'Lord Banche
 
 Not for outside use (status: stated): Some English Wikipedia links in the series are dead; the Russian pages hold the quoted text.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-12 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L13
 - **Say (EN):** Not for outside use (status: stated): Some English Wikipedia links in the series are dead; the Russian pages hold the quoted text.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Часть ссылок серии на английскую Википедию не работает; цитируемый текст есть на русских страницах.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `way-home-series.cited-en-wikipedia-pages-missing@2026-12-12`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-way-home-series.license"></a>
 <a id="way-home-series.license"></a>
 
 ### `way-home-series.license`
 
-The metadata marks the material as free public material from the source export, with copyright belonging to the original authors or right holders.
+The metadata gives the licence CC BY 4.0 and marks the material as free public material from the source export, with copyright belonging to the original authors or right holders; the repository NOTICE says that third-party material is not covered by the licence.
 
-- **Status:** documented · **source support:** supports · **as of** 2025-05-12 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml#L48
-- **Say (EN):** The series is public material; copyright stays with its author.
-- **Говорить (RU):** Серия — публичный материал; авторские права остаются у автора.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The series "How I found my way home" is published as free public material under CC BY 4.0; copyright belongs to the original authors or right holders. Third-party material in it is not covered by that licence.
+- **Говорить (RU):** Серия «Как я нашёл дорогу домой» опубликована как свободный публичный материал по лицензии CC BY 4.0; авторские права принадлежат первоначальным авторам или правообладателям. На сторонние материалы в ней эта лицензия не распространяется.
+- **Replaces:** `way-home-series.license@2025-05-12`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-way-home-series.moscovium-naming-year"></a>
 <a id="way-home-series.moscovium-naming-year"></a>
@@ -56,14 +59,14 @@ The metadata marks the material as free public material from the source export, 
 
 Not for outside use (status: stated): Moscovium got its name in November 2016; in 2015 only the discovery was recognised.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-12 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L35
 - **Say (EN):** Not for outside use (status: stated): Moscovium got its name in November 2016; in 2015 only the discovery was recognised.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Название «московий» утверждено в ноябре 2016 года; в 2015 году лишь признано открытие.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-way-home-series.part10-silicon-mars"></a>
 <a id="way-home-series.part10-silicon-mars"></a>
@@ -79,7 +82,7 @@ Not for outside use (status: stated): Part ten gives the author's view on silico
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L5
 - **Say (EN):** Not for outside use (status: stated): Part ten gives the author's view on silicon-based life and Mars.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В десятой части автор излагает свой взгляд на кремниевую жизнь и Марс.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-way-home-series.part10ii-background"></a>
 <a id="way-home-series.part10ii-background"></a>
@@ -88,27 +91,29 @@ Not for outside use (status: stated): Part ten gives the author's view on silico
 
 Part ten II is mostly encyclopedic background on the Cosmopoisk association (founded 1980), the CAUS disclosure group (1977) and a 1979 newspaper report on CIA UFO files, with a personal note about the author's childhood reading.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md#L1
-- **Say (EN):** Part ten II collects background on UFO research groups and disclosure lawsuits.
-- **Говорить (RU):** Часть десятая II собирает справочный материал об НЛО-организациях и судах о раскрытии документов.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The second text of part ten of the series "How I found my way home" collects background on UFO research groups and disclosure lawsuits.
+- **Говорить (RU):** Второй текст десятой части серии «Как я нашёл дорогу домой» собирает справочный материал об НЛО-организациях и судах о раскрытии документов.
+- **Replaces:** `way-home-series.part10ii-background@2021-06-30`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-way-home-series.part2-messaging-history"></a>
 <a id="way-home-series.part2-messaging-history"></a>
 
 ### `way-home-series.part2-messaging-history`
 
-Part two recounts earlier deliberate radio and light-signal proposals (1962 Evpatoria message; an 1876 book by a Russian-Finnish engineer) as precursors to the Arecibo message.
+Part two recounts two episodes earlier than the Arecibo message: the radio transmission of the words 'Peace', 'Lenin' and 'USSR' from Evpatoria in November 1962, which the text calls a precursor to interstellar radio messages while noting that the experiment did not aim to communicate with extraterrestrial civilizations; and an 1876 book by Edvard Neovius, a military engineer born in Helsingfors (now Helsinki), which proposed light signals for contact with possible inhabitants of Mars.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-08 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2021-06-08 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md#L3
-- **Say (EN):** Part two gives the history of earlier attempts to signal other worlds.
-- **Говорить (RU):** Вторая часть излагает историю более ранних попыток послать сигнал другим мирам.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Part two of the series "How I found my way home" tells of the 1962 radio transmission from Evpatoria, which it calls a precursor to interstellar radio messages though not aimed at extraterrestrial civilizations, and of an 1876 book by Edvard Neovius that proposed contacting possible inhabitants of Mars with light signals.
+- **Говорить (RU):** Вторая часть серии «Как я нашёл дорогу домой» рассказывает о радиопередаче из Евпатории 1962 года, которую называет предшественником межзвёздных радиосообщений, хотя связь с внеземными цивилизациями не была её задачей, и о книге Эдварда Неовиуса 1876 года, где предлагалось связаться с возможными обитателями Марса с помощью световых сигналов.
+- **Replaces:** `way-home-series.part2-messaging-history@2021-06-08`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-way-home-series.part4-official-records"></a>
 <a id="way-home-series.part4-official-records"></a>
@@ -117,14 +122,15 @@ Part two recounts earlier deliberate radio and light-signal proposals (1962 Evpa
 
 Part four presents UK Ministry of Defence UFO files released through 2010 and a 2020 US Department of Defense announcement of a UAP task force as evidence that governments take the topic seriously.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2021-06-10 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2021-06-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L33
-- **Say (EN):** Part four cites government UFO/UAP records from the UK and the US.
-- **Говорить (RU):** Четвёртая часть приводит государственные документы об НЛО/НЯВ из Великобритании и США.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Part four of the series "How I found my way home" cites UFO files of the UK Ministry of Defence and a 2020 US Department of Defense announcement of a task force on unidentified aerial phenomena (UAP).
+- **Говорить (RU):** Четвёртая часть серии «Как я нашёл дорогу домой» приводит документы Министерства обороны Великобритании об НЛО и заявление Министерства обороны США 2020 года о создании целевой группы по неопознанным воздушным явлениям (НВЯ).
+- **Replaces:** `way-home-series.part4-official-records@2021-06-10`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-way-home-series.part6-7-area51"></a>
 <a id="way-home-series.part6-7-area51"></a>
@@ -133,24 +139,26 @@ Part four presents UK Ministry of Defence UFO files released through 2010 and a 
 
 Parts six and seven describe the history of the Area 51 test site and the account of Bob Lazar.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2021-06-21 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2021-06-21 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md#L3
-- **Say (EN):** Parts six and seven cover Area 51 and the Bob Lazar story.
-- **Говорить (RU):** Шестая и седьмая части посвящены Зоне 51 и истории Боба Лазара.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Parts six and seven of the series "How I found my way home" cover Area 51 and the Bob Lazar story.
+- **Говорить (RU):** Шестая и седьмая части серии «Как я нашёл дорогу домой» посвящены Зоне 51 и истории Боба Лазара.
+- **Replaces:** `way-home-series.part6-7-area51@2021-06-21`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-way-home-series.parts-overview"></a>
 <a id="way-home-series.parts-overview"></a>
 
 ### `way-home-series.parts-overview`
 
-Overview of the arc: parts 1-3 the Arecibo message and an alleged reply; part 4 official UK/US government UFO/UAP records; part 5 the author's childhood encounter; parts 6-7 Area 51 and Bob Lazar; part 8 a 1998 sighting and Soviet-disc claims; part 9 the 'genetic bracelet' episode; part 10 silicon-based life and Mars; part 10 II background on Cosmopoisk, CAUS and a Soviet popular-science publisher.
+Overview of the arc: part 1 the Arecibo message and an alleged reply; part 2 the 1962 radio message from Evpatoria and an 1876 book on contact with extraterrestrial civilizations; part 3 the alleged reply and a second pictogram; part 4 official UK/US government UFO/UAP records; part 5 the author's childhood encounter; parts 6-7 Area 51 and Bob Lazar; part 8 a 1998 sighting and Soviet-disc claims; part 9 the 'genetic bracelet' episode; part 10 silicon-based life and Mars; part 10 II background on Cosmopoisk, CAUS and a Soviet popular-science publisher.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-11-20 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L55
-- **Say (EN):** The series moves from interstellar messages, through official UFO records and the author's own sightings, to the author's ideas about other civilizations.
-- **Говорить (RU):** Серия идёт от межзвёздных сообщений через официальные документы об НЛО и собственные наблюдения автора к его идеям о других цивилизациях.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Status:** documented · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-12-25 · external: ok
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md#L3
+- **Say (EN):** The series "How I found my way home" moves from interstellar messages, through official UFO records and the author's own sightings, to the author's ideas about other civilizations.
+- **Говорить (RU):** Серия «Как я нашёл дорогу домой» идёт от межзвёздных сообщений через официальные документы об НЛО и собственные наблюдения автора к его идеям о других цивилизациях.
+- **Replaces:** `way-home-series.parts-overview@2021-06-30`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-way-home-series.publication"></a>
 <a id="way-home-series.publication"></a>
@@ -163,30 +171,32 @@ The series consists of 11 documents (parts one to ten plus a separate 'part ten,
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml#L8
 - **Say (EN):** The article series 'How I found my way home' was published in June 2021 in 11 installments.
 - **Говорить (RU):** Серия статей «Как я нашёл дорогу домой» вышла в июне 2021 года в 11 частях.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-way-home-series.title-meaning-open"></a>
 <a id="way-home-series.title-meaning-open"></a>
 
 ### `way-home-series.title-meaning-open`
 
-No passage explaining what 'my way home' means was found in parts 1-11 of the series (searched 2026-11-20); the title is not elaborated.
+No passage explaining what 'my way home' means was found in the eleven texts of the series (parts one to ten, part ten in two texts; searched 2026-11-20); the title is not elaborated.
 
-- **Status:** open · **source support:** supports in part · **as of** 2021-06-09 · checked 2026-12-24 · external: caveat
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md#L1-L97
-- **Say (EN):** The text does not say what 'home' refers to in the title.
-- **Говорить (RU):** В тексте не объясняется, что именно значит «дорога домой» в названии.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** In the eleven texts of the series "How I found my way home", searched on 20 November 2026, no passage was found that explains what "my way home" means.
+- **Говорить (RU):** В одиннадцати текстах серии «Как я нашёл дорогу домой» при поиске 20 ноября 2026 года не найдено места, где объясняется, что значит «дорога домой».
+- **Replaces:** `way-home-series.title-meaning-open@2021-06-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-way-home-series.unfinished"></a>
 <a id="way-home-series.unfinished"></a>
 
 ### `way-home-series.unfinished`
 
-Part ten ends with the words 'To be continued...'; no later part exists in the document set.
+The first text of part ten ends with the words 'To be continued...'. The document set also holds 'Part ten Part II', with the same publication date (2021-06-30), and no part after it (as of 2026-12-25).
 
-- **Status:** documented · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-12-21 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L65
-- **Say (EN):** The series was left open-ended after part ten.
-- **Говорить (RU):** Серия осталась незавершённой после десятой части.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** In the series "How I found my way home", part ten ends with "To be continued..."; a second text, "Part ten Part II", has the same date, 30 June 2021. The ASRP document set holds no part after it (as of 25 December 2026).
+- **Говорить (RU):** В серии «Как я нашёл дорогу домой» десятая часть кончается словами «Продолжение следует…»; второй текст, «часть десятая часть II», имеет ту же дату, 30 июня 2021 года. Более поздних частей в наборе документов ASRP нет (на 25 декабря 2026 года).
+- **Replaces:** `way-home-series.unfinished@2021-06-30`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

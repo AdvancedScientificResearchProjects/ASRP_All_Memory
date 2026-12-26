@@ -11,14 +11,15 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 Not for outside use (status: stated): Not for citing: unvalidated HR-matching and state-transfer claims.
 
-- **Status:** stated · **source support:** supports · **as of** 2024-12-05 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2024-12-05 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** tproger.ru
 - **Archive:** unknown
 - **Source:** https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
 - **Say (EN):** Not for outside use (status: stated): Not for citing: unvalidated HR-matching and state-transfer claims.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не цитировать: непроверенные заявления о подборе персонала и переносе состояний.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `press-2024-12-05-tproger-hr-neurointerfaces.claims@2024-12-05`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-12-05-tproger-hr-neurointerfaces.what"></a>
 <a id="press-2024-12-05-tproger-hr-neurointerfaces.what"></a>
@@ -27,11 +28,11 @@ Not for outside use (status: stated): Not for citing: unvalidated HR-matching an
 
 tproger.ru article "Нейроинтерфейсы в HR: как технологии меняют подбор персонала", 2024-12-05, Russian, bylined by ASRP's CTO ("CTO, Advanced Scientific Research Projects & Association of Sleep Research Projects") with the outside neurotech founder from the 2024-10-06 ASRP.media conversation as co-author; says it was inspired by that ASRP.media interview; no advertising or partner label on the page; ASRP described as an international research group "Перспективные Научно-Исследовательские Разработки". Live 2026-11-21.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-12-05 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2024-12-05 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** tproger.ru
 - **Archive:** unknown
 - **Source:** https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
 - **Say (EN):** A December 2024 tproger.ru article by ASRP's CTO and an outside co-author discusses neurointerfaces in recruitment.
 - **Говорить (RU):** Статья на tproger.ru (декабрь 2024) CTO ASRP с внешним соавтором о нейроинтерфейсах в найме.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

@@ -9,15 +9,43 @@ metadata:
   visibility: public
 sources:
   s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067: https://doi.org/10.66082/asrp-2026-003
+  s-9c5f238652caeefffd3dd84e6dd0527841ffa071fea43afd108ab7685303e5e2: https://api.crossref.org/works/10.66082/asrp-2026-003
+  s-a6f0b820ab1a710c2b332b218397692ccc51db0d14c90aac61e355d5d5c6d3f2: sources/science-documents/guide/OPEN.md:33
+  s-dd53cdb30004cd1f309e423c9a1568e8b171ed8908c9844148f908ffa0865704: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:5
+  s-1c4b577396249114f64b93d32a7892473b8b07d514a65389051fcd63b6d88ff3: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/metadata.yaml:7
+  s-f3254f5eea992bed52dcc37ed573b32b3dd99398f04f535a715d91f20fa2ed3a: sources/research-hub/metadata.yaml:609
   s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108: sources/research-hub/metadata.yaml:615
   s-8269ce336b5bc3b63d0ffd986bd7626078fd119a6e86433eaf3f067707c761fc: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:43
   s-6decca17bf8ab40657c54a77e4c10f10db1c5924c9471f666f02c0d5a50fb4c4: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:49
   s-735adc0b7c31edaf60932f751072cdc3628b026447ef8aa3c9a53da99b3c9f54: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:53
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-2ace83563d72780e755947bb9215254089fe4b03ae43ece6cce195817b22e3ae: sources/science-documents/guide/OPEN.md:39
+  s-ce75cc7e0892c681815f0b6f92f7440dccaf1fc9d7378f49f4c199268fe38513: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:71
+  s-8f7db20fbbc45e88a0d1acaae42d3f196b1bb4219724b432a791bcbfd418da7c: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:75
+  s-0a07544b0ac950878783f86cf23ab521df3502d0ac49fc74606d2f106e633bb2: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:117
+  s-cc500ec4f3de49cbbe7c155847ad7c9cece2724376f6c424a3167a0cf3667184: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:13
+  s-b12465b8577e521651a7e6580283e86857b9a7a89cb00a4ab0b9f303c680634a: sources/science-documents/documents/README.md:9-15
+  s-8619404fca68f663851ae638cf9e08d10bd13ea33740324ef07230fbf64304b6: sources/research-hub/metadata.yaml:615-622
+  s-43652e5a4703547b7693da8fd5e3860b0aa504976f85fa7f0a20035aa94659fa: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:141
+  s-5ed47b7b3d59a2fbc9b863345005bcb5602b0ac22291fec34bdff23e27bc919b: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.ru.md:141
+  s-fa8f22fd51e58b238106b097556d91e0bf54aa87585b30775f1a80baf8866912: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41-47
+  s-a80ea18de43536f37b0cb06688d58cc68f260253b31cd24360f730d301df9ee6: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:67
+  s-a5211ebea730efb6235fa8e0ae90d623aa3fd93d1eca0c1885aac27cbbaab066: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:73
+  s-0dd378e2e965cea57ab149f4b0fd3811969b7c31500961891ec902ac2c57f3f1: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:109
+  s-5f32854f8a8bf88be934e0431b8cee9388c65398ba79ba45bd65544661603355: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:111
+  s-f0bea34d13dc68578dadc3a552b91bd22be29c3d51a58b9d234638d9925ab84e: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:113
+  s-fce4863ceb9b6d33dd1a53ff5470f3d531a54047700c1b7275afc0b2e2e26853: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:131
+  s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
+  s-c90ae8dfb1a338e0bd8c3185db1349f5c91e0c606c363c4806ae4020f452c6d3: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:241
+  s-e1faa54375d0c67d04cdadeb870a7ed38b872f807a62c3a27770caa6335c8666: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:133
+  s-8a8ae84dd5f860cd1dbdedba3c411af62ce9d32ecfd8d6b27811c0f29aa73cc4: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:213
+  s-2ea512f1adeda19b7accd98c015269f5c4a7c9c52bfe411ee7c574f6a1cfa679: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:215
+  s-3fd5e6a557965c769c3e72a031bd3f7b72f98ffd824f8c2173afd5435c406a5d: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:217
+  s-ed65fcf80654083550a5496d53692b5892cd319a54176f9f26ee25db9fb9a9b2: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:257
+  s-dd557038a48ce4ac1e77591ca44bddfae81cc4201b6e0199bde1d984c7afbf1a: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:145
   s-aaba1e82ce383136c3a354297c69e12cd99a8aa2ec95c869b7a96d28c3fc6513: sources/science-documents/guide/ETHICS.md:15
 statements:
 - id: pub-chrono-regulatory.doi-first-hyperbolic-pub
-  revision: c16b31a3788f37a3b3a4eb344b623dc95ea4ebf66ab8c9d2aa55072fc44592ca
+  revision: e183e123069c0a6a20123156d5a6ddd0635bb85457f2d8e33b93637e261f14af
   order:
   - id
   - claim
@@ -37,15 +65,16 @@ statements:
   - note
   assertion:
     claim: '''Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants'' (combined report on three
-      experimental studies, 4 authors, first publication on the hyperbolic field) has self-published DOI 10.66082/asrp-2026-003;
-      on the website since 2026-07-19, Crossref deposit date 2026-07-18.'
+      experimental studies, 4 authors) has self-published DOI 10.66082/asrp-2026-003; asrp.science dates it 2026-07-19. The
+      DOI was registered with Crossref on 2026-07-19. ASRP''s own journal files give 2026-07-18 as the publish date in that
+      deposit; the public Crossref record shows no publication date (checked 2026-12-25).'
     status: stated
     external: caveat
     say_en: Self-published report (DOI 10.66082/asrp-2026-003); no peer review is documented.
     say_ru: Самоизданный отчёт (DOI 10.66082/asrp-2026-003); рецензирование не задокументировано.
   qualifiers:
     as_of: '2026-07-19'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: pub-chrono-regulatory.doi-first-hyperbolic-pub@2026-07-19
     derived_from:
@@ -56,16 +85,46 @@ statements:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-9c5f238652caeefffd3dd84e6dd0527841ffa071fea43afd108ab7685303e5e2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a6f0b820ab1a710c2b332b218397692ccc51db0d14c90aac61e355d5d5c6d3f2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-dd53cdb30004cd1f309e423c9a1568e8b171ed8908c9844148f908ffa0865704
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-1c4b577396249114f64b93d32a7892473b8b07d514a65389051fcd63b6d88ff3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f3254f5eea992bed52dcc37ed573b32b3dd99398f04f535a715d91f20fa2ed3a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -75,10 +134,12 @@ statements:
       author: Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
       publisher: ASRP.science
       archive: unknown
-    verified_by: provenance-auditor
-    note: 'DOI recorded in an ASRP-written metadata.yaml; not independently resolved Re-sourced 2026-12-19 to the public record
-      (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin
-      2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Checked 2026-12-25: the DOI resolves to the article page on asrp.science, and Crossref
+      holds the record, created and deposited 2026-07-19, with no publication date in it. Changed 2026-12-25: ''Crossref deposit
+      date 2026-07-18'' corrected to 2026-07-19; 2026-07-18 is kept only as the publish date that ASRP''s own journal files
+      report; ''first publication on the hyperbolic field'' removed because the cited sources do not say it; the earlier remark
+      that the DOI was not independently resolved is withdrawn.'
 - id: pub-chrono-regulatory.caveat-affiliation-proprietary
   revision: e961c31b26a0954dfaf1f431f28a409dabdbd9a7f50345911893b422abd1f6c3
   order:
@@ -134,7 +195,7 @@ statements:
       -> 615'
     verified_by: provenance-auditor
 - id: pub-chrono-regulatory.caveat-p-0.027-multiplicity
-  revision: 0e5cc6d26605ad9c620422cbce961ed702046950c59f25c92eb958d790fcc262
+  revision: 1254db419c93cfc38aba539122d75e6a72f79adfa8a6c46a024979a787dec31c
   order:
   - id
   - claim
@@ -152,18 +213,21 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: 'Article 003 prints p = 0.027 for its only significant blinded plasma detector (11 of 19 sets, chance level 33.3%),
-      says that the result does not survive a multiplicity correction and calls it exploratory. The number is as published:
-      the one-sided binomial test at 33.3% that the article names gives 0.024.'
+    claim: 'Article 003 prints p = 0.027 for its only significant blinded plasma detector (one language model, Gemini 2.5
+      Flash, picked the CH19 sample as the most coagulated in 11 of 19 photo sets, chance level 33.3%), says that the result
+      does not survive a multiplicity correction and calls it exploratory. The number is as published: the one-sided binomial
+      test at 33.3% that the article names gives 0.024.'
     status: proven
     external: caveat
-    say_en: The plasma result is exploratory and does not survive correction for multiple comparisons. The article prints
-      p = 0.027; the one-sided binomial test it names gives 0.024 for 11 of 19 when recalculated.
-    say_ru: Результат по плазме — предварительный и не выдерживает поправки на множественные сравнения. В статье напечатано
-      p = 0,027; названный в ней односторонний биномиальный тест при пересчёте даёт для 11 из 19 0,024.
+    say_en: 'The plasma result is exploratory and does not survive correction for multiple comparisons: in a blinded comparison
+      one language model picked the CH19 sample as the most coagulated in 11 of 19 photo sets (chance level 33.3%). The article
+      prints an uncorrected p = 0.027; the one-sided binomial test it names gives 0.024 when recalculated.'
+    say_ru: 'Результат по плазме — предварительный и не выдерживает поправки на множественные сравнения: при слепом сравнении
+      одна языковая модель назвала образец CH19 самым свернувшимся в 11 из 19 наборов фотографий (уровень случайности 33,3%).
+      В статье напечатано p = 0,027 без поправки; названный в ней односторонний биномиальный тест при пересчёте даёт 0,024.'
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: pub-chrono-regulatory.caveat-p-0.027-multiplicity@2026-11-19
     derived_from:
@@ -174,45 +238,47 @@ statements:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8269ce336b5bc3b63d0ffd986bd7626078fd119a6e86433eaf3f067707c761fc
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-6decca17bf8ab40657c54a77e4c10f10db1c5924c9471f666f02c0d5a50fb4c4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-735adc0b7c31edaf60932f751072cdc3628b026447ef8aa3c9a53da99b3c9f54
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-    - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+    - source_id: s-2ace83563d72780e755947bb9215254089fe4b03ae43ece6cce195817b22e3ae
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:facts-2026-12-24
+    verified_by: agent:relready-2026-12-25
     note: '0.027 is the published number, 0.024 the recalculation: facts hyperbolic-blood-plasma.reanalysis-tail and hyperbolic-blood-plasma.comparative-llm-p-exact.
       Both are below 0.05 before correction and above the threshold of about 0.008 that the article names after it. Re-sourced
-      2026-12-19 to the public record (ADR-0009 D4, A14).'
+      2026-12-19 to the public record (ADR-0009 D4, A14). New version 2026-12-25: 2026-12-25: what ''11 of 19'' counts (photo
+      sets, one language model, chance level 33.3%) added to the claim and both say lines; also: registry line metadata.yaml:615
+      (DOI only) -> guide/OPEN.md:39, which gives the recalculated 0.024.'
 - id: pub-chrono-regulatory.caveat-yeast-ch17
-  revision: e39009927e21b11728bb0ff11dd79423d0efdde079e5fbe271d1da9ece3b6b84
+  revision: 382878d1222e4b997206540904b5bf710e293389aa3e072d0618ad6a9e467239
   order:
   - id
   - claim
@@ -230,17 +296,22 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: Yeast CH17 +83% holds in 2 of 3 cycles; cycle 1 inverts the order.
+    claim: 'The +83% for yeast channel CH17 is the difference from control in mean cell count per 100x microscope field, in
+      cycles 2 and 3 of three. Cycle 1 has no such count: by another measure (share of the image covered by cells) and under
+      a different imaging protocol, CH21 was the densest and CH17 second, which the article calls an inversion of the order.'
     status: proven
     external: caveat
-    say_en: The yeast CH17 figure of +83% is a difference in image cell counts from two of three cycles. Cycle 1 reverses
-      the order.
-    say_ru: Для дрожжей показатель CH17 +83% — разница в счёте клеток на снимках в двух из трёх циклов. В первом порядок обратный.
+    say_en: The yeast CH17 figure of +83% is a difference from control in mean cell count per microscope field, from two of
+      three cycles. Cycle 1 has no such count; by a different measure, the share of the image covered by cells, another channel
+      (CH21) was the densest there.
+    say_ru: Для дрожжей показатель CH17 +83% — разница с контролем в среднем числе клеток на поле микроскопа, по двум из трёх
+      циклов. В первом цикле такого счёта нет; по другому показателю, доле снимка, занятой клетками, самым плотным там был
+      другой канал (CH21).
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
-    supersedes: pub-chrono-regulatory.caveat-yeast-ch17@2026-11-19
+    supersedes: pub-chrono-regulatory.caveat-yeast-ch17@2026-12-24
     derived_from:
     - series:yeast
     independent_sources: 1
@@ -249,26 +320,35 @@ statements:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+    - source_id: s-ce75cc7e0892c681815f0b6f92f7440dccaf1fc9d7378f49f4c199268fe38513
       relation: cited
-      support: not_applicable
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-8f7db20fbbc45e88a0d1acaae42d3f196b1bb4219724b432a791bcbfd418da7c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615 New version 2026-12-25:
+      2026-12-25: ''cycle 1 inverts the order'' made exact: cycle 1 has no cell count, only occupancy under another imaging
+      protocol, with CH21 first and CH17 second; reference (control, mean per 100x field) added to +83%; also: registry line
+      metadata.yaml:615 (DOI only) -> content.en.md:71 and :75.'
 - id: pub-chrono-regulatory.caveat-plants-rct-empty
-  revision: 5f45129b7b9c0ef4152b7a20c46f3c7dc6de0b4cf0baeb8165170b8c0c1bc19f
+  revision: 9e462c78b4582d1b9cd8f64fb04bca3aace9ec79fee59dcc95ffc157832338f5
   order:
   - id
   - claim
@@ -296,7 +376,7 @@ statements:
       в ней нет.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     supersedes: null
     derived_from:
@@ -307,26 +387,34 @@ statements:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+    - source_id: s-0a07544b0ac950878783f86cf23ab521df3502d0ac49fc74606d2f106e633bb2
       relation: cited
-      support: not_applicable
+      support: supports
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-cc500ec4f3de49cbbe7c155847ad7c9cece2724376f6c424a3167a0cf3667184
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615 New version 2026-12-25:
+      2026-12-25: also: registry line sources/research-hub/metadata.yaml:615 (DOI only) -> public text of the article, content.en.md:117
+      (13 empty cells) and :13 (abstract); the wording is unchanged.'
 - id: pub-chrono-regulatory.published-2026-07-19
-  revision: f4351cc356d66213fedf2984baaa2524bb5f9bb95982f1bb25d3fab9b19d41e4
+  revision: 31b1c44ada50c202b355ca73f4c0d570da0d9670a7a532f87bc55b0a722f35cf
   order:
   - id
   - claim
@@ -339,27 +427,50 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'Publication #11 (DOI 10.66082/asrp-2026-003) went live on asrp.science on 2026-07-19 - first publication on the
-      hyperbolic field; Crossref deposit carries 2026-07-18.'
+    claim: The article with DOI 10.66082/asrp-2026-003 (Issue No. 3) is dated 2026-07-19 on asrp.science; of the three articles
+      listed in ASRP's own self-published journal it is the first and only one on the hyperbolic field. Its DOI was registered
+      with Crossref on 2026-07-19; per the journal's public repository, the publish date given in the deposit was 2026-07-18.
     status: stated
     external: caveat
-    say_en: ASRP's first publication on the hyperbolic field appeared on asrp.science on 19 July 2026 in its own self-published
-      journal.
-    say_ru: Первая публикация ASRP по гиперболическому полю вышла на asrp.science 19 июля 2026 г. в собственном журнале (самиздат).
+    say_en: The first article on the hyperbolic field in ASRP's own self-published journal is dated 19 July 2026 on asrp.science.
+    say_ru: Первая статья о гиперболическом поле в собственном журнале ASRP (самиздат) датирована на asrp.science 19 июля
+      2026 г.
   qualifiers:
     as_of: '2026-07-19'
-    checked: '2026-12-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: pub-chrono-regulatory.published-2026-07-19@2026-07-19
   measurement: {}
   evidence:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-9c5f238652caeefffd3dd84e6dd0527841ffa071fea43afd108ab7685303e5e2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b12465b8577e521651a7e6580283e86857b9a7a89cb00a4ab0b9f303c680634a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-1c4b577396249114f64b93d32a7892473b8b07d514a65389051fcd63b6d88ff3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -369,8 +480,12 @@ statements:
       author: Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
       publisher: ASRP.science
       archive: unknown
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The publication number 11 was removed, "first publication" was narrowed to the first article
+      on the subject in ASRP''s own journal, and the Crossref registration date (2026-07-19) was separated from the publish
+      date given in the deposit (2026-07-18).'
 - id: pub-chrono-regulatory.self-verdict-not-proof
-  revision: 771f2bc040eea10797fc8abcd839719873817472ef93db8ead0a1c582adb2137
+  revision: 66c4dd96d810d13d15f71330786c0fc295c3c76d17fcb0d8ecf4c8d0b44d6be6
   order:
   - id
   - claim
@@ -394,14 +509,18 @@ statements:
       protocols, an independent reference, and a fully populated RCT design''.'
     status: proven
     external: caveat
-    say_en: The authors themselves call the result 'a signal, not proof'.
-    say_ru: Сами авторы называют результат «сигналом, а не доказательством».
+    say_en: 'The authors of ASRP''s self-published 2026 combined report on the hyperbolic field in blood plasma, yeast and
+      plants write of its result: "This is not proof but a signal requiring an expanded sample, unified imaging protocols,
+      an independent reference, and a fully populated RCT design".'
+    say_ru: 'Авторы сводного отчёта ASRP 2026 года о гиперболическом поле в плазме крови, дрожжах и растениях (издан самой
+      ASRP) пишут о его результате: «Это не доказательство, а сигнал, требующий расширения выборки, единых протоколов съёмки,
+      независимого эталона и заполненного дизайна РКИ».'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-chrono-regulatory.self-verdict-not-proof@2026-11-20
     derived_from:
     - series:plasma
     - series:yeast
@@ -412,26 +531,46 @@ statements:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
+    - source_id: s-8619404fca68f663851ae638cf9e08d10bd13ea33740324ef07230fbf64304b6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-cc500ec4f3de49cbbe7c155847ad7c9cece2724376f6c424a3167a0cf3667184
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-43652e5a4703547b7693da8fd5e3860b0aa504976f85fa7f0a20035aa94659fa
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-5ed47b7b3d59a2fbc9b863345005bcb5602b0ac22291fec34bdff23e27bc919b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615 New version 2026-12-25:
+      Say_* now names the report and quotes it literally (the earlier words in quotation marks were not a string of the article);
+      references to the lines of the public article text added 2026-12-25, metadata.yaml:615 -> 615-622.'
 - id: pub-chrono-regulatory.plasma-method-as-stated
-  revision: c324edba8d047f2070f4d16682dcd076609130bd6067a4c2fede69ff79a39280
+  revision: fa95af94eb7ecb793a3ccff5204e5d1a749aed6c039ce6d2245c679df0e4b93d
   order:
   - id
   - claim
@@ -448,48 +587,61 @@ statements:
   - origin
   - note
   assertion:
-    claim: 'Plasma arm as stated: blood from seven donors, centrifuged at 2000 rpm for 5 min, pooled and split into two controls
-      (1.5 m from the emitters), one CH19 and one CH21 sample; exposure about 1 h 12 min at 17 C; smartphone time-lapse, one
-      frame per 5 min for 24-48 h; final dataset 101 photographs. Four analysis passes, the main one a blinded panel of language
-      models (channels renamed A/B/C, 164 verdicts). The headline 78 % / 65 % / 41 % clot frequencies come from the unblinded
-      pass.'
+    claim: 'Plasma arm as stated: blood from seven donors, centrifuged at 2000 rpm for 5 min, plasma from four tubes pooled
+      and distributed into four samples: two controls (1.5 m from the emitters), one CH19 and one CH21; exposure about 1 h
+      12 min at 17 C; smartphone time-lapse, one frame per 5 min for 24-48 h; final dataset 101 photographs. Four analysis
+      passes, the main one a blinded panel of language models (channels renamed A/B/C, 164 verdicts). The headline clot frequencies,
+      78 % for CH19, 65 % for control and 41 % for CH21, come from the unblinded pass (Claude Opus 4.6, pooled count, 55 photos).'
     status: proven
     external: caveat
-    say_en: In the plasma pilot, photographs of the tubes were scored by image-reading AI models that did not know which tube
-      was which.
-    say_ru: В пилоте с плазмой фотографии пробирок оценивали модели ИИ, читающие изображения, которые не знали, какая пробирка
-      какая.
+    say_en: In the plasma pilot, the main scoring of the tube photographs was done by image-reading AI models under letter
+      codes, without being told which tube was which; the headline clot frequencies come from a separate pass in which the
+      model was not blinded.
+    say_ru: 'В пилоте с плазмой основную оценку фотографий пробирок делали модели ИИ, читающие изображения: каналы были обозначены
+      буквами, и моделям не сообщали, какая пробирка какая. Главные цифры частоты сгустков взяты из отдельного прохода, где
+      модель не была ослеплена.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-chrono-regulatory.plasma-method-as-stated@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: not_applicable
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-fa8f22fd51e58b238106b097556d91e0bf54aa87585b30775f1a80baf8866912
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615 New version 2026-12-25:
+      Say_* no longer presents all scoring as blinded; claim: the pool was plasma from four tubes, not from all seven donors;
+      reference to the public article text (lines 41-47) added 2026-12-25. The study repository named in the earlier note
+      as private opens without a login on 2026-12-25. Also: The last sentence now says which group each headline clot frequency
+      belongs to and how it was counted: "78 % / 65 % / 41 %" -> CH19 78 %, control 65 %, CH21 41 %, pooled count on 55 photos
+      by Claude Opus 4.6.'
 - id: pub-chrono-regulatory.priming-finding
-  revision: a2063c6077566931da055c0070e4abec8a78bcfecf7da3f74bacd1d7ecf20f90
+  revision: 6dd097ef411b98a02cb22aeaa7a4703611e72cda063e282a04db3d6fb53a43fa
   order:
   - id
   - claim
@@ -508,20 +660,25 @@ statements:
   - origin
   - note
   assertion:
-    claim: 'The article reports label priming as a finding of its own: one model ''never selected the control (0/15)'' and
-      gave ''53% CH19'' on identical photos in the blinded batch run ''versus 0% in the unblinded mode''; ''unblinded prompts
-      invert the verdicts''. It concludes ''Blinding here is not a formality but a necessary condition''.'
+    claim: 'The article reports label priming as a finding of its own: one model, Perplexity Sonar Pro, ''never selected the
+      control (0/15)'' and gave ''53% CH19'' on identical photos in the blinded batch run ''versus 0% in the unblinded mode
+      (significance not reached)''. It says that ''unblinded prompts invert the verdicts owing to label priming'' and adds
+      in the English text that ''this is statistically significant for only one detector out of six (Gemini)''. It concludes
+      ''Blinding here is not a formality but a necessary condition''.'
     status: proven
     external: caveat
-    say_en: When the AI models were told which sample was which, their verdicts changed; that is why only the blinded scoring
-      counts.
-    say_ru: Когда моделям ИИ сообщали, какой образец какой, их оценки менялись; поэтому учитывается только слепая оценка.
+    say_en: 'The article reports that the verdicts of AI models changed when the prompts were not blinded. Its strongest example
+      is one model: on the same photos it chose the CH19 sample in 53% of cases (8 of 15) in the blinded run and in 0% in
+      the unblinded mode; statistical significance was not reached. The article calls blinding a necessary condition.'
+    say_ru: 'В статье сообщается, что оценки моделей ИИ менялись, когда запросы не были ослеплены. Самый сильный пример в
+      ней — одна модель: на одних и тех же фото она выбирала образец CH19 в 53% случаев (8 из 15) при слепой оценке и в 0%
+      при неслепой; статистическая значимость не достигнута. Слепую оценку статья называет необходимым условием.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-chrono-regulatory.priming-finding@2026-11-20
     derived_from:
     - series:plasma
     independent_sources: 1
@@ -530,26 +687,43 @@ statements:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: not_applicable
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-6decca17bf8ab40657c54a77e4c10f10db1c5924c9471f666f02c0d5a50fb4c4
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-735adc0b7c31edaf60932f751072cdc3628b026447ef8aa3c9a53da99b3c9f54
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615 New version 2026-12-25:
+      The limits that the article sets are restored: the 53% versus 0% comparison is for one model (Perplexity Sonar Pro)
+      and did not reach significance, and the inversion of verdicts is called significant for only one detector out of six
+      (this last remark stands in the English text only). "Only the blinded scoring counts" is replaced by the words of the
+      article, "a necessary condition". Lines 49 and 53 of the public text are added, because the DOI page serves no article
+      text.'
 - id: pub-chrono-regulatory.yeast-numbers-and-negative
-  revision: ff0457c703ac4df20c56bb29046a8a8e33a2058ae1608a8cb0e6fa9cbe8ea333
+  revision: b11343a49c3db014ced8e45af495b7f959c219cac907363f01a6cd6a9f2d0a8b
   order:
   - id
   - claim
@@ -568,24 +742,31 @@ statements:
   - origin
   - note
   assertion:
-    claim: 'Yeast arm as stated: 972 microscopy fields over three cycles, counted by three methods (Cellpose cyto2 at 100x
-      on 398 fields, segmentation-free occupancy, blind language-model scoring of 920 fields; agreement Spearman 0.81-0.89).
-      Cycles 2-3: CH17 mean 205 cells per field against 112 for control (+83 %), CH21 88 (-21 %), CH19 118 (+5 %). The predicted
-      elongation of CH19 cells was not found (''The direct morphological test, however, did not confirm the prediction''),
-      and cycle 1 inverts the order (CH21 densest, +74 %). The article asks for ''at least five cycles under a unified imaging
-      protocol''.'
+    claim: 'Yeast arm as stated: 972 microscopy fields over three cycles, read by three methods: segmentation-free occupancy
+      (all 972 fields), Cellpose cyto2 cell counts (valid only at 100x, 398 fields) and blind language-model scoring (920
+      fields); agreement at 100x Spearman 0.81-0.89, at 10x (occupancy against language model) 0.62. Cycles 2-3, cell counts
+      at 100x: CH17 mean 205 cells per field against 112 for control (+83 %), CH21 88 (-21 %), CH19 118 (+5 %). The predicted
+      elongation of CH19 cells was not found (''The direct morphological test, however, did not confirm the prediction'').
+      Cycle 1, for which only occupancy is available and which was imaged under a different protocol, inverts the order: CH21
+      is densest (+74 % occupancy against control) and CH17 is second. The article calls the signal preliminary and asks for
+      ''at least five cycles under a unified imaging protocol''.'
     status: proven
     external: caveat
-    say_en: In two of three yeast runs one setting gave about 83 % more cells per field than the control; the third run went
-      the other way, and one prediction failed.
-    say_ru: В двух из трёх прогонов с дрожжами одна настройка дала примерно на 83 % больше клеток в поле, чем контроль; третий
-      прогон дал обратный результат, и одно предсказание не подтвердилось.
+    say_en: In ASRP's self-published report on yeast, one setting (CH17) gave on average about 83 % more cells per microscope
+      field than the control (205 against 112 at 100x) in the two of three runs where cells were counted. In the first run,
+      where only the covered area was measured and the imaging protocol was different, another setting (CH21) was densest.
+      The predicted elongation of cells under a third setting (CH19) was not found, and the report calls its result preliminary.
+    say_ru: В самостоятельно изданном отчёте ASRP об опытах с дрожжами одна настройка (CH17) дала в среднем примерно на 83
+      % больше клеток в поле микроскопа, чем контроль (205 против 112 при увеличении 100×), в двух из трёх прогонов, где клетки
+      считали. В первом прогоне, где измеряли только занятую клетками площадь и протокол съёмки был другим, самой плотной
+      была другая настройка (CH21). Предсказанного вытягивания клеток при третьей настройке (CH19) не нашли, и сам отчёт называет
+      результат предварительным.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-chrono-regulatory.yeast-numbers-and-negative@2026-11-20
     derived_from:
     - series:yeast
     independent_sources: 1
@@ -594,24 +775,51 @@ statements:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: not_applicable
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a80ea18de43536f37b0cb06688d58cc68f260253b31cd24360f730d301df9ee6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ce75cc7e0892c681815f0b6f92f7440dccaf1fc9d7378f49f4c199268fe38513
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a5211ebea730efb6235fa8e0ae90d623aa3fd93d1eca0c1885aac27cbbaab066
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-8f7db20fbbc45e88a0d1acaae42d3f196b1bb4219724b432a791bcbfd418da7c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615 New version 2026-12-25:
+      "The third run went the other way" was untrue: in cycle 1 (the first run, occupancy only, another imaging protocol)
+      CH21 was densest while CH17 stayed second; the claim now names the measure and the condition of the agreement figure;
+      metadata.yaml:615 holds only the DOI, so the article text (content.en.md:67, 71, 73, 75) was added.'
 - id: pub-chrono-regulatory.plants-biomass-and-microscopy
   revision: 28ef7fae0d2938ebad2507bc264b98a205e661d59169d75f99318861b33d80d7
   order:
@@ -669,7 +877,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
 - id: pub-chrono-regulatory.percipient-at-chance
-  revision: 555cd122a28044f8fcfb022778a044685dd266efce0ea2a47cd06029a6e4e44a
+  revision: 827109d29c84540432d133ff8bec4e541b300cc5bcf43ff5e92694514f29b76a
   order:
   - id
   - claim
@@ -696,7 +904,7 @@ statements:
       статья это сообщает.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: null
@@ -705,26 +913,40 @@ statements:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
-      level: LEVEL_U
-    also:
-    - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
-      relation: cited
-      support: not_applicable
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-0dd378e2e965cea57ab149f4b0fd3811969b7c31500961891ec902ac2c57f3f1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-5f32854f8a8bf88be934e0431b8cee9388c65398ba79ba45bd65544661603355
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f0bea34d13dc68578dadc3a552b91bd22be29c3d51a58b9d234638d9925ab84e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615 New version 2026-12-25:
+      2026-12-25: also: registry line sources/research-hub/metadata.yaml:615 (DOI only) -> public text of the article, content.en.md:109,
+      :111 and :113; the wording is unchanged.'
 - id: pub-chrono-regulatory.scale-gap-radical-pair
-  revision: 8123df04aee6568d5fc530bb52f28c9fb5e98586df2bcb9d5afb857b4cacd760
+  revision: fc9bdf45d52bd7d700bfe7f6a64bde3ae5c45764812622c46aa28568b7096228
   order:
   - id
   - claim
@@ -741,46 +963,72 @@ statements:
   - origin
   - note
   assertion:
-    claim: 'The article places itself against mainstream physics: the only accepted mechanism for weak-field bioeffects (radical
-      pairs) bounds plausible effects at about 10 ppm or lower (Hore 2019, eLife 8:e44179), ''orders of magnitude below the
-      magnitudes observed here (+83% in yeast, +55% in nuclei), and this scale gap remains unexplained''. It adds that the
-      term ''hyperbolic field'' has an established physical meaning only in hyperbolic metamaterials and that the channel
-      names ''are software identifiers, not physics''.'
+    claim: 'The article sets its results against mainstream physics: the mechanism it calls the only physically plausible
+      one for weak-field bioeffects (radical pairs) is estimated to bound effects at weak (ELF) fields at about 10 ppm or
+      lower (Hore 2019, eLife 8:e44179), ''orders of magnitude below the magnitudes observed here (+83% in yeast, +55% in
+      nuclei), and this scale gap remains unexplained''. It adds that the term ''hyperbolic field'' has a correct physical
+      meaning only in hyperbolic metamaterials and that the channel names are ''software identifiers'', not that physics.'
     status: proven
     external: caveat
-    say_en: The authors state that known physics cannot explain effects of this size, and that this gap is a reason for caution.
-    say_ru: Авторы пишут, что известная физика не объясняет эффекты такого масштаба и что этот разрыв — повод для осторожности.
+    say_en: In the 2026 ASRP report on the hyperbolic field, the authors write that the best-substantiated known mechanism
+      of weak-field action (radical pairs) allows effects of only about 10 parts per million or lower, that the effects they
+      report are orders of magnitude larger, and that this unexplained gap is a reason for caution.
+    say_ru: В отчёте ASRP 2026 года о гиперболическом поле авторы пишут, что наиболее обоснованный известный механизм действия
+      слабых полей (радикально-парный) допускает эффекты лишь порядка 10 миллионных долей или ниже, что описанные ими эффекты
+      на порядки больше и что этот необъяснённый разрыв — повод для осторожности.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-chrono-regulatory.scale-gap-radical-pair@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-fce4863ceb9b6d33dd1a53ff5470f3d531a54047700c1b7275afc0b2e2e26853
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c90ae8dfb1a338e0bd8c3185db1349f5c91e0c606c363c4806ae4020f452c6d3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615 New version 2026-12-25:
+      ''known physics cannot explain'' -> the best-substantiated known mechanism (radical pairs) allows only about 10 ppm;
+      ''only accepted'' -> ''only physically plausible''; ''established'' -> ''correct'' physical meaning; the channel quote
+      is cut to ''software identifiers'' because the journal PDF prints ''not this physics'' and the repository copy ''not
+      physics''; lines of the public article text added.'
 - id: pub-chrono-regulatory.rejects-water-memory-morphic
-  revision: a816b4f860b5832a4ad093632d922bbd995875f7cb68dd1ec4affa0cf7a956bb
+  revision: 1a4fda18da200ff27fb97e03f0f496edb9249f49c2ea8f4abe4c6b753a61ef80
   order:
   - id
   - claim
@@ -797,46 +1045,76 @@ statements:
   - origin
   - note
   assertion:
-    claim: 'Section 7 explicitly sets aside popular notions: that intention, words or music alter freezing water, ''morphic
-      resonance'' and the ''pyramid effect'' ''have no scientific confirmation and are not used here as evidence'', citing
-      Cowan et al. 2005 (hydrogen-bond correlations decay within about 50 fs), Ivanitskii and Narimanov 2002 and Maddox 1981.'
+    claim: 'Section 7 explicitly sets aside popular notions: that ''intention'', words or music alter the structure of freezing
+      water, and that ''morphic resonance'' or a ''shape effect'' transfers a pattern, ''have no scientific confirmation and
+      are not used here as evidence''. It says that the physics of hydrogen bonds rules out long-term ''memory'' of water
+      (correlations decay within about 50 fs, Cowan et al. 2005), that the ''pyramid effect'' is explained by ordinary thermal
+      physics (Ivanitskii and Narimanov 2002), and that the morphic-resonance hypothesis has been rejected as failing to meet
+      the criteria of science (Maddox 1981).'
     status: proven
     external: caveat
-    say_en: The article says outright that 'water memory' and 'morphic resonance' have no scientific confirmation and are
-      not part of its case.
-    say_ru: Статья прямо говорит, что «память воды» и «морфический резонанс» не имеют научного подтверждения и в её доводы
-      не входят.
+    say_en: The 2026 ASRP report on the hyperbolic field says outright that 'morphic resonance' has no scientific confirmation
+      and is not used as evidence, and that the physics of hydrogen bonds rules out a long-term 'memory' of water.
+    say_ru: В отчёте ASRP 2026 года о гиперболическом поле прямо сказано, что «морфический резонанс» не имеет научного подтверждения
+      и не используется как доказательство, а физика водородных связей исключает долговременную «память» воды.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-chrono-regulatory.rejects-water-memory-morphic@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e1faa54375d0c67d04cdadeb870a7ed38b872f807a62c3a27770caa6335c8666
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-8a8ae84dd5f860cd1dbdedba3c411af62ce9d32ecfd8d6b27811c0f29aa73cc4
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2ea512f1adeda19b7accd98c015269f5c4a7c9c52bfe411ee7c574f6a1cfa679
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3fd5e6a557965c769c3e72a031bd3f7b72f98ffd824f8c2173afd5435c406a5d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615 New version 2026-12-25:
+      ''have no scientific confirmation'' is said of intention/words/music, morphic resonance and a ''shape effect'', not
+      of the ''pyramid effect'', which the article says ordinary thermal physics explains; the line on water memory now follows
+      the article''s own words; lines of the public article text added.'
 - id: pub-chrono-regulatory.nine-limitations
-  revision: 8c2d328d98de67c8ed094dc17bd47d5028391272ecd3c5472c4e30c4e1f25472
+  revision: 217a88ebd3c2b8ab38761936a5f33baf7441bcc0b785f669b4708763626423c0
   order:
   - id
   - claim
@@ -865,7 +1143,7 @@ statements:
       потому что устройство не раскрыто.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: null
@@ -874,26 +1152,40 @@ statements:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-ebf5d124cbcce74762d97cdec7678268806d4d3c4fc60e17617ff39264ea2108
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ed65fcf80654083550a5496d53692b5892cd319a54176f9f26ee25db9fb9a9b2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615 New version 2026-12-25:
+      Pointers added 2026-12-25: the text was right, but the registry line metadata.yaml:615 carries only the DOI; the nine
+      limitations are in the public article text at content.en.md:137 and the last reference [53] at :257.'
 - id: pub-chrono-regulatory.caveat-no-ethics
-  revision: 0f49d313c17b64001e59d2730b74706196317df51bafe07d4ecf05d5e21ca33a
+  revision: 96863b4aa9c4e9c3ec7cb9202f02e7c19b7e1c23a8a218ca45b3c1a31c3ea9ec
   order:
   - id
   - claim
@@ -908,41 +1200,44 @@ statements:
   - say_ru
   - supersedes
   - verified_by
+  - note
   assertion:
-    claim: Article 003 says in its section 10 that no ethics-committee approval and no documented informed donor consent are
-      on record for the blood-plasma line (seven donors); the authors do not claim an approval they cannot confirm.
+    claim: Article 003 (June 2026) says in its section 10 that, at the time of report preparation, the available project documentation
+      contained no records of ethics-committee approval or of documented informed donor consent for the blood-plasma line
+      (seven donors); the authors do not claim an approval they cannot confirm.
     status: stated
     external: caveat
-    say_en: Article 003 itself says no ethics-committee approval and no documented donor consent are on record for its plasma
-      experiment.
-    say_ru: В самой статье 003 сказано, что одобрения этического комитета и документированного согласия доноров для опыта
-      с плазмой в записях нет.
+    say_en: Article 003 itself (June 2026) says that, when the report was prepared, the available project documentation contained
+      no records of ethics-committee approval or of documented informed donor consent for its plasma experiment.
+    say_ru: В самой статье 003 (июнь 2026 года) сказано, что на момент подготовки отчёта в доступной проектной документации
+      не было записей об одобрении этического комитета и о задокументированном информированном согласии доноров для опыта
+      с плазмой.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-22'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: pub-chrono-regulatory.caveat-no-ethics@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-dd557038a48ce4ac1e77591ca44bddfae81cc4201b6e0199bde1d984c7afbf1a
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-aaba1e82ce383136c3a354297c69e12cd99a8aa2ec95c869b7a96d28c3fc6513
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -952,5 +1247,7 @@ statements:
       author: Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
       publisher: ASRP.science
       archive: unknown
-    verified_by: agent:fable-audit-2026-12-22
-checksum: e967f14fae15d4ac9b16054de1cda36273305261dafb5ab8184a06eb6b125b07
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Wording brought to the article''s own words: the negative now says where the records were
+      looked for and when; closed reference -> public article text, content.en.md:145.'
+checksum: c1ca9bfad1a2513fb0da8782a73012a5559e09690b268465dcb3f28d26832d1c

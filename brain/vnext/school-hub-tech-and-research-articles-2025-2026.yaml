@@ -12,16 +12,26 @@ sources:
   s-fa92c660ea9ec91a53ef9d559e19adf43b22a3b85162f07bef0dc8156b2a17b3: sources/knowledge/arcanum12th-documents/documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/metadata.yaml:8
   s-055023687eb12614ccba1064283be34afab8ffcb7bc9aa39aee83b31213d903b: sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/metadata.yaml:8
   s-aaa5dc3d922fe66ae302230d6a72ef7e155178673bec6a83fa31e7e0a38573fe: sources/knowledge/arcanum12th-documents/documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/metadata.yaml:8
+  s-83bdc80bcb2b3186e1856549a34daad91031e7ef333228fb131d3e9336cdfc5f: sources/knowledge/arcanum12th-documents/guide/shelves/electronics-and-systems.md:9
+  s-3b2248a1a22fdbcc55b507f6d88d7dc9848951af66e42590655bee34941231e4: sources/knowledge/arcanum12th-documents/guide/shelves/ai-and-software.md:9
+  s-29bfa6ca44d43e3fc1fd4488e589edd1f9d4d6dfbd27250d771a764f19af09b6: sources/knowledge/arcanum12th-documents/guide/series/production-telephony-systems.md:9
+  s-9caea0548ebae8662c23aa970f7c3ff396a4cc902da717e293388fd80ad97f79: sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/metadata.yaml:9
+  s-c401caa7dd5eb468dfa13963459ed97b283fa7b26ffe62df41e506afd9eb1394: sources/knowledge/arcanum12th-documents/documents/anatomy-of-a-phone-call/metadata.yaml:9
+  s-d507f4d36d1b66f6e1680858167c5e807d12da0046b08c5ac5f934d71133992c: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/commit/9706163
+  s-3bff2dcc5a728318961ea4015c7c4deaa8732454b8c2c8b3f015b95b39dafb3f: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/commit/34b7226
   s-230cc1ed69d48f0a4ee2c0521cea7d19d1a6a4a69b03e40b0c3893298af45e84: sources/knowledge/arcanum12th-documents/documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:2
   s-bfd36a63878f409b6f9277dd81e5e903a182a361730c6b5c0324b579e367a80d: sources/knowledge/arcanum12th-documents/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:14
   s-e123c7eac7713bcad2a2c6d2d568e5e57101925af6649c9f65c6543e5f7d82bc: sources/knowledge/arcanum12th-documents/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:1
-  s-34eda63b16c24066cfb35c5a53536b0d6bb9490b1f0a8ab4156971237b783637: sources/knowledge/arcanum12th-documents/documents/anatomy-of-a-phone-call/metadata.yaml:5
+  s-d95f810afa5fef6f0c84765f46b0fea596226869750dd8e8d19dce82c10a5351: sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9
+  s-c3e9079b07ca1b5239237797e51681dc615a3d399767af335d1d91c278eb1155: sources/knowledge/arcanum12th-documents/documents/anatomy-of-a-phone-call/metadata.yaml:27
+  s-06ced98c769bce04cc87be3b33ac8bd9a6a168ebff4389551860cb31e25f175a: sources/knowledge/arcanum12th-documents/documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/metadata.yaml:27
+  s-410890cb1fa17eea390a659d2121017f13c3ddeb72a8477364a09a4ecb925421: sources/knowledge/arcanum12th-documents/documents/the-voice-ai-agent-that-doesnt-own-the-call/metadata.yaml:27
   s-8a80703e58185031f6abf9b7297ecbece43d9f420f00e6e072580e5abfb53b84: sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:5
   s-bde4f0666abfad5028ed15d717746abc741e79f3a1fab17d004e2e8aa14fc3a9: sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:1
   s-5e972b8796dd5ea58b2c0def9c27ebbdce7ea61d7ede567293a428b95a608ca1: sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:1
   s-1da3c9c3291ce0ae02ccee1c4b3cd8a6433d6e2386780901c1e3b355ea54a2c7: sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:51
   s-a03e528ab31fe8c363860449ff2ff6f2c06ae41481ba26b92da697a1d572f16d: sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:83
-  s-d95f810afa5fef6f0c84765f46b0fea596226869750dd8e8d19dce82c10a5351: sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9
+  s-f1b4686bf5b705378a120b0c7006518b9fb14b5314225c4e588c2b63a86d3770: sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/metadata.yaml:9
   s-fd380c8f05684107303fab2fcea591af1f682521bc6d3b6eb8b31c52b10b9edf: sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:35
   s-9d5635febd8c6b31ed8181f93347100cc0037bae3c89187768b248e87c8815bc: sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:3
   s-8c23840db3060004e93b10cac8db868b6fb23ddc029036fa863e6c91e65749f9: sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md:17
@@ -33,15 +43,21 @@ sources:
   s-46b4a6703ada86a681a9c9ee6139e4c5dd6de0aa87d8eb92f2a34746118f3ab6: sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:57
   s-0b4aab91db093af3ac5d44e4a62ace3ecc8ced3a8a8312cc796aa3f13a4bb1c6: sources/knowledge/arcanum12th-documents/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md:74
   s-6218457e6e7bd94bb0fb5d59c3f3dbc672c079a9f4d74fd2c2792fddcd4ddcf5: sources/knowledge/arcanum12th-documents/documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:1
-  s-b114d2c095d59a29c48d983407b2d2465919bd14f0d4faf65d3f117d9c7bb867: sources/knowledge/arcanum12th-documents/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:1
-  s-d1fd5de01088d55d362f36fb692a0241c002e25d6daafd46a93d3c109ce22131: sources/knowledge/arcanum12th-documents/documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:1
-  s-36b74c894253f16d4c19a8644e4aeb9cefaf0120b6a31403acd5b25349b22a70: sources/knowledge/arcanum12th-documents/documents/electronics-and-microelectronics/content.ru.md:3
+  s-541ae2a2be97cb2664215b4c95c8ce2d019df7e78ebf0e22d97236b52b687333: sources/knowledge/arcanum12th-documents/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:1-5
+  s-100d45b95fcbede7ee06d94b6da83e0c0c5b465b06ebc804c78c7a6d04843014: sources/knowledge/arcanum12th-documents/documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:1-5
+  s-4ec12847542d2f6c411040274bd53282d9e9e953bb5bff43a01bb016734de5e3: sources/knowledge/arcanum12th-documents/documents/electronics-and-microelectronics/content.ru.md:1-3
+  s-2ddfe507a625b425f70bd47863bffffffe838436308bd13c9904192a82f0f910: sources/knowledge/arcanum12th-documents/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:1
+  s-60731d4ed5e31a3756952c9de7385f38b3ffd20e2dea034692a0de237d69ebd8: sources/knowledge/arcanum12th-documents/documents/rs-latch-explained-how-the-simplest-memory-element-works/metadata.yaml:4-13
+  s-ff11568ae5290fd6cd933df8b9d0d2cb5206ec0d3dbdea7a7b2088bb4c3eeb97: sources/knowledge/arcanum12th-documents/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/metadata.yaml:4-13
+  s-b1a5a3d58fadae8877c4acf63c6dbc4f202f95f91ec7e8e1e0d29cf0235cbb79: sources/knowledge/arcanum12th-documents/documents/communication-protocols-the-language-of-electronic-devices/metadata.yaml:4-13
+  s-bef6474ab7ce27121a9d571bf6fa15a861029d2c59c6493259e6b78dbf2e61ba: sources/knowledge/arcanum12th-documents/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/metadata.yaml:4-13
+  s-de6d1d5daa3b2288ebc57a7fd5b0d8d1cadee8ccc4d5c84ec73ef59e9f9ca230: sources/knowledge/arcanum12th-documents/documents/electronics-and-microelectronics/metadata.yaml:4-13
   s-f713f7c52c9d52da005e6798f4a9048f0f3f0ed3e94bb74921369e57b8af7dbd: sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:11
   s-6b4c27038cddbd33f45718986d567943ac7056f8ee019772d269e0c9cbdc6589: sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:55
   s-b742abca1183e326f2b56554422f2306641be071e2d184e26ccd54040b33a343: sources/knowledge/arcanum12th-documents/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:372
 statements:
 - id: school-hub-tech-and-research-articles-2025-2026.what-it-is
-  revision: 67f82a1c800b989d4d4a35537aa0be4eac7c05f0ec2109d69fdc0fef5f9395a5
+  revision: 7e77973c434b87c65f34a0945af2a057ac0f18dd0e18708c832ad0c7daf71da2
   order:
   - id
   - claim
@@ -56,57 +72,106 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'A collection neuron for 21 hub items of 2025-2026 outside the esoteric layer: five beginner electronics lessons
-      in Russian (bits and bytes, RS latch, communication protocols, I2C bus, electronics and microelectronics), embedded-systems
+    claim: 'A collection neuron for 21 hub items outside the esoteric layer (18 with record dates of 2025-2026; three telephony
+      articles have no date in their records and were added to the hub on 2026-07-24): five beginner electronics lessons in
+      Russian (bits and bytes, RS latch, communication protocols, I2C bus, electronics and microelectronics), embedded-systems
       pieces (QNX profiling with Intel SEAPI; the Japanese TRON OS), nine AI-agent and LLM articles (Google ADK, Docling,
       LM Studio, a resume matcher, an App Store review pipeline, agent infrastructure), four programmable-telephony articles
       (Jambonz voice AI and the "Production telephony systems" series), and one review article on neurointerfaces.'
     status: proven
     external: caveat
-    say_en: Since 2025 the school site also publishes engineering lessons and articles on electronics, AI agents and telephony.
-    say_ru: С 2025 года сайт школы публикует и инженерные уроки и статьи по электронике, ИИ-агентам и телефонии.
+    say_en: The public document hub of the Arcanum12th school also holds engineering lessons and articles on electronics,
+      AI agents and telephony, most of them with record dates of 2025-2026.
+    say_ru: В открытом хабе документов школы Arcanum12th есть и инженерные уроки и статьи по электронике, ИИ-агентам и телефонии;
+      у большинства из них даты записей — 2025–2026 годы.
   qualifiers:
-    as_of: '2026-07-09'
-    checked: '2026-11-21'
+    as_of: '2026-07-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-hub-tech-and-research-articles-2025-2026.what-it-is@2026-07-09
   measurement: {}
   evidence:
     source:
       source_id: s-75b14415ce90c683e84339daf4f3b0e3cba368fc99001d9215c2fe5c5c53be88
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-fa92c660ea9ec91a53ef9d559e19adf43b22a3b85162f07bef0dc8156b2a17b3
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-055023687eb12614ccba1064283be34afab8ffcb7bc9aa39aee83b31213d903b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-aaa5dc3d922fe66ae302230d6a72ef7e155178673bec6a83fa31e7e0a38573fe
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-83bdc80bcb2b3186e1856549a34daad91031e7ef333228fb131d3e9336cdfc5f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3b2248a1a22fdbcc55b507f6d88d7dc9848951af66e42590655bee34941231e4
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-29bfa6ca44d43e3fc1fd4488e589edd1f9d4d6dfbd27250d771a764f19af09b6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9caea0548ebae8662c23aa970f7c3ff396a4cc902da717e293388fd80ad97f79
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c401caa7dd5eb468dfa13963459ed97b283fa7b26ffe62df41e506afd9eb1394
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d507f4d36d1b66f6e1680858167c5e807d12da0046b08c5ac5f934d71133992c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3bff2dcc5a728318961ea4015c7c4deaa8732454b8c2c8b3f015b95b39dafb3f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: As_of 2026-07-09 → 2026-07-24: on 9 July the hub held 18 of the 21 items, three telephony
+      articles were added on 24 July; the claim now says these three have no record date; references for the counts added;
+      the say lines speak of the document hub, because three of the four telephony articles did not come from the school site.'
 - id: school-hub-tech-and-research-articles-2025-2026.kapustin-authored
-  revision: 687a3d5469c0da35339f49d7c626d080e1991780248dca856e3dd1a96050079a
+  revision: 047a315409a77603cbe91e1a92d24fc2cbc5eb2d7638af9b496004ef573cab81
   order:
   - id
   - claim
@@ -121,53 +186,75 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: Articles on Google ADK, LM Studio, agent infrastructure, Jambonz and the telephony series are written in the first
-      person by Mykhailo Kapustin, who introduces himself as co-founder and CTO of ASRP; three telephony articles were added
-      to the hub directly rather than migrated from the school CMS.
+    claim: Articles on Google ADK integration, LM Studio, agent infrastructure and Jambonz are written in the first person
+      by Mykhailo Kapustin, who introduces himself as co-founder and CTO of ASRP; three further telephony articles, credited
+      to him in their metadata, were added to the hub directly rather than migrated from the school CMS.
     status: proven
     external: caveat
     say_en: ASRP's CTO publishes practical engineering articles on the school site.
     say_ru: Технический директор ASRP публикует на сайте школы практические инженерные статьи.
   qualifiers:
-    as_of: '2026-07-09'
-    checked: '2026-11-21'
+    as_of: '2026-07-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-hub-tech-and-research-articles-2025-2026.kapustin-authored@2026-07-09
   measurement: {}
   evidence:
     source:
       source_id: s-230cc1ed69d48f0a4ee2c0521cea7d19d1a6a4a69b03e40b0c3893298af45e84
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-bfd36a63878f409b6f9277dd81e5e903a182a361730c6b5c0324b579e367a80d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e123c7eac7713bcad2a2c6d2d568e5e57101925af6649c9f65c6543e5f7d82bc
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-    - source_id: s-34eda63b16c24066cfb35c5a53536b0d6bb9490b1f0a8ab4156971237b783637
+    - source_id: s-d95f810afa5fef6f0c84765f46b0fea596226869750dd8e8d19dce82c10a5351
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c3e9079b07ca1b5239237797e51681dc615a3d399767af335d1d91c278eb1155
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-06ced98c769bce04cc87be3b33ac8bd9a6a168ebff4389551860cb31e25f175a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-410890cb1fa17eea390a659d2121017f13c3ddeb72a8477364a09a4ecb925421
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The self-introduction as co-founder and CTO was limited to the four articles that contain
+      it (the three later telephony articles name the author only in metadata); as_of 2026-07-09 -> 2026-07-24, the day those
+      three entered the hub; the metadata pointer :5 -> :27, and Jambonz and two telephony articles got pointers.'
 - id: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science
   revision: 48769833b48f670ee568fb3478c50167c936123f6cf21f5d05096a250d9fcf40
   order:
@@ -219,7 +306,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: school-hub-tech-and-research-articles-2025-2026.adk-agent-course
-  revision: 1194c98b5665f1d607ec74ea8d5af79a5e7341d785a0fcf7eb50a9cca8467c70
+  revision: 0bbc22026a9d9c46cbb54e888b80462276ea6622401403ef8c46fb6d0dc30f94
   order:
   - id
   - claim
@@ -234,51 +321,65 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: '"My personal exam: how I built an MVP LLM agent on Google ADK" describes ASRP as developing educational projects
-      and testing Google ADK in educational scenarios with a prototype knowledge-assessment system; it says that LLM agents
-      already support students on the Arcanum12th platform, and invites readers to the author''s course on building agents.'
+    claim: '"My personal exam: how I built an MVP LLM agent on Google ADK" (hub record dated 2025-10-16) describes ASRP as
+      developing educational projects and testing Google ADK in educational scenarios with a prototype knowledge-assessment
+      system; it says that LLM agents already support students on the Arcanum12th platform, and invites readers to the author''s
+      course on building agents.'
     status: proven
     external: caveat
-    say_en: ASRP tested LLM agents in educational scenarios with a prototype on Google ADK. According to the article, agents
-      already support students on the Arcanum12th platform.
-    say_ru: ASRP испытывала LLM-агентов в образовательных сценариях на прототипе с Google ADK. По словам автора статьи, на
-      платформе Arcanum12th агенты уже помогают ученикам.
+    say_en: According to an article in the document hub of the Arcanum12th school (record dated 16 October 2025), ASRP tested
+      Google ADK in educational scenarios and was building a prototype knowledge-assessment system, and LLM agents were by
+      then already supporting students on the Arcanum12th platform.
+    say_ru: По словам автора статьи из хаба документов школы Arcanum12th (запись от 16 октября 2025 года), ASRP испытывала
+      Google ADK в образовательных сценариях и создавала прототип системы оценки знаний, а LLM-агенты к тому времени уже помогали
+      ученикам на платформе Arcanum12th.
   qualifiers:
-    as_of: '2026-07-09'
-    checked: '2026-12-24'
+    as_of: '2025-10-16'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
-    supersedes: school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2026-07-09
+    supersedes: school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2025-10-16
   measurement: {}
   evidence:
     source:
       source_id: s-5e972b8796dd5ea58b2c0def9c27ebbdce7ea61d7ede567293a428b95a608ca1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-1da3c9c3291ce0ae02ccee1c4b3cd8a6433d6e2386780901c1e3b355ea54a2c7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-a03e528ab31fe8c363860449ff2ff6f2c06ae41481ba26b92da697a1d572f16d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f1b4686bf5b705378a120b0c7006518b9fb14b5314225c4e588c2b63a86d3770
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: As_of 2026-07-09 → 2025-10-16 (date of the article record); the say lines now give that
+      date and attribute both statements to the article, so "already" is not read as the state of today; what was tested is
+      Google ADK, as the source says. New version 2026-12-26: Say_en: "built a prototype" → "was building a prototype", as
+      the article and say_ru have it.'
 - id: school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams
-  revision: 0075efdfe3f6353f9c5f7c0dfca7c16655667abd20f3d04c41f3bcca0cb28d6f
+  revision: bf34ba19640fa34f12ad5e4a8edefeb794c30ecfe702e1bf12b05269eeee3160
   order:
   - id
   - claim
@@ -292,33 +393,36 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: The Jambonz article describes the author's research interests as artificial intelligence, neurointerfaces and cognitive
-      technologies, "including dream analysis and modeling human perception".
+    claim: The Jambonz article, by ASRP's CTO, says that ASRP conducts applied research in artificial intelligence, neurointerfaces
+      and cognitive technologies, "including dream analysis and modeling human perception".
     status: proven
     external: caveat
-    say_en: ASRP's engineering articles name dream analysis among its research fields.
-    say_ru: Инженерные статьи ASRP называют анализ снов среди направлений исследований.
+    say_en: A 2025 ASRP engineering article on voice AI names dream analysis among ASRP's research fields.
+    say_ru: Инженерная статья ASRP о голосовом ИИ (2025 год) называет анализ снов среди направлений исследований ASRP.
   qualifiers:
     as_of: '2025-10-21'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams@2025-10-21
   measurement: {}
   evidence:
     source:
       source_id: s-d95f810afa5fef6f0c84765f46b0fea596226869750dd8e8d19dce82c10a5351
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "The author''s research interests" was corrected to the applied research of ASRP ("We conduct"),
+      and the plural "articles" in the say lines to the one article cited.'
 - id: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review
   revision: 03b2b6bf7e36bb45f143df4a1a5e8b80e34b1fd23eb4392710a06f18999222ed
   order:
@@ -476,7 +580,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: school-hub-tech-and-research-articles-2025-2026.electronics-lessons
-  revision: 03416deca287a8bd6a82cd94e451964aca0b21cd7229ec54d93a8f1ed9fb8b60
+  revision: e5967111ee6e4eb7e0baa2e3ad247591e6b6b0fd4685b4166aba8898ccebd513
   order:
   - id
   - claim
@@ -491,53 +595,95 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: The five Russian electronics lessons (four dated 2025-08-10) are short beginner texts with numbered references,
-      each attached to a different course id (microelectronics, communication protocols, embedded systems); they carry no
-      author.
+    claim: Five Russian beginner texts on electronics (RS latch, I2C bus, communication protocols, bits and bytes, "Electronics
+      and Microelectronics") are each attached to a different course id, and their metadata names no author. The first four
+      are typed as lessons and dated 2025-08-10; the fifth has no type and no publication date. Three of them (I2C bus, communication
+      protocols, bits and bytes) carry numbered reference marks; the other two have none.
     status: proven
     external: caveat
     say_en: The school has beginner lessons on digital electronics in Russian.
     say_ru: У школы есть уроки для начинающих по цифровой электронике на русском языке.
   qualifiers:
     as_of: '2025-08-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-hub-tech-and-research-articles-2025-2026.electronics-lessons@2025-08-10
   measurement: {}
   evidence:
     source:
       source_id: s-6218457e6e7bd94bb0fb5d59c3f3dbc672c079a9f4d74fd2c2792fddcd4ddcf5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-b114d2c095d59a29c48d983407b2d2465919bd14f0d4faf65d3f117d9c7bb867
+    - source_id: s-541ae2a2be97cb2664215b4c95c8ce2d019df7e78ebf0e22d97236b52b687333
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-    - source_id: s-d1fd5de01088d55d362f36fb692a0241c002e25d6daafd46a93d3c109ce22131
+    - source_id: s-100d45b95fcbede7ee06d94b6da83e0c0c5b465b06ebc804c78c7a6d04843014
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-    - source_id: s-36b74c894253f16d4c19a8644e4aeb9cefaf0120b6a31403acd5b25349b22a70
+    - source_id: s-4ec12847542d2f6c411040274bd53282d9e9e953bb5bff43a01bb016734de5e3
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2ddfe507a625b425f70bd47863bffffffe838436308bd13c9904192a82f0f910
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-60731d4ed5e31a3756952c9de7385f38b3ffd20e2dea034692a0de237d69ebd8
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ff11568ae5290fd6cd933df8b9d0d2cb5206ec0d3dbdea7a7b2088bb4c3eeb97
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b1a5a3d58fadae8877c4acf63c6dbc4f202f95f91ec7e8e1e0d29cf0235cbb79
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bef6474ab7ce27121a9d571bf6fa15a861029d2c59c6493259e6b78dbf2e61ba
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-de6d1d5daa3b2288ebc57a7fd5b0d8d1cadee8ccc4d5c84ec73ef59e9f9ca230
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Numbered references are in three of the five texts, not in all; the incomplete list of
+      course names was removed (the ids of the I2C and RS-latch texts belong to the robotics and the security/SSH course);
+      the fifth text has no type and no publication date; "no author" is now said of the metadata; metadata lines and the
+      missing fifth text were added as references.'
 - id: school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph
   revision: bf98f063973427f794f4f9a7f8892ef440a26d7bb4b4d4b29ac666feec188153
   order:
@@ -644,4 +790,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     note: School line re-read at 52d1e4f; blog table read in the deep study (verify/src-13.yaml, pass).
-checksum: 1bf144845daf677a3aeeb182ebf58d97c7292e661d3ec95d394d7738df127fe6
+checksum: ea7ec224b3145928d5e740a99e208c5ad529c386ce6870df81e1c97d773d6249

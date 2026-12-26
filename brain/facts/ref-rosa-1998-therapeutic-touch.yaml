@@ -8,14 +8,18 @@ facts:
   source: https://doi.org/10.1001/jama.279.13.1005
   also:
   - closed ASRP materials
+  - https://pubmed.ncbi.nlm.nih.gov/9533499/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: Rosa et al. 1998, JAMA 279:1005.'
-  say_ru: 'Внешняя работа: Rosa и др., 1998, JAMA.'
-  supersedes: null
+  say_ru: 'Внешняя работа: Rosa и др., 1998, JAMA 279:1005.'
+  supersedes: ref-rosa-1998-therapeutic-touch.record@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The Russian line now gives the volume and first page (279:1005), as the English line does.
+    The PubMed record named in the claim was added to the references, because it gives the end page and the list of comments,
+    while the Crossref record gives only the first page.'
 - id: ref-rosa-1998-therapeutic-touch.finding
   claim: The abstract reports that 21 Therapeutic Touch practitioners, tested blind on which of their hands was nearer the
     investigator's unseen hand, were right in 123 of 280 trials (44 %), close to the 50 % expected by chance.
@@ -24,26 +28,39 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/9533499/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: In a blinded test, 21 practitioners who said they could feel a "human energy field" located a hidden hand in 44
     % of 280 trials, no better than chance (Rosa et al., JAMA 1998).
-  say_ru: В слепом тесте 21 практик, утверждавший, что чувствует «энергетическое поле», определил положение скрытой руки в
-    44 % из 280 попыток, то есть на уровне случайности (Rosa и др., JAMA, 1998).
-  supersedes: null
+  say_ru: В слепом тесте 21 практик, утверждавший, что чувствует «энергетическое поле человека», определил положение скрытой
+    руки в 44 % из 280 попыток, то есть на уровне случайности (Rosa и др., JAMA, 1998).
+  supersedes: ref-rosa-1998-therapeutic-touch.finding@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The Russian line now gives the quoted term in full: «энергетическое поле» -> «энергетическое
+    поле человека», as in the abstract and the English line.'
 - id: ref-rosa-1998-therapeutic-touch.reading
-  claim: 'The study is a template for a blinded detection check: can a person tell a target from a sham without seeing it?
-    PubMed lists twelve published comments and an author reply; no retraction is attached.'
+  claim: 'The study is a template for a blinded detection check: can a person locate a target without seeing it? In it, 21
+    practitioners of Therapeutic Touch had to say which of their hands was closest to the investigator''s unseen hand, and
+    were right in 123 of 280 trials (44%; 50% would be expected by chance). PubMed lists twelve published comments and an
+    author reply; no retraction is attached.'
   status: stated
   provenance: {"author": "Linda Rosa", "publisher": "American Medical Association (AMA)", "archive": "unknown"}
   source: https://doi.org/10.1001/jama.279.13.1005
   as_of: '2026-12-20'
-  checked: '2026-12-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Rosa et al. (1998) is the classic blinded detection test; practitioners did not beat chance.
-  say_ru: Rosa и др. (1998) — классический слепой тест обнаружения; практики не превзошли случайность.
-  supersedes: null
+  say_en: 'Rosa et al. (1998) tested 21 practitioners of Therapeutic Touch under blinded conditions: they correctly said which
+    of their hands was closest to the investigator''s unseen hand in 123 of 280 trials (44%), where 50% would be expected
+    by chance.'
+  say_ru: 'Rosa и др. (1998) проверили вслепую 21 практикующего «терапевтическое прикосновение»: они верно назвали, к какой
+    из их рук ближе невидимая им рука экспериментатора, в 123 из 280 проб (44 %); при случайном угадывании ожидалось бы 50
+    %.'
+  supersedes: ref-rosa-1998-therapeutic-touch.reading@2026-12-20
   origin: agent:2026-12-20
-  note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
+  note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
+    "The classic test" removed (no source for the rank); the result added to the claim with its numbers and chance level;
+    "target from a sham" → locating a target, since the test had no sham; PubMed record added as a reference.'
+  also:
+  - https://pubmed.ncbi.nlm.nih.gov/9533499/
+  verified_by: agent:relready-2026-12-25

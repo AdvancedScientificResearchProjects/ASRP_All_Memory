@@ -2,6 +2,68 @@
 # A hash shows that a text changed; it does not prove what the site showed. `record` holds bibliographic fields of the
 # registry named in `via`. PubMed and PMC records: courtesy of the U.S. National Library of Medicine, may not reflect the
 # most current data available from NLM (https://www.ncbi.nlm.nih.gov/home/about/policies/).
+- url: http://web.archive.org/web/20180625092848/http://circ.ahajournals.org:80/content/93/5/1043.full
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:13Z'
+    final_url: http://web.archive.org/web/20180625092848/http://circ.ahajournals.org:80/content/93/5/1043.full
+    http: 200
+    media_type: text/html
+    bytes: 726210
+    text_sha256: 894f20d03e1f622d97cceaf5b0334b75619d9f50a4b959a8d6af1b13d75c907c
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: http://web.archive.org/web/20250813192626/https://www.udemy.com/user/denis-banchenko/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:23Z'
+    final_url: http://web.archive.org/web/20250813192626/https://www.udemy.com/user/denis-banchenko/
+    http: 200
+    media_type: text/html
+    bytes: 131078
+    text_sha256: 219dc5171b85a2b6e8834d91cd7bdb42f1c4ec07a5ad34e057d749f3e7b999c7
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: http://web.archive.org/web/20251218104525/https://www.udemy.com/user/denis-banchenko/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:28Z'
+    final_url: http://web.archive.org/web/20251218104525/https://www.udemy.com/user/denis-banchenko/
+    http: 200
+    media_type: text/html
+    bytes: 134834
+    text_sha256: b3004c2c84519efc755e8a974251a518ee46e1359660e7fc63a866fc04ba29d6
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://1prime.ru/articles/20230718/841076462.html
+  class: page
+  state: moved
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:40Z'
+    final_url: https://1prime.ru/20230718/841076462.html
+    http: 200
+    media_type: text/html
+    bytes: 281719
+    text_sha256: 8f58ba51930a3216b6dbfb1a9ef4dedde461e0ae8961b4bf78cd4d3b2f99f9f5
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20230723053434
+  - 20231001043737
 - url: https://ajmcrr.com/
   class: page
   state: live
@@ -17,6 +79,23 @@
     text_recipe: t1
     fields: null
   wayback: []
+- url: https://ajmcrr.com/index.php/pub/article/view/229
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:41Z'
+    final_url: https://ajmcrr.com/index.php/pub/article/view/229
+    http: 200
+    media_type: text/html
+    bytes: 56447
+    text_sha256: 72e673c8973787540f84a6f5760194400951ae1970e5c9c1e0ff11c977a30446
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20260116193702
+  - 20260304030147
 - url: https://api.crossref.org/prefixes/10.66082
   class: registry
   state: live
@@ -37,6 +116,57 @@
     fields:
     - name
     - prefix
+  wayback: null
+- url: https://api.crossref.org/works/10.1016/j.cub.2021.01.026
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: crossref
+  record:
+    title: Real-time dialogue between experimenters and dreamers during REM sleep
+    authors:
+    - Karen R. Konkoly
+    - Kristoffer Appel
+    - Emma Chabani
+    - Anastasia Mangiaruga
+    - Jarrod Gott
+    - Remington Mallett
+    - Bruce Caughran
+    - Sarah Witkowski
+    - Nathan W. Whitmore
+    - Christopher Y. Mazurek
+    - Jonathan B. Berent
+    - Frederik D. Weber
+    - Başak Türker
+    - Smaranda Leu-Semenescu
+    - Jean-Baptiste Maranci
+    - Gordon Pipa
+    - Isabelle Arnulf
+    - Delphine Oudiette
+    - Martin Dresler
+    - Ken A. Paller
+    published: 2021-04
+    container: Current Biology
+    publisher: Elsevier BV
+    type: journal-article
+    doi: 10.1016/j.cub.2021.01.026
+  checks:
+  - taken: '2026-12-26T07:01:13Z'
+    final_url: https://api.crossref.org/works/10.1016/j.cub.2021.01.026
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 5a8516df8369a3b7308d5720d51f1c4d314b2c4bcad5236be08392a64f3cad64
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - publisher
+    - title
+    - type
   wayback: null
 - url: https://api.crossref.org/works/10.1017/S0140525X00574020
   class: registry
@@ -106,6 +236,73 @@
     - title
     - type
   wayback: null
+- url: https://api.crossref.org/works/10.1098/rspa.1934.0173
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: crossref
+  record:
+    title: The crystal structure of copper sulphate pentahydrate, CuSO4.5H2O
+    authors:
+    - C. A. Beevers
+    - H. Lipson
+    published: '1934-10-01'
+    container: Proceedings of the Royal Society of London. Series A, Containing Papers of a Mathematical and Physical Character
+    publisher: The Royal Society
+    type: journal-article
+    doi: 10.1098/rspa.1934.0173
+  checks:
+  - taken: '2026-12-26T07:01:14Z'
+    final_url: https://api.crossref.org/works/10.1098/rspa.1934.0173
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 4a831b8f48c483d9f1883a3e3990f137e63eaf114b79ae73eb956cc0627e43e7
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
+- url: https://api.crossref.org/works/10.1371/journal.pone.0201246
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: crossref
+  record:
+    title: 'Pre-sleep treatment with galantamine stimulates lucid dreaming: A double-blind, placebo-controlled, crossover study'
+    authors:
+    - Stephen LaBerge
+    - Kristen LaMarca
+    - Benjamin Baird
+    published: '2018-08-08'
+    container: PLOS ONE
+    publisher: Public Library of Science (PLoS)
+    type: journal-article
+    doi: 10.1371/journal.pone.0201246
+  checks:
+  - taken: '2026-12-26T07:01:14Z'
+    final_url: https://api.crossref.org/works/10.1371/journal.pone.0201246
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: b770ae385f4a7fbff792cb4c600955b8fc5e092bb8f2ea1a7126b536a0089853
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
 - url: https://api.crossref.org/works/10.15761/JBN.1000134
   class: registry
   state: live
@@ -131,6 +328,43 @@
     media_type: application/json
     bytes: null
     text_sha256: b5b13b90ce360aad7651bf384ad15083180e4183647f6169c70dfc6271b1e140
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
+- url: https://api.crossref.org/works/10.22363/2224-7580-2020-4-115-125
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: crossref
+  record:
+    title: HYPERBOLIC FIELDS. SEARCH EXPERIMENTS WITH A VACUUM DIODE
+    authors:
+    - D. G Pavlov
+    - S. S Kokarev
+    - Yu. V Gorlova
+    - A. V Lapshin
+    - M. S Panchelyuga
+    - V. A Panchelyuga
+    published: '2020-12-15'
+    container: Metafizika
+    publisher: Peoples' Friendship University of Russia
+    type: journal-article
+    doi: 10.22363/2224-7580-2020-4-115-125
+  checks:
+  - taken: '2026-12-26T07:01:15Z'
+    final_url: https://api.crossref.org/works/10.22363/2224-7580-2020-4-115-125
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 93f1bddac73ff5759e838522e9d23f2999c93ffa410e87cc4547a073fff0eb4b
     text_recipe: null
     fields:
     - authors
@@ -440,6 +674,36 @@
     - title
     - type
   wayback: null
+- url: https://api.crossref.org/works/10.4000/160xp
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: crossref
+  record:
+    title: Nuits savantes
+    authors:
+    - Jacqueline Carroy
+    published: '2012'
+    publisher: Éditions de l’École des hautes études en sciences sociales
+    type: monograph
+    doi: 10.4000/160xp
+  checks:
+  - taken: '2026-12-26T07:01:16Z'
+    final_url: https://api.crossref.org/works/10.4000/160xp
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: e2d0aba861101b87a8f9fbb3e2d3ca4e6e5e57509f1065fce2e6af66243a6e4c
+    text_recipe: null
+    fields:
+    - authors
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
 - url: https://api.crossref.org/works/10.55186/2413046X_2023_8_8_414
   class: registry
   state: live
@@ -619,6 +883,38 @@
     - title
     - type
   wayback: null
+- url: https://api.datacite.org/dois/10.11588/ijodr.2021.2.78599
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: datacite
+  record:
+    title: Emulating alien and UFO encounters in REM sleep
+    authors:
+    - Raduga, Michael
+    - Shashkov, Andrey
+    - Zhunusova, Zhanna
+    published: '2021'
+    publisher: International Journal of Dream Research
+    type: Text
+    doi: 10.11588/ijodr.2021.2.78599
+  checks:
+  - taken: '2026-12-26T07:01:42Z'
+    final_url: https://api.datacite.org/dois/10.11588/ijodr.2021.2.78599
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: ea21b4b16a8e55b3cd99b904d122b8c95c923c5373222a023c2cdddd27bffdc4
+    text_recipe: null
+    fields:
+    - authors
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
 - url: https://api.datacite.org/dois/10.17605/osf.io/gwa9e
   class: registry
   state: live
@@ -742,6 +1038,51 @@
     bytes: null
     text_sha256: null
     text_recipe: null
+    fields: null
+  wayback: []
+- url: https://api.github.com/repos/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:24Z'
+    final_url: https://api.github.com/repos/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
+    http: 200
+    media_type: application/json
+    bytes: 9933
+    text_sha256: cddae09a4f36315b5ace10a5aad4bd7f44aaf5e06f5f39583c8111ec8b1c8b30
+    text_recipe: file
+    fields: null
+  wayback: []
+- url: https://api.github.com/repos/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:25Z'
+    final_url: https://api.github.com/repos/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
+    http: 200
+    media_type: application/json
+    bytes: 9978
+    text_sha256: 5b41b0337f292e19d7cdc05548297ab4d8b23b510bd4cbd7182dcce8d97b6916
+    text_recipe: file
+    fields: null
+  wayback: []
+- url: https://api.github.com/repos/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/activity?per_page=100
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:27Z'
+    final_url: https://api.github.com/repos/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/activity?per_page=100
+    http: 200
+    media_type: application/json
+    bytes: 122332
+    text_sha256: 5941af6711936b260f4786a2feab1d872da488a4df68fa21a4a8e89e48764da3
+    text_recipe: file
     fields: null
   wayback: []
 - url: https://api.openalex.org/sources/issn:2413-046X
@@ -1010,6 +1351,20 @@
     - type
     - withdrawn
   wayback: null
+- url: https://api.osf.io/v2/nodes/jgt3h/contributors/
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: []
+- url: https://api.osf.io/v2/nodes/jgt3h/registrations/
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: null
 - url: https://api.osf.io/v2/preprints/mgpxn/
   class: registry
   state: live
@@ -1097,6 +1452,35 @@
     - type
     - withdrawn
   wayback: null
+- url: https://api.osf.io/v2/registrations/bkfhx/
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: osf
+  record:
+    title: Application of the 'Banchenko Dream Synchronization Mnemonics Method' for Joint Synchronization of Dream Elements (including
+      Lucid Dreams) within the 'Blokhin Dream Network Concept' and Analysis of Results based on the 'Kapustin Dream Match Search AI
+      Model'
+    type: registrations
+    id: bkfhx
+    published: '2023-09-01'
+    withdrawn: false
+  checks:
+  - taken: '2026-12-26T07:01:14Z'
+    final_url: https://api.osf.io/v2/registrations/bkfhx/
+    http: 200
+    media_type: application/vnd.api+json
+    bytes: null
+    text_sha256: 44878b6532f58ec0f7a195445b6116ff4834419f82117b3b0201992176363f58
+    text_recipe: null
+    fields:
+    - id
+    - published
+    - title
+    - type
+    - withdrawn
+  wayback: null
 - url: https://api.osf.io/v2/registrations/gwa9e/
   class: registry
   state: live
@@ -1154,6 +1538,13 @@
     - type
     - withdrawn
   wayback: null
+- url: https://api.osf.io/v2/schemas/registrations/5e795fc0d2833800195735d0/schema_blocks/
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: null
 - url: https://api.ror.org/v2/organizations/03v7hjb52
   class: registry
   state: live
@@ -1189,6 +1580,56 @@
     - status
     - types
   wayback: null
+- url: https://arxiv.org/abs/1105.3456
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:27Z'
+    final_url: https://arxiv.org/abs/1105.3456
+    http: 200
+    media_type: text/html
+    bytes: 46068
+    text_sha256: 426e4c6314b38a91b21dbcda01b3fc66dfe410b1c30bf17ddc0c48dcc31cfa5f
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20261031155218
+  - 20261130041234
+- url: https://arxiv.org/abs/1904.05849
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:28Z'
+    final_url: https://arxiv.org/abs/1904.05849
+    http: 200
+    media_type: text/html
+    bytes: 41035
+    text_sha256: 786d858b65679f25191947f1ec1aa93decf3d63fe315a0fd544814b664bce599
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20250318143510
+  - 20250318234645
+- url: https://arxiv.org/abs/2605.24419
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:29Z'
+    final_url: https://arxiv.org/abs/2605.24419
+    http: 200
+    media_type: text/html
+    bytes: 41103
+    text_sha256: 91754919f645296c95c750f8d6d2bef23a8957d44a8a78a682610dba2501b8c8
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20260606090750
 - url: https://asrp.art/en
   class: page
   state: live
@@ -1235,6 +1676,36 @@
     text_recipe: null
     fields: null
   wayback: []
+- url: https://astanahub.com/ru/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
+  class: page
+  state: refused
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:42Z'
+    final_url: https://astanahub.com/ru/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
+    http: 403
+    media_type: text/html
+    bytes: null
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback: []
+- url: https://bestref.net/wikipedia/ru/%D0%9E%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5_%D1%81%D0%BD%D0%BE%D0%B2%D0%B8%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:33:29Z'
+    final_url: https://bestref.net/wikipedia/ru/%D0%9E%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5_%D1%81%D0%BD%D0%BE%D0%B2%D0%B8%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F
+    http: 200
+    media_type: text/html
+    bytes: 66895
+    text_sha256: 8aab539240f310370b8935e897ea0581901f4fdce16abb9d96c01f3f7bd46bf7
+    text_recipe: t1
+    fields: null
+  wayback: []
 - url: https://bmjopen.bmj.com/content/3/5/e002800
   class: page
   state: refused
@@ -1252,6 +1723,227 @@
   wayback:
   - 20250116003454
   - 20251108151605
+- url: https://classics.mit.edu/Aristotle/dreams.html
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:27Z'
+    final_url: https://classics.mit.edu/Aristotle/dreams.html
+    http: 200
+    media_type: text/html
+    bytes: 37256
+    text_sha256: b42a5a0379946c9bad7e53c9d70afaa75a2bbdfbd1176b90b81bc79115e11c6c
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20260813154650
+  - 20260916184307
+- url: https://classics.mit.edu/Aristotle/prophesying.html
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:29Z'
+    final_url: https://classics.mit.edu/Aristotle/prophesying.html
+    http: 200
+    media_type: text/html
+    bytes: 22162
+    text_sha256: e9da0367a655fc7806b4fd566e048cb9320832a29e16e4a7f0bb5b61793a8aa3
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20260713191418
+  - 20261111020928
+- url: https://classics.mit.edu/Aristotle/sleep.html
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:31Z'
+    final_url: https://classics.mit.edu/Aristotle/sleep.html
+    http: 200
+    media_type: text/html
+    bytes: 41696
+    text_sha256: 1e2596e5f31442aa794aea295bc3baa2895e339426ae6c64a0ed05478cd1ab98
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20260227135105
+  - 20261014003150
+- url: https://consciousnesslibrary.org/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:33:29Z'
+    final_url: https://consciousnesslibrary.org/
+    http: 200
+    media_type: text/html
+    bytes: 105704
+    text_sha256: 55dfbd5ebee3e197b824e1af3b805f5ab85c3c8a2102d0cc6ddbbe8151195eaf
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20261107122746
+  - 20261220020921
+- url: https://consciousnesslibrary.org/methods
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:33:31Z'
+    final_url: https://consciousnesslibrary.org/methods
+    http: 200
+    media_type: text/html
+    bytes: 59066
+    text_sha256: 82ceb41123d819474104a566ef42dc8d16149f9d43f3120d4606ca70d2b4a25c
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20261220021004
+  - 20261220064821
+- url: https://consciousnesslibrary.org/research/41204-technological-transformations-formation-of-gms-global-mental
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:33:33Z'
+    final_url: https://consciousnesslibrary.org/research/41204-technological-transformations-formation-of-gms-global-mental
+    http: 200
+    media_type: text/html
+    bytes: 81205
+    text_sha256: da5fec0ea3e6f306692505f92bfb4f286065e63394e82b99929222838afd9039
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://consciousnesslibrary.org/research/44664-technological-transformations-formation-of-gms-global-mental
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:33:35Z'
+    final_url: https://consciousnesslibrary.org/research/44664-technological-transformations-formation-of-gms-global-mental
+    http: 200
+    media_type: text/html
+    bytes: 82167
+    text_sha256: 90379a4c3634fdb1db55983dcf663fca778a583abeb9e4426ee394db9a2babfb
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://consciousnesslibrary.org/research/45165-the-application-of-the-banchenko-s-mnemonic-dream
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:33:37Z'
+    final_url: https://consciousnesslibrary.org/research/45165-the-application-of-the-banchenko-s-mnemonic-dream
+    http: 200
+    media_type: text/html
+    bytes: 86020
+    text_sha256: e45957f40b1b74578305f31f8a10092ab75e9bc1c269d9d2ab6480bdad2f545b
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://consciousnesslibrary.org/research/45167-application-of-the-banchenko-dream-synchronization-mnemonics
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:33:39Z'
+    final_url: https://consciousnesslibrary.org/research/45167-application-of-the-banchenko-dream-synchronization-mnemonics
+    http: 200
+    media_type: text/html
+    bytes: 76401
+    text_sha256: f8721a365774b961b1fbc603821bc6dd891b5985895dd6721d453b22c240b264
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://consciousnesslibrary.org/research/46573-funding-for-fundamental-science-research-based-on-blockchain
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:33:40Z'
+    final_url: https://consciousnesslibrary.org/research/46573-funding-for-fundamental-science-research-based-on-blockchain
+    http: 200
+    media_type: text/html
+    bytes: 87654
+    text_sha256: b13c157fba90b0282a46b70e57d580a0a38f263b44b50be3da1038c8d10df5a2
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://consciousnesslibrary.org/research/65691-forecasting-social-geopolitical-and-economic-events-using
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:33:42Z'
+    final_url: https://consciousnesslibrary.org/research/65691-forecasting-social-geopolitical-and-economic-events-using
+    http: 200
+    media_type: text/html
+    bytes: 72811
+    text_sha256: 76cb43f4c55b0b176017d164d8818629c65d56b77f0ccdd08a7e1f7ceb071641
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://consciousnesslibrary.org/research?q=Banchenko
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: []
+- url: https://consciousnesslibrary.org/research?q=Banchenko&preprints=1
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: []
+- url: https://digital-report.ru/author/banchenko/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:43Z'
+    final_url: https://digital-report.ru/author/banchenko/
+    http: 200
+    media_type: text/html
+    bytes: 117561
+    text_sha256: 11e2c68ede7328c9b89f3a0266737c4bb8908bc3a7f3fd9596282859df348db2
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20250911181904
+  - 20260412060210
+- url: https://doaj.org/api/search/journals/issn:2690-8077
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:43Z'
+    final_url: https://doaj.org/api/search/journals/issn:2690-8077
+    http: 200
+    media_type: application/json
+    bytes: 210
+    text_sha256: 26b14e1c8eda080dc66467025e14c5695c7ca414b63dd034f6e4291b5a0a32c7
+    text_recipe: file
+    fields: null
+  wayback: []
 - url: https://doi.org/10.1001/jama.279.13.1005
   class: doi
   state: live
@@ -2946,6 +3638,38 @@
     - title
     - type
   wayback: null
+- url: https://doi.org/10.1017/s0140525x00574020
+  class: doi
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: crossref
+  record:
+    title: 'Lucid dreaming: Evidence and methodology'
+    authors:
+    - Stephen LaBerge
+    published: 2000-12
+    container: Behavioral and Brain Sciences
+    publisher: Cambridge University Press (CUP)
+    type: journal-article
+    doi: 10.1017/s0140525x00574020
+  checks:
+  - taken: '2026-12-26T07:01:16Z'
+    final_url: https://api.crossref.org/works/10.1017/s0140525x00574020
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 47506a94ca67448a97847011f7f9997ac339a6b1b402e304bf338dda6d33c514
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
 - url: https://doi.org/10.1017/s1092852925100515
   class: doi
   state: live
@@ -3952,6 +4676,39 @@
     - title
     - type
   wayback: null
+- url: https://doi.org/10.1055/s-0043-1776749
+  class: doi
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: crossref
+  record:
+    title: Detecting Lucid Dreams by Electroencephalography and Eyebrow Movements
+    authors:
+    - Michael Raduga
+    - Andrey Shashkov
+    published: '2023-11-22'
+    container: Sleep Science
+    publisher: Georg Thieme Verlag KG
+    type: journal-article
+    doi: 10.1055/s-0043-1776749
+  checks:
+  - taken: '2026-12-26T07:18:16Z'
+    final_url: https://api.crossref.org/works/10.1055/s-0043-1776749
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: b294dfe6a05409a6d5134d768b2d38ae5ac14b670fa658122a138f4c850c0065
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
 - url: https://doi.org/10.1073/pnas.1322174111
   class: doi
   state: live
@@ -4464,6 +5221,63 @@
     - title
     - type
   wayback: null
+- url: https://doi.org/10.1103/PhysRevC.69.021601
+  class: doi
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: crossref
+  record:
+    title: Experiments on the synthesis of element 115 in the reaction Am 243 ( Ca 48 , x n ) 115 291 − x
+    authors:
+    - Yu. Ts. Oganessian
+    - V. K. Utyonkoy
+    - Yu. V. Lobanov
+    - F. Sh. Abdullin
+    - A. N. Polyakov
+    - I. V. Shirokovsky
+    - Yu. S. Tsyganov
+    - G. G. Gulbekian
+    - S. L. Bogomolov
+    - A. N. Mezentsev
+    - S. Iliev
+    - V. G. Subbotin
+    - A. M. Sukhov
+    - A. A. Voinov
+    - G. V. Buklanov
+    - K. Subotic
+    - V. I. Zagrebaev
+    - M. G. Itkis
+    - J. B. Patin
+    - K. J. Moody
+    - J. F. Wild
+    - M. A. Stoyer
+    - N. J. Stoyer
+    - D. A. Shaughnessy
+    - J. M. Kenneally
+    - R. W. Lougheed
+    published: '2004-02-02'
+    container: Physical Review C
+    publisher: American Physical Society (APS)
+    type: journal-article
+    doi: 10.1103/physrevc.69.021601
+  checks:
+  - taken: '2026-12-26T07:01:17Z'
+    final_url: https://api.crossref.org/works/10.1103/PhysRevC.69.021601
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: c6b6c338690f5ce76466d88c4a9d0c36b063d2abe0a81d1edf5988c06391db07
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
 - url: https://doi.org/10.1103/PhysRevE.61.4194
   class: doi
   state: live
@@ -4520,6 +5334,70 @@
     media_type: application/json
     bytes: null
     text_sha256: f8d3dbb4c72ec0b90745af00c099d84fed0faf43881edc1d11578b2c86c42064
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
+- url: https://doi.org/10.1103/PhysRevLett.104.142502
+  class: doi
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: crossref
+  record:
+    title: Synthesis of a New Element with Atomic Number Z = 117
+    authors:
+    - Yu. Ts. Oganessian
+    - F. Sh. Abdullin
+    - P. D. Bailey
+    - D. E. Benker
+    - M. E. Bennett
+    - S. N. Dmitriev
+    - J. G. Ezold
+    - J. H. Hamilton
+    - R. A. Henderson
+    - M. G. Itkis
+    - Yu. V. Lobanov
+    - A. N. Mezentsev
+    - K. J. Moody
+    - S. L. Nelson
+    - A. N. Polyakov
+    - C. E. Porter
+    - A. V. Ramayya
+    - F. D. Riley
+    - J. B. Roberto
+    - M. A. Ryabinin
+    - K. P. Rykaczewski
+    - R. N. Sagaidak
+    - D. A. Shaughnessy
+    - I. V. Shirokovsky
+    - M. A. Stoyer
+    - V. G. Subbotin
+    - R. Sudowe
+    - A. M. Sukhov
+    - Yu. S. Tsyganov
+    - V. K. Utyonkov
+    - A. A. Voinov
+    - G. K. Vostokin
+    - P. A. Wilk
+    published: '2010-04-09'
+    container: Physical Review Letters
+    publisher: American Physical Society (APS)
+    type: journal-article
+    doi: 10.1103/physrevlett.104.142502
+  checks:
+  - taken: '2026-12-26T07:01:18Z'
+    final_url: https://api.crossref.org/works/10.1103/PhysRevLett.104.142502
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: ef54218666f0ef65c4933e58314a6caab9327491b19c7d99109808a6925cc93a
     text_recipe: null
     fields:
     - authors
@@ -5849,6 +6727,43 @@
     - title
     - type
   wayback: null
+- url: https://doi.org/10.17605/OSF.IO/A26JP
+  class: doi
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: datacite
+  record:
+    title: 'The “Banchenko Business Model”: Funding of fundamental academic research based on NFTs, the use of cryptocurrencies and
+      other blockchain technologies – demonstrated by the modern example of creating the new “Banchenko Market” (the market of “lucid
+      dreams”) resulting from promising scientific research and the development of related products and technologies.'
+    authors:
+    - Siberia, Igor
+    - Budanova, Anna
+    - Mutsalkhanova-Yushchenko, Olena
+    - Banchenko, Denis
+    - Prokofyeva, Olga
+    - Burilova, Tatyana
+    published: '2023'
+    publisher: OSF
+    type: Text
+    doi: 10.17605/osf.io/a26jp
+  checks:
+  - taken: '2026-12-26T07:01:18Z'
+    final_url: https://api.datacite.org/dois/10.17605/OSF.IO/A26JP
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: c7701b45d70208c890741f0be739c697da52688d0d07b0cf3474ad38e378ebb8
+    text_recipe: null
+    fields:
+    - authors
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
 - url: https://doi.org/10.17605/OSF.IO/GWA9E
   class: doi
   state: live
@@ -5911,6 +6826,42 @@
     media_type: application/json
     bytes: null
     text_sha256: ed241d079639c565605e3291a54e3d647db2d2a47b55285a4baf24a5e05d395c
+    text_recipe: null
+    fields:
+    - authors
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
+- url: https://doi.org/10.17605/OSF.IO/ZC23W
+  class: doi
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: datacite
+  record:
+    title: 'The “Banchenko Business Model”: Funding of fundamental academic research based on NFTs, the use of cryptocurrencies and
+      other blockchain technologies – demonstrated by the modern example of creating the new “Banchenko Market” (the market of “lucid
+      dreams”) resulting from promising scientific research and the development of related products and technologies.'
+    authors:
+    - Banchenko, Denis
+    - Siberia, Igor
+    - Mutsalkhanova-Yushchenko, Olena
+    - Prokofyeva, Olga
+    - Burilova, Tatyana
+    published: '2023'
+    publisher: OSF Registries
+    type: StudyRegistration
+    doi: 10.17605/osf.io/zc23w
+  checks:
+  - taken: '2026-12-26T07:01:19Z'
+    final_url: https://api.datacite.org/dois/10.17605/OSF.IO/ZC23W
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: a4e31e258adbf460d932cc5a3c6ee6dec68dcf2c8162f5865b2fb0b17707793f
     text_recipe: null
     fields:
     - authors
@@ -6744,6 +7695,38 @@
     - title
     - type
   wayback: null
+- url: https://doi.org/10.3390/universe7110451
+  class: doi
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: crossref
+  record:
+    title: A Note on the Gravitoelectromagnetic Analogy
+    authors:
+    - Matteo Luca Ruggiero
+    published: '2021-11-19'
+    container: Universe
+    publisher: MDPI AG
+    type: journal-article
+    doi: 10.3390/universe7110451
+  checks:
+  - taken: '2026-12-26T07:01:20Z'
+    final_url: https://api.crossref.org/works/10.3390/universe7110451
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: a8f3bda4b02da4e37b8bc7c766b4f2c534c99f039f83a9e169436458f1cf1d01
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - publisher
+    - title
+    - type
+  wayback: null
 - url: https://doi.org/10.3758/s13415-020-00827-z
   class: doi
   state: live
@@ -6997,6 +7980,108 @@
     - title
     - type
   wayback: null
+- url: https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:31Z'
+    final_url: https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf
+    http: 200
+    media_type: application/pdf
+    bytes: 1010696
+    text_sha256: b99696e7f7e4c52afe1ba567b4c0532c12a7b6c417c70bf818377e18be9ed747
+    text_recipe: file
+    fields: null
+  wayback: []
+- url: https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/view
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:33Z'
+    final_url: https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/view
+    http: 200
+    media_type: text/html
+    bytes: 158431
+    text_sha256: fb274d01c6e6e6447a4bbd1a2e141d0c5da56d4ed74b0edd7574bd22ef5b76a3
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://en.wikipedia.org/wiki/EG%26G
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:28Z'
+    final_url: https://en.wikipedia.org/wiki/EG%26G
+    http: 200
+    media_type: text/html
+    bytes: 149422
+    text_sha256: 264cd2a9ef3556d03498e158917e31b7458e646716b69b93c6218d37054bdd15
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20260917033326
+  - 20260917033328
+- url: https://en.wikipedia.org/wiki/Kosmopoisk
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:30Z'
+    final_url: https://en.wikipedia.org/wiki/Kosmopoisk
+    http: 200
+    media_type: text/html
+    bytes: 170714
+    text_sha256: 189019f66d4c2c3af116e5c7b21e52270d68a2cf065afa6c7b0f10455dc2e43f
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20261121180757
+  - 20261223145136
+- url: https://en.wikipedia.org/wiki/On_Divination_in_Sleep
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:31Z'
+    final_url: https://en.wikipedia.org/wiki/On_Divination_in_Sleep
+    http: 200
+    media_type: text/html
+    bytes: 104740
+    text_sha256: 688346bf52ad3c90870adf01701ade7ddd293a4fda77adff35ba42916ec934d4
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20260816074436
+  - 20261012162036
+- url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=15589139,17713537&rettype=abstract&retmode=text
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: []
+- url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nlmcatalog&retmode=json&term=2515-012X%5BISSN%5D
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: []
+- url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nlmcatalog&term=2837-4835%5BISSN%5D
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: []
 - url: https://find-and-update.company-information.service.gov.uk/company/11022831
   class: page
   state: live
@@ -7012,6 +8097,23 @@
     text_recipe: t1
     fields: null
   wayback: []
+- url: https://fr.wikipedia.org/wiki/L%C3%A9on_d%27Hervey_de_Saint-Denys
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:45Z'
+    final_url: https://fr.wikipedia.org/wiki/L%C3%A9on_d%27Hervey_de_Saint-Denys
+    http: 200
+    media_type: text/html
+    bytes: 192063
+    text_sha256: 2e317590dff18fbe45e4ab45679f943c63f2859e11d1641a5f1132d3684f0ccc
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20261024231720
+  - 20261220133712
 - url: https://habr.com/ru/articles/947040/
   class: page
   state: live
@@ -7027,6 +8129,36 @@
     text_recipe: null
     fields: null
   wayback: null
+- url: https://habr.com/ru/users/kapustinomm/articles/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:45Z'
+    final_url: https://habr.com/ru/users/kapustinomm/articles/
+    http: 200
+    media_type: text/html
+    bytes: null
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback: null
+- url: https://ideas.repec.org/p/osf/osfxxx/3k7tn.html
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:46Z'
+    final_url: https://ideas.repec.org/p/osf/osfxxx/3k7tn.html
+    http: 200
+    media_type: text/html
+    bytes: 30313
+    text_sha256: a0876eb3c7f09030b35058e4c71290e818a03554e4faa8ef482497e4d124a025
+    text_recipe: t1
+    fields: null
+  wayback: []
 - url: https://iupac.org/discovery-and-assignment-of-elements-with-atomic-numbers-113-115-117-and-118/
   class: page
   state: live
@@ -7044,6 +8176,23 @@
   wayback:
   - 20261009063903
   - 20261012080113
+- url: https://journalofscientificexploration.org/index.php/jse/article/download/2415/1565
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:48Z'
+    final_url: https://journalofscientificexploration.org/index.php/jse/article/download/2415/1565
+    http: 200
+    media_type: application/pdf
+    bytes: 634738
+    text_sha256: 7a7d1caf18283d35f84340f026dad74772fa96671ff0484c470dfd257871f8b7
+    text_recipe: file
+    fields: null
+  wayback:
+  - 20241116052230
+  - 20251231212314
 - url: https://journals.rudn.ru/metaphysics/article/view/26242
   class: page
   state: refused
@@ -7061,6 +8210,66 @@
   wayback:
   - 20260301113900
   - 20260311050302
+- url: https://kartaslov.ru/%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81%D0%BE-%D1%81%D0%BB%D0%BE%D0%B2%D0%BE%D0%BC/%D1%81%D0%B5%D1%84%D0%B8%D1%80%D0%B0
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:33:29Z'
+    final_url: https://kartaslov.ru/%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81%D0%BE-%D1%81%D0%BB%D0%BE%D0%B2%D0%BE%D0%BC/%D1%81%D0%B5%D1%84%D0%B8%D1%80%D0%B0
+    http: 200
+    media_type: text/html
+    bytes: 52612
+    text_sha256: a932c20d0256ec9d01aeb7c7f288c2b986690ee39684f87107a70bd05a1e8d31
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://kartaslov.ru/%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81%D0%BE-%D1%81%D0%BB%D0%BE%D0%B2%D0%BE%D1%81%D0%BE%D1%87%D0%B5%D1%82%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC/%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D1%8F%D1%82%D1%8C+%D0%BC%D0%B8%D1%80%D1%8B
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:33:31Z'
+    final_url: https://kartaslov.ru/%D0%BF%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D1%81%D0%BE-%D1%81%D0%BB%D0%BE%D0%B2%D0%BE%D1%81%D0%BE%D1%87%D0%B5%D1%82%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC/%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D1%8F%D1%82%D1%8C+%D0%BC%D0%B8%D1%80%D1%8B
+    http: 200
+    media_type: text/html
+    bytes: 93892
+    text_sha256: 5ff0ddb1c3caf2d7c847f5fd02852301529e67aef671c18c91463a30866686f3
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://kpfu.ru//staff_files/F_252725086/Nomer_10_2023_Arhiv.pdf
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:51Z'
+    final_url: https://kpfu.ru//staff_files/F_252725086/Nomer_10_2023_Arhiv.pdf
+    http: 200
+    media_type: application/pdf
+    bytes: 10737936
+    text_sha256: 2218a53d44402049b083a1d1cb3eff4b223828113c20c17cf84a3421e1c483cd
+    text_recipe: file
+    fields: null
+  wayback: []
+- url: https://m.severpost.ru/read/152876/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:55Z'
+    final_url: https://m.severpost.ru/read/152876/
+    http: 200
+    media_type: text/html
+    bytes: 36291
+    text_sha256: 00386a4c7e9c3a9da176c080ec120954595878f667b24ad40ef7ead7607e0014
+    text_recipe: t1
+    fields: null
+  wayback: []
 - url: https://medium.com/@lorddenisbanchenko
   class: page
   state: not_checked
@@ -7068,6 +8277,63 @@
   checked: null
   checks: []
   wayback: null
+- url: https://medium.com/feed/@lorddenisbanchenko
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: null
+- url: https://mospravda.ru/2022/12/21/667657/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:56Z'
+    final_url: https://mospravda.ru/2022/12/21/667657/
+    http: 200
+    media_type: text/html
+    bytes: 167880
+    text_sha256: 0d6556eb7210c582e5f664314bbcfe4db8b0d3fb5495447009e050a067cb4dc9
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20250318071920
+  - 20250623093944
+- url: https://nep.repec.org/nep-mac/2024-07-29
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:32Z'
+    final_url: https://nep.repec.org/nep-mac/2024-07-29
+    http: 200
+    media_type: text/html
+    bytes: 63024
+    text_sha256: 57e1ed37f4b1c121e574d9e3e7303d5c925197a33c9396226940009eef1514a4
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20251224194429
+- url: https://nep.repec.org/nep-pay/2024-07-29
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:33Z'
+    final_url: https://nep.repec.org/nep-pay/2024-07-29
+    http: 200
+    media_type: text/html
+    bytes: 84087
+    text_sha256: b9652af4f8595d95e736f419082bab3794ec44d0b96568bebf5adf1d1024b6f4
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20241210133046
+  - 20251225042353
 - url: https://oatext.com/Brain-and-Nerves-JBN.php
   class: page
   state: live
@@ -7123,6 +8389,69 @@
     media_type: application/vnd.api+json
     bytes: null
     text_sha256: f71e3d9e0483790b0267cf5fc27302116c4f69024b38e49732bea3aa0fa36d34
+    text_recipe: null
+    fields:
+    - id
+    - published
+    - title
+    - type
+    - withdrawn
+  wayback: null
+- url: https://osf.io/a26jp/
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: osf
+  record:
+    title: 'The “Banchenko Business Model”: Funding of fundamental academic research based on NFTs, the use of cryptocurrencies and
+      other blockchain technologies – demonstrated by the modern example of creating the new “Banchenko Market” (the market of “lucid
+      dreams”) resulting from promising scientific research and the development of related products and technologies.'
+    type: nodes
+    id: a26jp
+    published: '2023-05-08'
+    withdrawn: false
+  checks:
+  - taken: '2026-12-26T07:01:15Z'
+    final_url: https://api.osf.io/v2/guids/a26jp/
+    http: 200
+    media_type: application/vnd.api+json
+    bytes: null
+    text_sha256: 00c4bfa0404505a4bbcadbb9d63eab485e595e3c14b1af953ea3251618d75db6
+    text_recipe: null
+    fields:
+    - id
+    - published
+    - title
+    - type
+    - withdrawn
+  wayback: null
+- url: https://osf.io/download/f7xyc/
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: null
+- url: https://osf.io/gwa9e
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: osf
+  record:
+    title: 'Chrono-Regulatory and Biochronal Therapeutics: A Framework for Temporal Regulation in Human Physiology'
+    type: registrations
+    id: gwa9e
+    published: '2026-01-25'
+    withdrawn: false
+  checks:
+  - taken: '2026-12-26T07:01:18Z'
+    final_url: https://api.osf.io/v2/guids/gwa9e/
+    http: 200
+    media_type: application/vnd.api+json
+    bytes: null
+    text_sha256: b4aeb4fcb900140ae8a34826486b042c6177c3aaf544d62c0c3e5b978e5a6cce
     text_recipe: null
     fields:
     - id
@@ -7231,6 +8560,65 @@
     text_recipe: null
     fields: null
   wayback: null
+- url: https://osf.io/yq5wt
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: osf
+  record:
+    title: 'Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — "right-brain
+      technologies" based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: "Banchenko-Market"
+      (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)'
+    type: preprints
+    id: yq5wt_v1
+    published: '2024-10-07'
+    withdrawn: false
+  checks:
+  - taken: '2026-12-26T07:01:21Z'
+    final_url: https://api.osf.io/v2/guids/yq5wt/
+    http: 200
+    media_type: application/vnd.api+json
+    bytes: null
+    text_sha256: b60da879e19f36d09f15878201a655a4e0609a2500e228c8409e7433304c333d
+    text_recipe: null
+    fields:
+    - id
+    - published
+    - title
+    - type
+    - withdrawn
+  wayback: null
+- url: https://phasetoday.com/ru/sinhronizaciya-bioritmov-mozga-pozvolit-popast-v-obshchij-son/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:32Z'
+    final_url: https://phasetoday.com/ru/sinhronizaciya-bioritmov-mozga-pozvolit-popast-v-obshchij-son/
+    http: 200
+    media_type: text/html
+    bytes: 231296
+    text_sha256: 4e37b16ef697e08d4fd293abcb405f189b08526534e327c100c912273d20a665
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:35Z'
+    final_url: https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/
+    http: 200
+    media_type: text/html
+    bytes: 229874
+    text_sha256: 76b006ae31645afb24e1655f46424ada14698edaf778b8401a86ba5b8bc73bfe
+    text_recipe: t1
+    fields: null
+  wayback: []
 - url: https://play.google.com/store/apps/details?id=tech.asrp.tarot
   class: page
   state: not_checked
@@ -7247,6 +8635,66 @@
     text_recipe: null
     fields: null
   wayback: []
+- url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3664356/
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: pmc
+  record:
+    title: 'On the time spent preparing grant proposals: an observational study of Australian researchers.'
+    authors:
+    - Herbert DL
+    - Barnett AG
+    - Clarke P
+    - Graves N
+    published: 2013 May 28
+    container: BMJ open
+    doi: 10.1136/bmjopen-2013-002800
+  checks:
+  - taken: '2026-12-26T07:18:16Z'
+    final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pmc&id=3664356
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 77cf61c8c36c681be91d171c191fa1cad92184d8a25fb92a775f0dfa192257c4
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - title
+  wayback: null
+- url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6013051/
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: pmc
+  record:
+    title: 'The neuroscience of placebo effects: connecting context, learning and health.'
+    authors:
+    - Wager TD
+    - Atlas LY
+    published: 2015 Jul
+    container: Nature reviews. Neuroscience
+    doi: 10.1038/nrn3976
+  checks:
+  - taken: '2026-12-26T07:01:14Z'
+    final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pmc&id=6013051
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 016572d5be426c895c26b61af873367b3fbcb2be7f4cebfebb3b19088d25350b
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - title
+  wayback: null
 - url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7379166/
   class: registry
   state: live
@@ -7267,6 +8715,53 @@
     media_type: application/json
     bytes: null
     text_sha256: eb5b327da61ffd6c1c0c2483491fb32bcd10adf719d7cf6243f1ba4d029054b1
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - title
+  wayback: null
+- url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: pmc
+  record:
+    title: Real-time dialogue between experimenters and dreamers during REM sleep.
+    authors:
+    - Konkoly KR
+    - Appel K
+    - Chabani E
+    - Mangiaruga A
+    - Gott J
+    - Mallett R
+    - Caughran B
+    - Witkowski S
+    - Whitmore NW
+    - Mazurek CY
+    - Berent JB
+    - Weber FD
+    - Türker B
+    - Leu-Semenescu S
+    - Maranci JB
+    - Pipa G
+    - Arnulf I
+    - Oudiette D
+    - Dresler M
+    - Paller KA
+    published: 2021 Feb 18
+    container: 'Current biology : CB'
+    doi: 10.1016/j.cub.2021.01.026
+  checks:
+  - taken: '2026-12-26T07:01:15Z'
+    final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pmc&id=8162929
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 2bc6a0b740c57cb41b37793ab9de8c4807da99b5541cef4f4d80eeeeb137c6fa
     text_recipe: null
     fields:
     - authors
@@ -7363,6 +8858,22 @@
     text_recipe: t1
     fields: null
   wayback: []
+- url: https://postnews.ru/a/28162
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:56Z'
+    final_url: https://postnews.ru/a/28162
+    http: 200
+    media_type: text/html
+    bytes: 174270
+    text_sha256: cc32fcddc835255d1574d414a9c0276c84538b7c5849a0998116002823e7a466
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20260718080933
 - url: https://pub.orcid.org/v3.0/0000-0002-1286-2981
   class: page
   state: not_checked
@@ -7511,6 +9022,37 @@
     - title
     - type
   wayback: null
+- url: https://pubmed.ncbi.nlm.nih.gov/15589139/
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: pubmed
+  record:
+    title: How cells coordinate growth and division.
+    authors:
+    - Jorgensen P
+    - Tyers M
+    published: 2004 Dec 14
+    container: 'Current biology : CB'
+    type: Journal Article, Research Support, Non-U.S. Gov't, Review
+    doi: 10.1016/j.cub.2004.11.027
+  checks:
+  - taken: '2026-12-26T07:01:16Z'
+    final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=15589139
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 58d7e5479be49c9837d420f9ff4317dc903a101b0a71a3420a34990226f5f3e0
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - title
+    - type
+  wayback: null
 - url: https://pubmed.ncbi.nlm.nih.gov/16979104/
   class: registry
   state: live
@@ -7544,6 +9086,40 @@
     - title
     - type
   wayback: null
+- url: https://pubmed.ncbi.nlm.nih.gov/19139325/
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: pubmed
+  record:
+    title: Sleep habits and susceptibility to the common cold.
+    authors:
+    - Cohen S
+    - Doyle WJ
+    - Alper CM
+    - Janicki-Deverts D
+    - Turner RB
+    published: 2009 Jan 12
+    container: Archives of internal medicine
+    type: Journal Article, Research Support, N.I.H., Extramural, Research Support, Non-U.S. Gov't
+    doi: 10.1001/archinternmed.2008.505
+  checks:
+  - taken: '2026-12-26T07:01:16Z'
+    final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=19139325
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: e02b8b2995ee294f1967c74d7bef8250c4330f72ee00efbf459fa887e7ccaa31
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - title
+    - type
+  wayback: null
 - url: https://pubmed.ncbi.nlm.nih.gov/19856109/
   class: registry
   state: live
@@ -7566,6 +9142,40 @@
     media_type: application/json
     bytes: null
     text_sha256: b4e162690c073faf7d79bd6ad50d64bf1935f72d7a8c40817485cd2bc3f1c573
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - title
+    - type
+  wayback: null
+- url: https://pubmed.ncbi.nlm.nih.gov/20640822/
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: pubmed
+  record:
+    title: Electromagnetic signals are produced by aqueous nanostructures derived from bacterial DNA sequences.
+    authors:
+    - Montagnier L
+    - Aïssa J
+    - Ferris S
+    - Montagnier JL
+    - Lavallée C
+    published: 2009 Mar 4
+    container: Interdisciplinary sciences, computational life sciences
+    type: Journal Article
+    doi: 10.1007/s12539-009-0036-7
+  checks:
+  - taken: '2026-12-26T07:01:17Z'
+    final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=20640822
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 9b704dcc076943e23afce33c4d4a54c10dd54c9f4e7eece53b597b8cbdd49d3d
     text_recipe: null
     fields:
     - authors
@@ -7647,6 +9257,42 @@
     - title
     - type
   wayback: null
+- url: https://pubmed.ncbi.nlm.nih.gov/24816141/
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: pubmed
+  record:
+    title: Induction of self awareness in dreams through frontal low current stimulation of gamma activity.
+    authors:
+    - Voss U
+    - Holzmann R
+    - Hobson A
+    - Paulus W
+    - Koppehele-Gossel J
+    - Klimke A
+    - Nitsche MA
+    published: 2014 May 11
+    container: Nature neuroscience
+    type: Journal Article, Randomized Controlled Trial, Research Support, Non-U.S. Gov't
+    doi: 10.1038/nn.3719
+  checks:
+  - taken: '2026-12-26T07:01:18Z'
+    final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=24816141
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 1a326cd277a315d2d30ebfb0ddec6deb610936ac6c450225b03663d25e5d482f
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - title
+    - type
+  wayback: null
 - url: https://pubmed.ncbi.nlm.nih.gov/27337287/
   class: registry
   state: live
@@ -7702,6 +9348,36 @@
     media_type: application/json
     bytes: null
     text_sha256: e6a041b02feda1082ff84905b94174efea7d19a9b35dca798ae0eed878416703
+    text_recipe: null
+    fields:
+    - authors
+    - container
+    - doi
+    - published
+    - title
+    - type
+  wayback: null
+- url: https://pubmed.ncbi.nlm.nih.gov/32765385/
+  class: registry
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  via: pubmed
+  record:
+    title: Findings From the International Lucid Dream Induction Study.
+    authors:
+    - Adventure-Heart DJ
+    published: 2020 Jul 17
+    container: Frontiers in psychology
+    type: Journal Article
+    doi: 10.3389/fpsyg.2020.01746
+  checks:
+  - taken: '2026-12-26T07:01:19Z'
+    final_url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?retmode=json&db=pubmed&id=32765385
+    http: 200
+    media_type: application/json
+    bytes: null
+    text_sha256: 66c838c1a224cc77ad92ca6ca81e570d2a74835ed59033d23c26342fa2053cf3
     text_recipe: null
     fields:
     - authors
@@ -7979,6 +9655,180 @@
     - status
     - types
   wayback: null
+- url: https://ru.wikipedia.org/w/index.php?oldid=132493027
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: []
+- url: https://ru.wikipedia.org/w/index.php?oldid=133777271
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: []
+- url: https://ru.wikipedia.org/w/index.php?oldid=152690044
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback: []
+- url: https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D0%B7%D0%B0_%D0%93%D0%B5%D0%B8
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:20Z'
+    final_url: https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D0%B7%D0%B0_%D0%93%D0%B5%D0%B8
+    http: 200
+    media_type: text/html
+    bytes: 248560
+    text_sha256: 6c519adeba204e0348233fd2279a4b323054782621e3ded1a2a6e1e905665dca
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20260203235919
+  - 20260210184627
+- url: https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BF%D0%BE%D0%B8%D1%81%D0%BA
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:21Z'
+    final_url: https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BF%D0%BE%D0%B8%D1%81%D0%BA
+    http: 200
+    media_type: text/html
+    bytes: 388429
+    text_sha256: 1412e809ff5c7b6907df37e32649d5df2e0f4431e188c89e41fcffcd46d3125a
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20251101194416
+  - 20260209210933
+- url: https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%B8%D0%B7%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:23Z'
+    final_url: https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%B8%D0%B7%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5
+    http: 200
+    media_type: text/html
+    bytes: 184633
+    text_sha256: 615b5f41a42b832e09bf0af4e00e16c4dd160074a51176da2554ff142a679603
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20251024005105
+  - 20251228082254
+- url: https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D0%BB%D0%B0%D0%BD%D0%B8%D0%B5_%C2%AB%D0%9C%D0%B8%D1%80%C2%BB%2C_%C2%AB%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%C2%BB%2C_%C2%AB%D0%A1%D0%A1%D0%A1%D0%A0%C2%BB
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:25Z'
+    final_url: https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D0%BB%D0%B0%D0%BD%D0%B8%D0%B5_%C2%AB%D0%9C%D0%B8%D1%80%C2%BB%2C_%C2%AB%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%C2%BB%2C_%C2%AB%D0%A1%D0%A1%D0%A1%D0%A0%C2%BB
+    http: 200
+    media_type: text/html
+    bytes: 105319
+    text_sha256: 28bde652dbab36542815a7e3845d838ebec6b34308d01bf6afd63c1ae4694ec2
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20251105111645
+  - 20260424183128
+- url: https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:19Z'
+    final_url: https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya
+    http: 200
+    media_type: text/html
+    bytes: 148470
+    text_sha256: b81e32092aca5e23d930afa0eba937eb950d9b8607cda48ac391ed83bd2dc8aa
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20260211082650
+  - 20260610113511
+- url: https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:21Z'
+    final_url: https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki
+    http: 200
+    media_type: text/html
+    bytes: 221598
+    text_sha256: 9666b729deb89ceac698dc58f39491b6c2575a3026c4df239ef3b95974168200
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20250912223857
+  - 20260311125837
+- url: https://samara.aif.ru/society/slovo_bozhe_v_smartfone_it_pomozhet_veruyushchim_byt_blizhe_k_cerkvi
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:23Z'
+    final_url: https://samara.aif.ru/society/slovo_bozhe_v_smartfone_it_pomozhet_veruyushchim_byt_blizhe_k_cerkvi
+    http: 200
+    media_type: text/html
+    bytes: 168824
+    text_sha256: a6b5e705a1da30ce38041eee6ed6364221f0c9de6725ebfa47b1ff35ad9f96ef
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20260125053756
+  - 20260516142032
+- url: https://samara.aif.ru/society/v_rossii_budut_izuchat_osoznannye_sny
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:24Z'
+    final_url: https://samara.aif.ru/society/v_rossii_budut_izuchat_osoznannye_sny
+    http: 200
+    media_type: text/html
+    bytes: 116343
+    text_sha256: 765335d6902018e39619acfc656f056b057ea175592044fc2ba909f66d305dbb
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20250910114850
+  - 20260512190623
+- url: https://samara.aif.ru/society/vozvrashchenie_vts_u_nft_i_kriptovalyut_v_rossii_otkroetsya_vtoroe_dyhanie
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:26Z'
+    final_url: https://samara.aif.ru/society/vozvrashchenie_vts_u_nft_i_kriptovalyut_v_rossii_otkroetsya_vtoroe_dyhanie
+    http: 200
+    media_type: text/html
+    bytes: 157040
+    text_sha256: 5b0f18b4ff4aede967433991e91339af2044b0bee9163bc90fdc3f92d25f4036
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20251110200618
+  - 20260309003135
 - url: https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf
   class: page
   state: live
@@ -8043,6 +9893,21 @@
     text_recipe: null
     fields: null
   wayback: null
+- url: https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:35Z'
+    final_url: https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii
+    http: 200
+    media_type: text/html
+    bytes: null
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback: null
 - url: https://tproger.ru/articles/otkrojte-dver-v-mir-snovidenij-iskusstvennyj-intellekt-osoznannye-snovideniya-i-novyj-rynok-vozmozhnostej
   class: page
   state: live
@@ -8073,6 +9938,21 @@
     text_recipe: null
     fields: null
   wayback: null
+- url: https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:45Z'
+    final_url: https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij
+    http: 200
+    media_type: text/html
+    bytes: null
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback: null
 - url: https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne
   class: page
   state: live
@@ -8088,6 +9968,112 @@
     text_recipe: null
     fields: null
   wayback: null
+- url: https://upload.wikimedia.org/wikipedia/commons/1/11/AARO_Historical_Record_Report_Volume_1_2024.pdf
+  class: page
+  state: refused
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:58Z'
+    final_url: https://upload.wikimedia.org/wikipedia/commons/1/11/AARO_Historical_Record_Report_Volume_1_2024.pdf
+    http: 429
+    media_type: text/html
+    bytes: null
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback:
+  - 20241214074409
+- url: https://web.archive.org/web/2016id_/http://www.lucidity.com/vanEeden.html
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:34Z'
+    final_url: https://web.archive.org/web/20170130132325id_/http://lucidity.com/vanEeden.html
+    http: 200
+    media_type: text/html
+    bytes: 38397
+    text_sha256: 630ceb9da15fb0d6552eea6745c5c1d359713686af182275baf6fc96f520d0ef
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20201130021927/https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:59Z'
+    final_url: https://web.archive.org/web/20201130021927/https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/
+    http: 200
+    media_type: text/html
+    bytes: 79441
+    text_sha256: 248df7c6746f2dc01a9a287586665da2aaf085b34b687cc9b6291d81d0174525
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20210124130826/https://iupac.org/discovery-and-assignment-of-elements-with-atomic-numbers-113-115-117-and-118/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:02:04Z'
+    final_url: https://web.archive.org/web/20210124130826/https://iupac.org/discovery-and-assignment-of-elements-with-atomic-numbers-113-115-117-and-118/
+    http: 200
+    media_type: text/html
+    bytes: 79985
+    text_sha256: 8616ebf03c4cfbd71a7055c1dd84461541099463a183d7135d836b100c7edd19
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20231213154554/https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:02:10Z'
+    final_url: https://web.archive.org/web/20231213154554/https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/
+    http: 200
+    media_type: text/html
+    bytes: 120261
+    text_sha256: 3d27642ec9c861424ff95b4df9addf776f8e9c52cb690488c2400d552f71cc12
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20250623012812/https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:02:17Z'
+    final_url: https://web.archive.org/web/20250623012812/https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C
+    http: 200
+    media_type: text/html
+    bytes: 802631
+    text_sha256: c64a0180928b0df332f3ffa56d9cbb71ed6fc8b954969c56a8d9c4959f1ee52f
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20251117153440/https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:02:23Z'
+    final_url: https://web.archive.org/web/20251117153440/https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
+    http: 200
+    media_type: text/html
+    bytes: 203694
+    text_sha256: 3eb4840cf9b8e298c5348d7c579cab4d2d44ba446b99648fa6a0cd11fd972468
+    text_recipe: t1
+    fields: null
+  wayback: []
 - url: https://web.archive.org/web/20260228154640/https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom
   class: page
   state: live
@@ -8103,6 +10089,36 @@
     text_recipe: t1
     fields: null
   wayback: []
+- url: https://web.archive.org/web/20260301113900/https://journals.rudn.ru/metaphysics/article/download/26242/19339
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:02:29Z'
+    final_url: https://web.archive.org/web/20260301113900/https://journals.rudn.ru/metaphysics/article/download/26242/19339
+    http: 200
+    media_type: application/pdf
+    bytes: 870123
+    text_sha256: c96acc607607b6111683bd0bc7555a699543f4ad3104b146c3ed0a62f9c18c01
+    text_recipe: file
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20260504152752/https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:02:35Z'
+    final_url: https://web.archive.org/web/20260504152752/https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko
+    http: 200
+    media_type: text/html
+    bytes: 278664
+    text_sha256: 6b06a9e8bb0c64bc6f6f643d0783c01efe5c5d1f6f5674af7d8d0361d187c5f8
+    text_recipe: t1
+    fields: null
+  wayback: []
 - url: https://web.archive.org/web/20260711171650/https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei
   class: page
   state: live
@@ -8115,6 +10131,126 @@
     media_type: text/html
     bytes: 459480
     text_sha256: aa04f773d08a6e635618e242011e8f0c08013d03b21e5155c4473282dd9a30fe
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20260712081219/https://asrp.tech/en/events
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:02:43Z'
+    final_url: https://web.archive.org/web/20260712081219/https://asrp.tech/en/events
+    http: 200
+    media_type: text/html
+    bytes: 347156
+    text_sha256: 7869489faa0cdddb738a2f1857380a3c829b647cc1baef82001e52ed9216dac8
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20260712081857/https://asrp.tech/en/about
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:02:45Z'
+    final_url: https://web.archive.org/web/20260712081857/https://asrp.tech/en/about
+    http: 200
+    media_type: text/html
+    bytes: 339105
+    text_sha256: 720436fed1825eef524db0d478d3801c027da3f08fd6abd741c396cb02139f7e
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20260712093747/https://asrp.tech/en/researches
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:02:50Z'
+    final_url: https://web.archive.org/web/20260712093747/https://asrp.tech/en/researches
+    http: 200
+    media_type: text/html
+    bytes: 316629
+    text_sha256: 8e57e6e0e92b667c74801e84f68e4e4860c517617a12c7b2b61fbc6fbb7334f2
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20260717044019/https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:02:52Z'
+    final_url: https://web.archive.org/web/20260717044019/https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij
+    http: 200
+    media_type: text/html
+    bytes: 457909
+    text_sha256: d6bf4d095c8e9fd1cedb94ad69c7934c28427063442e4213daedcc0406b9336b
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20260718141901/https://asrp.media/en
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:02:58Z'
+    final_url: https://web.archive.org/web/20260718141901/https://asrp.media/en
+    http: 200
+    media_type: text/html
+    bytes: 285286
+    text_sha256: aaae8d39d74f55b600ff164bbd11a9cae42f14bf89da30cb64a050b427b998f8
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20260722010914/https://arcanum12th.education/en
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:03:03Z'
+    final_url: https://web.archive.org/web/20260722010914/https://arcanum12th.education/en
+    http: 200
+    media_type: text/html
+    bytes: 443113
+    text_sha256: 6c670badfb82b300e47c7d0c8fc7e0a1b68278ab95a0a9a6e57dde07d339f0a9
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20260807111243/https://asrp.tech/en/projects
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:03:13Z'
+    final_url: https://web.archive.org/web/20260807111243/https://asrp.tech/en/projects
+    http: 200
+    media_type: text/html
+    bytes: 543312
+    text_sha256: 08b50b10127dab91516f5247298f1059cb2a740d2c937c6cdc409174811a1838
+    text_recipe: t1
+    fields: null
+  wayback: []
+- url: https://web.archive.org/web/20260807114259/https://asrp.tech/en/collaborations
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:03:15Z'
+    final_url: https://web.archive.org/web/20260807114259/https://asrp.tech/en/collaborations
+    http: 200
+    media_type: text/html
+    bytes: 878384
+    text_sha256: e45ccf31f690ac5c37b1e322d90404abdb12583a1635ff8f138bd1d7ab76ed64
     text_recipe: t1
     fields: null
   wayback: []
@@ -8148,6 +10284,23 @@
     text_recipe: t1
     fields: null
   wayback: []
+- url: https://www-nds.iaea.org/amdc/ame2020/nubase_4.mas20.txt
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:58Z'
+    final_url: https://www-nds.iaea.org/amdc/ame2020/nubase_4.mas20.txt
+    http: 200
+    media_type: text/plain
+    bytes: 761906
+    text_sha256: 1585a5eea86c5e17e90307c7e6e786d060049c4039e392a261ff6db977df9859
+    text_recipe: file
+    fields: null
+  wayback:
+  - 20260603191854
+  - 20260822102002
 - url: https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C
   class: page
   state: live
@@ -8165,6 +10318,22 @@
   wayback:
   - 20250429220510
   - 20250623012812
+- url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8981232/fullTextXML
+  class: page
+  state: not_checked
+  pending: retry
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:59Z'
+    final_url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8981232/fullTextXML
+    http: null
+    media_type: null
+    bytes: null
+    text_sha256: null
+    text_recipe: null
+    fields: null
+  wayback: []
 - url: https://www.eurekalert.org/news-releases/1088239
   class: page
   state: live
@@ -8187,6 +10356,23 @@
   checked: null
   checks: []
   wayback: []
+- url: https://www.frontiersin.org/articles/10.3389/fncom.2017.00048/full
+  class: page
+  state: moved
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:02:00Z'
+    final_url: https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2017.00048/full
+    http: 200
+    media_type: text/html
+    bytes: 940137
+    text_sha256: 08841d8943ff0065e4ee7349cbf1e4258caf355b21ef02959b21c718cb0a8328
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20240605070209
+  - 20240611075614
 - url: https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2020.01383/full
   class: page
   state: live
@@ -8228,6 +10414,104 @@
   checked: null
   checks: []
   wayback: []
+- url: https://www.oatext.com/pdf/JBN-8-134.pdf
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:02:00Z'
+    final_url: https://www.oatext.com/pdf/JBN-8-134.pdf
+    http: 200
+    media_type: application/pdf
+    bytes: 809517
+    text_sha256: 13690e1a79a32a6bb8f7a4120a891b95371c1efb716cb1c261f4d7f9a733096d
+    text_recipe: file
+    fields: null
+  wayback:
+  - 20240301133957
+  - 20260115105443
+- url: https://www.opastpublishers.com/journal/international-internal-medicine-journal/aims-and-scope
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:35Z'
+    final_url: https://www.opastpublishers.com/journal/international-internal-medicine-journal/aims-and-scope
+    http: 200
+    media_type: text/html
+    bytes: 107387
+    text_sha256: 9df143a692d7068a87fa13dc225ae0aaed39f3b0a1d3be144ed796635a689264
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20230804161000
+- url: https://www.opastpublishers.com/journal/international-internal-medicine-journal/author-guidelines
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:36Z'
+    final_url: https://www.opastpublishers.com/journal/international-internal-medicine-journal/author-guidelines
+    http: 200
+    media_type: text/html
+    bytes: 42564
+    text_sha256: 80b2165b8d80fbb832b96bb53b8f423de0c3a38fa3db3d884f7a43c24263b3e0
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20230804155714
+- url: https://www.osti.gov/api/v1/records/21137140
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:37Z'
+    final_url: https://www.osti.gov/api/v1/records/21137140
+    http: 200
+    media_type: application/json
+    bytes: 2546
+    text_sha256: 1de73f2030dd521a5a97de247a16b1e37ada61fb59218858323f759fc81007e5
+    text_recipe: file
+    fields: null
+  wayback: []
+- url: https://www.osti.gov/biblio/1050949
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:39Z'
+    final_url: https://www.osti.gov/biblio/1050949
+    http: 200
+    media_type: text/html
+    bytes: 55444
+    text_sha256: 46a0991fb81557614b0b40e7d52789f34ade387ff6de049b128ee7cb5a59204f
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20250202145210
+  - 20250208080120
+- url: https://www.pravda.ru/mysterious/1677430-sni/
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:02:03Z'
+    final_url: https://www.pravda.ru/mysterious/1677430-sni/
+    http: 200
+    media_type: text/html
+    bytes: 109095
+    text_sha256: ed88dc57c0819f6cec5c9b6e4274c9a949ebecbdf7f4f8d8e49fab3f82f5b040
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20250126134118
+  - 20250612155619
 - url: https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko
   class: page
   state: not_checked
@@ -8467,6 +10751,30 @@
     text_recipe: t1
     fields: null
   wayback: []
+- url: https://www.youtube.com/feeds/videos.xml?channel_id=UCw0b4VUpT1hUwrPq0iinuug
+  class: page
+  state: not_checked
+  quote: null
+  checked: null
+  checks: []
+  wayback:
+  - 20251009003740
+- url: https://www.youtube.com/watch?v=8ubUtSxpi-g
+  class: page
+  state: live
+  quote: null
+  checked: '2026-12-26'
+  checks:
+  - taken: '2026-12-26T07:01:38Z'
+    final_url: https://www.youtube.com/watch?v=8ubUtSxpi-g
+    http: 200
+    media_type: text/html
+    bytes: 1398781
+    text_sha256: b211ea06e26094086d52195c972db3f0d0480274d55610fa2eb0439ed48f9bc3
+    text_recipe: t1
+    fields: null
+  wayback:
+  - 20260103071816
 - url: https://www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf
   class: page
   state: live

@@ -11,51 +11,71 @@ facts:
   independent_sources: 0
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:490
+  - sources/research-hub/metadata.yaml:490-499
+  - sources/science-documents/documents/inspira-x/content.en.md:5
+  - sources/science-documents/documents/inspira-x/metadata.yaml:6-7
+  - https://api.crossref.org/works/10.66082/asrp-2026-001
   as_of: '2026-04-11'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation.
-  say_ru: Опубликовано ASRP самостоятельно (DOI 10.66082/asrp-2026-001); не независимая клиническая валидация.
-  supersedes: null
-  verified_by: provenance-auditor
-  note: 'DOI recorded in an ASRP-written metadata.yaml; not independently resolved Re-sourced 2026-12-19 to the public record
-    (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21:
-    sources/research-hub/metadata.yaml:478 -> 490'
+  say_en: The article “Clinical Validation of the Inspira-X System” is self-published by ASRP (DOI 10.66082/asrp-2026-001);
+    despite its title, it is not an independent clinical validation.
+  say_ru: Статья «Clinical Validation of the Inspira-X System» опубликована ASRP самостоятельно (DOI 10.66082/asrp-2026-001);
+    несмотря на название, это не независимая клиническая валидация.
+  supersedes: pub-inspira-x-validation.doi@2026-04-11
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Checked 2026-12-25: the DOI resolves to the article page on asrp.science, and Crossref has
+    the same title (record type ''dataset'', created 2026-04-11). References added for the date in the article header and
+    for the journal database date; the quotes now name the article. Re-sourced 2026-12-19 to the public record (DOI / hub
+    registry); the study repository that held the copy is private (ADR-0009 D4, A14).'
 - id: pub-inspira-x-validation.rg-id
-  claim: ResearchGate publication id is 404163473.
+  claim: ASRP's public publication list gives ResearchGate publication id 404163473 for the self-published article 'Clinical
+    Validation of the Inspira-X System'. The ResearchGate page itself could not be opened for checking (HTTP 403 on 2026-12-25).
   status: stated
   provenance: {"author": "unknown", "publisher": "www.researchgate.net", "archive": "unknown"}
-  source: https://www.researchgate.net/publication/404163473
-  as_of: '2026-11-19'
-  checked: '2026-11-19'
+  source: sources/ecosystem-map/whitepaper/README.md:61
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
   external: caveat
-  say_en: ResearchGate id 404163473.
-  say_ru: ResearchGate id 404163473.
-  supersedes: null
+  say_en: ASRP's publication list gives ResearchGate id 404163473 for its self-published article “Clinical Validation of the
+    Inspira-X System”; the ResearchGate page itself could not be opened for checking (HTTP 403 on 2026-12-25).
+  say_ru: В списке публикаций ASRP у её самостоятельно изданной статьи «Clinical Validation of the Inspira-X System» указан
+    номер ResearchGate 404163473; саму страницу ResearchGate для проверки открыть не удалось (HTTP 403 на 2026-12-25).
+  supersedes: pub-inspira-x-validation.rg-id@2026-11-19
+  also:
+  - https://www.researchgate.net/publication/404163473
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The fact did not say which work the id belongs to and rested only on a ResearchGate page
+    that refuses automated access (HTTP 403); it now says what ASRP''s public list gives, with that list as source and the
+    ResearchGate page moved to also.'
 - id: pub-inspira-x-validation.c18-validated
-  claim: 'Claim: ''Inspira-X is clinically validated''; the article validates the respiratory biosensor of the DAAT stack.'
+  claim: 'Two claims: that ''Inspira-X is clinically validated'', and that the article validates the respiratory biosensor
+    of the DAAT stack.'
   status: refuted
   source: https://doi.org/10.66082/asrp-2026-001
   also:
   - sources/research-hub/metadata.yaml:490-502
   - https://api.crossref.org/works/10.66082/asrp-2026-001
+  - sources/science-documents/documents/inspira-x/content.en.md:27
   as_of: 2026-11-19
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The cited article describes a before-and-after pilot; no comparison group is described. It does not establish regulatory
-    validation of the device.
-  say_ru: В указанной статье описан пилот до и после; группа сравнения не описана. Публикация не устанавливает регуляторную валидацию
-    устройства.
+  say_en: The ASRP Science article on Inspira-X describes a before-and-after pilot; no comparison group is described. It does
+    not establish regulatory validation of the device.
+  say_ru: В статье ASRP Science об Inspira-X описан пилот до и после; группа сравнения не описана. Публикация не устанавливает
+    регуляторную валидацию устройства.
   ledger: C18
-  supersedes: pub-inspira-x-validation.c18-validated@2026-11-20
-  verified_by: provenance-auditor
+  supersedes: pub-inspira-x-validation.c18-validated@2026-11-19
+  verified_by: agent:relready-2026-12-25
   refs:
   - pub-inspira-x-validation.c18-design
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). New version 2026-12-21 (round 4 not_supported recheck): dropped the ''uncontrolled pilot'' design wording;
-    say now states what the hub registry itself says (not a clinical validation in the regulatory sense); registry lines 478-490
-    and Crossref record named. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478-490 -> 490-502'
+    (ADR-0009 D4, A14). New version 2026-12-21 (round 4 not_supported recheck): dropped the ''uncontrolled pilot'' design
+    wording; say now states what the hub registry itself says (not a clinical validation in the regulatory sense); registry
+    lines 478-490 and Crossref record named. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478-490
+    -> 490-502 New version 2026-12-25: The second clause read as the memory''s own assertion; both clauses are now marked
+    as the refuted claims, and the say lines name the article. The article text does not mention DAAT; its study-design line
+    is added as a reference.'
 - id: pub-inspira-x-validation.c18-design
   claim: 'Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks, recruitment outside a clinic; control,
     randomisation, blinding and statistical tests are not described; ''statistically significant'' with no p-value; no ethics
@@ -79,24 +99,38 @@ facts:
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
     (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: pub-inspira-x-validation.c18-percent
-  claim: 5 of 12 percentages in the tables do not recompute from their own before/after values (RR 32.00 % vs 27.6 %); the
-    Inspira-X row of table 4 differs from tables 1-2.
+  claim: '5 of 12 percentages checked in tables 1-3 do not recompute when the change is divided by the value before (tolerance
+    0.5 percentage points; for example RR in table 3: stated 32.00 %, recomputed 27.6 %). Four of the five, all in table 3,
+    match the change divided by the midpoint of before and after; the fifth, QoL in table 2 (stated 19.11 %), fits neither
+    rule, and the article names no rule. The Inspira-X row of table 4 differs from the changes in tables 1-2.'
   status: proven
   derived_from: [pub-inspira-x-validation.c18-design]
   independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:490
+  - sources/science-documents/guide/EVIDENCE.md:52-62
+  - sources/science-documents/guide/OPEN.md:15-17
+  - sources/science-documents/documents/inspira-x/content.en.md:61-68
+  - sources/science-documents/documents/inspira-x/content.en.md:80-83
+  - sources/science-documents/documents/inspira-x/content.en.md:95-101
+  - sources/science-documents/documents/inspira-x/content.en.md:111-113
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Several percentages in the Inspira-X article do not match its own tables.
-  say_ru: Часть процентов в статье об Inspira-X не сходится с её собственными таблицами.
+  say_en: 'In the Inspira-X article, 5 of 12 percentages checked in its tables do not recompute from the value before: four
+    of them match another base (the midpoint of before and after), one fits neither, and the article does not name the base
+    it uses.'
+  say_ru: 'В статье об Inspira-X 5 из 12 проверенных процентов в таблицах не сходятся при пересчёте от значения «до»: четыре
+    из них соответствуют другой базе (середине между «до» и «после»), один не подходит ни к той, ни к другой, а сама статья
+    базу расчёта не называет.'
   ledger: C18
-  supersedes: null
-  verified_by: provenance-auditor
+  supersedes: pub-inspira-x-validation.c18-percent@2026-11-19
+  verified_by: agent:relready-2026-12-25
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490 New version 2026-12-25:
+    The base of the recalculation is now stated: 5 of 12 fail only against the value before, and four of the five match the
+    midpoint rule; the registry line sources/research-hub/metadata.yaml:490, which holds only the DOI, is replaced by the
+    public recalculation and the tables.'
 - id: pub-inspira-x-validation.training-protocol
   claim: 'Protocol of the pilot as the article states it: 4 weeks, 6-7 sessions per week of 10-20 minutes; three modes (static
     diaphragmatic breathing under visual control; slow paced diaphragmatic inhalation and exhalation; structured patterns
@@ -122,35 +156,48 @@ facts:
   status: proven
   source: https://doi.org/10.66082/asrp-2026-001
   also:
+  - sources/science-documents/documents/inspira-x/content.en.md:27-33
+  - sources/science-documents/documents/inspira-x/pdf/inspira-x.en.pdf:p2
   - sources/research-hub/metadata.yaml:490
   as_of: '2025-09-13'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: 'no'
   say_en: The pilot sample was 77 people of mixed age, including five children; the article has no ethics or consent statement.
   say_ru: Выборка пилота — 77 человек разного возраста, включая пятерых детей; в статье нет заявления об этике и согласии.
   supersedes: null
   origin: agent:2026-11-20
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490 New version 2026-12-25:
+    References to the public text of the article were added (inspira-x/content.en.md:27-33 and PDF p. 2): the DOI landing
+    page and the registry line do not show the sample; the wording is unchanged.'
+  verified_by: agent:relready-2026-12-25
 - id: pub-inspira-x-validation.no-device-signal-in-article
-  claim: 'The article reports no output of the Inspira-X device itself: no belt trace, no chest-to-abdomen ratio, no adherence
-    or session log. Every reported outcome (SpO2, heart rate, spirometry, questionnaires) comes from other instruments, and
-    the article does not name those instruments or who measured.'
+  claim: 'The article reports no output identified as coming from the Inspira-X device itself: no belt trace, no chest-to-abdomen
+    ratio, no adherence or session log. It gives SpO2, respiratory rate, heart rate, spirometry, dyspnea (mMRC scale) and
+    quality-of-life results without naming the measuring devices or saying who measured, so it does not show whether any reading,
+    respiratory rate for example, was taken from Inspira-X.'
   status: proven
   derived_from: [pub-inspira-x-validation.c18-design]
   independent_sources: 1
   source: https://doi.org/10.66082/asrp-2026-001
   also:
-  - sources/research-hub/metadata.yaml:490
+  - sources/science-documents/documents/inspira-x/content.en.md:37-119
+  - sources/science-documents/guide/OPEN.md:24
   as_of: '2025-09-13'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The pilot article shows no recording from the device itself; its outcomes come from other, unnamed instruments.
-  say_ru: В статье о пилоте нет ни одной записи с самого устройства; результаты получены другими, неназванными приборами.
-  supersedes: null
+  say_en: The pilot article on Inspira-X reports no output identified as coming from the device itself and does not say which
+    devices its physiological readings were measured with.
+  say_ru: В статье о пилотном исследовании Inspira-X нет данных, обозначенных как полученные с самого устройства, и не указано,
+    какими приборами измерены физиологические показатели.
+  supersedes: pub-inspira-x-validation.no-device-signal-in-article@2025-09-13
   origin: agent:2026-11-20
-  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
+  note: 'New version 2026-12-25: Source is the article''s public DOI, with the public text of the article in ASRP''s journal
+    repository. Corrected 2026-12-25: ''every reported outcome comes from other instruments'' removed, because the article
+    does not say what anything was measured with, and respiratory rate, missing from the old list, could have come from the
+    device; the publication-registry pointer (no word on instruments) was replaced by the article text and the journal''s
+    list of open questions.'
+  verified_by: agent:relready-2026-12-25
 - id: pub-inspira-x-validation.text-table-mismatches
   claim: 'Further mismatches inside the article beyond the percentage column: the text says respiratory rate fell ''by more
     than 25%'' while Table 1 gives -24.70%; the whole sample gains 3.8 SpO2 points (94.2 to 98.0) while the elderly group,
@@ -177,17 +224,24 @@ facts:
   source: https://doi.org/10.66082/asrp-2026-001
   also:
   - sources/research-hub/metadata.yaml:490
+  - sources/science-documents/documents/inspira-x/content.en.md:63
+  - sources/science-documents/documents/inspira-x/content.en.md:97
+  - sources/science-documents/documents/inspira-x/content.en.md:98
+  - sources/science-documents/documents/inspira-x/content.en.md:101
   as_of: '2026-12-12'
-  checked: '2026-12-12'
+  checked: '2026-12-25'
   external: 'no'
   say_en: The article computes its percent changes two different ways in two tables.
   say_ru: В статье проценты изменений в двух таблицах посчитаны двумя разными способами.
   note: 'Arithmetic re-done by the writer at research-hub 6a51575. Deep study 2026-12-12, numbers group, verified. The Table
     4 item of that group was not imported (an inference, not shown by the file). Re-sourced 2026-12-19 to the public record
-    (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21:
-    sources/research-hub/metadata.yaml:478 -> 490'
+    (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin
+    2026-12-21: sources/research-hub/metadata.yaml:478 -> 490 New version 2026-12-25: Pointers added 2026-12-25: the arithmetic
+    was recomputed and is right, but the registry line metadata.yaml:490 carries only the DOI; the table values are in the
+    public article text at content.en.md:63 (Table 1) and :97, :98, :101 (Table 3).'
   supersedes: null
   origin: agent:2026-12-12
+  verified_by: agent:relready-2026-12-25
 - id: pub-inspira-x-validation.journal-record-2026-04-11
   claim: The header of article 001 (Inspira-X) is dated 13 September 2025, while its DOI 10.66082/asrp-2026-001 carries the
     year 2026.
@@ -197,9 +251,14 @@ facts:
   independent_sources: 0
   source: https://doi.org/10.66082/asrp-2026-001
   as_of: '2026-04-11'
-  checked: '2026-12-20'
+  checked: '2026-12-25'
   external: caveat
   say_en: The Inspira-X article is dated 13 September 2025 in its header; its DOI carries the year 2026.
   say_ru: Статья по Inspira-X датирована 13 сентября 2025 г. в шапке; её DOI несёт год 2026.
   supersedes: null
-  verified_by: provenance-auditor
+  verified_by: agent:relready-2026-12-25
+  also:
+  - sources/science-documents/documents/inspira-x/content.en.md:5
+  note: 'New version 2026-12-25: Pointer added 2026-12-25: the text was right; the page behind the DOI shows only ''Issue
+    №1 2025'', and the full date is printed in the header of the article PDF embedded there and in the public article text
+    at content.en.md:5.'

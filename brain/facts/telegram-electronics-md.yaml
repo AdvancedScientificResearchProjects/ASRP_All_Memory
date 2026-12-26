@@ -2,7 +2,8 @@ entity: telegram-electronics-md
 visibility: public
 facts:
 - id: telegram-electronics-md.current-status
-  claim: 'The channel posts: the last entry at the check was dated 2026-09-24. The channel''s own title is Enigma.'
+  claim: On the public web page of the Telegram channel @electronics_MD, read on 2026-12-24, the last entry was dated 2026-09-24.
+    The channel's own title there is Enigma.
   status: stated
   provenance:
     author: unknown
@@ -10,10 +11,16 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:180
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: 'The channel posts: the last entry at the check was dated 2026-09-24. The channel''s own title is Enigma.'
-  say_ru: 'Канал публикует: последняя запись при проверке датирована 2026-09-24. Собственное название канала — Enigma.'
-  supersedes: null
+  say_en: On the public web page of the Telegram channel @electronics_MD, read on 24 December 2026, the last entry was dated
+    24 September 2026. The channel's own title there is Enigma.
+  say_ru: На публичной странице Telegram-канала @electronics_MD, прочитанной 24 декабря 2026 года, последняя запись датирована
+    24 сентября 2026 года. Собственное название канала на ней — Enigma.
+  supersedes: telegram-electronics-md.current-status@2026-12-24
   origin: agent:2026-12-24
-  note: The source gives the public address; the date was read on the public web page of the channel at the check.
+  note: 'New version 2026-12-25: The date of the last entry was read on the public web page of the channel at the check on
+    2026-12-24; on 2026-12-25 the page showed the same last entry. The source line of the ecosystem map (MEDIA_AND_CHANNELS.md:180)
+    gives the channel''s public address, not the date; the address itself is not written here because the visibility rule
+    of the memory keeps messenger addresses out of public files.'
+  verified_by: agent:relready-2026-12-25

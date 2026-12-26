@@ -8,12 +8,23 @@ metadata:
   entity: hyperbolic-field-theory
   visibility: public
 sources:
+  s-48f592eeff72e4be7e99e31974bd7134519107a0d364cefc920d5549466990ba: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:29
+  s-0906bdbb3237d112adb6b36d984a8396c2ecd02eb796f18de878c7c1df352cac: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41
+  s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:137
+  s-43652e5a4703547b7693da8fd5e3860b0aa504976f85fa7f0a20035aa94659fa: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:141
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-493f6c50eec047055423e42269857b7a050574db034b57eebaf4e33aeaf80d06: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p12
   s-4181bff1aeecc948b369193374ba550c0ecdd38a636b79b4a29c74b7bfcd61f8: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
+  s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
+  s-4d59045d1e516fb24879538fc2754be35748b071e031033029451472671642cc: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/metadata.yaml:11
+  s-d3a65d03a528d94acac5f525424cd9311de2ddb5453291cfc27fa6f7e4fdf013: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:11
+  s-5bf259603c6a69f0670615bb794cf27095f74af9506fb0268d65499631e99da7: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:111
+  s-ccc26003cc9a6a9aaf2822116e9ccebea436bb310add608e2010cc884706b8ed: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:8
+  s-fb44c76c21af8773b065f323b84ff94852a9e439d3953fea119a5b0f3e137015: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md:105
+  s-0d88f79ed45f06ca3ebe38c505b2dd09d334121f97b7e3a9f1d346b745819aee: sources/legal/patents-hub/metadata.yaml:210
 statements:
 - id: hyperbolic-field-theory.definition
-  revision: 877f72c961d41c20031732d7eab36fb6ae109b9f3ca77794aa8c11cff4bf0bf9
+  revision: 4c47fff1774afc32aca234125ab8212b094875b83132e9e5d73965d1c8c507e1
   order:
   - id
   - claim
@@ -26,26 +37,60 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'Hyperbolic field (H-field): a non-ionising field whose action ASRP''s small experiments study (plasma, yeast,
-      plants); the effect is not proven nor independently reproduced; field parameters are not disclosed.'
+    claim: 'Hyperbolic field (H-field): the name ASRP uses for the field whose action its small experiments on blood plasma,
+      yeast and plants study. ASRP''s combined report on the three experiments (issue 003, June 2026) calls the results preliminary
+      and "not proof", says of the plasma experiment that no independent multi-laboratory reproduction exists yet, and says
+      that the key physical parameters of the field (intensity, frequency, waveform, dose) are not disclosed.'
     status: stated
     external: caveat
-    say_en: The 'hyperbolic field' is a hypothesis under study; no effect has been independently demonstrated.
-    say_ru: «Гиперболическое поле» — изучаемая гипотеза; эффект независимо не подтверждён.
+    say_en: The 'hyperbolic field' is the name ASRP uses for a field whose effect on living systems is a hypothesis under
+      study. ASRP's own combined report (June 2026) calls its results preliminary and "not proof", says that the plasma experiment
+      has no independent multi-laboratory reproduction yet, and says that the physical parameters of the field are not disclosed.
+    say_ru: «Гиперболическим полем» ASRP называет поле, действие которого на живые системы остаётся изучаемой гипотезой. В
+      сводном отчёте самой ASRP (июнь 2026 года) результаты названы предварительными, «не доказательством»; там же сказано,
+      что независимого многолабораторного воспроизведения опыта с плазмой пока нет и что физические параметры поля не раскрыты.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-19'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-field-theory.definition@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-48f592eeff72e4be7e99e31974bd7134519107a0d364cefc920d5549466990ba
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-0906bdbb3237d112adb6b36d984a8396c2ecd02eb796f18de878c7c1df352cac
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-355a4faf675bb464573a1025fc694a5f66b9706d3d0d36a3ab0fd4742f4e770d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-43652e5a4703547b7693da8fd5e3860b0aa504976f85fa7f0a20035aa94659fa
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -55,8 +100,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Non-ionising" removed: ASRP''s combined report 003 says that the physical parameters of
+      the field are not disclosed, and the only related public wording found ("without thermal, chemical or ionizing exposure",
+      PATHS_TO_MONEY_RESEARCH.md:72) is a project statement about the plasma experiment that was not re-checked. The negatives
+      are now tied to the combined report; source closed -> content.en.md:29, with :41, :137, :141 added.'
 - id: hyperbolic-field-theory.first-appearance-asrp-text
-  revision: a6cfe0725d023cfd89bb2bd4edfd7720f5cc5a875d210377d188b69090d314fb
+  revision: 328b81833c0f12069c6ebbc1f721146b80f598993f1e21399b23312cb574d853
   order:
   - id
   - claim
@@ -70,44 +120,96 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The earliest ASRP publication that discusses Pavlov and Kokarev hyperbolic (H) fields is the forecasting paper
-      published 2024-07-04 (hypothesis 2 "brain as H-field antenna", p12; ref 48, p15); the next ASRP texts are the media
-      interview of 2025-03-12 and the FBHFS filing of 2025-11-08.
+    claim: The earliest public ASRP text found that discusses Pavlov and Kokarev hyperbolic (H) fields (searched 2026-12-25
+      in the report PDFs of the ASRP Research Hub and in the ASRP.media, Arcanum12th and ASRP science documents) is the forecasting
+      paper published 2024-07-04 (hypothesis 2 "Brain as a H-field antenna", p12; ref 48, p15); later ASRP texts that mention
+      hyperbolic fields include the media interviews of 2025-03-12 and 2025-08-10, the crystals article of 2025-09-29 and
+      the FBHFS filing of 2025-11-08.
     status: proven
     external: caveat
-    say_en: ASRP first wrote about hyperbolic fields in July 2024, in a forecasting paper.
-    say_ru: ASRP впервые написал о гиперболических полях в июле 2024 года, в статье о прогнозировании.
+    say_en: The earliest ASRP text on hyperbolic fields found in its public reports and documents (searched on 25 December
+      2026) is a forecasting paper published in July 2024.
+    say_ru: Самый ранний текст ASRP о гиперболических полях, найденный в её открытых отчётах и документах (поиск 25 декабря
+      2026 года), — статья о прогнозировании, опубликованная в июле 2024 года.
   qualifiers:
     as_of: '2024-07-04'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: sleep:B1
-    supersedes: null
+    supersedes: hyperbolic-field-theory.first-appearance-asrp-text@2024-07-04
   measurement: {}
   evidence:
     source:
       source_id: s-493f6c50eec047055423e42269857b7a050574db034b57eebaf4e33aeaf80d06
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-4181bff1aeecc948b369193374ba550c0ecdd38a636b79b4a29c74b7bfcd61f8
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-09d9c843b50585e82684813ea32cf04671c9fcab11151aa06531ea3e4dba36e1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4d59045d1e516fb24879538fc2754be35748b071e031033029451472671642cc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d3a65d03a528d94acac5f525424cd9311de2ddb5453291cfc27fa6f7e4fdf013
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-5bf259603c6a69f0670615bb794cf27095f74af9506fb0268d65499631e99da7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ccc26003cc9a6a9aaf2822116e9ccebea436bb310add608e2010cc884706b8ed
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-fb44c76c21af8773b065f323b84ff94852a9e439d3953fea119a5b0f3e137015
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0d88f79ed45f06ca3ebe38c505b2dd09d334121f97b7e3a9f1d346b745819aee
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: c16e1054e74958b910dd80ad8bb53b1e12b6bb0959131fa68769a7574e49530f
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "the next ASRP texts are" the interview of 2025-03-12 and the filing of 2025-11-08 → "later
+      ASRP texts include", with the interview of 2025-08-10 and the article of 2025-09-29 that were left out; "earliest" and
+      "first" → "earliest found", with the place and date of the search; public references added for each date.'
+checksum: 532629c368294c9675adc08180ab1e5479d9e2cc299565233b120015793c55ef

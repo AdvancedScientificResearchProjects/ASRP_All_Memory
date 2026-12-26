@@ -14,8 +14,9 @@ facts:
   say_ru: Kapusta — внутренний счётчик активности; не криптовалюта и не реестр.
   supersedes: null
 - id: kapusta-money.current-status
-  claim: The rating and settlement system is described on the site, but no token is issued and no exchange is live; what is
-    recorded as existing is an internal activity counter.
+  claim: Kapusta.money is described on its site page as a means of settlement and a cryptocurrency, and in the ASRP ecosystem
+    map also as a rating system; according to the same map, as read on 2026-12-25, no token is issued and no exchange is live.
+    What is recorded as existing in internal ASRP materials is an internal activity counter.
   status: stated
   provenance:
     author: unknown
@@ -26,12 +27,19 @@ facts:
   - https://asrp.tech/en/projects/kapusta.money
   - closed ASRP materials
   - sources/ecosystem-map/docs/VALUATION.md:363
-  as_of: '2026-12-24'
-  checked: '2026-12-24'
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The rating and settlement system is described on the site, but no token is issued and no exchange is live; what
-    is recorded as existing is an internal activity counter.
-  say_ru: Система рейтинга и расчётов описана на сайте, но токен не выпущен и биржа не запущена; существующим записан только
-    внутренний счётчик активности.
-  supersedes: null
+  say_en: The Kapusta.money site page describes a means of settlement and a cryptocurrency, and the ASRP ecosystem map also
+    describes a rating system; according to that map, as read on 25 December 2026, no token is issued and no exchange is live.
+    What internal ASRP materials record as existing is an internal activity counter.
+  say_ru: Страница Kapusta.money на сайте описывает средство расчётов и криптовалюту, а карта экосистемы ASRP — ещё и систему
+    рейтинга; по данным этой карты на 25 декабря 2026 года, токен не выпущен и биржа не запущена. Во внутренних материалах
+    ASRP как существующий записан внутренний счётчик активности.
+  supersedes: kapusta-money.current-status@2026-12-24
   origin: agent:2026-12-24
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The rating system is now attributed to the ecosystem map, not to the site (the site page,
+    EN and RU, has no word about a rating); the project is named, the negative is attributed and dated, and the activity counter
+    is marked as resting on internal materials. Also: "only" removed from say_en and say_ru: the claim does not have it and
+    the internal materials do not establish that nothing else exists.'

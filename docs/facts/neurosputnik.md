@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `neurosputnik.partner-collaborations-page`
 
-NeuroSputnik (neurotechnology lab) is listed in the cluster Rebis / NeuroSputnik / Strategy (neuroarchitecture, adaptive interfaces, collective intelligence) on the collaborations page; no repo docs.
+NeuroSputnik (described there as a "laboratory of neuroresearch and prototyping of cognitive systems") is listed in the cluster Rebis / NeuroSputnik / Strategy (neuroarchitecture, adaptive interfaces, collective intelligence) on the collaborations page.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://asrp.tech/en/collaborations
 - **Say (EN):** NeuroSputnik is listed as a collaboration partner on the ASRP site.
-- **Говорить (RU):** NeuroSputnik указан как партнёр на сайте ASRP.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Говорить (RU):** NeuroSputnik указан на сайте ASRP как партнёр по совместной работе.
+- **Replaces:** `neurosputnik.partner-collaborations-page@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

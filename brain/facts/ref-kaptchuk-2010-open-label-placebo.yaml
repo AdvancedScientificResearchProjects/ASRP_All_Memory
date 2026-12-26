@@ -8,14 +8,17 @@ facts:
   source: https://doi.org/10.1371/journal.pone.0015591
   also:
   - closed ASRP materials
+  - https://pubmed.ncbi.nlm.nih.gov/21203519/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: Kaptchuk et al. 2010, PLoS ONE 5(12):e15591.'
-  say_ru: 'Внешняя работа: Kaptchuk и др., 2010, PLoS ONE.'
-  supersedes: null
+  say_ru: 'Внешняя работа: Kaptchuk и др., 2010, PLoS ONE 5(12):e15591.'
+  supersedes: ref-kaptchuk-2010-open-label-placebo.record@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The Russian line now gives the volume, issue and article number (5(12):e15591), as the English
+    line does. The PubMed record named in the claim was added to the references.'
 - id: ref-kaptchuk-2010-open-label-placebo.finding
   claim: 'The abstract reports a two-group, three-week randomised trial at one centre with 80 patients with irritable bowel
     syndrome: pills openly labelled as placebo gave higher global improvement scores than no treatment (5.0 ± 1.5 vs 3.9 ±
@@ -34,17 +37,22 @@ facts:
   origin: agent:2026-11-20
 - id: ref-kaptchuk-2010-open-label-placebo.reading
   claim: The trial was run at one centre with 80 patients with irritable bowel syndrome over three weeks, on self-reported
-    symptoms. It shows that expectation can change symptoms; it is no basis for a health promise about any object.
+    symptoms. Patients openly given placebo pills with a persuasive rationale improved more than patients given no treatment
+    with the same contact with practitioners; the trial did not test expectation separately. It is no basis for a health promise
+    about any object.
   status: stated
   provenance: {"author": "Ted J. Kaptchuk; Elizabeth Friedlander; John M. Kelley; M. Norma Sanchez; Efi Kokkotou; Joyce P. Singer; Magda Kowalczykowski; Franklin G. Miller; Irving Kirsch; Anthony J. Lembo", "publisher": "Public Library of Science (PLoS)", "archive": "unknown"}
   source: https://doi.org/10.1371/journal.pone.0015591
   as_of: '2026-12-20'
-  checked: '2026-12-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Open-label placebo changed self-reported IBS symptoms in one small trial (Kaptchuk et al., 2010); it is not a basis
-    for health promises.
-  say_ru: Открытое плацебо изменило самооценку симптомов СРК в одном малом исследовании (Kaptchuk и др., 2010); это не основание
-    для обещаний здоровья.
-  supersedes: null
+  say_en: In one small trial, open-label placebo improved self-reported IBS symptoms more than no treatment did (Kaptchuk
+    et al., 2010); it is not a basis for health promises.
+  say_ru: В одном малом исследовании открытое плацебо улучшило самооценку симптомов СРК больше, чем отсутствие лечения (Kaptchuk
+    и др., 2010); это не основание для обещаний здоровья.
+  supersedes: ref-kaptchuk-2010-open-label-placebo.reading@2026-12-20
   origin: agent:2026-12-20
-  note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
+  note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
+    "It shows that expectation can change symptoms" replaced by the comparison the trial made (open-label placebo against
+    no treatment); expectation was not tested separately.'
+  verified_by: agent:relready-2026-12-25

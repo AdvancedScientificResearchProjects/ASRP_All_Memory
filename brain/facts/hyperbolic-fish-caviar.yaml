@@ -7,49 +7,69 @@ facts:
   source: https://api.osf.io/v2/nodes/jgt3h/
   also:
   - https://doi.org/10.17605/OSF.IO/JGT3H
+  - sources/research-hub/docs/families/hyperbolic-field.md:43
   as_of: '2026-04-22'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
-  say_en: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation
-    study; no registration identifier for the fish-caviar study is documented.
-  say_ru: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей;
-    идентификатор регистрации для исследования икры не задокументирован.
-  supersedes: hyperbolic-fish-caviar.osf-prereg-jgt3h@2026-07-14
+  say_en: 'osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is not a pre-registration of ASRP''s fish-caviar study: as of 25 December
+    2026 it is an OSF project, not a registration, and its title and description concern yeast fermentation only. No registration
+    identifier for the fish-caviar study is documented: the ASRP Research Hub says only that filing one was planned for 22
+    April 2026 and does not record whether it was done.'
+  say_ru: 'osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — не предрегистрация исследования рыбьей икры ASRP: на 25 декабря 2026 г.
+    это проект OSF, а не регистрация, и его название и описание относятся только к брожению дрожжей. Идентификатор регистрации
+    для исследования икры не задокументирован: в Research Hub ASRP сказано только, что подать её планировали 22 апреля 2026
+    г., а сделано ли это, не записано.'
+  supersedes: hyperbolic-fish-caviar.osf-prereg-jgt3h@2026-04-22
   note: 'New version 2026-12-21 (round 3 verify, top-5 #2): the OSF API record (category project, registration false, yeast
     study title, created 2026-03-28) contradicts the pre-registration claim; see hyperbolic-field.osf-jgt3h-live-2026-11-20.
     Round 4 recheck 2026-12-21: JGT3H is a project created 2026-03-28, registration false (OSF API); its DOI was registered
     2026-04-10 (DataCite), which does not certify a study pre-registration. Coverage of the fish-caviar study is not confirmed.
-    Matches the astra edit, no wording change.'
+    Matches the astra edit, no wording change. New version 2026-12-25: The quotes now say what exactly is refuted, as of which
+    date, and where the silence about a caviar registration was seen (docs/families/hyperbolic-field.md:43, added); the OSF
+    record rechecked 2026-12-25 is unchanged.'
+  verified_by: agent:relready-2026-12-25
 - id: hyperbolic-fish-caviar.hub-readme-declared
   claim: The research hub's Hyperbolic Field family page lists the fish-caviar study only with 'OSF pre-registration was planned
     for 2026-04-22; its status is not recorded here'.
   status: proven
   source: sources/research-hub/docs/families/hyperbolic-field.md:43
   as_of: '2026-12-21'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The fish-egg study is mentioned only as a planned registration whose status is not recorded.
-  say_ru: Исследование на рыбьей икре упомянуто только как запланированная регистрация, статус которой не записан.
-  supersedes: hyperbolic-fish-caviar.hub-readme-declared@2026-11-19
+  say_en: As of 21 December 2026, the ASRP Research Hub page on the Hyperbolic Field family lists the fish-caviar study as
+    planned, with no repository yet, and says only that an OSF pre-registration was planned for 22 April 2026 and that its
+    status is not recorded there.
+  say_ru: По состоянию на 21 декабря 2026 года страница семейства Hyperbolic Field в Research Hub ASRP называет исследование
+    рыбьей икры запланированным, без репозитория, и сообщает только, что пререгистрация на OSF планировалась на 22 апреля
+    2026 года, а её статус там не записан.
+  supersedes: hyperbolic-fish-caviar.hub-readme-declared@2026-12-21
   origin: agent:2026-12-21
   also:
   - sources/research-hub/metadata.yaml:108
+  - sources/research-hub/docs/families/hyperbolic-field.md:40
   note: 'New version: the hub README became a short landing page on 2026-12-19 (commit 0bcb957); the study line moved to the
     family page (old: README listed ''pre-registration on OSF declared for 2026-04-22''). pointer moved with repin 2026-12-21:
-    sources/research-hub/metadata.yaml:96 -> 108'
+    sources/research-hub/metadata.yaml:96 -> 108 New version 2026-12-25: Quotes limited to the one hub page the claim is about,
+    with the date; another public page also describes the study.'
+  verified_by: agent:relready-2026-12-25
 - id: hyperbolic-fish-caviar.current-status
-  claim: 'Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record whether
-    it was made.'
+  claim: 'For the Hyperbolic Field Fish Caviar Study the ASRP Research Hub and Ecosystem Map document only a plan: an OSF
+    pre-registration was planned for 2026-04-22 and the Research Hub does not record whether it was made.'
   status: proven
   source: sources/research-hub/docs/families/hyperbolic-field.md:43
   also:
   - sources/ecosystem-map/README.md:338
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: 'Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record whether
+  say_en: 'For the Hyperbolic Field Fish Caviar Study, the ASRP Research Hub and Ecosystem Map document only a plan (as of
+    24 December 2026): an OSF pre-registration was planned for 22 April 2026, and the Research Hub does not record whether
     it was made.'
-  say_ru: 'Задокументирован только план: предрегистрация намечалась на 2026-04-22, и Research Hub не записывает, состоялась
-    ли она.'
-  supersedes: null
+  say_ru: 'По исследованию рыбьей икры (Hyperbolic Field Fish Caviar Study) в Research Hub и Ecosystem Map ASRP задокументирован
+    только план (по состоянию на 24 декабря 2026 года): предрегистрация на OSF намечалась на 22 апреля 2026 года, и Research
+    Hub не записывает, состоялась ли она.'
+  supersedes: hyperbolic-fish-caviar.current-status@2026-12-24
   origin: agent:2026-12-24
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The text now names the study, the two places searched and the date, because the earlier line
+    did not say which study it was about; the content is the same.'

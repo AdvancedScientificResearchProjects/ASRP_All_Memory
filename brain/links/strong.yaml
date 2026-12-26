@@ -306,9 +306,9 @@
 - from: asrp-media
   type: promotes
   to: asrp-science
-  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:58
+  source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:145
   status: stated
-  note: journal listed as a media channel; linked once in one interview, no journal DOI cited
+  note: journal listed as a media channel
 - from: asrp-science
   type: describes
   to: hyperbolic-saccharomyces

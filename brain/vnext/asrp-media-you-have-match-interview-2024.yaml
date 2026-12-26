@@ -11,11 +11,12 @@ sources:
   s-55edc78d8b545616f5998899d8598999dee07779db95035cdfd7eaf3f9b4dd76: sources/knowledge/media-documents/documents/you-have-match/content.ru.md:9
   s-3b6a96bea46960a6795be2549f518a5916f248d1dd6bd23ea7245d3656af8f28: sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
   s-1eebd62a5a2a79b9a3277793817725c80d738917c454f2de4a79082cbf7366fd: sources/knowledge/media-documents/documents/you-have-match/content.en.md:1-157
-  s-3de632d7973a5fabe27d30594fea9545187635e9679140d03b3600e601f8df11: sources/knowledge/media-documents/documents/you-have-match/content.en.md:63-79
+  s-69e00db9c875ee45bf3e0b995aed0f8559677bf18e83b4ee932e01d569c95dc7: sources/knowledge/media-documents/documents/you-have-match/content.en.md:47-79
   s-d8879999cbc6dfe90d9431685b111577cc05e1360fc5bb88be0f9fc43b5b47da: sources/knowledge/media-documents/documents/you-have-match/content.en.md:117-153
   s-86df65f96bf672a8ca51b939b9463144be64812aedae52e32c613eed3e91ed2d: sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
   s-2793e5dcc24f6ce05f1db0371529f2b00789f93c4787ba50b455616ba5a8e7c6: sources/knowledge/media-documents/documents/you-have-match/content.en.md:21
   s-443a3d316531dfde250815f889509464dfeb00afb3bbe17aba25564747d84487: sources/knowledge/media-documents/documents/you-have-match/content.en.md:121-127
+  s-e20fee36ac082490f73e9e12e26d4c936ac77ef6d6cdc3d1e1fd03512408fab4: sources/knowledge/media-documents/documents/you-have-match/content.en.md:35
   s-22bb12651ba7e73c2837360ed4003644b452ea5b7660225181ec71a18434ba1d: sources/knowledge/media-documents/documents/you-have-match/content.en.md:91-97
 statements:
 - id: asrp-media-you-have-match-interview-2024.asrp-does-not-build-neurointerfaces
@@ -128,7 +129,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-you-have-match-interview-2024.outside-voice-limits
-  revision: 3565a56d5f4df2fbd7ec838064e357aa6863a8e5696913a232930165ce072eb0
+  revision: 6cc7fc2600c60435501db52556815cd95a359de33093a869a28c11b929b2b9c9
   order:
   - id
   - claim
@@ -143,31 +144,44 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: 'Asked whether recorded rhythms could be stored and matched automatically across employers, Bernadotte answers
-      with limits: labelled data under identical conditions are needed; a repeated test "can be learned" so "a moment of cheating
-      arises"; "to create verifiable and falsifiable information about a person, the most complete labeling is necessary,
-      including external conditions"; "Automation is possible, but it still falls into the category of expert opinions."'
+    claim: 'Asked by Denis Banchenko whether brain rhythms of job candidates recorded during a team game could be stored and
+      matched automatically with teams of other employers, Alexandra Bernadotte answers that it is possible, with limits:
+      labelled data are needed, and "the more precise and identical the conditions, the better the result"; the test becomes
+      one "that can be learned", so "a moment of cheating arises"; "to create verifiable and falsifiable information about
+      a person, the most complete labeling is necessary, including external conditions"; "Automation is possible, but it still
+      falls into the category of expert opinions."'
     status: stated
     external: caveat
-    say_en: The outside neurotechnology founder told ASRP.media that a database of brain-state signatures would need fully
-      labelled, repeatable data and could be gamed by learning.
-    say_ru: Сторонняя основательница нейротехнологической компании сказала ASRP.media, что база «подписей» состояний мозга
-      потребует полностью размеченных воспроизводимых данных и её можно обмануть обучением.
+    say_en: Asked whether job candidates' recorded brain rhythms could be stored and matched to teams automatically, Alexandra
+      Bernadotte told ASRP.media (interview published 6 October 2024) that it is possible, but needs data labelled as completely
+      as possible, including external conditions, and that candidates could learn the "correct" reactions.
+    say_ru: На вопрос, можно ли хранить записанные ритмы мозга соискателей и автоматически подбирать по ним команду, Александра
+      Бернадотт ответила ASRP.media (интервью опубликовано 6 октября 2024 года), что это возможно, но нужна максимально полная
+      разметка данных, включая внешние условия, и что кандидаты могут научиться «правильным» реакциям.
   qualifiers:
     as_of: '2024-10-06'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-you-have-match-interview-2024.outside-voice-limits@2024-10-06
   measurement: {}
   evidence:
     source:
-      source_id: s-3de632d7973a5fabe27d30594fea9545187635e9679140d03b3600e601f8df11
+      source_id: s-69e00db9c875ee45bf3e0b995aed0f8559677bf18e83b4ee932e01d569c95dc7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-3b6a96bea46960a6795be2549f518a5916f248d1dd6bd23ea7245d3656af8f28
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -177,7 +191,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The statement that identical conditions are required was corrected to the speaker''s own
+      words (the more precise and identical the conditions, the better the result), and her answer that such matching is possible
+      was added. The quotable lines now give the speaker''s name and the question instead of a description of her role, and
+      no longer use "signatures" and "repeatable", which her answer to this question does not contain.'
 - id: asrp-media-you-have-match-interview-2024.science-repeatable-quote
   revision: 51ef68081eea49b1abcfb4463db41fd9f68890bf50e414f819dfbe1a9d68729c
   order:
@@ -215,9 +233,9 @@ statements:
     source:
       source_id: s-d8879999cbc6dfe90d9431685b111577cc05e1360fc5bb88be0f9fc43b5b47da
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -269,7 +287,7 @@ statements:
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -328,7 +346,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-you-have-match-interview-2024.risky-health
-  revision: 52b2629f80d51f483adb3a9a1e36e053381222b736a5fd07b4152445d4992af7
+  revision: b7cc0fd413928f504b2b0ff9c2dbac9ee18d70d1e470420d226d56c11cdb91ac
   order:
   - id
   - claim
@@ -343,6 +361,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: The piece discusses "porting the state of love" to help mothers with postpartum depression and a claim that the
       outside project can induce new synapses or neurons ("directed neuroplasticity"), with a tooltip saying the method can
@@ -355,7 +375,7 @@ statements:
       о депрессии и нейродегенерации принадлежат сторонней компании и беседе; не повторять.
   qualifiers:
     as_of: '2024-10-06'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: null
@@ -364,9 +384,16 @@ statements:
     source:
       source_id: s-443a3d316531dfde250815f889509464dfeb00afb3bbe17aba25564747d84487
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-e20fee36ac082490f73e9e12e26d4c936ac77ef6d6cdc3d1e1fd03512408fab4
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -376,7 +403,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer added: the tooltip "halt or reverse neurodegeneration" is at content.en.md:35,
+      outside the cited range 121-127; the text is unchanged.'
 - id: asrp-media-you-have-match-interview-2024.rng-ions
   revision: d6b2fa800c97cdd432e3ecf6c8bb80915704df0b4200bb58296bc8eefbb8235e
   order:
@@ -414,9 +443,9 @@ statements:
     source:
       source_id: s-22bb12651ba7e73c2837360ed4003644b452ea5b7660225181ec71a18434ba1d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -427,4 +456,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
-checksum: c6d8bb8e03e733d81a5c259642ae06b2c8f964bdb98c765d379f0dc878dcea84
+checksum: 2811805e02a70854d371190cbc61786430e9cbb570997f0907e23813ab5163f1

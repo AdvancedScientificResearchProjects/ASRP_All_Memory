@@ -13,8 +13,9 @@ facts:
   - sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml:11
   - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p4
   - sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p5
+  - https://api.crossref.org/works/10.15761/JBN.1000134
   as_of: '2023-03-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
   say_en: The Banchenko Algorithm was published in a paper the publisher dates 24 March 2023; Crossref lists the issue under
     2022.
@@ -22,5 +23,6 @@ facts:
     к 2022 году.
   supersedes: banchenko-algorithm.first-appearance@2023-03-24
   origin: sleep:B1
-  note: 'New version 2026-12-24: the open date conflict and the two later reports are now named.'
-  verified_by: agent:fullcheck-2026-12-24
+  note: 'New version 2026-12-24: the open date conflict and the two later reports are now named. New version 2026-12-25: One
+    open reference added at the end: the Crossref record of the paper, which carries the issue year 2022; the wording is unchanged.'
+  verified_by: agent:relready-2026-12-25

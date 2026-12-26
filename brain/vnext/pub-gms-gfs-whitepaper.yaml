@@ -12,18 +12,22 @@ sources:
   s-8cafd10e3a35f3b92b01e91862269f667fbc1471a0d29c1d24f639562374e9d7: https://api.crossref.org/works/10.31219/osf.io/yq5wt
   s-81449946fc11d9afa21f05b42da573d7b47ec15f292730d64fa6276a54356bce: https://api.osf.io/v2/preprints/yq5wt/
   s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184: sources/research-hub/metadata.yaml:518
+  s-553d4ffcb8eaf36b1720ec4ffd777ed2a452e785a9c0813e963f5f5919a3a884: sources/research-hub/metadata.yaml:520
   s-464d88541d6f916f3452f33e43a8e2168f2536e2fe9aa9d0881e49006fb59bcb: https://api.osf.io/v2/guids/p9khu/
   s-c0f066d694312f661d013fb22977133d091cd58c725aed402c2062a6b29ff8ae: https://api.datacite.org/dois/10.17605/osf.io/p9khu
   s-9e5ac09c1b34345e2bdbb6358198d4d1d2edbbaf5ff6f4a48456eb99af48814b: https://api.crossref.org/works/10.33140/JIBF.03.01.03
   s-3ceb6087edf811158a93e769180b339b00330dfaba28e2c115285d5c8f76388e: sources/ecosystem-map/docs/RESEARCH_AND_IP.md:90
   s-65bfcbb3cdbfd6d961a83d5665584fe7bc60d91445f0e5c3946a235c7fa4bd68: sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:45-47
   s-6c53a56abccf180e17d9826edaa2d97d26ebd8d2e3da88dbb9405687f4dec34c: sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
-  s-2d8444ec860c31ff004e8954578d5dec1d1b0633395c5e91bac38c597eb01c8c: https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L475
   s-5d6e41a65e7eeb46756dc2f5124107a5518d6249e02b6df761d5d3e86d148bc0: sources/research-hub/metadata.yaml:521
+  s-2d8444ec860c31ff004e8954578d5dec1d1b0633395c5e91bac38c597eb01c8c: https://github.com/AdvancedScientificResearchProjects/ASRP_ecosystem_marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md#L475
   s-1d4c5917da0833a3b781b4d87b318fd69f470f12810cd3b22d8f005f44769793: sources/ecosystem-map/README.md:475
+  s-0ebcdea58428625779b46db38d206b2b0c1353ccf0669b2dad261b1219582546: sources/research-hub/metadata.yaml:519
+  s-bbe13f78279faea3475f1f0662a467160758104dd086d4b202af31a1cb7ed97c: https://osf.io/yq5wt
+  s-4409b01dd5f3c08424b4c8415359c068cf7516cf4e8290bb251e46e0f9fc4cf2: sources/science-documents/tools/grounds.py:1102
 statements:
 - id: pub-gms-gfs-whitepaper.doi
-  revision: a48566c7d6e240ced864d13faa242ef4abf6294e3dd03e296af572913142534e
+  revision: 95415a8aa5aa6817d6f2bf2007242d7a4a5caf8e4d39bc18c1a86033de0983f7
   order:
   - id
   - claim
@@ -52,7 +56,7 @@ statements:
       10.17605/OSF.IO/P9KHU. Что он является версией журнальной статьи, не подтверждено.
   qualifiers:
     as_of: '2026-07-14'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     supersedes: null
     derived_from:
@@ -63,28 +67,34 @@ statements:
     source:
       source_id: s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8cafd10e3a35f3b92b01e91862269f667fbc1471a0d29c1d24f639562374e9d7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-81449946fc11d9afa21f05b42da573d7b47ec15f292730d64fa6276a54356bce
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-553d4ffcb8eaf36b1720ec4ffd777ed2a452e785a9c0813e963f5f5919a3a884
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -94,12 +104,14 @@ statements:
       author: unknown
       publisher: Opast Group LLC
       archive: unknown
-    verified_by: provenance-auditor
-    note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
-      resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is
-      private (ADR-0009 D4, A14).
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Checked 2026-12-25: the journal DOI resolves to the publisher''s PDF and has a Crossref
+      record (Opast Group LLC, online 2025-01-23); that record gives no relation to the OSF preprint. The ResearchGate number
+      is taken from the Research Hub registry (sources/research-hub/metadata.yaml:520); the ResearchGate page itself refuses
+      automated access (HTTP 403). Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that
+      held the copy is private (ADR-0009 D4, A14).'
 - id: pub-gms-gfs-whitepaper.p9khu-not-article-doi
-  revision: 5fbddab0466880b6d7138a59e74be5147ffdadbc82d8f0ba3d95ad864f24e977
+  revision: 7181f15d43e34c44d7814786353225430b9377f02160a8bed48514f84b730ba3
   order:
   - id
   - claim
@@ -113,6 +125,7 @@ statements:
   - say_ru
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: The DOI of the GMS/GFS journal article is 10.17605/OSF.IO/P9KHU.
     status: refuted
@@ -123,7 +136,7 @@ statements:
       журнале. У журнальной статьи свой DOI — 10.33140/JIBF.03.01.03 (запись Crossref).
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-12-21
   measurement: {}
@@ -131,42 +144,43 @@ statements:
     source:
       source_id: s-464d88541d6f916f3452f33e43a8e2168f2536e2fe9aa9d0881e49006fb59bcb
       relation: cited
-      support: not_supported
+      support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-c0f066d694312f661d013fb22977133d091cd58c725aed402c2062a6b29ff8ae
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-9e5ac09c1b34345e2bdbb6358198d4d1d2edbbaf5ff6f4a48456eb99af48814b
       relation: cited
-      support: not_supported
+      support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-3ceb6087edf811158a93e769180b339b00330dfaba28e2c115285d5c8f76388e
       relation: cited
-      support: not_supported
+      support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-65bfcbb3cdbfd6d961a83d5665584fe7bc60d91445f0e5c3946a235c7fa4bd68
       relation: cited
-      support: not_supported
+      support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     note: The claim now keeps the false wording itself, as status refuted requires; it stood in the ecosystem map until its
-      commit d22a2c86 (the map now gives the article DOI and calls P9KHU an OSF registration), and the Research Hub note says
-      the DOI was attached by mistake.
+      commit 85b970d of 2026-12-24 (the map now gives the article DOI and calls P9KHU an OSF registration), and the Research
+      Hub note says the DOI was attached by mistake.
+    verified_by: agent:relready-2026-12-25
 - id: pub-gms-gfs-whitepaper.published-2025-01
   revision: a7d8ce3695d60acb7718b3c508479a353053440e479cf3c2e48d14fdca264151
   order:
@@ -230,7 +244,7 @@ statements:
       archive: unknown
     venue: Journal of Investment, Banking and Finance
 - id: pub-gms-gfs-whitepaper.submit-accept-2024-12
-  revision: 93a2e17b49cddddd34b6d86878adc8fc10b1990b754f9034ca08e37d97cd2073
+  revision: fe53607573a385d72dde1eb1026725c925d95f3a1962cc4a38638889e66a7646
   order:
   - id
   - claim
@@ -245,32 +259,39 @@ statements:
   - say_ru
   - supersedes
   - note
+  - verified_by
   assertion:
-    claim: Whitepaper (Paper 1) submitted 2024-12-11, accepted 2025-01-13, published 2025-01.
+    claim: The GMS/GFS whitepaper was submitted 2024-12-11, accepted 2025-01-13, published 2025-01.
     status: stated
     external: caveat
     say_en: The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025.
     say_ru: Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: pub-gms-gfs-whitepaper.submit-accept-2024-12@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-b73d121586ee84879e69c4bb9f6c991872a496b60421e801de24639189866184
+    - source_id: s-6c53a56abccf180e17d9826edaa2d97d26ebd8d2e3da88dbb9405687f4dec34c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-5d6e41a65e7eeb46756dc2f5124107a5518d6249e02b6df761d5d3e86d148bc0
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -280,10 +301,13 @@ statements:
       author: unknown
       publisher: Opast Group LLC
       archive: unknown
-    note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14).
+    note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+      (ADR-0009 D4, A14). New version 2026-12-25: The label ''(Paper 1)'' was removed from the claim, as no cited public source
+      uses it (the hub card gives this paper registry row 3); pointer sources/research-hub/metadata.yaml:518 -> 521 (publication
+      month), and page 1 of the hub PDF added for the submission and acceptance dates.'
+    verified_by: agent:relready-2026-12-25
 - id: pub-gms-gfs-whitepaper.marketing-date-oct-2024
-  revision: f208aed61a116ba9cb1d1e1d6a1baaae929f110aff101d2f7589119c7de10668
+  revision: 38749e9b8a8d20365fde9dd25b337ea95681498cab95a563eb50fc8532600387
   order:
   - id
   - claim
@@ -299,23 +323,27 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: The marketing hub's credentials timeline, at its commit d22a2c86, dates the GMS/GFS whitepaper "Oct 2024"; the
-      Research Hub registry, which owns publication dates (ADR-0013), dates it 2025-01, and the DOI record gives submission
-      2024-12-11, acceptance 2025-01-13. The timeline now lists "Oct 2024, Preprint · GMS/GFS" and "Jan 2025, Journal pub.
-      · JIBF". The memory follows the Research Hub and the DOI record for the article.
+      Research Hub registry, which owns publication dates (ADR-0013), dates it 2025-01, the DOI record gives publication on
+      2025-01-23, and page 1 of the article gives submission 2024-12-11, acceptance 2025-01-13, publication 2025-01-23. The
+      OSF preprint that the registry row links (osf.io/yq5wt) was published on 2024-10-07. The timeline now lists "Oct 2024,
+      Preprint · GMS/GFS" and "Jan 2025, Journal pub. · JIBF". The memory follows the Research Hub and the DOI record for
+      the article.
     status: stated
     external: 'no'
-    say_en: The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024). The marketing timeline now
-      gives October 2024 for a preprint only; neither the Research Hub nor the DOI record confirms that preprint date.
-    say_ru: Whitepaper GMS/GFS опубликован в январе 2025 года (подан 11 декабря 2024). В хронологии маркетингового хаба октябрь
-      2024 теперь указан только для препринта; ни Research Hub, ни запись DOI эту дату препринта не подтверждают.
+    say_en: 'The GMS/GFS whitepaper was published as a journal article on 23 January 2025 (submitted 11 December 2024). October
+      2024 is the date of its preprint: the OSF record gives 7 October 2024. Do not give October 2024 as the date of the journal
+      article.'
+    say_ru: 'Whitepaper GMS/GFS опубликован как журнальная статья 23 января 2025 года (подан 11 декабря 2024). Октябрь 2024
+      — это дата препринта: в записи OSF стоит 7 октября 2024 года. Не называйте октябрь 2024 датой журнальной статьи.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: pub-gms-gfs-whitepaper.marketing-date-oct-2024@2026-12-21
+    supersedes: pub-gms-gfs-whitepaper.marketing-date-oct-2024@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -323,26 +351,50 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-5d6e41a65e7eeb46756dc2f5124107a5518d6249e02b6df761d5d3e86d148bc0
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-9c61753bd62aca75d74430f0cf6ad5443e9dd53b854224da03282fd7e587bad4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-1d4c5917da0833a3b781b4d87b318fd69f470f12810cd3b22d8f005f44769793
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-6c53a56abccf180e17d9826edaa2d97d26ebd8d2e3da88dbb9405687f4dec34c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0ebcdea58428625779b46db38d206b2b0c1353ccf0669b2dad261b1219582546
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bbe13f78279faea3475f1f0662a467160758104dd086d4b202af31a1cb7ed97c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4409b01dd5f3c08424b4c8415359c068cf7516cf4e8290bb251e46e0f9fc4cf2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -353,5 +405,8 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     note: 'New version 2026-12-24: the timeline separates the preprint from the journal article; the old wording is cited
-      at the commit where it stands.'
-checksum: e03b8c7ebd5d74b2fccab438d877fe30f754595a41427f52c309a5a6abbc85dc
+      at the commit where it stands. New version 2026-12-25: Say_* no longer calls the October 2024 preprint date unconfirmed:
+      the OSF record linked in the Research Hub row gives 2024-10-07; submission and acceptance dates are attributed to page
+      1 of the article, not to the DOI record, which gives only the publication date 2025-01-23.'
+    verified_by: agent:relready-2026-12-25
+checksum: 382bf71fd5367609a88c92c84548475a1513544b494d2570112deed05c44efde

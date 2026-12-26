@@ -10,13 +10,17 @@ metadata:
 sources:
   s-8e73c22b34f34efe8b45f7eb2f33d42901a5fa35125b82c1682f013d577ac660: https://api.osf.io/v2/nodes/jgt3h/
   s-e39bb6efe516daaf2ca921625ac4816d3de762416c598cc7032f11a92cce2e4a: https://doi.org/10.17605/OSF.IO/JGT3H
+  s-ddc88eaddcdb984d7a3526a555fb7135c6405d798fda92ec8ebc7797f41b00b9: https://api.osf.io/v2/nodes/jgt3h/registrations/
+  s-afa91d96a8fe99a3154160df4e6c7a9bf877242801fa7337ea87171ae566cf3a: sources/ecosystem-map/docs/ECOSYSTEM.md:174
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
-  s-7cbc85af5fc4ec6b0f6f9520f9e24542791b1a4624e8c3b3cbbff048c08069ab: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:17
+  s-fb5591a2404b4ab00b278701ed2ca03b6fdc3538a009cc10d2370ec2276dd8e2: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:19
+  s-cae5233f31bf064c0eb3d3ff1b16209de40795ee0c6c7af99a94f350efef2999: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:39
+  s-e8a438bc3760b8f4eb61ec30c4686fd5177d728e98c2c95387c62b1562543099: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:95
   s-050696b15506bf94f104123e1d127e61090f3867cc0d4a7688de75cb520fd246: sources/research-hub/docs/families/hyperbolic-field.md:42
   s-3c8d5867b510114cd7f7d3d9cc5d82ceed8e356f89a9e091d1c8fb76b2c95754: sources/ecosystem-map/README.md:337
 statements:
 - id: hyperbolic-plants.osf-prereg-jgt3h
-  revision: b9d05b704edef8e1acbc04854b2a23acdde5cd95117bf24d9c8fd74ca283bc17
+  revision: 7cd76f32f6b9f5622d8cb0a1e07bb062eae1764f612f51972336cebcb7a73576
   order:
   - id
   - claim
@@ -30,41 +34,58 @@ statements:
   - say_ru
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: OSF pre-registration osf.io/Jgt3h = 10.17605/OSF.IO/JGT3H for the plants/fish-caviar studies (declared 2026-04-22)
       is a pre-registration, not a publication; its existence is confirmed (resolves 200, direct-verify 2026-07-14).
     status: refuted
     external: caveat
-    say_en: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation
-      study; no registration identifier for the plants study is documented.
-    say_ru: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей;
-      идентификатор регистрации для исследования растений не задокументирован.
+    say_en: 'osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation
+      study. As of 25 December 2026 it had 0 registrations attached, and no registration identifier for the plants study is
+      documented: none for plants appears in the public OSF lists of its six listed contributors, and ASRP''s ecosystem map
+      mentions one for plants only as planned for 22 April 2026.'
+    say_ru: 'osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей.
+      Идентификатор регистрации для исследования растений не задокументирован: на 25 декабря 2026 года к проекту не приложено
+      ни одной, в открытых списках OSF шести указанных в нём участников исследование растений не названо, а карта экосистемы
+      ASRP упоминает её для растений только как запланированную на 22 апреля 2026 года.'
   qualifiers:
     as_of: '2026-04-22'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
-    supersedes: hyperbolic-plants.osf-prereg-jgt3h@2026-07-14
+    supersedes: hyperbolic-plants.osf-prereg-jgt3h@2026-04-22
   measurement: {}
   evidence:
     source:
       source_id: s-8e73c22b34f34efe8b45f7eb2f33d42901a5fa35125b82c1682f013d577ac660
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-e39bb6efe516daaf2ca921625ac4816d3de762416c598cc7032f11a92cce2e4a
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ddc88eaddcdb984d7a3526a555fb7135c6405d798fda92ec8ebc7797f41b00b9
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-afa91d96a8fe99a3154160df4e6c7a9bf877242801fa7337ea87171ae566cf3a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -74,10 +95,13 @@ statements:
       Chrono-Regulatory Effects of Hyperbolic Field Modulation on Saccharomyces cerevisiae Fermentation Dynamics, created
       2026-03-28) contradicts the pre-registration claim; see hyperbolic-field.osf-jgt3h-live-2026-11-20. Round 4 recheck
       2026-12-21: the date 2026-04-22 is not a registration date; the project was created 2026-03-28 and its DOI registered
-      2026-04-10 (DataCite), which does not certify a pre-registration of the plants study. Matches the astra edit, no wording
-      change.'
+      2026-04-10 (DataCite), which does not certify a pre-registration of the plants study. Wording changed 2026-12-25: the
+      negative now says what was searched on that day (the project''s own registration list, which is empty, and the public
+      OSF registration lists of its six listed contributors, where no title names a plants study); 2026-04-22 is the planned
+      date given in the ecosystem map.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-plants.pilot-data-lives-in-agricultural
-  revision: f066859261dff8c7af88473d2029bda38210b595cb1d1d0c24721a9e8837bda5
+  revision: d7f4b31182d23a0061a19910b01c62d524e2a4d54cba30e382f1e8e5e3ee189d
   order:
   - id
   - claim
@@ -94,19 +118,27 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: All plant material found in the memory on 2026-11-20 (tray photos, the radish frame, experiment 29, broccoli microscopy)
-      sits in the agricultural study repository; no file is attributed to a separate 'Plants Study'. Whether the two names
-      mean one study is recorded as open elsewhere in the memory.
+    claim: The plant photographs and microscopy found in the memory on 2026-11-20 (tray photos, the radish frame, experiment
+      29, broccoli microscopy) sit in the agricultural study repository; no file there is attributed to a separate 'Plants
+      Study'. The kale and radish harvest biomass is reported in the combined article 10.66082/asrp-2026-003, not in that
+      repository's description of its pilot data. Whether the two names mean one study is recorded as open elsewhere in the
+      memory.
     status: stated
     external: caveat
-    say_en: On 20 November 2026 all plant material found in memory was in the agricultural study repository. Whether that
-      study and the "Plants Study" are the same remains open.
-    say_ru: На 20.11.2026 все найденные в памяти материалы о растениях лежали в репозитории аграрного исследования. Одно ли
-      это исследование с «Plants Study», не установлено.
+    say_en: The ASRP plant photographs and microscopy found as of 20 November 2026 (tray photos, a radish frame, germination
+      experiment 29, broccoli microscopy) are in the repository of the Hyperbolic Field Agricultural Study. The kale and radish
+      harvest biomass is reported separately, in a published ASRP article. Whether that study and the "Hyperbolic Field Plants
+      Study" are the same remains open.
+    say_ru: Фотографии и микроскопия растений ASRP, найденные на 20 ноября 2026 года (фото лотков, кадр с редисом, эксперимент
+      29 по проращиванию, микроскопия брокколи), лежат в репозитории аграрного исследования Hyperbolic Field Agricultural
+      Study. Биомасса урожая кейла и редиса приведена отдельно, в опубликованной статье ASRP. Одно ли это исследование с «Hyperbolic
+      Field Plants Study», не установлено.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: hyperbolic-plants.pilot-data-lives-in-agricultural@2026-11-20
@@ -116,11 +148,30 @@ statements:
   measurement: {}
   evidence:
     source:
-      source_id: s-7cbc85af5fc4ec6b0f6f9520f9e24542791b1a4624e8c3b3cbbff048c08069ab
+      source_id: s-fb5591a2404b4ab00b278701ed2ca03b6fdc3538a009cc10d2370ec2276dd8e2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-cae5233f31bf064c0eb3d3ff1b16209de40795ee0c6c7af99a94f350efef2999
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e8a438bc3760b8f4eb61ec30c4686fd5177d728e98c2c95387c62b1562543099
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-050696b15506bf94f104123e1d127e61090f3867cc0d4a7688de75cb520fd246
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -130,9 +181,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "All plant material" -> photographs and microscopy, because the kale and radish biomass
+      is reported in the combined article and is absent from the pilot page; pointer PILOT.md:17 (closing tag) -> :19.'
 - id: hyperbolic-plants.current-status
-  revision: c4e9d3eb4d9cd543d0997dbed6619e175bebc74186e2569771bb8707c6b2fbe8
+  revision: f608156b54759e8f278fadae328b269b0397f03b32adb34034b61e00db89aedf
   order:
   - id
   - claim
@@ -146,39 +199,46 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: 'Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record
-      whether it was made.'
+    claim: 'For the Hyperbolic Field Plants Study only a plan is documented: an OSF pre-registration was planned for 2026-04-22
+      and the Research Hub does not record whether it was made.'
     status: proven
     external: caveat
-    say_en: 'Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record
-      whether it was made.'
-    say_ru: 'Задокументирован только план: предрегистрация намечалась на 2026-04-22, и Research Hub не записывает, состоялась
+    say_en: 'For ASRP''s Hyperbolic Field Plants Study, the Research Hub and the ecosystem map show only a plan as of 24 December
+      2026: an OSF pre-registration was planned for 22 April 2026, and the Research Hub does not record whether it was made.'
+    say_ru: 'По исследованию растений ASRP (Hyperbolic Field Plants Study) в Research Hub и на карте экосистемы на 24 декабря
+      2026 г. есть только план: предрегистрация на OSF намечалась на 22 апреля 2026 г., и Research Hub не записывает, состоялась
       ли она.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: hyperbolic-plants.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-050696b15506bf94f104123e1d127e61090f3867cc0d4a7688de75cb520fd246
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-3c8d5867b510114cd7f7d3d9cc5d82ceed8e356f89a9e091d1c8fb76b2c95754
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: 8d31dc94bdcd2b6fa94a3ed87ebace0387789615bfc8bb27777d7e7216663fa3
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The study, the places searched and the date are now named, so that the line is not read
+      as covering all ASRP work on plants; the registry entries found in the git history of the Hub and of the ecosystem map
+      give only the same planned or declared date.'
+checksum: 34091dfe57c79a97008f8d546d2a45607bcab2e914b4bb5e625f033e2a8b8144

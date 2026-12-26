@@ -2,8 +2,9 @@ entity: asrp-tech
 visibility: public
 facts:
 - id: asrp-tech.contacts-address-404-2026-12-24
-  claim: 'The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and
-    again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.'
+  claim: 'The contact address asrp.tech/contacts, given in the ASRP ecosystem map, does not open: it returned error 404 on
+    17 November 2026, and the map marks the link as unavailable as of 24 December 2026. The map also names the email info@asrp.tech;
+    whether that mailbox is monitored was not tested.'
   status: stated
   provenance:
     author: ASRP
@@ -14,42 +15,67 @@ facts:
   - sources/ecosystem-map/docs/PARTNERSHIPS_AND_TERMS.md:50
   - sources/ecosystem-map/docs/PARTNERSHIPS_AND_TERMS.md:62
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: 'The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and
-    again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.'
-  say_ru: 'Адрес для связи asrp.tech/contacts из карты экосистемы не открывается: ошибка 404 17 ноября и снова 24 декабря
-    2026 года. В карте указана и почта info@asrp.tech; читают ли этот ящик, не проверяли.'
-  supersedes: null
+  say_en: 'The contact address asrp.tech/contacts, given in the ASRP ecosystem map, does not open: it returned error 404 on
+    17 November 2026, and the map marks the link as unavailable as of 24 December 2026. The map also names the email info@asrp.tech;
+    whether that mailbox is monitored was not tested.'
+  say_ru: 'Адрес для связи asrp.tech/contacts из карты экосистемы ASRP не открывается: 17 ноября 2026 года он вернул ошибку
+    404, а по состоянию на 24 декабря 2026 года карта помечает ссылку как недоступную. В карте указана и почта info@asrp.tech;
+    читают ли этот ящик, не проверяли.'
+  supersedes: asrp-tech.contacts-address-404-2026-12-24@2026-12-24
   origin: agent:2026-12-24
-  note: 'Checked on 2026-12-24 for /contacts, /en/contacts and /ru/contacts: 404 each. The rest of the site was not tested
-    here.'
+  note: 'New version 2026-12-25: The map gives the error code 404 only for 17 November 2026; for 24 December 2026 it says
+    that the link is unavailable, without a code. A separate request on 2026-12-25 returned 404 for /contacts, /en/contacts
+    and /ru/contacts; the rest of the site was not tested.'
+  verified_by: agent:relready-2026-12-25
 - id: asrp-tech.public-partner-count
-  claim: The collaborations page lists 9 public partners (was 7; Waverox and NeuroSputnik were added 2026-07-14 because they
-    were on the site but missing in the registry).
+  claim: 'The asrp.tech collaborations page has nine entries (read 2026-12-25; the same nine in the archived copy of 2026-08-07):
+    Neiry; Medical Center ''Strategy''; Rebis; Woolf University; OSNOVA GmbH; Tesla for Business Partner Program; DARPA; Neiry
+    / Waverox; Rebis / NeuroSputnik / Strategy. The last two repeat names listed above and add Waverox and NeuroSputnik; the
+    Tesla and DARPA entries say that ASRP is accredited in the Tesla for Business program and in the DARPA BAA system; this
+    is the page''s own statement.'
   status: proven
   source: closed ASRP materials
   also:
   - https://asrp.tech/en/collaborations
-  as_of: '2026-07-14'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
+  - https://web.archive.org/web/20260807114259/https://asrp.tech/en/collaborations
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: ok
-  say_en: ASRP lists nine public partners on its collaborations page.
-  say_ru: ASRP указывает девять публичных партнёров на странице сотрудничества.
-  supersedes: null
+  say_en: The ASRP collaborations page has nine entries (read on 25 December 2026), not nine separate partners. Two of them
+    repeat names already listed and add Waverox and NeuroSputnik; in the Tesla and DARPA entries the page says that ASRP is
+    accredited in a Tesla business program and in a DARPA system, which is ASRP's own statement.
+  say_ru: На странице сотрудничества ASRP девять карточек (прочитано 25 декабря 2026 года), а не девять отдельных партнёров.
+    Две из них повторяют уже названные организации и добавляют Waverox и NeuroSputnik; в карточках Tesla и DARPA страница
+    пишет, что ASRP аккредитована в программе Tesla для бизнеса и в системе DARPA, — это собственное утверждение ASRP.
+  supersedes: asrp-tech.public-partner-count@2026-07-14
+  note: 'New version 2026-12-25: ''Nine public partners'' → nine entries, two of which repeat names and two of which describe
+    accreditation; the history (was 7, two added 2026-07-14) removed, it has no source; the live page is now the source.'
 - id: asrp-tech.events-page-gfs-hackathon-demonstration
-  claim: The asrp.tech events page lists the 2025-09-11 Berlin Theta hackathon as a GFS demonstration ('Showcasing GFS at
-    the Hackathon') with six participants and no award listed.
+  claim: The asrp.tech events page lists 'Showcasing GFS at the Hackathon', Berlin, 11 September 2025. The page text does
+    not name the hackathon; the title of the recording it links to names Theta Network. The archived copy of 2026-07-12 shows
+    six event members, the live page on 2026-12-25 five; neither mentions an award for this event.
   status: proven
   source: closed ASRP materials
-  as_of: '2026-07-09'
-  checked: '2026-11-20'
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
   external: ok
-  say_en: The asrp.tech events page lists a GFS demonstration at a Berlin hackathon. The page lists no award.
-  say_ru: На странице событий asrp.tech указан показ GFS на хакатоне в Берлине. О награде на странице не сообщается.
+  say_en: The asrp.tech events page lists a GFS demonstration at a hackathon in Berlin on 11 September 2025. As of 25 December
+    2026 the page mentions no award for it.
+  say_ru: На странице событий asrp.tech указан показ GFS на хакатоне в Берлине 11 сентября 2025 года. На 25 декабря 2026 года
+    о награде за него на странице не сообщается.
   supersedes: asrp-tech.events-page-gfs-hackathon-demonstration@2026-07-09
   origin: agent:2026-12-21
+  also:
+  - https://web.archive.org/web/20260712081219/https://asrp.tech/en/events
+  - https://asrp.tech/en/events
+  - https://www.youtube.com/watch?v=8ubUtSxpi-g
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Six participants dated to the July copy (five on the live page on 2026-12-25); Theta Network
+    attributed to the linked recording, the page itself does not name it; the statement on no award is dated; public archived
+    and live pages added as sources.'
 - id: asrp-tech.site-journal-called-peer-reviewed
   claim: The asrp.tech projects page (crawl 2026-07-09) lists "ASRP.science - Peer-reviewed scientific journal and research
     platform". The memory's standing rule is that the journal is self-published and peer review is not documented.
@@ -85,55 +111,88 @@ facts:
 - id: asrp-tech.site-collaborations-listed
   claim: 'The asrp.tech collaborations page lists as partners: a portable-EEG maker (for Arcanum12th course monitoring), the
     Tomsk centre "Strategy" (stress method), Rebis (ASRP.art, Global Mental System), Woolf University, a further company,
-    and two programme registrations (a Tesla business partner programme and the DARPA BAA system). The media interviews of
-    2024 are the only narrative evidence for the first three in this corpus; no agreement text is in the site content.'
+    a neuroresearch laboratory (listed only in a joint entry with Rebis and "Strategy"), and two programme registrations (a
+    Tesla business partner programme and the DARPA BAA system). ASRP.media interviews of 2024 also mention the first three;
+    for "Strategy" there are also a press article of 2024-06-10 and a 2024 journal article co-authored by Irina Grivtsova.
+    The page itself shows no agreement text.'
   status: stated
   provenance: {"author": "unknown", "publisher": "asrp.tech", "archive": "unknown"}
   source: https://asrp.tech/en/collaborations
   as_of: '2026-07-09'
-  checked: '2026-12-20'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: Partner list on asrp.tech is the site's own statement; a campaign page should name a partner only with a document
     or the partner's consent.
   say_ru: Список партнёров на asrp.tech — заявление самого сайта; на странице кампании партнёра называть только при наличии
     документа или его согласия.
-  supersedes: null
+  supersedes: asrp-tech.site-collaborations-listed@2026-07-09
   origin: agent:2026-11-20
+  also:
+  - sources/knowledge/media-documents/documents/you-have-match/content.en.md:9
+  - sources/knowledge/media-documents/documents/you-have-match/content.en.md:11
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:47
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p8
+  note: 'New version 2026-12-25: Removed "the only narrative evidence": a press article and a journal article of 2024 also
+    describe the work with "Strategy"; "no agreement text in the site content" narrowed to the page read on 2026-12-25; references
+    added. New version 2026-12-25: Removed "the only narrative evidence": a press article and a journal article of 2024 also
+    describe the work with "Strategy"; "no agreement text in the site content" narrowed to the page read on 2026-12-25; references
+    added. Also: The partner list lacked one partner: a neuroresearch laboratory that the page names in a joint entry with
+    Rebis and "Strategy" is added.'
 - id: asrp-tech.site-about-scope
-  claim: The asrp.tech about page says ASRP "unites alternative media, research institutes and educational institutions" and
-    lists focus areas including "xenobiology", "cryptobiology, cryptophysics", "sciences of lost civilizations" and "esoteric
-    knowledge through modern academic perspectives". Its "They talk about us" carousel (about ten press titles and a "View
-    all mentions" link) was deliberately not captured in the site content and lives in the press archive.
+  claim: The asrp.tech about page says "We unite alternative media, research institutes and educational institutions", names
+    among its areas of interest "xenobiology" and "the sciences of lost civilizations", and says that ASRP also turns to "cryptobiology,
+    cryptophysics" and "esoteric and occult knowledge, considering them through the prism of modern academic views" (same
+    wording in the archived copy of 2026-07-12 and on the live page on 2026-12-25). Its "They talk about us" carousel (ten
+    press titles and a "View all mentions" link in the copy of 2026-07-12, not found on the live page on 2026-12-25) was deliberately
+    not captured in the site content and lives in the press archive.
   status: proven
   source: closed ASRP materials
   also:
-  - closed ASRP materials
-  as_of: '2026-07-09'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  - https://web.archive.org/web/20260712081857/https://asrp.tech/en/about
+  - https://asrp.tech/en/about
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines,
-    including esoteric knowledge read through an academic lens.
-  say_ru: На asrp.tech ASRP называет себя международной исследовательской группой на стыке дисциплин, включая эзотерическое
-    знание в академической оптике.
-  supersedes: null
+  say_en: On its about page (read on 25 December 2026) ASRP calls itself an international research group working at the intersection
+    of disciplines, and says it also turns to esoteric and occult knowledge, "considering them through the prism of modern
+    academic views".
+  say_ru: На странице «О нас» сайта asrp.tech (прочитана 25 декабря 2026 года) ASRP называет себя международной исследовательской
+    группой на стыке дисциплин и пишет, что обращается также к эзотерическому и оккультному знанию, рассматривая его через
+    призму современных академических взглядов.
+  supersedes: asrp-tech.site-about-scope@2026-07-09
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Two paraphrases stood in quotation marks as the page''s words; replaced with the exact words
+    of the page; the carousel is dated (present 2026-07-12, not on the live page 2026-12-25); public archived and live pages
+    added.'
 - id: asrp-tech.site-events-2025-2026
-  claim: 'Events page (crawl 2026-07-09): GFS shown at the Theta Network hackathon, Berlin, 2025-09-11; GITEX AI Central Asia
-    & Caucasus, Almaty, 4-5 May 2026; a Berlin session on UAP on 2026-05-21; an entrepreneurs'' camp in Moldova, 5-7 June
-    2026. The two BlockJam interviews on ASRP.media come from the Berlin hackathon.'
+  claim: 'Events page (crawl 2026-07-09): GFS shown at a hackathon in Berlin, 2025-09-11 (the page says only "the Hackathon";
+    the title of the linked recording names Theta Network); GITEX AI Central Asia & Caucasus, Almaty, 4-5 May 2026; a Berlin
+    session on UAP on 2026-05-21; an entrepreneurs'' camp in Moldova, Traktor CAMP 6, 5-7 June 2026. The two BlockJam interviews
+    on ASRP.media come from the Berlin hackathon.'
   status: proven
   source: closed ASRP materials
   also:
   - https://asrp.tech/en/events
+  - https://web.archive.org/web/20260712081219/https://asrp.tech/en/events
+  - https://www.youtube.com/watch?v=8ubUtSxpi-g
+  - sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3
+  - sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:3
   as_of: '2026-07-09'
-  checked: '2026-11-21'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The asrp.tech events page lists a GFS demonstration at the Theta Network hackathon in Berlin in September 2025.
-  say_ru: На странице событий asrp.tech указан показ GFS на хакатоне Theta Network в Берлине в сентябре 2025 года.
+  say_en: The asrp.tech events page lists a GFS demonstration at a hackathon in Berlin on 11 September 2025; the title of
+    the recording it links to names Theta Network.
+  say_ru: На странице событий asrp.tech указан показ GFS на хакатоне в Берлине 11 сентября 2025 года; Theta Network названа
+    в заголовке видеозаписи, на которую ведёт страница.
   supersedes: asrp-tech.site-events-2025-2026@2026-07-09
   origin: agent:2026-12-21
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The page does not name Theta Network, the linked recording does; references for the recording,
+    the archived page of 2026-07-12 and the two BlockJam interviews added.'
 - id: asrp-tech.about-podcast-embed-2026-11-21
   claim: The live asrp.tech about page (2026-11-21) carries an embedded audio player titled "Podcast about ASRP" with no episode
     title, outlet or date visible; no "They talk about us" press block is rendered on the page.
@@ -143,13 +202,18 @@ facts:
   also:
   - closed ASRP materials
   as_of: '2026-11-21'
-  checked: '2026-11-21'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The about page has a podcast player about ASRP; its source and date are not shown.
-  say_ru: На странице «О нас» есть плеер подкаста об ASRP; источник и дата не указаны.
-  supersedes: null
+  say_en: On 21 November 2026 the asrp.tech about page had an audio player titled "Podcast about ASRP"; the page showed no
+    episode title, outlet or date for it.
+  say_ru: На 21 ноября 2026 года на странице «О нас» сайта asrp.tech был аудиоплеер «Подкаст об ASRP»; название выпуска, издание
+    и дата на странице не указаны.
+  supersedes: asrp-tech.about-podcast-embed-2026-11-21@2026-11-21
   origin: agent:2026-11-21
   basis: web page (fetched 2026-11-21)
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Say_en and say_ru now carry the date of the check, 21 November 2026, and the player title;
+    the page showed the same on 2026-12-25.'
 - id: asrp-tech.current-status
   claim: The site is online; its project page opened at the check.
   status: stated

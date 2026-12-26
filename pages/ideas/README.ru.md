@@ -16,7 +16,7 @@ generated: tools/build_public.py
 
 # Идеи
 
-Нейронов видов `idea`, `concept`, `method`: 26. Числа — публичные факты по статусам.
+Нейронов видов `idea`, `concept`, `method`: 24. Числа — публичные факты по статусам.
 
 Под именем — состояние самого нейрона, как оно записано в памяти; «не установлено» значит, что состояние не записано.
 
@@ -29,7 +29,7 @@ generated: tools/build_public.py
 | Версия «ответа на Аресибо»<br>не установлено | 5 | ■ 0 · □ 5 · ┄ 0 · ✕ 0 |
 | [Алгоритм Банченко](../projects/banchenko-dream-research.md) (EN)<br>не установлено | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
 | Концепция «ячейки сновидений» Блохина<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Channel-19 / Channel-21 taxonomy<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Классификация каналов 19 и 21<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Метод диагностики и коррекции стресса Гривцовой<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Теория гиперболического поля<br>не установлено | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
 | Гипотеза «мозг как антенна H-поля»<br>действует | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
@@ -38,8 +38,8 @@ generated: tools/build_public.py
 | Quantum Resistant Ledger<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Sealed Log<br>запланировано | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | SPR — платформа считывания реакций<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Temporal-desynchronization hypothesis<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Three-Dimensional Time framework<br>не установлено | 4 | ■ 2 · □ 1 · ┄ 1 · ✕ 0 |
+| Гипотеза временной десинхронизации<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Модель трёхмерного времени Kletetschka<br>не установлено | 4 | ■ 2 · □ 1 · ┄ 1 · ✕ 0 |
 
 ## `concept` (8)
 
@@ -56,20 +56,18 @@ generated: tools/build_public.py
 | study hub<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | study-репо (термин памяти)<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 
-## `method` (4)
+## `method` (2)
 
 Статусы: ■ задокументировано · □ заявлено · ┄ открыто · ✕ опровергнуто.
 
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
-| DOHOO — multi-platform publisher class<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| Pinterest hourly-automation<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | Общий инструментарий исследований<br>действует | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
-| Vidrush — AI production class<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Vidrush — класс инструментов для производства материалов с ИИ<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-24**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-26**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

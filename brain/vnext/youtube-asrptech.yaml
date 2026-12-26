@@ -10,11 +10,11 @@ metadata:
 sources:
   s-bab493d82f9c31c930b34063170b77fcdd6659980aa556115094cabc68c8418f: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:174
   s-5971c7cb90138fa505b90bc45de0f25aa6b315e7d60eaa16a0b946ae058e08a9: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:215
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-19eb8ea16c8c51df5702b4474bfa35537a7d3830e17556fc9735518d27c3bd37: https://www.youtube.com/@ASRPtech
+  s-dace6647d7db3f3ca7e434c61fc7369ca528b11c05e2f681de514f8d6ed66695: https://www.youtube.com/feeds/videos.xml?channel_id=UCw0b4VUpT1hUwrPq0iinuug
 statements:
 - id: youtube-asrptech.main-reach
-  revision: f87bac48077ccc354194932288130f7ea3d52fc75fcb9a56c9ebe8067712a541
+  revision: c11c0549e8c5109c117746582ada51930a4502eee040fe3ddf09b12042f1516b
   order:
   - id
   - claim
@@ -39,7 +39,7 @@ statements:
     say_ru: Основной YouTube ASRP заявляет 447 подписчиков и 22 видео (самоотчёт, 2026-Q2).
   qualifiers:
     as_of: '2026-06-30'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: youtube-asrptech.main-reach@2026-06-30
   measurement: {}
@@ -47,22 +47,16 @@ statements:
     source:
       source_id: s-bab493d82f9c31c930b34063170b77fcdd6659980aa556115094cabc68c8418f
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-5971c7cb90138fa505b90bc45de0f25aa6b315e7d60eaa16a0b946ae058e08a9
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
-      level: LEVEL_U
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -72,10 +66,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: "lives nowhere else" is not in the source.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-24: "lives nowhere else" is not in the source. 2026-12-25: text unchanged; the reference that
+      a reader could not open is removed, because lines 174 and 215 of the public map carry the whole claim.'
 - id: youtube-asrptech.current-status
-  revision: c894a97e123ab2f92c57940b26f4aaf0facfc48d968fc26abebfff34e793af8e
+  revision: 3243b1973eddecb1acfb12349bf93be8e7d9b86f561949bf187aea2bfd88ece4
   order:
   - id
   - claim
@@ -89,26 +84,36 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'The channel publishes: its newest video at the check was dated 2026-06-07.'
+    claim: The YouTube channel @ASRPtech has published videos; at the check on 2026-12-24 the newest one was dated 2026-06-07.
     status: stated
     external: caveat
-    say_en: 'The channel publishes: its newest video at the check was dated 2026-06-07.'
-    say_ru: 'Канал публикует: самое новое видео при проверке датировано 2026-06-07.'
+    say_en: The YouTube channel @ASRPtech has published videos; at the check on 2026-12-24 the newest one was dated 2026-06-07.
+    say_ru: На YouTube-канале @ASRPtech опубликованы видео; при проверке 2026-12-24 самое новое было датировано 2026-06-07.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: youtube-asrptech.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-19eb8ea16c8c51df5702b4474bfa35537a7d3830e17556fc9735518d27c3bd37
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-dace6647d7db3f3ca7e434c61fc7369ca528b11c05e2f681de514f8d6ed66695
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -118,4 +123,8 @@ statements:
       author: unknown
       publisher: youtube.com
       archive: unknown
-checksum: f268e166596c726ca093d7553a6a28ab73068eef7fc66a7d1179e765f910c9d9
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The text now names the channel and the date of the check, and "publishes" -> "has published
+      videos", because the newest video was more than six months old at the check; the public feed with the exact date is
+      added.'
+checksum: 33ca3b52822c4b268c70001a6a8676400bd6835e391d2ba9d66cc6d9d1c2c9b6

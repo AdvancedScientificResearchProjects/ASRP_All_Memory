@@ -7,22 +7,34 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://www.udemy.com/user/denis-banchenko/
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Banchenko has two courses on Udemy (self-reported figures).
-  say_ru: У Банченко два курса на Udemy (самоотчёт).
-  supersedes: null
+  say_en: Banchenko's Udemy profile was recorded as listing two courses on 19 November 2026; archived copies of August and
+    December 2025 list one.
+  say_ru: По записи от 19 ноября 2026 г., в профиле Банченко на Udemy было два курса; в архивных копиях за август и декабрь
+    2025 г. указан один.
+  supersedes: udemy-denis-banchenko.profile@2026-11-19
+  also:
+  - http://web.archive.org/web/20251218104525/https://www.udemy.com/user/denis-banchenko/
+  - http://web.archive.org/web/20250813192626/https://www.udemy.com/user/denis-banchenko/
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The profile page answers 403, so the 2026-11-19 figures could not be checked and the claim
+    is unchanged; say_en/say_ru stated an undated present "has two courses" and now carry the date and what archived copies
+    of 2025 show.'
 - id: udemy-denis-banchenko.current-status
-  claim: 'Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed
-    two courses.'
+  claim: 'The current state of the Udemy profile of Denis Banchenko is not established: on 2026-12-24 the page refused an
+    automated request (403). When last read, on 2026-11-19, it listed two courses.'
   status: open
   source: https://www.udemy.com/user/denis-banchenko/
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: 'Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed
-    two courses.'
-  say_ru: 'Не установлено: страница профиля отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19, в
-    ней было два курса.'
-  supersedes: null
+  say_en: 'The current state of the Udemy profile of Denis Banchenko is not established: on 2026-12-24 the page refused an
+    automated request (403). When last read, on 2026-11-19, it listed two courses.'
+  say_ru: 'Текущее состояние профиля Дениса Банченко на Udemy не установлено: 2026-12-24 страница отклонила автоматический
+    запрос (403). При последнем прочтении, 2026-11-19, в нём было два курса.'
+  supersedes: udemy-denis-banchenko.current-status@2026-12-24
   origin: agent:2026-12-24
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Wording now names the profile and dates the refused request (2026-12-24); the refusal was
+    reproduced on 2026-12-25, the 2026-11-19 course count could not be re-checked.'

@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `ref-stumbrys-2012-induction-review.asrp-use`
 
-Thirty Mornings story v3 (campaigns/lucid-dreams/story-and-film/story-v3.md:106 in the crowdfunding repo) and its FAQ (paste/kickstarter-paste-v3/07-faq.md:6) quote the review accurately. Two points to keep: the review is from 2012, so say "a 2012 review"; and keep the second half ("some look promising") when space allows, because later studies (Aspy 2020; Erlacher & Stumbrys 2020) did report induction. The course reading list holds it (dreams dossier A, line 100).
+When ASRP texts cite this review, two points are to be kept: the review is from 2012, so say "a 2012 review"; and keep the second half of its conclusion ("although some of them look promising"), because two later studies (Adventure-Heart (Aspy) 2020; Erlacher & Stumbrys 2020) did report induction.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.concog.2012.07.003
-- **Say (EN):** Say "a 2012 review" and keep "although some looked promising".
-- **Говорить (RU):** Писать «обзор 2012 года» и сохранять «хотя некоторые выглядят перспективно».
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** A 2012 systematic review of 35 studies found that none of the induction techniques had been verified to induce lucid dreams reliably and consistently, "although some of them look promising" (Stumbrys et al., 2012). Two later studies, both from 2020, reported that some techniques can induce lucid dreams.
+- **Говорить (RU):** Систематический обзор 2012 года (35 исследований) заключил: ни для одной техники не подтверждено, что она вызывает осознанные сны надёжно и стабильно, «хотя некоторые из них выглядят перспективно» (Stumbrys и др., 2012). Две более поздние работы, обе 2020 года, сообщили, что некоторые техники могут вызывать осознанные сны.
+- **Replaces:** `ref-stumbrys-2012-induction-review.asrp-use@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-stumbrys-2012-induction-review.finding"></a>
 <a id="ref-stumbrys-2012-induction-review.finding"></a>
@@ -24,11 +25,12 @@ Thirty Mornings story v3 (campaigns/lucid-dreams/story-and-film/story-v3.md:106 
 
 The abstract reports a systematic review of 35 studies (11 sleep-laboratory, 24 field; 26 cognitive techniques, 11 external stimulation, 1 drug): methodological quality "relatively low"; "None of the induction techniques were verified to induce lucid dreams reliably and consistently, although some of them look promising."
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-26 · external: caveat
 - **Source:** https://doi.org/10.1016/j.concog.2012.07.003
 - **Say (EN):** A systematic review of 35 studies found that no technique had been verified to produce lucid dreams reliably and consistently, although some looked promising (Stumbrys et al., 2012).
-- **Говорить (RU):** Систематический обзор 35 исследований показал, что ни одна техника не подтверждена как надёжно вызывающая осознанные сны, хотя некоторые выглядят перспективно (Stumbrys и др., 2012).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Говорить (RU):** Систематический обзор 35 исследований показал, что ни одна техника не подтверждена как надёжно и стабильно вызывающая осознанные сны, хотя некоторые выглядят перспективно (Stumbrys и др., 2012).
+- **Replaces:** `ref-stumbrys-2012-induction-review.finding@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-26
 
 <a id="f-ref-stumbrys-2012-induction-review.record"></a>
 <a id="ref-stumbrys-2012-induction-review.record"></a>
@@ -37,8 +39,9 @@ The abstract reports a systematic review of 35 studies (11 sleep-laboratory, 24 
 
 Crossref and PubMed (PMID 22841958): Consciousness and Cognition 21(3):1456-1475, Sept 2012; 115 citing works in Crossref on 2026-11-20.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.concog.2012.07.003
 - **Say (EN):** External reference: Stumbrys et al. 2012, Conscious. Cogn. 21:1456, DOI 10.1016/j.concog.2012.07.003.
-- **Говорить (RU):** Внешняя работа: Stumbrys и др., 2012, Conscious. Cogn. 21:1456.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Говорить (RU):** Внешняя работа: Stumbrys и др., 2012, Conscious. Cogn. 21:1456, DOI 10.1016/j.concog.2012.07.003.
+- **Replaces:** `ref-stumbrys-2012-induction-review.record@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

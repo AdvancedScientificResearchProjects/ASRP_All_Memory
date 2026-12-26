@@ -22,7 +22,7 @@ sources:
   s-8a9446e382fbddc86ad10ec8406f06c358cdbe0642fe81721a7c2f334f8e81f8: sources/ecosystem-map/docs/TEAM.md:43
 statements:
 - id: asrp.three-cores
-  revision: 9572939b2477d73a5500ba954e15648be71c91f07259c5cadce6786444d4b9c7
+  revision: a155c0dec130c5dfcc8fac209feae92362e10815362cb0b8b69379cbd1ebe61d
   order:
   - id
   - claim
@@ -38,6 +38,7 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - note
   assertion:
     claim: 'Memory synthesis, owner-confirmed 2026-11-19 (not a company statement): ASRP work rests on three idea cores -
       (1) consciousness and dreams (lucid-dream induction, dream synchronisation, dream matching), (2) the hyperbolic field
@@ -45,31 +46,31 @@ statements:
       as an antenna of the H-field" as a mechanism hypothesis that joins cores 1 and 2.'
     status: stated
     external: caveat
-    say_en: 'ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a
-      possible signal about the future; all are research hypotheses.'
-    say_ru: 'ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный
-      сигнал о будущем; всё это исследовательские гипотезы.'
+    say_en: 'An internal summary, not a company statement, groups the work of ASRP into three idea cores: consciousness and
+      dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses.'
+    say_ru: 'Внутреннее обобщение, а не заявление компании, сводит работу ASRP к трём основным идеям: сознание и сны, гипотеза
+      гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы.'
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G1
-    supersedes: null
+    supersedes: asrp.three-cores@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-0146e9f270d88cf2b64042f1c3c5ab753ab9498851acab53489cdbfc766b3fca
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -79,7 +80,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_en and say_ru now keep the limit of the claim (an internal summary, not a company statement)
+      and no longer call all three ideas connected: the claim names a joining hypothesis only for cores 1 and 2.'
 - id: asrp.team-roles-stated
   revision: a617b69a0d88b894ea16b2aa25f32e108aa9731357e6983718b860434eaa35b5
   order:
@@ -221,20 +224,20 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-891f8407d744cd463113fba43d5fb861b6f4841fcd1381b0f91c4385e3a1e318
       relation: cited
       support: unknown
       availability: unavailable
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-4d3ea450212d5130b9b2f5110070bf7e9d1dc7d7d0026f37e3d8bae2574a0c26
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -245,7 +248,7 @@ statements:
       publisher: ROR
       archive: unknown
 - id: asrp.ror-location-review
-  revision: ecd5eb99e095e1a54ffbdea218e07cae8a3f173dc47863a8a72fb2e75a33b7b3
+  revision: 3a112cc29bb653a632bde814983f2d0f8e3b43d9c06a1eb3c9d07d2c253c3de7
   order:
   - id
   - claim
@@ -259,21 +262,26 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder.
       Should the owner request a change to the ROR record?
     status: open
     external: caveat
-    say_en: ROR lists Baikonur, Kazakhstan. The LLC named in CITATION.cff is the Florida rights holder in LICENSE. The owner
-      decides whether to request a ROR update.
-    say_ru: В ROR указан Байконур, Казахстан. В CITATION.cff названа компания, которая в LICENSE указана как правообладатель
-      из Флориды. Решение о запросе на изменение ROR принимает владелец.
+    say_en: The Research Organization Registry (ROR) gives Baikonur, Kazakhstan as the location of Advanced Scientific Research
+      Projects. The CITATION.cff file of the ASRP memory repository names Advanced Scientific Research Projects LLC, and its
+      LICENSE file gives that company as the rights holder, in Florida, USA. Whether to request a change to the ROR record
+      is for the owner to decide.
+    say_ru: 'Реестр исследовательских организаций ROR указывает для Advanced Scientific Research Projects место: Байконур,
+      Казахстан. В файле CITATION.cff репозитория памяти ASRP названа компания Advanced Scientific Research Projects LLC,
+      а в файле LICENSE она указана как правообладатель из Флориды, США. Просить ли ROR изменить запись, решает владелец.'
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: asrp.ror-location-review@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -281,25 +289,28 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-4db073a8b26cd08e3980571c94bfcad8f0cd8811f1153ad3dff56e7d0efdca26
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-58dcb64544dcf7f0036aaa58910e883a6e45f0e82ab9b919bb8474835d6e918b
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Content confirmed at all three references on 2026-12-25; the quotes did not say what ROR
+      is or whose location it gives, so they now name the registry, the organization and the repository.'
 - id: asrp.team-cbe-cofounder
   revision: 698142a6184132ced8472871fd8d55bd661d2e2fce5b9e2a55833baca1c58110
   order:
@@ -355,4 +366,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     note: 'New version: the team table now reads "Founder, CBE" (old: "Co-Founder and CBE").'
-checksum: 6ebe93ab1c4c928e613017798907cc909f4796aa16c02cc02bda34b64da8c793
+checksum: fa8619ac9e32bf6f492653161c4a8a5b20285a37b87690b229851ce0943bc2b2

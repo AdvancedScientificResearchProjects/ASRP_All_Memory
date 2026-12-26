@@ -18,7 +18,7 @@ Not for outside use (status: stated): The author claims such technologies are tr
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L29
 - **Say (EN):** Not for outside use (status: stated): The author claims such technologies are traded in a closed market.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Автор утверждает, что такие технологии торгуются на закрытом рынке.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-genetic-bracelet-episode.device-description"></a>
 <a id="genetic-bracelet-episode.device-description"></a>
@@ -34,23 +34,24 @@ Not for outside use (status: stated): He describes the bracelet as a high-tech s
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L9
 - **Say (EN):** Not for outside use (status: stated): He describes the bracelet as a high-tech sequence data carrier.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он описывает браслет как высокотехнологичный носитель последовательностей.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-genetic-bracelet-episode.films-and-hollywood"></a>
 <a id="genetic-bracelet-episode.films-and-hollywood"></a>
 
 ### `genetic-bracelet-episode.films-and-hollywood`
 
-The author says two screen works (District 9 and the series Taken) and a former intelligence officer's remark that Hollywood adapts real stories helped him fit his stories into one picture.
+The author says he could not tie the stories of the series into one picture until two screen works came out (the film District 9 and the miniseries Taken); he then cites a retired intelligence officer's interview remark that the US film industry adapts real stories or the probable real development of future events.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-06-23 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2021-06-23 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L33
-- **Say (EN):** He cites two films as helping him connect his stories.
-- **Говорить (RU):** Он называет два фильма, помогшие ему связать свои истории.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Say (EN):** In part nine of the memoir series "How I found my way home" the author writes that two screen works, the film District 9 and the miniseries Taken, helped him connect his stories.
+- **Говорить (RU):** В девятой части мемуаров «Как я нашёл дорогу домой» автор пишет, что связать свои истории ему помогли фильм «Район № 9» и мини-сериал Taken.
+- **Replaces:** `genetic-bracelet-episode.films-and-hollywood@2021-06-23`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-genetic-bracelet-episode.origin-circumstances"></a>
 <a id="genetic-bracelet-episode.origin-circumstances"></a>
@@ -67,7 +68,7 @@ Not for outside use (status: stated): He says he was given a device called a gen
 - **Say (EN):** Not for outside use (status: stated): He says he was given a device called a genetic bracelet.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он говорит, что получил устройство под названием «генетический браслет».
 - **Replaces:** `genetic-bracelet-episode.origin-circumstances@2021-06-23`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-genetic-bracelet-episode.purpose-vimana-control"></a>
 <a id="genetic-bracelet-episode.purpose-vimana-control"></a>
@@ -83,7 +84,7 @@ Not for outside use (status: stated): The bracelet's stated purpose was activati
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L21
 - **Say (EN):** Not for outside use (status: stated): The bracelet's stated purpose was activating control of a vimana.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Заявленная цель браслета — активация управления виманой.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-genetic-bracelet-episode.worn-one-year"></a>
 <a id="genetic-bracelet-episode.worn-one-year"></a>
@@ -99,7 +100,7 @@ Not for outside use (status: stated): He says he wore the bracelet for about a y
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L29
 - **Say (EN):** Not for outside use (status: stated): He says he wore the bracelet for about a year.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он говорит, что носил браслет около года.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-genetic-bracelet-episode.zeta-reticuli-sequence"></a>
 <a id="genetic-bracelet-episode.zeta-reticuli-sequence"></a>
@@ -115,4 +116,4 @@ Not for outside use (status: stated): He says one sequence was attributed to Zet
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L15
 - **Say (EN):** Not for outside use (status: stated): He says one sequence was attributed to Zeta Reticuli.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он говорит, что одна последовательность приписывалась Зета Ретикули.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —

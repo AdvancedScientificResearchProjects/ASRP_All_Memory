@@ -11,38 +11,40 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Listed in the course reading list per the dreams dossier (dreams-A-science.md:101). It is the best outside source for "dream content can be checked from outside in real time"; it concerns a sleeper and an experimenter, and gives no support to two sleepers sharing a dream.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://pubmed.ncbi.nlm.nih.gov/33607035/
-- **Say (EN):** It shows dreamer-to-experimenter signalling, not dreamer-to-dreamer contact.
-- **Говорить (RU):** Показана связь спящего с экспериментатором, а не двух спящих между собой.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** The study by Konkoly et al. (2021) showed two-way communication between experimenters and people who were asleep and having a lucid dream. It does not show communication between two sleeping people.
+- **Говорить (RU):** Исследование Konkoly и соавторов (2021) показало двустороннюю связь между экспериментаторами и людьми, которые спали и видели осознанный сон. Связи между двумя спящими оно не показывает.
+- **Replaces:** `ref-konkoly-2021-dream-dialogue.asrp-use@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-konkoly-2021-dream-dialogue.finding"></a>
 <a id="ref-konkoly-2021-dream-dialogue.finding"></a>
 
 ### `ref-konkoly-2021-dream-dialogue.finding`
 
-The abstract reports two-way communication during polysomnographically verified REM sleep in 36 individuals across the laboratories: lucid dreamers perceived questions and answered with electrophysiological signals. Per-trial success rates are in the full text, which was not opened in this check.
+The abstract reports that procedures for two-way communication were used during polysomnographically verified REM sleep in 36 individuals, across four independent laboratory groups; lucid dreamers perceived questions and answered with electrophysiological signals, with correctly answered questions on 29 occasions across 6 of the individuals tested. The full text (read in PMC on 2026-12-25) gives 158 communication attempts during signal-verified lucid dreams, with a correct response on 18.4% of them; the most common outcome was no response.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.cub.2021.01.026
-- **Say (EN):** The abstract of Konkoly et al. (2021) reports that in a study of 36 people lucid dreamers answered questions with electrophysiological signals during verified REM sleep. The full text was not checked.
-- **Говорить (RU):** По аннотации Konkoly и др. (2021), в исследовании с 36 участниками во время подтверждённого полисомнографией REM-сна осознанно сновидящие отвечали на вопросы электрофизиологическими сигналами. Полный текст при проверке не читали.
+- **Say (EN):** Konkoly et al. (2021) tried two-way communication during verified REM sleep with 36 people. Six of them answered questions correctly from a lucid dream with eye or facial-muscle signals, 29 times in all; of 158 attempts made during signal-verified lucid dreams, 18.4% got a correct answer and most got no response.
+- **Говорить (RU):** Konkoly и др. (2021) пробовали двустороннее общение во время подтверждённого REM-сна с 36 людьми. Шестеро из них в осознанном сне правильно ответили на вопросы сигналами глаз или мышц лица, всего 29 раз; из 158 попыток во время осознанных снов, подтверждённых сигналом, правильный ответ получен в 18,4 %, а чаще всего ответа не было.
 - **Replaces:** `ref-konkoly-2021-dream-dialogue.finding@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-konkoly-2021-dream-dialogue.record"></a>
 <a id="ref-konkoly-2021-dream-dialogue.record"></a>
 
 ### `ref-konkoly-2021-dream-dialogue.record`
 
-Crossref and PubMed (PMID 33607035): Current Biology 31(7):1417-1427.e6, April 2021, 20 authors from four laboratories (USA, Germany, France, Netherlands); PubMed lists two published comments.
+Crossref and PubMed (PMID 33607035): Current Biology 31(7):1417-1427.e6, April 2021, 20 authors; PubMed lists two published comments. The article reports results of four independent scientific teams (USA, Germany, France, Netherlands).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.cub.2021.01.026
 - **Say (EN):** External reference: Konkoly et al. 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026.
-- **Говорить (RU):** Внешняя работа: Konkoly и др., 2021, Curr. Biol. 31:1417.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Говорить (RU):** Внешняя работа: Konkoly и др., 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026.
+- **Replaces:** `ref-konkoly-2021-dream-dialogue.record@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

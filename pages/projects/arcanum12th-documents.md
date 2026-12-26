@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Arcanum12th school documents - the school's texts as a knowledge corner**
 
-> Neuron `arcanum12th-documents` · kind `work` · 37 public facts (2 documented, 35 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/arcanum12th-documents.yaml`](../../brain/facts/arcanum12th-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `arcanum12th-documents` · kind `work` · 37 public facts (2 documented, 35 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/arcanum12th-documents.yaml`](../../brain/facts/arcanum12th-documents.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#arcanum12th-school-documents--arcanum12th-documents)
 
@@ -28,7 +28,7 @@ An agent wrote these records and another agent checked them; no person has yet. 
 
 ## The corpus in numbers
 - Size (archive metadata of 2026-12-19): 68 articles. By files, 47 exist in English and Russian, 20 only in Russian and 1 only in English. The summary above the archive's own table still says 67 [f:arcanum12th-education.hub-article-counts-disagree](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-article-counts-disagree).
-- Content (as of 2026-11-20): the esoteric courses of 2020-2021, a memoir series on UAP (unidentified aerial phenomena), the crystal hypothesis texts and recent engineering articles [f:arcanum12th-education.hub-layers](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers).
+- Content (as of 2026-11-20): fragments of the esoteric courses (mostly 2020-2021), personal and worldview essays, a memoir series that also deals with UAP (unidentified aerial phenomena), the crystal hypothesis texts (no data) and technical articles, most of them undated [f:arcanum12th-education.hub-layers](../../docs/facts/arcanum12th-education.md#arcanum12th-education.hub-layers).
 - How to read a status: every teaching has evidence level E0 (claimed only) by rule. *Documented* on the school's own text means only "the document really says
   this", never "this is true".
 - Access: public since 19 December 2026 (version 1.0.0) under CC BY 4.0; third-party material is not covered by the licence [f:arcanum12th-documents.public-release-1-0-0-and-licence](../../docs/facts/arcanum12th-documents.md#arcanum12th-documents.public-release-1-0-0-and-licence).
@@ -42,9 +42,9 @@ These are examples of what the texts say, not findings of this memory.
 - The course's lecture on the "assembly point" explains it with a camera obscura: we see only the part of the world our viewpoint lets through [f:art-of-dreaming-first-gates-2020.assembly-point-thesis](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.assembly-point-thesis).
 - The cocoon lecture says a person is seven bodies, six subtle plus the physical [f:art-of-dreaming-first-gates-2020.cocoon-seven-bodies](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-seven-bodies).
 - In a 2020 lecture the author claims that sleepers in REM (rapid eye movement) sleep join one network; the lecture offers no measurement of it in humans [f:art-of-dreaming-first-gates-2020.dreams-lecture-network-claim](../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.dreams-lecture-network-claim).
-- A 2021 school lesson says ancient idols or figurines made of a specific material served as an "access terminal" to an animal "totem", which it describes as a shared super-consciousness of a species [f:school-essays-magic-worldview-2020-2023.totem-2021](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021).
+- A 2021 school lesson says "magical civilizations" made idols or figurines of a specific material to serve as an "access terminal" to an animal "totem", which it describes as a shared super-consciousness of a species [f:school-essays-magic-worldview-2020-2023.totem-2021](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.totem-2021).
 
-**Memoir texts.** The founder recalls that one night of reading Castaneda's "The Art of Dreaming" brought a new understanding and started group experiments [f:school-essays-magic-worldview-2020-2023.memoir-pieces](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces).
+**Memoir texts.** The founder recalls that one night of reading Castaneda's "The Art of Dreaming" changed the author's understanding; the memoir then describes later group experiments in Baikonur [f:school-essays-magic-worldview-2020-2023.memoir-pieces](../../docs/facts/school-essays-magic-worldview-2020-2023.md#school-essays-magic-worldview-2020-2023.memoir-pieces).
 The series "How I found my way home" came out in June 2021 in 11 installments [f:way-home-series.publication](../../docs/facts/way-home-series.md#way-home-series.publication); parts six and seven cover Area 51 and the Bob Lazar story [f:way-home-series.part6-7-area51](../../docs/facts/way-home-series.md#way-home-series.part6-7-area51).
 
 **ASRP research retold.** The chakra-gland map of the crystals and chakras article is stated in the article's own

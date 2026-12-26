@@ -9,9 +9,10 @@ metadata:
   visibility: public
 sources:
   s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
+  s-34eb01e4c42a0ff20bdd753710de445047c947daf4bee6fc3173a3828dcd605c: https://doi.org/10.58372/2835-6276.1206
 statements:
 - id: strategy-medical-center.partner-collaborations-page
-  revision: 872cb53181a86b169003d8d90279b7c3d9cd107d3eb39dc5cad0551d998f8d83
+  revision: bbba0d618811752282934cdeaafe2c5d7cb89230c58e15f12f137bd8f732f595
   order:
   - id
   - claim
@@ -25,27 +26,38 @@ statements:
   - say_ru
   - supersedes
   - verified_by
+  - also
+  - note
   assertion:
-    claim: Medical Center 'Strategy' (stress diagnostics) is listed as a partner on the asrp.tech collaborations page; the
-      listing is ASRP's own statement and is not confirmed by the centre. The centre's method is the subject of publication
-      10.58372/2835-6276.1206.
+    claim: Medical Center 'Strategy' (stress diagnostics) is presented as a partner on the asrp.tech collaborations page (read
+      2026-12-25); this is ASRP's own statement, and the page carries no confirmation from the centre. Publication 10.58372/2835-6276.1206
+      describes a stress diagnosis and correction methodology implemented by the 'Strategy' center.
     status: stated
     external: caveat
-    say_en: Medical Center 'Strategy' is listed as a partner on asrp.tech (not confirmed by the centre).
-    say_ru: Медицинский центр «Стратегия» указан партнёром на asrp.tech (центром не подтверждено).
+    say_en: ASRP presents Medical Center 'Strategy' as a partner on its own collaborations page (asrp.tech, as of 25 December
+      2026); this is ASRP's statement, and the page carries no confirmation from the centre.
+    say_ru: ASRP представляет медицинский центр «Стратегия» партнёром на своей странице коллабораций (asrp.tech, на 25.12.2026);
+      это утверждение ASRP, подтверждения от центра на странице нет.
   qualifiers:
-    as_of: '2026-11-19'
-    checked: '2026-12-20'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: strategy-medical-center.partner-collaborations-page@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-34eb01e4c42a0ff20bdd753710de445047c947daf4bee6fc3173a3828dcd605c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -55,5 +67,8 @@ statements:
       author: unknown
       publisher: asrp.tech
       archive: unknown
-    verified_by: provenance-auditor
-checksum: a532e552e634b27dd74ea40181a35ec213973ff116773a90a0097c113ba4aca8
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 2026-12-25: "not confirmed by the centre" now says where it was looked for (the collaborations
+      page) and when; "the centre''s method" -> the article''s own wording "methodology implemented by the ''Strategy'' center";
+      the publication is added as a reference; as_of 2026-11-19 -> 2026-12-25 (page re-read).'
+checksum: 4d9e423db2db09e7c35d76996bcbd4effe0c373efa2769a95f98c84d90573049

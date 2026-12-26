@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `strategy-medical-center.partner-collaborations-page`
 
-Medical Center 'Strategy' (stress diagnostics) is listed as a partner on the asrp.tech collaborations page; the listing is ASRP's own statement and is not confirmed by the centre. The centre's method is the subject of publication 10.58372/2835-6276.1206.
+Medical Center 'Strategy' (stress diagnostics) is presented as a partner on the asrp.tech collaborations page (read 2026-12-25); this is ASRP's own statement, and the page carries no confirmation from the centre. Publication 10.58372/2835-6276.1206 describes a stress diagnosis and correction methodology implemented by the 'Strategy' center.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** asrp.tech
 - **Archive:** unknown
 - **Source:** https://asrp.tech/en/collaborations
-- **Say (EN):** Medical Center 'Strategy' is listed as a partner on asrp.tech (not confirmed by the centre).
-- **Говорить (RU):** Медицинский центр «Стратегия» указан партнёром на asrp.tech (центром не подтверждено).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** ASRP presents Medical Center 'Strategy' as a partner on its own collaborations page (asrp.tech, as of 25 December 2026); this is ASRP's statement, and the page carries no confirmation from the centre.
+- **Говорить (RU):** ASRP представляет медицинский центр «Стратегия» партнёром на своей странице коллабораций (asrp.tech, на 25.12.2026); это утверждение ASRP, подтверждения от центра на странице нет.
+- **Replaces:** `strategy-medical-center.partner-collaborations-page@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

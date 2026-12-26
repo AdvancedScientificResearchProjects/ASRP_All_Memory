@@ -7,13 +7,17 @@ facts:
   status: proven
   source: https://doi.org/10.1016/j.concog.2012.07.003
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: Stumbrys et al. 2012, Conscious. Cogn. 21:1456, DOI 10.1016/j.concog.2012.07.003.'
-  say_ru: 'Внешняя работа: Stumbrys и др., 2012, Conscious. Cogn. 21:1456.'
-  supersedes: null
+  say_ru: 'Внешняя работа: Stumbrys и др., 2012, Conscious. Cogn. 21:1456, DOI 10.1016/j.concog.2012.07.003.'
+  supersedes: ref-stumbrys-2012-induction-review.record@2026-11-20
   origin: agent:2026-11-20
+  also:
+  - https://pubmed.ncbi.nlm.nih.gov/22841958/
+  note: 'New version 2026-12-25: The Russian line now gives the DOI as the English one does; the PubMed record is added as
+    a reference because the PMID in the claim is not in the DOI record.'
 - id: ref-stumbrys-2012-induction-review.finding
   claim: 'The abstract reports a systematic review of 35 studies (11 sleep-laboratory, 24 field; 26 cognitive techniques,
     11 external stimulation, 1 drug): methodological quality "relatively low"; "None of the induction techniques were verified
@@ -23,29 +27,38 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/22841958/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-26'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: A systematic review of 35 studies found that no technique had been verified to produce lucid dreams reliably and
     consistently, although some looked promising (Stumbrys et al., 2012).
-  say_ru: Систематический обзор 35 исследований показал, что ни одна техника не подтверждена как надёжно вызывающая осознанные
-    сны, хотя некоторые выглядят перспективно (Stumbrys и др., 2012).
-  supersedes: null
+  say_ru: Систематический обзор 35 исследований показал, что ни одна техника не подтверждена как надёжно и стабильно вызывающая
+    осознанные сны, хотя некоторые выглядят перспективно (Stumbrys и др., 2012).
+  supersedes: ref-stumbrys-2012-induction-review.finding@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-26: Say_ru: the word "consistently" of the abstract added («и стабильно»).'
 - id: ref-stumbrys-2012-induction-review.asrp-use
-  claim: 'Thirty Mornings story v3 (campaigns/lucid-dreams/story-and-film/story-v3.md:106 in the crowdfunding repo) and its
-    FAQ (paste/kickstarter-paste-v3/07-faq.md:6) quote the review accurately. Two points to keep: the review is from 2012,
-    so say "a 2012 review"; and keep the second half ("some look promising") when space allows, because later studies (Aspy
-    2020; Erlacher & Stumbrys 2020) did report induction. The course reading list holds it (dreams dossier A, line 100).'
+  claim: 'When ASRP texts cite this review, two points are to be kept: the review is from 2012, so say "a 2012 review"; and
+    keep the second half of its conclusion ("although some of them look promising"), because two later studies (Adventure-Heart
+    (Aspy) 2020; Erlacher & Stumbrys 2020) did report induction.'
   status: proven
   source: https://doi.org/10.1016/j.concog.2012.07.003
   also:
   - https://pubmed.ncbi.nlm.nih.gov/22841958/
+  - https://doi.org/10.3389/fpsyg.2020.01746
+  - https://doi.org/10.3389/fpsyg.2020.01383
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: Say "a 2012 review" and keep "although some looked promising".
-  say_ru: Писать «обзор 2012 года» и сохранять «хотя некоторые выглядят перспективно».
-  supersedes: null
+  say_en: A 2012 systematic review of 35 studies found that none of the induction techniques had been verified to induce lucid
+    dreams reliably and consistently, "although some of them look promising" (Stumbrys et al., 2012). Two later studies, both
+    from 2020, reported that some techniques can induce lucid dreams.
+  say_ru: 'Систематический обзор 2012 года (35 исследований) заключил: ни для одной техники не подтверждено, что она вызывает
+    осознанные сны надёжно и стабильно, «хотя некоторые из них выглядят перспективно» (Stumbrys и др., 2012). Две более поздние
+    работы, обе 2020 года, сообщили, что некоторые техники могут вызывать осознанные сны.'
+  supersedes: ref-stumbrys-2012-induction-review.asrp-use@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Removed the statements that the campaign story, its FAQ and the course reading list quote
+    or hold the review: the references do not carry them and the files could not be opened; the quotation is brought to the
+    words of the abstract and the two 2020 studies now have references.'

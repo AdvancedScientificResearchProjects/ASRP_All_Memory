@@ -9,17 +9,22 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-f6a97b94187c5a492d1c56d3fabfd54a7485bf684072a89369da7213e0dff8af: https://arcanum12th.education/api/public/courses
   s-f5e0f1c48c0fcb5f61691f085531b0adc416b2860f93447393520a91adb55b72: ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:7
+  s-f34bf4b041bd924ea054d0711aac9fe61a0f41829bf91f3a26852d92d2dc155e: ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:8
+  s-809796a61d72622b11471718e7c0c3c0d49219613401c1f8180c0806bd683622: ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:9
+  s-de9e9cc665857cd69c3b81704ed3807de6024c302cc0cd172a378bbd3d7c4a7a: ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:13
   s-310c99860a6ea2f30cf8e1a033aee12ebb7baeb0a57a1d8226287d8d8c07d146: ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:11
   s-7cca8696e23061825288f9b9f780b41aa1bd1a58e46dbcebb3e2c53d2ba868bb: ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:32
   s-b74fac09c42931cf4122896670bba55f1dc1775d0f2af78bc04d1e1be8c2dfcf: ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:35
   s-f4dcdcdcc51ae3e51870323572ed6077d331b021bd8e924541c4f5492407a640: ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:26
+  s-076518911b1b0222669ad4ec82156a15144da558d0c0d899e69b544ebfad15b6: ext/ASRP_Courses_Catalog/CHANGELOG.md:24
   s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
   s-aeca94a7cfa7980fd29684e04d9e3e73c0b6b694b8658570fc4df3dd9dc94f5a: ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:149
   s-e541a4db3aa7dcdd599ec17fb036ea639862f76e7813f2bdcb1501bad11d9ad3: ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:4
 statements:
 - id: breathing-practices.catalogue-card-2026-07-09
-  revision: b4eaec5d72585738a0c3bc491970177125dee2f93c4bdacd1a5fe98d42568b13
+  revision: bd7018f95c5c98058b1eab2e3da06844ef1fcdfe5c092b4a6fb8bb0bc239128e
   order:
   - id
   - claim
@@ -35,43 +40,49 @@ statements:
   - origin
   - basis
   - note
+  - verified_by
   assertion:
     claim: The public catalogue of arcanum12th.education showed a card "Breathing Practices" for this course on 2026-07-09
-      with 1 lessons and 127 students visible through the public API.
+      with 1 lesson and a student counter of 127 visible through the public API. Read on 2026-12-26, the API gives 127 in
+      the field initStudentsCount and 0 in the field realStudentsCount.
     status: proven
     external: 'no'
     say_en: The course has a card in the school catalogue.
     say_ru: У курса есть карточка в каталоге школы.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: breathing-practices.catalogue-card-2026-07-09@2026-07-09
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-f6a97b94187c5a492d1c56d3fabfd54a7485bf684072a89369da7213e0dff8af
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     basis: site crawl
-    note: Student counters are platform-reported and unverified, so the student number is not traction.
+    note: 'Student counters are platform-reported and unverified, so the student number is not traction. New version 2026-12-25:
+      "127 students" → "a student counter of 127": the public API carries this number in the field initStudentsCount, next
+      to realStudentsCount 0 (read 2026-12-26), so it is not evidence of 127 enrolled students; "1 lessons" → "1 lesson".
+      Student counters are platform-reported and unverified, so the number is not traction.'
+    verified_by: agent:relready-2026-12-25
 - id: breathing-practices.public-catalog-entry-2026-12-21
-  revision: 2dbe1b4f90bebeb4148fcb84f071cf98fde41706a357dcf955ae18a55a7f3daa
+  revision: 6c2899493615fb672023016414ed9a7eaabf92b197975f27efb782f83dc3ff67
   order:
   - id
   - claim
@@ -86,6 +97,7 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: 'ASRP_Courses_Catalog lists the course "Breathing Practices" as on sale on the Arcanum12th school website as of
       2026-12-21 (group: body and health practice; frame: health); per the school page it is an introductory lesson (1 module,
@@ -93,13 +105,14 @@ statements:
       removed from the catalog in 1.1.1 (owner decision 2026-12-21).'
     status: proven
     external: caveat
-    say_en: 'As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (an introductory lesson: 1 module,
-      1 lesson; programme in development); details and purchase on the school site. Educational content, not medical advice.'
-    say_ru: 'На 21.12.2026 курс продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке);
-      подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация.'
+    say_en: 'As of 21 Dec 2026 the course “Breathing Practices” is on sale on the Arcanum12th school website (an introductory
+      lesson: 1 module, 1 lesson; programme in development); details and purchase on the school site. Educational content,
+      not medical advice.'
+    say_ru: 'На 21.12.2026 курс «Дыхательные практики» продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок;
+      программа в разработке); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация.'
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: breathing-practices.public-catalog-entry-2026-12-21@2026-12-21
@@ -108,56 +121,84 @@ statements:
     source:
       source_id: s-f5e0f1c48c0fcb5f61691f085531b0adc416b2860f93447393520a91adb55b72
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-f34bf4b041bd924ea054d0711aac9fe61a0f41829bf91f3a26852d92d2dc155e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-809796a61d72622b11471718e7c0c3c0d49219613401c1f8180c0806bd683622
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-de9e9cc665857cd69c3b81704ed3807de6024c302cc0cd172a378bbd3d7c4a7a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
     - source_id: s-310c99860a6ea2f30cf8e1a033aee12ebb7baeb0a57a1d8226287d8d8c07d146
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-7cca8696e23061825288f9b9f780b41aa1bd1a58e46dbcebb3e2c53d2ba868bb
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-b74fac09c42931cf4122896670bba55f1dc1775d0f2af78bc04d1e1be8c2dfcf
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-f4dcdcdcc51ae3e51870323572ed6077d331b021bd8e924541c4f5492407a640
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-076518911b1b0222669ad4ec82156a15144da558d0c0d899e69b544ebfad15b6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-aeca94a7cfa7980fd29684e04d9e3e73c0b6b694b8658570fc4df3dd9dc94f5a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e541a4db3aa7dcdd599ec17fb036ea639862f76e7813f2bdcb1501bad11d9ad3
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 6d7bf975b7f40bb5361585dd207c0f475d950810f6a9ac5ce1cf20a6516e35e9
+    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: The
+      short lines now name the course; references for group, frame, title and the programme note in the changelog (CHANGELOG.md:24)
+      added. CHANGELOG.md:31 and breathing-practices.yaml:149 stay: they are right at the pinned commit d08cf18; the readers
+      had opened the newer working copy.'
+    verified_by: agent:relready-2026-12-25
+checksum: 6b7f06dcbbcb2dd1dead56ce6ff1f916fdf1d5894221134373dc11459653cd13

@@ -65,7 +65,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: provenance-auditor
 - id: arcanum12th-bot.media-chain
-  revision: 99390ade8c6ae15b3aafbfbbb0947b90741d553fc09bc9c3fe5c9a970076c5e0
+  revision: 2efdacd012c2a35c2e04292dd6d82921f16e9fb6fb2209117702bdd01aee9793
   order:
   - id
   - claim
@@ -82,15 +82,15 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: 'Media chain research to article to bot: the Banchenko-algorithm article links to the dream-dictionary article,
-      which ends with a step "Go to the Arcanum12th bot".'
+    claim: 'Media chain research to article to bot: the Banchenko-algorithm article refers readers by title (without a hyperlink)
+      to the dream-dictionary article, which ends with a step "Go to the Arcanum12th bot".'
     status: proven
     external: ok
     say_en: ASRP media articles on the dream research lead readers to the Arcanum12th bot.
     say_ru: Статьи медиа ASRP об исследовании сновидений ведут читателя к боту Arcanum12th.
   qualifiers:
     as_of: 2023
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G3
     supersedes: arcanum12th-bot.media-chain@2023
@@ -99,23 +99,25 @@ statements:
     source:
       source_id: s-186192a402d5b4baa7fea71d753173daedad298e5bef0cd1d5b055ecf24cbe91
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-f192639180952681057af298a0ab7c1b83bb78f75b52077843eb8adaa36bb459
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: typo in say_ru.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-24: typo in say_ru. New version 2026-12-25: "links to" -> "refers readers by title to": the
+      algorithm article names the dream-dictionary article without a hyperlink, both in the archive copy and on the live page
+      (read 2026-12-25).'
 - id: arcanum12th-bot.current-status
   revision: 96ae11e7e9eb15433e525769cb52ac1b243785106da5d83c0477ac513999097c
   order:
@@ -171,4 +173,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-checksum: 84015917f4304f278aaad1b476d2ace4cceba4d1c1b6bb529f463d870711274b
+checksum: 34f8b8e2f0c9a6163b1eb197ee356f3a72e0b222963a439a18426cc829eea30e

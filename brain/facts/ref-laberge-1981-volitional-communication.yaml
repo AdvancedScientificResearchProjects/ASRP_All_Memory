@@ -8,26 +8,45 @@ facts:
   status: proven
   source: https://doi.org/10.2466/pms.1981.52.3.727
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: LaBerge et al. 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727.'
-  say_ru: 'Внешняя работа: LaBerge и др., 1981, Percept. Mot. Skills 52:727.'
-  supersedes: null
+  say_ru: 'Внешняя работа: LaBerge и др., 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727.'
+  supersedes: ref-laberge-1981-volitional-communication.record@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Say_ru now gives the same DOI as say_en (10.2466/pms.1981.52.3.727); nothing else changed.'
 - id: ref-laberge-1981-volitional-communication.asrp-use
-  claim: The crowdfunding dreams dossier lists "LaBerge 1980/1981" in the course reading list (dreams-A-science.md:100). It
-    is the primary experiment behind the sentence "lucid dreaming is a state verified in the laboratory"; campaign pages currently
-    cite LaBerge 2000 and Voss 2009 for that sentence, which are a commentary and a later EEG study. The 1981 paper is the
-    better citation for the eye-signal method.
+  claim: 'La Berge et al. 1981 reports that lucid dreaming was verified for 5 selected subjects, who signaled that they knew
+    they were dreaming during unequivocal REM sleep. For the statement that lucid dreaming has been verified in this way,
+    it is a primary report, though not the earliest: a 2023 article in Sleep Science names Hearne (1978) as the first to confirm
+    lucid dreaming under laboratory conditions, by observing pre-agreed eyelid movements. ASRP''s crowdfunding campaign pages
+    cite LaBerge 2000 (a three-page article) and Voss 2009 (a later EEG study) on lucid dreaming as a laboratory subject and
+    do not cite the 1981 paper there (closed ASRP materials, as of 2026-11-20).'
   status: stated
   provenance: {"author": "Stephen P. La Berge; Lynn E. Nagel; William C. Dement; Vincent P. Zarcone", "publisher": "SAGE Publications", "archive": "unknown"}
   source: https://doi.org/10.2466/pms.1981.52.3.727
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-26'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: For "verified in the laboratory", cite LaBerge et al. 1981.
-  say_ru: Для «подтверждено в лаборатории» ссылаться на LaBerge и др., 1981.
-  supersedes: null
+  say_en: For the statement that lucid dreaming was verified by signals given during REM sleep, cite La Berge et al. 1981
+    (5 selected subjects).
+  say_ru: Для утверждения, что осознанные сновидения подтверждены сигналами, поданными во время REM-сна, ссылаться на La Berge
+    и др., 1981 (5 отобранных испытуемых).
+  supersedes: ref-laberge-1981-volitional-communication.asrp-use@2026-11-20
   origin: agent:2026-11-20
+  also:
+  - https://doi.org/10.1055/s-0043-1776749
+  - https://doi.org/10.1093/sleep/32.9.1191
+  - https://doi.org/10.1017/s0140525x00574020
+  note: 'New version 2026-12-25: The sentence quoted as campaign wording was removed, because the campaign text does not say
+    it in those words; the dossier line reference (the dossier could not be opened) and "eye-signal method" (the abstract
+    speaks only of signals) were also removed; the 1981 result now carries its condition, 5 selected subjects in REM sleep,
+    and references for Voss 2009, LaBerge 2000 and the closed materials were added. New version 2026-12-25: The sentence quoted
+    as campaign wording was removed, because the campaign text does not say it in those words; the dossier line reference
+    (the dossier could not be opened) and "eye-signal method" (the abstract speaks only of signals) were also removed; the
+    1981 result now carries its condition, 5 selected subjects in REM sleep, and references for Voss 2009, LaBerge 2000 and
+    the closed materials were added. Also: "The primary report" → "a primary report, though not the earliest": an article
+    of 2023 credits Hearne (1978) with the first laboratory confirmation; its DOI is added. New version 2026-12-26: The reference
+    to closed materials is removed: it had no entry in the list of closed sources.'

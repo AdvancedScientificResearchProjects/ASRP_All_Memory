@@ -8,34 +8,41 @@ facts:
   source: https://doi.org/10.1103/PhysRevE.61.4194
   also:
   - closed ASRP materials
+  - https://pubmed.ncbi.nlm.nih.gov/11088215/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: Tegmark 2000, Phys. Rev. E 61:4194.'
-  say_ru: 'Внешняя работа: Tegmark, 2000, Phys. Rev. E.'
-  supersedes: null
+  say_ru: 'Внешняя работа: Tegmark, 2000, Phys. Rev. E 61:4194.'
+  supersedes: ref-tegmark-2000-decoherence.record@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The Russian line now gives the volume and page (61:4194) as the English one does; the PubMed
+    record is added as a reference because the PMID in the claim is not in the DOI record.'
 - id: ref-tegmark-2000-decoherence.finding
   claim: The abstract reports calculated decoherence times of about 10^-13 to 10^-20 s in the brain, against dynamical time
     scales of about 10^-3 to 10^-1 s, for neuron firing and for microtubule excitations, and concludes that this "disagrees
-    with suggestions by Penrose and others that the brain acts as a quantum computer".
+    with suggestions by Penrose and others that the brain acts as a quantum computer". Hagan, Hameroff and Tuszynski (2002)
+    disputed the microtubule estimate and, for the Penrose-Hameroff (orch. OR) model, calculated 10^-5 to 10^-4 s.
   status: proven
   source: https://doi.org/10.1103/PhysRevE.61.4194
   also:
   - https://pubmed.ncbi.nlm.nih.gov/11088215/
+  - https://doi.org/10.1103/PhysRevE.65.061901
   as_of: '2026-12-24'
-  checked: '2026-12-24'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: Tegmark estimated decoherence times in the brain of about 10⁻¹³–10⁻²⁰ s versus dynamical times of 10⁻³–10⁻¹ s. The
     paper concludes that this disagrees with suggestions that the brain acts as a quantum computer. Hagan, Hameroff and Tuszynski
-    disputed these estimates in a 2002 reply.
+    disputed the estimate for microtubules in a 2002 paper and calculated 10⁻⁵–10⁻⁴ s for the Penrose–Hameroff model.
   say_ru: 'По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с. Вывод
-    статьи: это расходится с предположениями, что мозг работает как квантовый компьютер. Хаган, Хамерофф и Тушинский оспорили
-    эти оценки в ответе 2002 года.'
-  supersedes: ref-tegmark-2000-decoherence.finding@2026-11-20
+    статьи: это расходится с предположениями, что мозг работает как квантовый компьютер. Хаган, Хамерофф и Тушинский в статье
+    2002 года оспорили оценку для микротрубочек и получили 10⁻⁵–10⁻⁴ с для модели Пенроуза — Хамероффа.'
+  supersedes: ref-tegmark-2000-decoherence.finding@2026-12-24
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The sentence on the 2002 paper said it disputed "these estimates"; by its abstract it disputes
+    only the microtubule estimate, so the sentence is narrowed, and it now stands in the claim with its own reference.'
 - id: ref-tegmark-2000-decoherence.reading
   claim: 'A published reply exists: Hagan, Hameroff and Tuszynski 2002, Physical Review E 65:061901 (DOI 10.1103/PhysRevE.65.061901);
     the dispute should be shown from both sides.'
@@ -45,11 +52,14 @@ facts:
   also:
   - https://doi.org/10.1103/PhysRevE.65.061901
   as_of: '2026-12-20'
-  checked: '2026-12-20'
+  checked: '2026-12-25'
   external: caveat
   say_en: Tegmark (2000) argues brain decoherence is too fast for quantum computation; Hagan, Hameroff and Tuszynski (2002)
     replied.
-  say_ru: 'Tegmark (2000): декогеренция в мозге слишком быстра; Hagan, Hameroff, Tuszynski (2002) ответили.'
-  supersedes: null
+  say_ru: Tegmark (2000) утверждает, что декогеренция в мозге слишком быстра для квантовых вычислений; Hagan, Hameroff и Tuszynski
+    (2002) ответили на это.
+  supersedes: ref-tegmark-2000-decoherence.reading@2026-12-20
   origin: agent:2026-12-20
-  note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
+  note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
+    The Russian line now says for what decoherence is too fast (quantum computation), as the English one does.'
+  verified_by: agent:relready-2026-12-25

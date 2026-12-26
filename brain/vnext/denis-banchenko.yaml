@@ -11,13 +11,15 @@ sources:
   s-c628efdd9d4b39260c21cae67b0fb33b1ac45fcdbbfc586f80f10ebf4ee9b3bc: https://pub.orcid.org/v3.0/0000-0002-1286-2981
   s-1cafde6a830c45a787a6bf544d7008a33f91f3c832741fb29c978aa21b8c13ec: owner:2026-12-21
   s-560709c49078767f433f2dd600ac7540079062a11781e7716d1db18fa6b8f454: sources/ecosystem-map/docs/TEAM.md:31
+  s-561d2184785db37a8b7315c8548dc8070d83ff49d31c12af1a60199677c75f38: sources/ecosystem-map/docs/TEAM.md:25
   s-48f33114c36d67cf99367147aefe6d5016ee2c40e1955892d3c18e2a6d8e6c24: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:75
   s-f824fb06f19484b0bb4a4abbe266df24403a3703fc80af753f5de263940dce6c: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:137
   s-cd694fb51342052424c67494d76b48f4ecc740e0376abb26a3dd6a21f8a19bfc: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:163
   s-90bb7743c84d29b221fd3a9fe5f2bb73bee266bc1234de7dc1b2f6b33a6f486c: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:161
-  s-d3cc97eb4c97679c0e55d096d37b1ab640b1098808fd40c566b537a80cfe5b0d: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:70
-  s-36c8e8e1a93a119f42fb9af7a5e6e11bbe3eb4d8bd984a14ecdc01fd49e67a11: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:62
   s-39528e30229b5a8997e1ff1b3082297a5f46b0037c5e1841fcfe56a3fa422232: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:72
+  s-68ad5a552bed3b9ea2297af48426233f88ae8c87c2f0f52bcd713f085cd67b9e: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:64
+  s-d59c4a9c64abb541f25bcb811aff76767ae67dc86db50d4f420583a2ffd48568: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml:8
+  s-cc6a968e1fee1e03cdc64108608062dfff7bd04376055f80381fac8d0732b713: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/metadata.yaml:8
   s-780b970ae406ea276e0c5e291f612ba0cc4abbea4b27c6ee7ce9df9dae12a6b1: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:87
   s-4a1ae5f43654358c447deb4d26e918dee20fce109f5f0ae08ed24069e2b33bbd: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:80
   s-c86798a85d526e4aaf3c0608b2087efea5d282defc6c41bfe60778551e195a08: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:5
@@ -25,7 +27,10 @@ sources:
   s-3706dfdfaec24ea3b4d82dfc7fa8a58ebaac6c43ee8315f8ed01ec59f9415b02: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:15
   s-67048dbb0aa318c68897d962542d5a99e911448dd6b5f6e563e4426c778dbca3: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:33
   s-99ec6ece263df24e01fd79297b0148dc0ff0cd749c4a053eb6b7135a0c3a650e: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:29
+  s-2319be50ee3e75bb4d85552872abbc7e2ec65b5c0b432bec41b31dc1344e5adb: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:78
   s-60a48b76872ffc585938884c06addb49e314ac319696ed68164142c4e60adc8b: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:66
+  s-e0f1c538c835a82fa711372571f10a50a75a9c41da3bdc04ed4c47edc83a35f6: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.ru.md:89
+  s-11334bdf9a1274876a8756a3aece0a7da580cdd821289751afba9788506b1b50: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.ru.md:66
   s-2f1bdd5d59fef4667bf8e1cab4424e463ed277d4acb7ad10732fa082e8a97178: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:5
 statements:
 - id: denis-banchenko.orcid
@@ -66,7 +71,7 @@ statements:
   disputes: []
   extensions: {}
 - id: denis-banchenko.role-founder-ceo
-  revision: 5aad4c32b8bf6e4fe3696601450e78a00aae29b4e9853b446dbeef2de2c4cc36
+  revision: 47d3812b32e6840e8b10e6a0911919c001a79acc19d664489e84e7dd2576f98a
   order:
   - id
   - claim
@@ -82,6 +87,7 @@ statements:
   - origin
   - also
   - note
+  - verified_by
   assertion:
     claim: Denis Banchenko's title is Founder & CEO of ASRP (owner ruling 2026-12-21); the team table also lists him as CEO
       and founder. Valeria Ovseannicova is the Founder of ASRP and its CBE (owner ruling 2026-12-21).
@@ -91,7 +97,7 @@ statements:
     say_ru: Денис Банченко — основатель и генеральный директор (CEO) ASRP.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: owner:2026-12-21
     supersedes: denis-banchenko.role-founder-ceo@2026-11-17
@@ -101,15 +107,21 @@ statements:
       source_id: s-1cafde6a830c45a787a6bf544d7008a33f91f3c832741fb29c978aa21b8c13ec
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: true
       level: LEVEL_U
     also:
     - source_id: s-560709c49078767f433f2dd600ac7540079062a11781e7716d1db18fa6b8f454
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-561d2184785db37a8b7315c8548dc8070d83ff49d31c12af1a60199677c75f38
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -120,7 +132,9 @@ statements:
       publisher: unknown
       archive: unknown
     note: 'New version: owner ruling 2026-12-21 fixes the title as "Founder & CEO" (old: founder and CEO per the team table
-      and registry; one study metadata file differs).'
+      and registry; one study metadata file differs). New version 2026-12-25: Reference added for the Valeria Ovseannicova
+      part of the claim (TEAM.md:25, Founder, CBE); the cited line 31 carries only Denis Banchenko. Text unchanged.'
+    verified_by: agent:relready-2026-12-25
 - id: denis-banchenko.school-author-2020
   revision: c11c554109d19c3e3fe66950a96691b87cf9f81c3a114d6f838aa0044ed7ae23
   order:
@@ -191,7 +205,7 @@ statements:
       existed" removed, since the cited article gives no platform launch date (needs a dated platform source).'
     verified_by: provenance-auditor
 - id: denis-banchenko.wrote-way-home-series
-  revision: 168562f0cc2fbec47450071ec3e2c3c088b9905561b8dd00090ef010802ed8e0
+  revision: 3cc4d4ac494e661ac8b7f931090e6005570377e021184142de6255fa8de97c1c
   order:
   - id
   - claim
@@ -206,91 +220,47 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: Banchenko is named as the author of the 'How I found my way home' series (June 2021).
     status: stated
     external: caveat
-    say_en: Banchenko wrote the 2021 series 'How I found my way home'.
-    say_ru: Банченко — автор серии 2021 года «Как я нашёл дорогу домой».
+    say_en: Photo captions in the June 2021 article series 'How I found my way home' name Denis Banchenko as the author.
+    say_ru: В подписях к фото в серии статей «Как я нашёл дорогу домой» (июнь 2021 года) автором назван Денис Банченко.
   qualifiers:
     as_of: '2021-06-08'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-d3cc97eb4c97679c0e55d096d37b1ab640b1098808fd40c566b537a80cfe5b0d
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
-    also:
-    - source_id: s-36c8e8e1a93a119f42fb9af7a5e6e11bbe3eb4d8bd984a14ecdc01fd49e67a11
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    provenance:
-      author: unknown
-      publisher: unknown
-      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- id: denis-banchenko.byline-lord
-  revision: 0b55d884ef67c26982c98b1494c0b38dbb6e3c4f536a7ba84e0956f6becc8c3d
-  order:
-  - id
-  - claim
-  - status
-  - provenance
-  - source
-  - also
-  - as_of
-  - checked
-  - external
-  - say_en
-  - say_ru
-  - supersedes
-  - origin
-  assertion:
-    claim: 'In the series the author''s name appears with the title ''Lord'' (as ''Lord Denis Banchenko'' / #LordDenisBanchenko).'
-    status: stated
-    external: caveat
-    say_en: In the 2021 series his name appears with the title 'Lord' in photo credits and hashtags.
-    say_ru: «В серии 2021 года его имя с титулом Lord стоит в подписях к фото и хэштегах.»
-  qualifiers:
-    as_of: '2021-06-08'
-    checked: '2026-11-20'
-  provenance:
-    origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: denis-banchenko.wrote-way-home-series@2021-06-08
   measurement: {}
   evidence:
     source:
       source_id: s-39528e30229b5a8997e1ff1b3082297a5f46b0037c5e1841fcfe56a3fa422232
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-780b970ae406ea276e0c5e291f612ba0cc4abbea4b27c6ee7ce9df9dae12a6b1
+    - source_id: s-68ad5a552bed3b9ea2297af48426233f88ae8c87c2f0f52bcd713f085cd67b9e
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
-    - source_id: s-4a1ae5f43654358c447deb4d26e918dee20fce109f5f0ae08ed24069e2b33bbd
+    - source_id: s-d59c4a9c64abb541f25bcb811aff76767ae67dc86db50d4f420583a2ffd48568
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-cc6a968e1fee1e03cdc64108608062dfff7bd04376055f80381fac8d0732b713
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -300,8 +270,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- id: denis-banchenko.childhood-jambyl
-  revision: 3b0264eea4c7dc2109e49f55b53bd8541d7635f1429baf96a2c3ece0e7d083f3
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointers moved from image links to the captions that name the author (part two :70 → :72,
+      part nine :62 → :64); the first and last publication dates are cited for "June 2021"; the say lines now state what the
+      captions say, as the claim does, instead of plain authorship.'
+- id: denis-banchenko.byline-lord
+  revision: 4c0f61fd9c5956aa513e4a8a435ef0ae9d443541b179c05b527035aabbb5075e
   order:
   - id
   - claim
@@ -316,33 +290,108 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The author says his childhood events took place in the city of Jambyl (now Taraz), Kazakh SSR.
+    claim: 'In the series the author''s name appears with the title ''Lord'' (as ''Lord Denis Banchenko'' / #LordDenisBanchenko).'
     status: stated
     external: caveat
-    say_en: By his own account, the events of his childhood took place in Jambyl (now Taraz), Kazakhstan.
-    say_ru: По его словам, события его детства происходили в городе Джамбул (ныне Тараз), Казахстан.
+    say_en: In the 2021 series 'How I found my way home' Denis Banchenko's name appears with the title 'Lord' in photo credits
+      and hashtags.
+    say_ru: В серии 2021 года «Как я нашёл дорогу домой» имя Дениса Банченко стоит с титулом «Лорд» (Lord) в подписях к фото
+      и хэштегах.
   qualifiers:
-    as_of: '2021-06-18'
-    checked: '2026-11-20'
+    as_of: '2021-06-08'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: denis-banchenko.byline-lord@2021-06-08
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-39528e30229b5a8997e1ff1b3082297a5f46b0037c5e1841fcfe56a3fa422232
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-780b970ae406ea276e0c5e291f612ba0cc4abbea4b27c6ee7ce9df9dae12a6b1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4a1ae5f43654358c447deb4d26e918dee20fce109f5f0ae08ed24069e2b33bbd
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Quotation marks around the whole Russian line removed: it is not a quotation from the source;
+      both lines now name the person and the series, because "his name" was unclear on its own.'
+- id: denis-banchenko.childhood-jambyl
+  revision: 0bc0ddf8bfa1c9516f8418743d80bc99998607a15850ef4775d91ad51fc0984f
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - verified_by
+  - note
+  assertion:
+    claim: The author (Denis Banchenko) says his childhood events took place in the city of Jambyl (now Taraz), Kazakh SSR.
+    status: stated
+    external: caveat
+    say_en: In his 2021 series 'How I found my way home' Denis Banchenko says that the events of his childhood took place
+      in Jambyl, Kazakh SSR (now Taraz, Kazakhstan).
+    say_ru: В серии 2021 года «Как я нашёл дорогу домой» Денис Банченко пишет, что события его детства происходили в городе
+      Джамбул Казахской ССР (ныне Тараз, Казахстан).
+  qualifiers:
+    as_of: '2021-06-18'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:bio-2026-11-20
+    supersedes: denis-banchenko.childhood-jambyl@2021-06-18
   measurement: {}
   evidence:
     source:
       source_id: s-c86798a85d526e4aaf3c0608b2087efea5d282defc6c41bfe60778551e195a08
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-1a4e5c10b30424cad7797fe307f8e704e96ead5feb37904ed125fd73a3d351b9
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-39528e30229b5a8997e1ff1b3082297a5f46b0037c5e1841fcfe56a3fa422232
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -352,8 +401,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quoted lines said "the author" or "he" without a name and were unclear on their own;
+      Denis Banchenko and the series are now named, with the caption that names the author (part two, line 72) added as a
+      reference. The content is unchanged.'
 - id: denis-banchenko.childhood-reading
-  revision: 086be746a38e2961f4d0dcd2cb6f96eba9b0dc7d12de11db18dfa404203c27ba
+  revision: b5177762a67148664f230388f3e33e9504e90b3ff757429dd8e5c735064f267e
   order:
   - id
   - claim
@@ -368,40 +421,50 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The author says he read Soviet popular-science magazines as a child and was fascinated by brochures of the Znanie
-      publishing house, the first being on the destroyer 'Eldridge' in the 'Question Mark' series.
+    claim: The author (Denis Banchenko) says he read Soviet popular-science magazines as a child and was fascinated by brochures
+      of the Znanie publishing house, the first being on the destroyer 'Eldridge' in the 'Question Mark' series.
     status: stated
     external: caveat
-    say_en: As a child he read Soviet popular-science magazines and Znanie brochures.
-    say_ru: В детстве он читал советские научно-популярные журналы и брошюры издательства «Знание».
+    say_en: In his 2021 series 'How I found my way home' Denis Banchenko says that as a child he read Soviet popular-science
+      magazines and Znanie brochures.
+    say_ru: В серии 2021 года «Как я нашёл дорогу домой» Денис Банченко пишет, что в детстве читал советские научно-популярные
+      журналы и брошюры издательства «Знание».
   qualifiers:
     as_of: '2021-06-30'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: denis-banchenko.childhood-reading@2021-06-30
   measurement: {}
   evidence:
     source:
       source_id: s-3706dfdfaec24ea3b4d82dfc7fa8a58ebaac6c43ee8315f8ed01ec59f9415b02
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-c86798a85d526e4aaf3c0608b2087efea5d282defc6c41bfe60778551e195a08
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-1a4e5c10b30424cad7797fe307f8e704e96ead5feb37904ed125fd73a3d351b9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-39528e30229b5a8997e1ff1b3082297a5f46b0037c5e1841fcfe56a3fa422232
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -411,8 +474,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quoted lines said "he" without a name and stated the author''s own account as a plain
+      fact; they now name Denis Banchenko and attribute the statement to him, with the caption that names the author (part
+      two, line 72) added as a reference. The content is unchanged.'
 - id: denis-banchenko.wildlife-years
-  revision: 6e67b4f1237cf2a10898248a49f2bb611036bd766df894cd12249b6ed8537afd
+  revision: 03b0673d980a80038139e201aa5c8d116346117337f1d02e50b5c2fc5d4eb940
   order:
   - id
   - claim
@@ -426,26 +493,39 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: The author says he later lived for about seven years close to wild nature, keeping his own owl, falcon and hawk.
+    claim: The author (Denis Banchenko) says he later lived for about seven years close to wild nature, keeping his own owl,
+      falcon and hawk.
     status: stated
     external: caveat
-    say_en: He says he spent about seven years close to wild nature and kept birds of prey.
-    say_ru: Он говорит, что около семи лет жил близко к дикой природе и держал хищных птиц.
+    say_en: In his 2021 series 'How I found my way home' Denis Banchenko says he spent about seven years close to wild nature
+      and kept birds of prey.
+    say_ru: В серии 2021 года «Как я нашёл дорогу домой» Денис Банченко пишет, что около семи лет жил близко к дикой природе
+      и держал хищных птиц.
   qualifiers:
     as_of: '2021-06-18'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: denis-banchenko.wildlife-years@2021-06-18
   measurement: {}
   evidence:
     source:
       source_id: s-67048dbb0aa318c68897d962542d5a99e911448dd6b5f6e563e4426c778dbca3
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-39528e30229b5a8997e1ff1b3082297a5f46b0037c5e1841fcfe56a3fa422232
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -455,8 +535,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quoted lines said "the author" or "he" without a name and were unclear on their own;
+      Denis Banchenko and the series are now named, with the caption that names the author (part two, line 72) added as a
+      reference. The content is unchanged.'
 - id: denis-banchenko.1996-energy-program
-  revision: 6ba6c12bdb3ed7700fa6802cf7ab5947a818ef9e0a85744d2c25e6268df17085
+  revision: 7124b23d96b2a8bbe08049a0c94198b22ce156ba0da7390069cca7768d6d055e
   order:
   - id
   - claim
@@ -471,29 +555,38 @@ statements:
   - supersedes
   - origin
   - note
+  - also
+  - verified_by
   assertion:
-    claim: The author says that in 1996 he was among students of an experimental Kazakhstan specialty 'Non-Traditional and
-      Renewable Energy Sources'.
+    claim: The author (Denis Banchenko) says that in 1996 he was among students of an experimental Kazakhstan specialty 'Non-Traditional
+      and Renewable Energy Sources'.
     status: stated
     external: caveat
-    say_en: According to the author, in 1996 he studied in an experimental programme on non-traditional and renewable energy
-      in Kazakhstan.
-    say_ru: По словам автора, в 1996 году он учился на экспериментальной специальности по нетрадиционным и возобновляемым
+    say_en: According to Denis Banchenko, in 1996 he studied in an experimental programme on non-traditional and renewable
+      energy in Kazakhstan.
+    say_ru: По словам Дениса Банченко, в 1996 году он учился на экспериментальной специальности по нетрадиционным и возобновляемым
       источникам энергии в Казахстане.
   qualifiers:
     as_of: '1996'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: denis-banchenko.1996-energy-program@2026-11-20
+    supersedes: denis-banchenko.1996-energy-program@1996
   measurement: {}
   evidence:
     source:
       source_id: s-99ec6ece263df24e01fd79297b0148dc0ff0cd749c4a053eb6b7135a0c3a650e
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-2319be50ee3e75bb4d85552872abbc7e2ec65b5c0b432bec41b31dc1344e5adb
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -503,10 +596,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    note: 'New version 2026-12-21 (round 4 not_supported recheck): say now carries the attribution ''according to the author'';
-      the full line 29 at 8c9d2df confirms the 1996 specialty.'
+    note: 'New version 2026-12-25: The statement is the author''s own account in part eight of the series (line 29); the say
+      lines attribute it to Denis Banchenko by name, and the photo caption at line 78 names him as the author.'
+    verified_by: agent:relready-2026-12-25
 - id: denis-banchenko.kozyrev-introduction
-  revision: 3cea774e850c93225dca1b5fbd50fd48c68f49545ea90776ae680bacb3e860cb
+  revision: 86a130f43c37b378d7ccd3a5ec5ea70607c073d4f45df3c1ee6360b97242f514
   order:
   - id
   - claim
@@ -521,26 +615,35 @@ statements:
   - supersedes
   - origin
   - note
+  - also
+  - verified_by
   assertion:
-    claim: The author says an acquaintance introduced him to Nikolai Kozyrev's works on the nature of time.
+    claim: The author (Denis Banchenko) says an acquaintance introduced him to Nikolai Kozyrev's works on the nature of time.
     status: stated
     external: caveat
-    say_en: According to the author, he learned of Kozyrev's work on the nature of time from an acquaintance.
-    say_ru: По словам автора, о работах Козырева о природе времени он узнал от знакомого.
+    say_en: According to Denis Banchenko, he learned of Nikolai Kozyrev's work on the nature of time from an acquaintance.
+    say_ru: По словам Дениса Банченко, о работах Николая Козырева о природе времени он узнал от знакомого.
   qualifiers:
     as_of: '2021-06-22'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: denis-banchenko.kozyrev-introduction@2026-11-20
+    supersedes: denis-banchenko.kozyrev-introduction@2021-06-22
   measurement: {}
   evidence:
     source:
       source_id: s-99ec6ece263df24e01fd79297b0148dc0ff0cd749c4a053eb6b7135a0c3a650e
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-2319be50ee3e75bb4d85552872abbc7e2ec65b5c0b432bec41b31dc1344e5adb
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -550,10 +653,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    note: 'New version 2026-12-21 (round 4 not_supported recheck): say now carries the attribution ''according to the author'';
-      the episode is in the full line 29 at 8c9d2df, beyond the earlier excerpt.'
+    note: 'New version 2026-12-25: The episode is the author''s own account in part eight of the series (line 29); the say
+      lines attribute it to Denis Banchenko by name, and the photo caption at line 78 names him as the author.'
+    verified_by: agent:relready-2026-12-25
 - id: denis-banchenko.podcast-higher-civilizations
-  revision: e49dd20fe64b4b4de0fe5bcb85073d31a8f9c50c983ad96adb3303dff8416b0e
+  revision: 4400121e76313a39a3c65efdbeff8128da0e01e4a31b215b4e19f764ef518b66
   order:
   - id
   - claim
@@ -568,19 +672,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: The series embeds, in parts six and seven, a two-part podcast ('Podcast Lord Denis Banchenko') interview with a
       psychologist about higher and extraterrestrial civilizations.
     status: stated
     external: caveat
-    say_en: The series includes a two-part podcast about higher civilizations.
-    say_ru: В серию встроен двухчастный подкаст о высших цивилизациях.
+    say_en: 'Parts six and seven of the June 2021 series ''How I found my way home'' embed a two-part podcast by Denis Banchenko:
+      an interview with a psychologist on the subject of higher and extraterrestrial civilizations.'
+    say_ru: В шестую и седьмую части серии «Как я нашёл дорогу домой» (июнь 2021 года) встроен двухчастный подкаст Дениса
+      Банченко — интервью с психологом на тему высших и внеземных цивилизаций.
   qualifiers:
     as_of: '2021-06-21'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: denis-banchenko.podcast-higher-civilizations@2021-06-21
   measurement: {}
   evidence:
     source:
@@ -588,14 +696,26 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-60a48b76872ffc585938884c06addb49e314ac319696ed68164142c4e60adc8b
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e0f1c538c835a82fa711372571f10a50a75a9c41da3bdc04ed4c47edc83a35f6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-11334bdf9a1274876a8756a3aece0a7da580cdd821289751afba9788506b1b50
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -605,8 +725,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quoted lines said "the series" without its title and called the podcast one "about
+      higher civilizations"; they now name the series and say that it is an interview on that subject. The player links, which
+      only the Russian files keep, are added as references for "embeds".'
 - id: denis-banchenko.long-term-uap-interest
-  revision: cccbf4c7cf3b05ee920076473ab8623e21983967ed3d99170e0e0fedad9f0e41
+  revision: 24dbf4c29ef24d18b42196ab3cbb9bc7ffd850e93b0235afdef08b68ec33f348
   order:
   - id
   - claim
@@ -621,34 +745,47 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The author says that after the childhood event he 'immersed himself in the topic completely', and that years later
-      he studied the Arecibo-reply issue 'as part of a serious scientific study'.
+    claim: The author (Denis Banchenko) writes that later, after an event in his childhood, he 'would immerse myself in this
+      topic completely' (the topic of UFOs), and in another part that he 'delved into' the issue of the reply to the Arecibo
+      message 'as part of a serious scientific study'.
     status: stated
     external: caveat
-    say_en: He describes a decades-long personal interest in UAP.
-    say_ru: Он описывает многолетний личный интерес к НЛО/НЯВ.
+    say_en: In his 2021 series 'How I found my way home' Denis Banchenko writes that some time after an event in his childhood
+      he immersed himself completely in the topic of UFOs, and that he studied the reported 'reply' to the Arecibo message
+      as part of what he calls a serious scientific study.
+    say_ru: В серии 2021 года «Как я нашёл дорогу домой» Денис Банченко пишет, что спустя какое-то время после случая в детстве
+      полностью погрузился в тему НЛО, а предполагаемый «ответ» на послание Аресибо изучал в рамках, по его словам, серьёзного
+      научного исследования.
   qualifiers:
     as_of: '2021-06-18'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: denis-banchenko.long-term-uap-interest@2021-06-18
   measurement: {}
   evidence:
     source:
       source_id: s-1a4e5c10b30424cad7797fe307f8e704e96ead5feb37904ed125fd73a3d351b9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-2f1bdd5d59fef4667bf8e1cab4424e463ed277d4acb7ad10732fa082e8a97178
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-39528e30229b5a8997e1ff1b3082297a5f46b0037c5e1841fcfe56a3fa422232
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -658,4 +795,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-checksum: f6c7b87d7cd1160feb3449a35af365353ba0045a055c6387c523d8c7ed4bda90
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Old say_en "decades-long personal interest" and say_ru «многолетний» are not in the source,
+      which gives no duration of the interest; the words in quotation marks now follow the source; "years later" is no longer
+      tied to the childhood event, because part three says "a few years later" without that link; the author is named.'
+checksum: 6088b4e53d84a64d6e6d19382b9750fe9c00a40b01974e1b95242609e68d1904

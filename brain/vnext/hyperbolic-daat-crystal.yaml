@@ -11,8 +11,15 @@ sources:
   s-4605094317223ee5c9e05cfc6b6043024880c1443a0d67a07f0f143b5e85fc69: https://api.osf.io/v2/guids/m9h6g/
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-ccc26003cc9a6a9aaf2822116e9ccebea436bb310add608e2010cc884706b8ed: sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:8
+  s-f6283f81b78e9ad57079ea798656d5326e9fb972580192529070ca933c8772dd: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/metadata.yaml:8
+  s-15eba9f722ce6262cb32cd56f78fafcd7edd40838f7c4177231110526df22102: sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/metadata.yaml:8
+  s-9d237199723672b952166a1bf5749e6666ea26313f3d0e08b5c226b56516b912: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml:8
+  s-e8415e420df24fd0a4424e0562e6bfffdde22a799910f28d1e92557bbe979d22: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:133
+  s-34772fdec1da192250bf0aca8b491ac68ae8cce6de258fcbb812a10ac189f7b4: sources/knowledge/arcanum12th-documents/guide/CATALOG.md:87
+  s-67573f363b0644b9311dc86114352767f1b0f76c3962261c68d47630aa46eb52: sources/knowledge/arcanum12th-documents/guide/CATALOG.md:94
   s-fec57c2b3a4cb4e9025f0523b007953c840049527de1fb5d73b479253bbf7024: sources/research-hub/docs/studies/hyperbolic-daat-crystal.md:34
   s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7: https://asrp.tech/en/researches
+  s-75ecb9bb64a8b0fb9d6be2f4c4b14a4f0393c7ebfecca8480b2f378eec4d1420: sources/research-hub/docs/studies/hyperbolic-daat-crystal.md:26
 statements:
 - id: hyperbolic-daat-crystal.osf-m9h6g
   revision: 305cf979c6ff9eb4dfe113e8ac726a6e525043fe1bb2541261d5d131e56c641e
@@ -59,7 +66,7 @@ statements:
       to /v2/users/m9h6g/ (type users), so the identifier is a user account, not a DAAT Crystal protocol, registration, version
       or date. See hyperbolic-field.osf-jgt3h-live-2026-11-20.'
 - id: hyperbolic-daat-crystal.first-appearance-crystal-chakras
-  revision: 074501569cc1ba3c0394c2e5e3d7e122552f4f66ada70edd33dcfc92831f0c45
+  revision: e9d0a3c35f3cd172438833e71c90a7d378492bcb1ad4c1c7286a5a6e9740cd99
   order:
   - id
   - claim
@@ -81,11 +88,15 @@ statements:
       DAAT is older (2020-10-09).'
     status: proven
     external: caveat
-    say_en: The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text.
-    say_ru: Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года.
+    say_en: The DAAT crystal study lists among its ASRP articles a course article on crystals and chakras (29 September 2025)
+      and a two-part hypothesis text (11 January 2026); the ASRP text catalogue describes both as hypothesis essays without
+      data.
+    say_ru: Исследование кристалла DAAT указывает среди своих статей ASRP статью курса о кристаллах и чакрах (29 сентября
+      2025 года) и текст-гипотезу в двух частях (11 января 2026 года); каталог текстов ASRP относит их к эссе с гипотезами,
+      без данных.
   qualifiers:
     as_of: '2025-09-29'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: sleep:B1
     supersedes: hyperbolic-daat-crystal.first-appearance-crystal-chakras@2025-09-29
@@ -95,30 +106,62 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
-      relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
-      level: LEVEL_U
     - source_id: s-ccc26003cc9a6a9aaf2822116e9ccebea436bb310add608e2010cc884706b8ed
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f6283f81b78e9ad57079ea798656d5326e9fb972580192529070ca933c8772dd
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-15eba9f722ce6262cb32cd56f78fafcd7edd40838f7c4177231110526df22102
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9d237199723672b952166a1bf5749e6666ea26313f3d0e08b5c226b56516b912
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e8415e420df24fd0a4424e0562e6bfffdde22a799910f28d1e92557bbe979d22
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-34772fdec1da192250bf0aca8b491ac68ae8cce6de258fcbb812a10ac189f7b4
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-67573f363b0644b9311dc86114352767f1b0f76c3962261c68d47630aa46eb52
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'New version 2026-12-24: pointer metadata.yaml:13 -> :8.'
-    verified_by: agent:fullcheck-2026-12-24
+    note: 'New version 2026-12-24: pointer metadata.yaml:13 -> :8. New version 2026-12-25: Quotes: "rests on" -> "lists among
+      its ASRP articles", with exact dates; public records added for the 2026-01-11 parts and for the 2020-10-09 text that
+      names Daat.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-daat-crystal.current-status
-  revision: 620750d5120bcfd3bf51958231924be793f9a403e747d1493b171886157a821e
+  revision: df5f40e5c2542a2d9023c11107434d2bb4e202de9d7385bb9fdcb03b41dff480
   order:
   - id
   - claim
@@ -132,39 +175,53 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: 'No documented state: the site labels the study Active, while the Research Hub records only its title and family,
-      an unpublished repository and no results claimed.'
+    claim: 'Two public pages do not show the stage of the Hyperbolic Field DAAT Crystal Study: the ASRP site''s research list
+      labels it Active, while its Research Hub page gives the status "Not yet published", says the hub records only its title
+      and place in the family because the repository is not published, and claims no results.'
     status: open
     external: caveat
-    say_en: 'No documented state: the site labels the study Active, while the Research Hub records only its title and family,
-      an unpublished repository and no results claimed.'
-    say_ru: 'Состояние не задокументировано: сайт ставит исследованию метку Active, а Research Hub записывает только название
-      и семейство, неопубликованный репозиторий и отсутствие заявленных результатов.'
+    say_en: As of 24 December 2026 the ASRP site labels the Hyperbolic Field DAAT Crystal Study Active, while the ASRP Research
+      Hub lists it as not yet published, records only its title and family and claims no results. These two pages do not show
+      what stage the study has reached.
+    say_ru: По состоянию на 24 декабря 2026 года сайт ASRP ставит исследованию кристалла DAAT (Hyperbolic Field DAAT Crystal
+      Study) метку Active, а Research Hub ASRP указывает, что оно ещё не опубликовано, записывает только название и семейство
+      и не заявляет результатов. На какой стадии исследование, эти две страницы не показывают.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: hyperbolic-daat-crystal.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-fec57c2b3a4cb4e9025f0523b007953c840049527de1fb5d73b479253bbf7024
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-75ecb9bb64a8b0fb9d6be2f4c4b14a4f0393c7ebfecca8480b2f378eec4d1420
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: 6631f9733177d41b773f66ce6862d8ef3bbb0c2e462a042b013656191e89fa02
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "No documented state" -> "two public pages do not show the stage": the negative holds only
+      for the pages cited; the hub status "Not yet published" (line 26) added; the quotes now name the study and the date.'
+checksum: f858ae66a3ace9a49707ee40e9dcffb958ad175ecad803e09b81d13ee283ce31

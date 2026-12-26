@@ -11,11 +11,12 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The account exists; it showed no videos at the check.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** tiktok.com
 - **Archive:** unknown
 - **Source:** https://www.tiktok.com/@arcanum12th
-- **Say (EN):** The account exists; it showed no videos at the check.
-- **Говорить (RU):** Аккаунт существует; при проверке видео в нём не было.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** The TikTok account @arcanum12th exists; it showed no videos when checked on 2026-12-24.
+- **Говорить (RU):** Аккаунт @arcanum12th в TikTok существует; при проверке 24.12.2026 видео в нём не было.
+- **Replaces:** `tiktok-arcanum12th.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23

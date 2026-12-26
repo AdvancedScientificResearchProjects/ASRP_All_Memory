@@ -28,8 +28,9 @@ facts:
   origin: fill:G1
   verified_by: provenance-auditor
 - id: mykhailo-kapustin.press-titles
-  claim: Press styles Kapustin 'CTO' (tproger) and 'technical director' (AiF 2024); for some PRIME items the recorded date
-    differs from the date on the live page (status_note).
+  claim: Kapustin is titled 'CTO' in his own author byline on tproger (2024-12-09) and 'technical director' by Denis Banchenko
+    in an AiF Samara interview (2024-06-10); for some PRIME items the recorded date differs from the date on the live page
+    (status_note).
   status: stated
   provenance:
     author: unknown
@@ -37,10 +38,19 @@ facts:
     archive: unknown
   source: closed ASRP materials
   as_of: '2026-11-20'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: Press gave Kapustin the titles 'CTO' and 'technical director'; these are press wording, not a registry title.
-  say_ru: Пресса называла Капустина «CTO» и «техническим директором»; это формулировки прессы, а не реестровая должность.
+  say_en: Kapustin is called 'CTO' in his author byline on tproger and 'technical director' by Denis Banchenko in an AiF Samara
+    interview; neither text is a registry record.
+  say_ru: Капустин назван «CTO» в его авторской подписи на tproger и «техническим директором» — в словах Дениса Банченко в
+    интервью «АиФ — Самара»; ни один из этих текстов не является записью реестра.
   supersedes: mykhailo-kapustin.press-titles@2026-11-20
-  note: 'New version 2026-12-24: index.json and meta.yaml agree; the difference is with the live page.'
-  verified_by: agent:fullcheck-2026-12-24
+  note: 'New version 2026-12-25: Open references added; they show that ''CTO'' is the author''s own byline and ''technical
+    director'' is the interviewee''s wording, so the text no longer attributes the titles to the press. The recorded dates
+    of two PRIME items differ from the dates on the live pages (2023-10-01 against 2023-07-31; 2023-08-18 against 2023-07-18).'
+  verified_by: agent:relready-2026-12-25
+  also:
+  - sources/press/press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md:86
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+  - sources/press/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/meta.yaml:5-11
+  - sources/press/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/meta.yaml:5-11

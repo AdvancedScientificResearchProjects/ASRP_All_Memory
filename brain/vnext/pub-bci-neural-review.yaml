@@ -60,7 +60,7 @@ statements:
       publisher: www.researchgate.net
       archive: unknown
 - id: pub-bci-neural-review.dated-2025-10
-  revision: 92cab97bb3d7d8fc6152777821a430e37c1c1347f594d84be71fe51687c4155a
+  revision: e24a6d91edf94a228e136a6bf93c04b3bd7381fd08ccc0a838a67ec6d5fde93a
   order:
   - id
   - claim
@@ -79,11 +79,11 @@ statements:
     claim: BCI report is dated 2025-10 in the hub record of the report.
     status: stated
     external: caveat
-    say_en: The BCI neural review is dated October 2025.
-    say_ru: Обзор по BCI датирован октябрём 2025 г.
+    say_en: The ASRP Research Hub record dates the BCI neural review October 2025.
+    say_ru: В записи исследовательского хаба ASRP обзор по BCI датирован октябрём 2025 г.
   qualifiers:
     as_of: 2025-10
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: pub-bci-neural-review.dated-2025-10@2025-10
   measurement: {}
@@ -91,9 +91,9 @@ statements:
     source:
       source_id: s-6c19df6b87c263e917c818470f2df8529f6d3450c753e91cfce0d40fdcf14bce
       relation: cited
-      support: partial
+      support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -104,10 +104,11 @@ statements:
       publisher: unknown
       archive: unknown
     note: 'New version 2026-12-24: source moved to the public report record; the old reference named a file that no longer
-      exists.'
-    verified_by: agent:fullcheck-2026-12-24
+      exists. New version 2026-12-25: The date is attributed to the hub record in say_en and say_ru, as in the claim: the
+      PDF text prints no publication date, and its file metadata give 2025-01-13 as the creation date.'
+    verified_by: agent:relready-2026-12-25
 - id: pub-bci-neural-review.what-it-is
-  revision: 24168dfd2a8e86c88818266e87109adb9ed75e41522e4b7246eaeccc73c6a04d
+  revision: 78755f4f58c216e0c18142756078c13cd792cac03ece165eff1878733d2146cb
   order:
   - id
   - claim
@@ -122,64 +123,68 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'The document is a 184-page Russian-language slide report titled ''Technological review of BCI systems and neural
       interfaces'', issued under the ASRP name with three project leads on the title page. Its content is an overview: why
       neurointerfaces matter (including a short part on dreams, virtual reality and creativity, pp. 15-26), a market section
-      (pp. 35-45), then device-by-device cards of third-party consumer and research EEG products (among them Muse, NeuroPlay,
-      an implant, OpenBCI, Emotiv, Bitbrain) and, at the end, third-party patent descriptions (the last page describes an
-      Apple earphone-electrode patent application).'
+      (pp. 35-45), then device-by-device cards of third-party consumer and research products, mostly EEG (among them Muse,
+      NeuroPlay, an implant, OpenBCI, Emotiv, Bitbrain) and, on the last two pages, one third-party patent description (an
+      Apple earphone-electrode application, US 2023/0225659).'
     status: proven
     external: caveat
     say_en: A 184-page ASRP overview, in Russian, of brain-computer interface devices made by other companies.
-    say_ru: Обзор ASRP на 184 страницах об устройствах «мозг-компьютер» других производителей.
+    say_ru: Обзор ASRP на 184 страницах, на русском языке, об устройствах «мозг-компьютер» других производителей.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-bci-neural-review.what-it-is@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-ce5f48c961b4f519b22f309d722744dfe6d06d8ffbf3458d94af691ea769c59b
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-a8534bb85392951af1676426a23bc9b3bb3317b2c00bc5bebf6bd1ad47270026
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-311fc5e4069ec921cd58c678cf9cfb0e0f6e1035f20f2e615d8a50a567b0ee14
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-6bebaaea2962dca5143507b8ef590406033be209531664bcf1c18d3268ca8a87
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-159a20a6f18543dd60f93e4a7779c4013f118ed88834c6c9833e95d776665025
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 2026-12-25: ''patent descriptions'' (plural) -> one, Apple, pp. 183-184; ''EEG products''
+      -> ''products, mostly EEG'' (the cards include the Oura ring and a PEMF pad); the language of the report added to say_ru,
+      as in say_en.'
 - id: pub-bci-neural-review.no-own-experiment
-  revision: 46648456f7db26f06099597499f9e6c437c117417d0c469b34ad72fa3aa60119
+  revision: 95e1e63add4e01b4a3537fb36662efdf3bdd2a66044f8fafb21267ebba106f64
   order:
   - id
   - claim
@@ -193,32 +198,45 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: Page 2 says the report 'presents the results of research carried out by' ASRP and sets out 'the analysis of conducted
       experiments'. A keyword search of the full text finds no ASRP experiment, dataset, method section, conclusion or reference
-      list, and the name ASRP occurs only on page 2. The report is a compilation of public product and patent information.
+      list, and ASRP is named only on the title page (full name and asrp.tech) and on page 2. The report is a compilation
+      of public product and patent information.
     status: proven
     external: 'no'
     say_en: The BCI review is a technology overview; it contains no ASRP experiment.
     say_ru: Обзор BCI — это технологический обзор; экспериментов ASRP в нём нет.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-bci-neural-review.no-own-experiment@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-57af9eec80fb22426b91d6054dde6bc62ab0704a0cda4215927457e55a1525fa
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-ce5f48c961b4f519b22f309d722744dfe6d06d8ffbf3458d94af691ea769c59b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
-checksum: ba4a4db4a7a4cf918fb9a41b2b260be31dcff25ed773a7fcccfaabd1c4a32064
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 2026-12-25: ''the name ASRP occurs only on page 2'' -> named on the title page (full name,
+      asrp.tech) and on page 2; title page added to also. The keyword search was repeated on the text layer with the same
+      result.'
+checksum: 0c1b0f717a15e81f46da5d7d6a37615bd7e5ff9ed712c8d6229fe6c781edf8c4

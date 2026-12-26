@@ -2,31 +2,41 @@ entity: ref-wager-atlas-2015-placebo
 visibility: public
 facts:
 - id: ref-wager-atlas-2015-placebo.record
-  claim: 'Crossref: Nature Reviews Neuroscience 16(7):403-418, 19 June 2015; 821 citing works in Crossref on 2026-11-20. A
-    narrative review, outside ASRP.'
+  claim: 'Crossref: Nature Reviews Neuroscience 16(7):403-418, published online 19 June 2015; 821 citing works in Crossref
+    on 2026-11-20. A review article (the abstract calls it "an empirical review"), outside ASRP.'
   status: proven
   source: https://doi.org/10.1038/nrn3976
   also:
   - closed ASRP materials
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: Wager & Atlas 2015, Nat. Rev. Neurosci. 16:403.'
-  say_ru: 'Внешняя работа: Wager & Atlas, 2015, Nat. Rev. Neurosci.'
-  supersedes: null
+  say_ru: 'Внешняя работа: Wager & Atlas, 2015, Nat. Rev. Neurosci. 16:403.'
+  supersedes: ref-wager-atlas-2015-placebo.record@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The Russian line now gives the volume and page (16:403) as the English one does; "narrative
+    review" is replaced by the authors'' own words "empirical review", and the date is marked as the online date.'
 - id: ref-wager-atlas-2015-placebo.reading
-  claim: The review shows that expectancy alters autonomic and brain measures, so studies that use such outcomes must measure
-    and control expectation.
+  claim: 'The review reports that placebo effects, which are mediated by learning, expectations and social cognition among
+    other processes, are associated with changes in autonomic and brain measures. Our reading, not a statement of the review:
+    studies that use such outcomes should measure and control expectation.'
   status: stated
   provenance: {"author": "Tor D. Wager; Lauren Y. Atlas", "publisher": "Springer Science and Business Media LLC", "archive": "unknown"}
   source: https://doi.org/10.1038/nrn3976
   as_of: '2026-12-20'
-  checked: '2026-12-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Expectation changes autonomic and brain measures (Wager and Atlas, 2015); studies must control for it.
-  say_ru: Ожидания меняют вегетативные и мозговые показатели (Wager, Atlas, 2015); исследования должны это контролировать.
-  supersedes: null
+  say_en: Placebo effects, in which expectation is one of several processes, are associated with changes in autonomic and
+    brain measures (Wager and Atlas, 2015). Our own reading is that studies using such measures should control for expectation.
+  say_ru: 'Эффекты плацебо, в которых ожидания — один из нескольких механизмов, связаны с изменениями вегетативных и мозговых
+    показателей (Wager, Atlas, 2015). Наш собственный вывод: исследования с такими показателями должны контролировать ожидания.'
+  supersedes: ref-wager-atlas-2015-placebo.reading@2026-12-20
   origin: agent:2026-12-20
-  note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
+  note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
+    The review ties autonomic and brain changes to placebo effects, not to expectancy alone, and does not state the demand
+    to control expectation; the finding is narrowed and the demand is marked as our reading. The open full text is added.'
+  also:
+  - https://pmc.ncbi.nlm.nih.gov/articles/PMC6013051/
+  verified_by: agent:relready-2026-12-25

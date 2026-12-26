@@ -11,11 +11,12 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Not for outside use (status: stated): ECP is a perception protocol whose result has no random baseline.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-19 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L87
 - **Say (EN):** Not for outside use (status: stated): ECP is a perception protocol whose result has no random baseline.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Внутреннее: ECP — протокол восприятия, результат без случайного baseline.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `ecp-protocol.definition@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

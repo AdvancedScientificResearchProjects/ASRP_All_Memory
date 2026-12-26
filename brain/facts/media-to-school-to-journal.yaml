@@ -8,10 +8,18 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/ECOSYSTEM.md:21
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Describe these as ASRP's own picture of how the parts should connect.
-  say_ru: Описывать как собственную схему связей ASRP.
-  supersedes: null
+  say_en: 'In its ecosystem map ASRP says its sub-products reinforce each other: the bot feeds the forecasting system, the
+    journal links to project repositories, and the media turns research into mass content. This is the project''s own description;
+    the page says its statements have not been independently re-verified.'
+  say_ru: 'В карте экосистемы ASRP говорится, что её продукты усиливают друг друга: бот передаёт данные системе прогнозирования,
+    журнал ссылается на репозитории проектов, медиа превращает исследования в массовый контент. Это собственное описание проекта;
+    на странице указано, что независимой перепроверки не было.'
+  supersedes: media-to-school-to-journal.reinforce-claim@2026-11-20
   origin: fill:G4
-  verified_by: provenance-auditor
+  verified_by: agent:relready-2026-12-25
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:11
+  note: 'New version 2026-12-25: Say lines were an instruction to the writer with no content of their own; now they state
+    what the map says and whose statement it is; ECOSYSTEM.md:11 added for the "not independently re-verified" part.'

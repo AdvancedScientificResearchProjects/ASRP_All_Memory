@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `telegram-asrptech.current-status`
 
-The channel is open; its last post at the check was dated 2025-11-26, more than a year earlier.
+The Telegram channel @ASRPtech has a public web page; as read there on 2026-12-24, its last post was dated 2025-11-26, more than a year earlier.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L179
-- **Say (EN):** The channel is open; its last post at the check was dated 2025-11-26, more than a year earlier.
-- **Говорить (RU):** Канал открыт; последняя запись при проверке датирована 2025-11-26, больше года назад.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** On the public web page of the Telegram channel @ASRPtech, read on 24 December 2026, the last post was dated 26 November 2025, more than a year earlier.
+- **Говорить (RU):** На публичной странице Telegram-канала @ASRPtech, прочитанной 24 декабря 2026 года, последняя запись датирована 26 ноября 2025 года, то есть больше чем за год до проверки.
+- **Replaces:** `telegram-asrptech.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23

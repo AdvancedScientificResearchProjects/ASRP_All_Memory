@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `ref-storm-2017-dream-esp-meta.pooled-effect`
 
-Not for outside use (status: stated): A 2017 meta-analysis of laboratory dream-telepathy studies reports a small pooled effect; it is a review of laboratory target-matching studies, not of forecasting from dreams.
+Not for outside use (status: stated): A 2017 meta-analysis of laboratory dream-ESP studies (telepathy, clairvoyance and precognition) reports a small pooled effect; it is a review of laboratory target-matching studies, not of forecasting real events from dreams.
 
-- **Status:** stated · **source support:** not checked · **as of** 2017 · checked 2026-12-12 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2017 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** International Journal of Dream Research
 - **Archive:** unknown
 - **Source:** https://doi.org/10.11588/ijodr.2017.2.34888
-- **Say (EN):** Not for outside use (status: stated): A 2017 meta-analysis of laboratory dream-telepathy studies reports a small pooled effect; it is a review of laboratory target-matching studies, not of forecasting from dreams.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Метаанализ 2017 года лабораторных исследований «телепатии во сне» сообщает о небольшом суммарном эффекте; это обзор лабораторных опытов с мишенями, а не прогнозов по снам.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-12
+- **Say (EN):** Not for outside use (status: stated): A 2017 meta-analysis of laboratory dream-ESP studies (telepathy, clairvoyance and precognition) reports a small pooled effect; it is a review of laboratory target-matching studies, not of forecasting real events from dreams.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Метаанализ 2017 года лабораторных исследований экстрасенсорного восприятия во сне (телепатия, ясновидение, предвидение) сообщает о небольшом суммарном эффекте; это обзор лабораторных опытов с мишенями, а не прогнозов реальных событий по снам.
+- **Replaces:** `ref-storm-2017-dream-esp-meta.pooled-effect@2017`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

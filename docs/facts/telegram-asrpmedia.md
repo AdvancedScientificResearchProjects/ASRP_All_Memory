@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `telegram-asrpmedia.current-status`
 
-The channel is open; its last post at the check was dated 2025-08-10, more than a year earlier.
+The ASRP.media Telegram channel is open; at the check on 2026-12-24 its last post was dated 2025-08-10, more than a year earlier.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** asrp.media
 - **Archive:** unknown
 - **Source:** https://asrp.media/en
-- **Say (EN):** The channel is open; its last post at the check was dated 2025-08-10, more than a year earlier.
-- **Говорить (RU):** Канал открыт; последняя запись при проверке датирована 2025-08-10, больше года назад.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** The ASRP.media Telegram channel is open; at the check on 2026-12-24 its last post was dated 2025-08-10, more than a year earlier.
+- **Говорить (RU):** Telegram-канал ASRP.media открыт; при проверке 2026-12-24 его последняя запись была датирована 2025-08-10, больше года назад.
+- **Replaces:** `telegram-asrpmedia.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23

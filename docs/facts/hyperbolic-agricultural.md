@@ -11,65 +11,68 @@ Around these facts: [story page](../../pages/projects/hyperbolic-agricultural.md
 
 Original claim refuted. Correction — There are no field-trial results; the agricultural study is a protocol with preliminary photo reports.
 
-- **Status:** refuted · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** refuted · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L60-L76
 - **Say (EN):** Original claim refuted. Correction — There are no field-trial results; the agricultural study is a protocol with preliminary photo reports.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Результатов полевых испытаний нет; агро-исследование - протокол с предварительными фото-отчётами.
-- **Replaces:** `hyperbolic-agricultural.c21-claim@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `hyperbolic-agricultural.c21-claim@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.c21-no-results"></a>
 <a id="hyperbolic-agricultural.c21-no-results"></a>
 
 ### `hyperbolic-agricultural.c21-no-results`
 
-Repo: 'no quantitative results exist yet'; status 'Protocol Complete, Equipment Setup Pending'; the terms 'field trial', 'Day 4', 'double-blind' do not occur; HFAS is not mentioned and the study 'asserts no separate IP claim'.
+The study README (version archived on 2026-11-19) says 'no quantitative results exist yet' and gives the status 'Protocol Complete, Equipment Setup Pending'; the terms 'field trial', 'Day 4', 'double-blind' do not occur in it; HFAS is not mentioned and the study 'asserts no separate IP claim of its own'. Three pilot reports in the same repository do give numbers; they are pilot proxies, not RCT results.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L60
-- **Say (EN):** The agricultural study has no quantitative results and makes no separate IP claim.
-- **Говорить (RU):** В агро-исследовании нет количественных результатов, отдельных IP-притязаний оно не заявляет.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-05-19
+- **Say (EN):** The README of ASRP's Hyperbolic Field Agricultural Study (version archived on 19 November 2026) says that no quantitative results exist yet and that the study asserts no separate IP claim of its own. Pilot reports in the same repository give numbers, but these are not results of the planned trial.
+- **Говорить (RU):** В README аграрного исследования ASRP (Hyperbolic Field Agricultural Study, версия, сохранённая 19 ноября 2026 года) сказано, что количественных результатов пока нет и что отдельных IP-притязаний само исследование не заявляет. В пилотных отчётах того же репозитория числа есть, но это не результаты запланированного испытания.
+- **Replaces:** `hyperbolic-agricultural.c21-no-results@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
 
 <a id="f-hyperbolic-agricultural.c21-pilot"></a>
 <a id="hyperbolic-agricultural.c21-pilot"></a>
 
 ### `hyperbolic-agricultural.c21-pilot`
 
-Pilot reports are proxies, not an RCT: the 03.07 report is a 'Preliminary signal - non-confirmatory' (:8) in which control/treated frames are distinguishable at frame level (:91) and the plausibility argument is 'not proof' (:82); blind LLM panel 51 %; RCT v8.3 is a design (all 13 cells empty in article #11); the v8.3 protocol text is not in the repo; 15,600 seeds is a computed design number.
+Pilot reports are proxies, not an RCT: the 03.07 report is a 'Preliminary signal - non-confirmatory' (:8) in which control/treated frames are distinguishable at frame level (:91) and the plausibility argument is 'not proof' (:82); its blind LLM panel scored 51 %, which is chance (:68); RCT v8.3 is a design (all 13 cells are empty, as the ASRP.science report 10.66082/asrp-2026-003, Issue No. 3, says); the v8.3 protocol text is not in the repo; 15,600 seeds is a computed design number.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L8
 - **Say (EN):** Agricultural pilot reports are not proof of a treatment effect.
 - **Говорить (RU):** Пилотные отчёты по агро не доказывают эффекта обработки.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `hyperbolic-agricultural.c21-pilot@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.current-status"></a>
 <a id="hyperbolic-agricultural.current-status"></a>
 
 ### `hyperbolic-agricultural.current-status`
 
-The randomised trial is planned and has no results. Pilot data exist, photographs and image analyses, and are preliminary; one germination experiment has no result yet.
+ASRP study Hyperbolic Field — Agricultural: the randomised trial is planned and has no results. Pilot data exist, among them photographs and image analyses, and are preliminary; the study itself says no effect is established. One germination experiment has no result yet.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-agricultural.md#L34
-- **Say (EN):** The randomised trial is planned and has no results. Pilot data exist, photographs and image analyses, and are preliminary; one germination experiment has no result yet.
-- **Говорить (RU):** Рандомизированное испытание запланировано, результатов нет. Пилотные данные есть — фотографии и анализ снимков, они предварительные; у одного опыта по всхожести результата пока нет.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** ASRP's study Hyperbolic Field — Agricultural (as of 24 December 2026): the randomised trial is planned and has no results. Pilot data exist, among them photographs and image analyses; they are preliminary, and the study itself says no effect is established. One germination experiment has no result yet.
+- **Говорить (RU):** Исследование ASRP Hyperbolic Field — Agricultural, сельскохозяйственное (на 24 декабря 2026 года): рандомизированное испытание запланировано, результатов нет. Пилотные данные есть, среди них фотографии и анализ снимков; они предварительные, и само исследование указывает, что эффект не установлен. У одного опыта по всхожести результата пока нет.
+- **Replaces:** `hyperbolic-agricultural.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
 
 <a id="f-hyperbolic-agricultural.exp29-design"></a>
 <a id="hyperbolic-agricultural.exp29-design"></a>
 
 ### `hyperbolic-agricultural.exp29-design`
 
-Experiment 29 is a 2 x 2 germination design: seeds (irradiated dry / ordinary) x watering water (irradiated / ordinary, frozen in all groups), groups 29.1-29.4, 12-hour soak, coconut substrate mixed with ordinary water for all groups; seed irradiation is described as a 12-hour process. The repository holds 17 set-up files and a handwritten protocol photo; no outcome.
+Experiment 29 is a 2 x 2 germination design: seeds (irradiated dry / ordinary dry) x watering water (irradiated / ordinary, frozen in all groups), groups 29.1-29.4, 12-hour soak, coconut substrate mixed with ordinary water for all groups; seed irradiation is described as a 12-hour process. The repository's set-up folder holds 17 files: a photo of the handwritten protocol and 16 set-up photos, some of which show other sowings. A set-up report covers the soaking stage only; as of the repository version of 2026-12-19 there is no growth-stage result.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-06-29 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/protocols/2026-06-29_exp29-irradiated-germination.md#L12
-- **Say (EN):** The agricultural study repository describes a 2×2 design for experiment 29 and contains no outcome.
-- **Говорить (RU):** Для опыта 29 в репозитории аграрного исследования описана схема 2×2, результата там нет.
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/protocols/2026-06-29_exp29-irradiated-germination.md#L10-L26
+- **Say (EN):** The ASRP agricultural study repository describes a 2×2 design for experiment 29 (irradiated or ordinary seeds, irradiated or ordinary water); as of 19 December 2026 it held no growth-stage result.
+- **Говорить (RU):** В репозитории аграрного исследования ASRP описана схема 2×2 для опыта 29 (облучённые или обычные семена, облучённая или обычная вода); на 19 декабря 2026 года результата по росту там не было.
 - **Replaces:** `hyperbolic-agricultural.exp29-design@2026-06-29`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.incoming-batch-2026-07-08"></a>
 <a id="hyperbolic-agricultural.incoming-batch-2026-07-08"></a>
@@ -82,7 +85,7 @@ The batch staged on 2026-07-08 holds 16 macro growth photos of 2026-06-29, one f
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/incoming/2026-07-08_earlier-samples/MANIFEST.md#L28
 - **Say (EN):** A later batch of plant photos, including two deliberately unlabeled test frames, is still waiting for analysis.
 - **Говорить (RU):** Более поздняя партия фото растений, включая два намеренно неподписанных тестовых кадра, ждёт анализа.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.k-context"></a>
 <a id="hyperbolic-agricultural.k-context"></a>
@@ -98,7 +101,7 @@ Not for outside use (status: stated): Independent literature on a "hyperbolic fi
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L88
 - **Say (EN):** Not for outside use (status: stated): Independent literature on a "hyperbolic field" and plants was searched in OpenAlex and none was found, so the thesis (a planned, unexecuted trial plus preliminary pilot signals) rests on general methodology works. Works on pseudoreplication and on data leakage in machine-learning studies support the reading that frame-level pilot results cannot establish an effect; the works against only soften how strictly pseudoreplication is judged, and none of them tests the ASRP emitter or defends the pilot results. Two magnetic-field reviews found earlier (2014, 2020) were removed in the semantic check, because they do not argue against the thesis. The against list is thin and not exhaustive. All items were judged from titles and abstracts only.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Независимая литература о «гиперболическом поле» и растениях искалась в OpenAlex и не найдена, поэтому тезис (запланированное невыполненное испытание и предварительные пилотные сигналы) опирается на общие методологические работы. Работы о псевдорепликации и об утечке данных в ML-исследованиях поддерживают вывод, что результаты пилотов на уровне кадров не устанавливают эффект; работы «против» лишь смягчают строгость оценки псевдорепликации, и ни одна не проверяет излучатель ASRP и не защищает результаты пилотов. Два обзора о магнитных полях (2014, 2020) удалены при смысловой проверке, так как не опровергают тезис. Список «против» скуден и не исчерпывающ. Все пункты оценены только по заголовкам и рефератам.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.k-design"></a>
 <a id="hyperbolic-agricultural.k-design"></a>
@@ -107,7 +110,7 @@ Not for outside use (status: stated): Independent literature on a "hyperbolic fi
 
 Not for outside use (status: stated): The agricultural study record outlines the planned trial groups and outcomes. The same record lists the full protocol and supporting technical documentation as absent from the repository.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
@@ -115,7 +118,7 @@ Not for outside use (status: stated): The agricultural study record outlines the
 - **Say (EN):** Not for outside use (status: stated): The agricultural study record outlines the planned trial groups and outcomes. The same record lists the full protocol and supporting technical documentation as absent from the repository.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В записи аграрного исследования описаны запланированные группы испытания и показатели. В той же записи указано, что полного протокола и сопроводительной технической документации в репозитории нет.
 - **Replaces:** `hyperbolic-agricultural.k-design@2026-12-07`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.k-evidence"></a>
 <a id="hyperbolic-agricultural.k-evidence"></a>
@@ -131,7 +134,7 @@ Not for outside use (status: stated): Knowledge corner hyperbolic-agricultural: 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/findings.yaml#L3
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner hyperbolic-agricultural: 213 findings (E0 22, E1 183, E2 8, E3 0, E4 0); 3 critical premises, 2 of them rest only on E0–E1; core 35 (7 on the source's own text); 5 failed the strict check.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний hyperbolic-agricultural: 213 выводов (E0 22, E1 183, E2 8, E3 0, E4 0); критичных посылок 3, из них 2 держатся только на E0–E1; ядро 35 (на тексте источника 7); строгую проверку не прошли 5.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.k-no-rct-data"></a>
 <a id="hyperbolic-agricultural.k-no-rct-data"></a>
@@ -148,7 +151,7 @@ Not for outside use (status: stated): The agricultural study record reports empt
 - **Say (EN):** Not for outside use (status: stated): The agricultural study record reports empty group folders, no measurements from the planned randomised trial, and no growth-stage result from the separate germination experiment.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В записи аграрного исследования указано, что папки групп пусты, измерений запланированного рандомизированного испытания нет и результаты отдельного опыта по проращиванию на стадии роста отсутствуют.
 - **Replaces:** `hyperbolic-agricultural.k-no-rct-data@2026-12-07`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.k-pilot-preliminary"></a>
 <a id="hyperbolic-agricultural.k-pilot-preliminary"></a>
@@ -165,7 +168,7 @@ Not for outside use (status: stated): The agricultural study record treats the p
 - **Say (EN):** Not for outside use (status: stated): The agricultural study record treats the pilot image findings as preliminary and reports that an earlier greenness finding did not replicate. The pilot findings do not establish a treatment effect.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В записи аграрного исследования выводы пилота по изображениям названы предварительными и указано, что прежний результат по интенсивности зелёной окраски не воспроизвёлся. Выводы пилота не устанавливают эффект воздействия.
 - **Replaces:** `hyperbolic-agricultural.k-pilot-preliminary@2026-12-07`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.k-sources"></a>
 <a id="hyperbolic-agricultural.k-sources"></a>
@@ -174,14 +177,15 @@ Not for outside use (status: stated): The agricultural study record treats the p
 
 Not for outside use (status: stated): Core of hyperbolic-agricultural rests on 15 sources, 15 of them ASRP's own; appraised 15 (read: full-text 15; source level: E0 1, E1 13, E2 1; citation fidelity: matches 14, not-checked 1); follow-up: none.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-07 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/sources.yaml#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/sources.yaml#L494-L1267
 - **Say (EN):** Not for outside use (status: stated): Core of hyperbolic-agricultural rests on 15 sources, 15 of them ASRP's own; appraised 15 (read: full-text 15; source level: E0 1, E1 13, E2 1; citation fidelity: matches 14, not-checked 1); follow-up: none.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Ядро hyperbolic-agricultural опирается на 15 источников, из них собственных ASRP 15; оценено 15 (прочитано: full-text 15; уровень источников: E0 1, E1 13, E2 1; верность цитирования: matches 14, not-checked 1); судьба источников: none.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `hyperbolic-agricultural.k-sources@2026-12-07`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.k-thesis"></a>
 <a id="hyperbolic-agricultural.k-thesis"></a>
@@ -197,23 +201,24 @@ Not for outside use (status: stated): The study is the design of a planned, stil
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L4
 - **Say (EN):** Not for outside use (status: stated): The study is the design of a planned, still unexecuted 13-group randomized trial of hyperbolic-field exposure on seed germination, plant growth and yield, plus a small pilot layer whose signals are preliminary and do not establish an effect.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследование — это проект запланированного, ещё не выполненного рандомизированного испытания влияния гиперболического поля на прорастание семян, рост растений и урожай (13 групп) с небольшим пилотным слоем, сигналы которого предварительны и не устанавливают эффект.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.live-repo-2026-11-20"></a>
 <a id="hyperbolic-agricultural.live-repo-2026-11-20"></a>
 
 ### `hyperbolic-agricultural.live-repo-2026-11-20`
 
-On 2026-11-20 the live GitHub repository is public and its main branch is 3 commits ahead of the memory snapshot (895b26d): pull request 32 changed wording on the README and two guide pages (protocol v8.3 'complete as the previous README states; its text is not in this repository') and build tools; no data or report changed.
+On 2026-11-20 the live GitHub repository is public and its main branch is 3 commits ahead of the memory snapshot (895b26d): pull request 32 changed wording on the README and two guide pages, in English and Russian (protocol v8.3 is 'complete (as the previous README states; its text is not in this repository)'), and two files in tools/; no data or report changed.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/12be42c3b5a4eb26778757d0af58c2113c9732fc/guide/STUDY.md#L15
 - **Say (EN):** The agricultural study repository is public on GitHub.
 - **Говорить (RU):** Репозиторий сельскохозяйственного исследования открыт на GitHub.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `hyperbolic-agricultural.live-repo-2026-11-20@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.llm-blind-panel-2026-06-16"></a>
 <a id="hyperbolic-agricultural.llm-blind-panel-2026-06-16"></a>
@@ -226,20 +231,21 @@ On 2026-11-20 the live GitHub repository is public and its main branch is 3 comm
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L95
 - **Say (EN):** A single-frame blind LLM test favoured the treated side, but pixel metrics did not confirm it.
 - **Говорить (RU):** Слепой LLM-тест на одном кадре предпочёл обработанную сторону, но пиксельные метрики не подтвердили.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.microscopy-07-03-details"></a>
 <a id="hyperbolic-agricultural.microscopy-07-03-details"></a>
 
 ### `hyperbolic-agricultural.microscopy-07-03-details`
 
-In the 2026-07-03 broccoli-microgreen analysis the treated set (18 frames) had median nuclear area fraction 0.146 against 0.094 for control (34 frames), and a negative-control classifier on brightness, zoom and colour alone scored 0.418 (p=0.79). The treated set is labelled 'channels 17+19 + transferred fractal'; the incoming-batch manifest records the researcher's correction that the frames captioned 17+19+fractal were channel 17 only.
+In the 2026-07-03 broccoli-microgreen analysis a classifier on image embeddings told the treated set (18 frames) from control (34 frames) at frame level (balanced accuracy 0.921, permutation p=0.001); the report calls this preliminary and says it may reflect differences between samples or sessions rather than a treatment effect. Median nuclear area fraction was 0.146 for treated against 0.094 for control (p=0.028, which does not hold under Bonferroni correction), and a negative-control classifier on brightness, zoom and colour alone scored 0.418 (p=0.79). The treated set is labelled 'channels 17+19 + transferred fractal'; the manifest of another batch (2026-07-08) records the researcher's correction that frames captioned 17+19+fractal were channel 17 only.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-07-03 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L55
-- **Say (EN):** Microscope frames of treated and control broccoli leaves can be told apart by a classifier, but the report says this may be a difference between samples, not a treatment effect.
-- **Говорить (RU):** Кадры обработанных и контрольных листьев брокколи классификатор различает, но отчёт говорит, что это может быть разница между образцами, а не эффект воздействия.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-03 · checked 2026-12-25 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42-L55
+- **Say (EN):** In a pilot analysis of the ASRP agricultural study, a classifier told 18 microscope frames of treated broccoli microgreens from 34 control frames, but the report calls this preliminary and says it may be a difference between samples or imaging sessions rather than a treatment effect.
+- **Говорить (RU):** В пилотном анализе аграрного исследования ASRP классификатор отличил 18 кадров микроскопии обработанной микрозелени брокколи от 34 контрольных, но отчёт называет это предварительным результатом и говорит, что дело может быть в разнице между образцами или сеансами съёмки, а не в воздействии.
+- **Replaces:** `hyperbolic-agricultural.microscopy-07-03-details@2026-07-03`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.no-backer-object"></a>
 <a id="hyperbolic-agricultural.no-backer-object"></a>
@@ -248,15 +254,15 @@ In the 2026-07-03 broccoli-microgreen analysis the treated set (18 frames) had m
 
 Not for outside use (status: stated): Nothing in the plant study is packaged for people outside the lab yet.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L21
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L23
 - **Say (EN):** Not for outside use (status: stated): Nothing in the plant study is packaged for people outside the lab yet.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В исследовании растений пока нет ничего, оформленного для людей вне лаборатории.
 - **Replaces:** `hyperbolic-agricultural.no-backer-object@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.oq-agr-1"></a>
 <a id="hyperbolic-agricultural.oq-agr-1"></a>
@@ -265,40 +271,40 @@ Not for outside use (status: stated): Nothing in the plant study is packaged for
 
 Not for outside use (status: open): The protocol v8.3 text is absent from the repository, so the 15,600-seed goals and design cannot be traced to it; which crystal is in arm G7 is not settled. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: no
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/OPEN.md#L15
 - **Say (EN):** Not for outside use (status: open): The protocol v8.3 text is absent from the repository, so the 15,600-seed goals and design cannot be traced to it; which crystal is in arm G7 is not settled. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Текста протокола v8.3 в репозитории нет, цели и дизайн на 15 600 семян к нему не прослеживаются; какой кристалл в группе G7, не установлено. Не устранено; эти данные приводить только с оговоркой.
 - **Replaces:** `hyperbolic-agricultural.oq-agr-1@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.oq-agr-2"></a>
 <a id="hyperbolic-agricultural.oq-agr-2"></a>
 
 ### `hyperbolic-agricultural.oq-agr-2`
 
-Not for outside use (status: open): The agricultural README still carries the previous version's July 2026 status 'Protocol Complete, Equipment Setup Pending' though experiment 29, microscopy and the radish panel are already in the repository; the main experiment is recorded as absent. Unresolved; cite these data only with this caveat.
+Not for outside use (status: open): The agricultural README still carries the previous version's July 2026 status 'Protocol Complete, Equipment Setup Pending' though experiment 29, microscopy and the radish panel are already in the repository; the repository records no main experiment. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L285
-- **Say (EN):** Not for outside use (status: open): The agricultural README still carries the previous version's July 2026 status 'Protocol Complete, Equipment Setup Pending' though experiment 29, microscopy and the radish panel are already in the repository; the main experiment is recorded as absent. Unresolved; cite these data only with this caveat.
+- **Say (EN):** Not for outside use (status: open): The agricultural README still carries the previous version's July 2026 status 'Protocol Complete, Equipment Setup Pending' though experiment 29, microscopy and the radish panel are already in the repository; the repository records no main experiment. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): README аграрного исследования сохраняет статус прежней версии (июль 2026) «Protocol Complete, Equipment Setup Pending», хотя опыт 29, микроскопия и панель по редису уже в репозитории; основного эксперимента в записях нет. Не устранено; эти данные приводить только с оговоркой.
 - **Replaces:** `hyperbolic-agricultural.oq-agr-2@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
 
 <a id="f-hyperbolic-agricultural.oq-agr-3"></a>
 <a id="hyperbolic-agricultural.oq-agr-3"></a>
 
 ### `hyperbolic-agricultural.oq-agr-3`
 
-Not for outside use (status: open): The agricultural README is recorded as saying 'no quantitative results' (it now says 'no quantitative RCT results'), while three reports have numbers (pilot, not RCT); microscopy frames are 8 in the report and 9 in the key; experiment 29 mixes in an 'experiment 17' without protocol. Unresolved; cite these data only with this caveat.
+Not for outside use (status: open): The agricultural README is recorded as saying 'no quantitative results' (it now says 'no quantitative RCT results'), while three reports have numbers (pilot, not RCT); a radish frame is missing from the photo manifest; the photo set of experiment 29 also holds photos of an 'experiment 17' without protocol. These points are unresolved; do not use these data without this caveat. The microscopy count is explained: 9 rows in the key, one of them a duplicate image, so 8 unique frames.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-02_microscopy-cell-structure/blind_key.tsv
-- **Say (EN):** Not for outside use (status: open): The agricultural README is recorded as saying 'no quantitative results' (it now says 'no quantitative RCT results'), while three reports have numbers (pilot, not RCT); microscopy frames are 8 in the report and 9 in the key; experiment 29 mixes in an 'experiment 17' without protocol. Unresolved; cite these data only with this caveat.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): В README аграрного исследования отмечена фраза «no quantitative results» (сейчас там «no quantitative RCT results»), а в трёх отчётах числа есть (пилотные, не RCT); кадров микроскопии 8 в отчёте и 9 в ключе; в опыт 29 примешан «experiment 17» без протокола. Не устранено; эти данные приводить только с оговоркой.
+- **Say (EN):** Not for outside use (status: open): The agricultural README is recorded as saying 'no quantitative results' (it now says 'no quantitative RCT results'), while three reports have numbers (pilot, not RCT); a radish frame is missing from the photo manifest; the photo set of experiment 29 also holds photos of an 'experiment 17' without protocol. These points are unresolved; do not use these data without this caveat. The microscopy count is explained: 9 rows in the key, one of them a duplicate image, so 8 unique frames.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): В README аграрного исследования отмечена фраза «no quantitative results» (сейчас там «no quantitative RCT results»), а в трёх отчётах числа есть (пилотные, не RCT); кадра редиса нет в манифесте фотографий; в наборе фото опыта 29 есть и снимки «experiment 17» без протокола. Эти пункты не устранены; без этой оговорки данные не использовать. Число кадров микроскопии объяснено: в ключе 9 строк, один снимок повторён, то есть уникальных кадров 8.
 - **Replaces:** `hyperbolic-agricultural.oq-agr-3@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.own-article-read-as-not-circular"></a>
 <a id="hyperbolic-agricultural.own-article-read-as-not-circular"></a>
@@ -311,7 +317,7 @@ Not for outside use (status: documented): The ASRP article about these plant exp
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/findings.yaml#L1438
 - **Say (EN):** Not for outside use (status: documented): The ASRP article about these plant experiments is the study's own write-up, not an outside confirmation.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья ASRP об этих опытах с растениями — изложение самого исследования, а не внешнее подтверждение.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.pattern-embedding-2026-07-03"></a>
 <a id="hyperbolic-agricultural.pattern-embedding-2026-07-03"></a>
@@ -324,20 +330,21 @@ Not for outside use (status: documented): The ASRP article about these plant exp
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42
 - **Say (EN):** A July 2026 embedding analysis of the agro photos reports high accuracy at frame level, but the report itself says the estimate is inflated.
 - **Говорить (RU):** Анализ эмбеддингов агро-фото (июль 2026 г.) даёт высокую точность на уровне кадров, но сам отчёт называет оценку завышенной.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.photo-set-labelled-pair"></a>
 <a id="hyperbolic-agricultural.photo-set-labelled-pair"></a>
 
 ### `hyperbolic-agricultural.photo-set-labelled-pair`
 
-The tray photo set is 23 photos (18 JPEG + 5 HEIC) of pea, chickpea and microgreen trays with no measurements; only one in-frame labelled irradiated-versus-control pair exists (2026-06-04, single replicate, channel unspecified), and in its control frame the tray shows heavy white mould, an uncontrolled confound. CH19 and CH21 have zero photographs.
+The tray photo set is 23 photos (18 JPEG + 5 HEIC, 2026-05-02 to 2026-06-10) of plant, pea, chickpea and microgreen trays with no measurements; the set holds only one in-frame labelled irradiated-versus-control pair (2026-06-04, single replicate, channel unspecified), and the study's inventory records heavy white mould, an uncontrolled confound, on one of the three trays in its control frame, the microgreen tray, and says that no comparison should be drawn from that frame. The set has zero photographs of CH19 and CH21.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-06-10 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L23
-- **Say (EN):** Only one labelled treated-versus-control photo pair exists, and its control tray is mouldy.
-- **Говорить (RU):** Есть только одна подписанная пара фото «облучённые/контроль», и контрольный лоток в ней покрыт плесенью.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Status:** documented · **source support:** supports in part · **as of** 2026-06-10 · checked 2026-12-25 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L23-L27
+- **Say (EN):** In the study's set of 23 plant tray photos (May to June 2026) only one pair carries irradiated and non-irradiated labels in the frame, and the study's inventory records heavy white mould on one of the three trays in the control photo, the microgreen tray, and says that no comparison should be drawn from that frame.
+- **Говорить (RU):** В наборе исследования из 23 фотографий лотков с растениями (май — июнь 2026 года) только одна пара подписана в кадре как «облучённые» и «не облучённые», а в описи снимков на одном из трёх лотков контрольного кадра, с микрозеленью, отмечена обильная белая плесень и сказано, что сравнения по этому кадру делать нельзя.
+- **Replaces:** `hyperbolic-agricultural.photo-set-labelled-pair@2026-06-10`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.photo-window-2026"></a>
 <a id="hyperbolic-agricultural.photo-window-2026"></a>
@@ -350,38 +357,39 @@ Preliminary photos span 2026-05-02..2026-06-10; 2026-07-07 working summary on 'c
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/README.md#L47
 - **Say (EN):** The agricultural study's preliminary photos span 2 May to 10 June 2026; an 'earlier samples' batch arrived on 8 July 2026.
 - **Говорить (RU):** Предварительные фото агро-исследования охватывают 2 мая - 10 июня 2026; партия «earlier samples» поступила 8 июля 2026.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.radish-frame-design"></a>
 <a id="hyperbolic-agricultural.radish-frame-design"></a>
 
 ### `hyperbolic-agricultural.radish-frame-design`
 
-The radish blind panel used one top-down tray frame captured 2026-05-11 with treated (CH17) trays on the right and control on the left in the same photograph; one model family (Claude Opus 4.8) was run 5 times on the original and 5 times on the mirrored frame, mean confidence 67 of 100. The report says harvested biomass is 'tracked separately' and not used; no biomass file is in the repository.
+The radish blind panel used one top-down tray frame captured 2026-05-11 with treated (CH17) trays on the right and control on the left in the same photograph; one model family (Claude Opus 4.8) was run 5 times on the original and 5 times on the mirrored frame, mean confidence 67 of 100. The report says that the runs are not independent and that harvested biomass is 'tracked separately' and not used; no biomass file is in the repository. The report's conclusion says that the model placed the more vigorous-looking growth on the treated side in 10 of 10 runs and that preliminary pixel metrics did not confirm this signal.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-06-16 · checked 2026-11-20 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L35
-- **Say (EN):** One photo holds treated and control radish trays side by side; a vision model picked the treated side in all ten blind runs, but pixel measurements found no difference.
-- **Говорить (RU):** На одном фото рядом стоят облучённые и контрольные лотки редиса; модель в десяти слепых прогонах выбрала облучённую сторону, но измерения по пикселям разницы не нашли.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Status:** documented · **source support:** supports in part · **as of** 2026-06-16 · checked 2026-12-26 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L29-L46
+- **Say (EN):** In a pilot of the ASRP agricultural study, one AI vision model was shown a single photo of radish trays, treated and control side by side, ten times without being told which were treated (five times mirrored); it placed the more vigorous-looking growth on the treated side in all ten runs. The report calls this a preliminary signal that its preliminary pixel metrics did not confirm, and says that the runs are not independent.
+- **Говорить (RU):** В пилоте аграрного исследования ASRP одной модели ИИ десять раз показали одно и то же фото лотков редиса, где облучённые и контрольные стоят рядом, не сообщая, какие из них облучены (пять раз в зеркальном виде); во всех десяти прогонах она отнесла более сильный на вид рост к облучённой стороне. Отчёт называет это предварительным сигналом, который предварительные пиксельные метрики не подтвердили, и говорит, что прогоны не независимы.
+- **Replaces:** `hyperbolic-agricultural.radish-frame-design@2026-06-16`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.reanalysis-area"></a>
 <a id="hyperbolic-agricultural.reanalysis-area"></a>
 
 ### `hyperbolic-agricultural.reanalysis-area`
 
-The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
+The contrast in nuclear area fraction between control and treated microscopy frames depends on the adjustment across three metrics. Recalculated from the published per-frame data (34 control and 18 treated frames), adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Calculation reproduced?** depends on the analysis · [code](../../tools/reproductions/agro/reproduce.py) · [result](../../tools/reproductions/agro/sensitivity.tsv#L2)
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L55
-- **Say (EN):** The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks. This comparison of frames does not establish a plant-level effect.
-- **Говорить (RU):** Для доли площади вывод зависит от поправки на три показателя. По Бонферрони p = 0,082916, по Холму 0,027639. Без поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок. Сравнение кадров не доказывает эффект на уровне растений.
+- **Say (EN):** For nuclear area fraction in microscopy frames, the result depends on the adjustment across three metrics. Recalculated from the published per-frame data, adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks. This comparison of frames does not establish a plant-level effect.
+- **Говорить (RU):** Для доли площади ядер на кадрах микроскопии вывод зависит от поправки на три показателя. По пересчёту опубликованных покадровых данных p = 0,082916 с поправкой Бонферрони и 0,027639 с поправкой Холма. Без поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок. Сравнение кадров не доказывает эффект на уровне растений.
 - **Replaces:** `hyperbolic-agricultural.reanalysis-area@2026-12-21`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.reanalysis-classifier"></a>
 <a id="hyperbolic-agricultural.reanalysis-classifier"></a>
@@ -398,7 +406,7 @@ The reported classifier score of 0.921 cannot be independently recalculated from
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42
 - **Say (EN):** The reported classifier score of 0.921 cannot be independently recalculated from the published frame summaries alone.
 - **Говорить (RU):** Сводки по кадрам не позволяют независимо пересчитать заявленный показатель классификатора 0,921.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.reanalysis-coherence"></a>
 <a id="hyperbolic-agricultural.reanalysis-coherence"></a>
@@ -415,7 +423,7 @@ The published frame-level coherence p-value of 0.003 does not reproduce at three
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L57
 - **Say (EN):** The published frame-level coherence p-value of 0.003 does not reproduce at three decimals. The two-sided asymptotic Mann–Whitney test on 34 and 18 frames gives 0.002373. Frames are not independent trials.
 - **Говорить (RU):** Опубликованное p = 0,003 для когерентности не совпало при округлении до трёх знаков. Двусторонний асимптотический тест Манна — Уитни для 34 и 18 кадров даёт 0,002373. Кадры не являются независимыми опытами.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.reanalysis-density"></a>
 <a id="hyperbolic-agricultural.reanalysis-density"></a>
@@ -432,24 +440,25 @@ The reported frame-level density p-value of 0.002 reproduces after rounding (0.0
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L56
 - **Say (EN):** The reported frame-level density p-value of 0.002 reproduces after rounding (0.001662). This comparison does not establish a plant-level effect.
 - **Говорить (RU):** Для плотности на кадрах p = 0,001662 совпадает с опубликованным 0,002 после округления. Сравнение кадров не доказывает эффект на уровне растений.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.reanalysis-panel"></a>
 <a id="hyperbolic-agricultural.reanalysis-panel"></a>
 
 ### `hyperbolic-agricultural.reanalysis-panel`
 
-The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs.
+The 10/10 tally reproduces for ten repeated judgements by one model of one photograph, shown in its original and mirrored orientation. It does not represent ten independent photographs.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Calculation reproduced?** yes · [code](../../tools/reproductions/agro/reproduce.py) · [result](../../tools/reproductions/agro/results.tsv#L4)
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L82
-- **Say (EN):** The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent pairs.
-- **Говорить (RU):** Сумма 10 из 10 воспроизводится для повторных оценок одной пары изображений моделью. Независимых пар здесь не десять.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The 10/10 tally reproduces for ten repeated judgements by one model of one photograph, shown in its original and mirrored orientation. It does not represent ten independent photographs.
+- **Говорить (RU):** Сумма 10 из 10 воспроизводится для десяти повторных оценок одной фотографии одной моделью; снимок показывали в исходном и зеркальном виде. Десяти независимых фотографий здесь нет.
+- **Replaces:** `hyperbolic-agricultural.reanalysis-panel@2026-12-21`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.report-own-limits-and-fix"></a>
 <a id="hyperbolic-agricultural.report-own-limits-and-fix"></a>
@@ -458,28 +467,29 @@ The 10/10 tally reproduces for repeated model judgements on one image pair. It d
 
 Not for outside use (status: documented): The agricultural study's report of 3 July 2026 identifies counting frames instead of plants or leaves as the main limitation and proposes changing the test.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-07-03 · checked 2026-12-24 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-03 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L94
 - **Say (EN):** Not for outside use (status: documented): The agricultural study's report of 3 July 2026 identifies counting frames instead of plants or leaves as the main limitation and proposes changing the test.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Отчёт аграрного исследования от 03.07.2026 называет основной проблемой подсчёт кадров вместо растений или листьев и предлагает изменить проверку.
 - **Replaces:** `hyperbolic-agricultural.report-own-limits-and-fix@2026-07-03`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.s-agr-1"></a>
 <a id="hyperbolic-agricultural.s-agr-1"></a>
 
 ### `hyperbolic-agricultural.s-agr-1`
 
-No quantitative RCT results exist; target ranges (T50 -20-40 %, germination +10-20 %) are plans not data; no photo is assigned to any of the 13 RCT bins; CH19 and CH21 have 0 photos.
+No quantitative RCT results exist (as of 2026-11-19); target ranges (T50 -20-40 %, germination +10-20 %) are plans not data; no photo is assigned to any of the 13 RCT bins; in the set of 23 tray photographs none is attributed to CH19 or CH21.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md
-- **Say (EN):** The agricultural study has no quantitative RCT results; the stated target ranges are plans.
-- **Говорить (RU):** Количественных результатов RCT нет; целевые диапазоны (T50 −20–40 %, всхожесть +10–20 %) — планы, не данные - Прямо в README; ни одно фото не отнесено ни к одному из 13 RCT-бинов; CH19 и CH21 — 0 фото
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L72
+- **Say (EN):** As of 19 November 2026 ASRP's Hyperbolic Field Agricultural Study had no quantitative results of its planned randomised controlled trial (RCT); the target ranges stated in its README are plans, not data.
+- **Говорить (RU):** На 19 ноября 2026 года в аграрном исследовании ASRP (Hyperbolic Field Agricultural Study) не было количественных результатов запланированного рандомизированного контролируемого испытания (РКИ); целевые диапазоны, указанные в его README, — это планы, а не данные.
+- **Replaces:** `hyperbolic-agricultural.s-agr-1@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.s-agr-2"></a>
 <a id="hyperbolic-agricultural.s-agr-2"></a>
@@ -493,54 +503,55 @@ Radish: in 10 of 10 runs a blind LLM chose the treated side; pixel metrics did n
 - **Say (EN):** On one radish frame a blind LLM chose the treated side in 10 of 10 non-independent runs. Pixel metrics did not confirm the preference.
 - **Говорить (RU):** На одном кадре редиса слепая LLM выбрала обработанную сторону в 10 из 10 зависимых прогонов. Пиксельные метрики выбор не подтвердили.
 - **Replaces:** `hyperbolic-agricultural.s-agr-2@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.s-agr-3"></a>
 <a id="hyperbolic-agricultural.s-agr-3"></a>
 
 ### `hyperbolic-agricultural.s-agr-3`
 
-Pattern analysis of 52 frames (34 control / 18 treated): balanced accuracy 0.921, permutation p=0.001; blind LLM panel 51 % (chance). Frame-level with leakage (admitted); report verdict 'distinguishable but not proof of effect' (pseudoreplication); greenness on 02.07 not reproduced.
+Pattern analysis of 52 frames (34 control / 18 treated): balanced accuracy 0.921, permutation p=0.001; blind LLM panel on 16 balanced frames (8/8) 51 % (chance). Frame-level with leakage (admitted); the report concludes the sets are distinguishable at the frame level, which is not proof of a treatment effect (pseudoreplication); the greenness difference of the 2026-07-02 set was not reproduced.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md
-- **Say (EN):** On 52 broccoli-leaf microscopy frames of the agricultural study, a treated/control classifier reached balanced accuracy 0.921 with data leakage. The blind AI-model panel scored 51% (chance). Pseudoreplication prevents inferring a treatment effect. The greenness difference seen in the 2 July set was not reproduced.
-- **Говорить (RU):** На 52 кадрах микроскопии листьев брокколи (аграрное исследование) классификатор «обработка или контроль» дал сбалансированную точность 0,921 при утечке данных; слепая панель ИИ-моделей дала 51% (уровень случайности). Псевдорепликация мешает судить об эффекте. Разница по зелёному цвету из набора от 02.07 не воспроизвелась.
-- **Replaces:** `hyperbolic-agricultural.s-agr-3@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: ok
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42
+- **Say (EN):** On 52 broccoli-leaf microscopy frames of the agricultural study, a treated/control classifier reached balanced accuracy 0.921, a figure inflated by data leakage between frames. A blind AI-model panel, shown 16 frames, scored 51% (chance). Pseudoreplication prevents inferring a treatment effect. The greenness difference seen in the 2 July set was not reproduced.
+- **Говорить (RU):** На 52 кадрах микроскопии листьев брокколи (аграрное исследование) классификатор «обработка или контроль» дал сбалансированную точность 0,921; это число завышено из-за утечки данных между кадрами. Слепая панель ИИ-моделей, которой показали 16 кадров, дала 51% (уровень случайности). Псевдорепликация не позволяет судить об эффекте обработки. Разница по зелёному цвету из набора от 2 июля не воспроизвелась.
+- **Replaces:** `hyperbolic-agricultural.s-agr-3@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.s-agr-4"></a>
 <a id="hyperbolic-agricultural.s-agr-4"></a>
 
 ### `hyperbolic-agricultural.s-agr-4`
 
-Claim: RCT on 6 crops and 8 substrates (protocol v8.3); 15,600 seeds (13 groups x 200 x 6). The v8.3 protocol text is not in the repo; 15,600 is a design number, not an executed experiment.
+Claim: RCT on 6 crops and 8 substrates (protocol v8.3); 15,600 seeds (13 groups x 200 x 6). The v8.3 protocol text is not in the study repository (copy of 2026-12-19); 15,600 is a design number, not an executed trial, and no RCT results exist there.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md
-- **Say (EN):** The 15,600-seed RCT is a design; no protocol v8.3 text or executed experiment is in the repo.
-- **Говорить (RU):** Текста протокола v8.3 в репо нет; 15 600 — расчётное число дизайна, не исполненный эксперимент
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L127
+- **Say (EN):** The randomized trial of hyperbolic-field exposure on 15,600 seeds is a plan: the study repository (copy of 19 December 2026) holds neither the text of protocol v8.3 nor any results of that trial.
+- **Говорить (RU):** Рандомизированное испытание воздействия гиперболического поля на 15 600 семенах — это план: в репозитории исследования (копия от 19 декабря 2026 года) нет ни текста протокола v8.3, ни результатов этого испытания.
+- **Replaces:** `hyperbolic-agricultural.s-agr-4@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.s-agr-5"></a>
 <a id="hyperbolic-agricultural.s-agr-5"></a>
 
 ### `hyperbolic-agricultural.s-agr-5`
 
-Plan only: channel 14 (new cultivars), a target of >80 % survival in Mars/Moon regolith simulants, a crystal-mediated arm. No data at all; which crystal is not stated.
+Plan only: channel 14 (new cultivars), a target of >80 % survival in Mars/Moon regolith simulants, a crystal arm of the planned trial. As of 2026-12-25 the study repository holds no data on channel 14 or regolith and the trial's crystal groups are empty; which crystal is not stated. Separately, a video and two photographs added on 2026-11-28 are described by their provider as an experiment with channel 17 crystals and coils; the groups are not confirmed and no effect is established.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md
-- **Say (EN):** Channel 14 (new plant varieties), over 80% survival in regolith simulants and a crystal arm are plans and targets. There is no data on them, and the crystal is not named.
-- **Говорить (RU):** Канал 14 (новые сорта), выживаемость свыше 80% в имитаторах реголита и группа с кристаллом — это планы и цели. Данных по ним нет, кристалл не назван.
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L109
+- **Say (EN):** In the agricultural study, channel 14 (new plant varieties), over 80% survival in regolith simulants and a crystal arm are plans and targets. As of 25 December 2026 its repository has no data on channel 14 or regolith, and the crystal groups of the planned trial are empty. A video and two photos added in November 2026 are described as an experiment with crystals and coils; they establish no effect.
+- **Говорить (RU):** В аграрном исследовании канал 14 (новые сорта), выживаемость свыше 80% в имитаторах реголита и группа с кристаллом — это планы и цели. На 25 декабря 2026 года в его репозитории нет данных по каналу 14 и реголиту, а группы с кристаллом в запланированном испытании пусты. Видео и два фото, добавленные в ноябре 2026 года, описаны как опыт с кристаллами и катушками; эффекта они не устанавливают.
 - **Replaces:** `hyperbolic-agricultural.s-agr-5@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.s-agr-6"></a>
 <a id="hyperbolic-agricultural.s-agr-6"></a>
@@ -557,7 +568,7 @@ Claim: one percipient session on plant trays (n=3), blind to the percipient. The
 - **Say (EN):** Percipient impressions on three plant trays come from one session that was blind to the percipient; they are subjective, coded afterwards, and by the study's own summary good for hypotheses, not for proof.
 - **Говорить (RU):** Впечатления перципиента по трём лоткам с растениями получены в одном сеансе, слепом для перципиента; они субъективны, коды добавлены позже, и по сводке самого исследования годятся для гипотез, а не для доказательства.
 - **Replaces:** `hyperbolic-agricultural.s-agr-6@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.s-agr-7"></a>
 <a id="hyperbolic-agricultural.s-agr-7"></a>
@@ -566,22 +577,23 @@ Claim: one percipient session on plant trays (n=3), blind to the percipient. The
 
 Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet.
 
-- **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/protocols/2026-06-29_exp29-irradiated-germination.md
-- **Say (EN):** Exp29 has no result yet; issues #4-#8 are open.
-- **Говорить (RU):** У Exp29 пока нет результата; задачи (issues) №4-№8 открыты.
+- **Status:** open · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/protocols/2026-06-29_exp29-irradiated-germination.md#L3-L4
+- **Say (EN):** As of 19 November 2026 the repository of ASRP's Hyperbolic Field Agricultural Study held no growth-stage result of experiment 29 (a seed germination test set up on 29 June 2026), and its issues #4-#8 were open.
+- **Говорить (RU):** На 19 ноября 2026 года в репозитории аграрного исследования ASRP (Hyperbolic Field Agricultural Study) не было результата опыта 29 на стадии роста (проращивание семян, заложен 29 июня 2026 года), а задачи (issues) №4-№8 были открыты.
 - **Replaces:** `hyperbolic-agricultural.s-agr-7@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-agricultural.substrate-matrix"></a>
 <a id="hyperbolic-agricultural.substrate-matrix"></a>
 
 ### `hyperbolic-agricultural.substrate-matrix`
 
-The planned design lists 8 substrates S0-S7: germination base, nutrient gauze, poor, medium, rich and stony soil, Mars regolith simulant (JSC Mars-1) and Moon regolith simulant (LMS-1), with 200 seeds per group and crop. None has been run.
+The planned design lists 8 substrates S0-S7: germination base, nutrient gauze, poor, medium, rich and stony soil, Mars regolith simulant (JSC Mars-1) and Moon regolith simulant (LMS-1), with 200 seeds per group and crop. As of 2026-11-19 the study repository holds no data from this planned trial.
 
-- **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/DESIGN.md#L17
-- **Say (EN):** The plan includes Mars and Moon soil simulants among eight substrates; none has been tested yet.
-- **Говорить (RU):** В плане восемь субстратов, включая имитаторы марсианского и лунного грунта; ни один пока не испытан.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The plan of the agricultural study lists eight substrates, including Mars and Moon soil simulants. As of 19 November 2026 the study repository holds no data from the planned trial.
+- **Говорить (RU):** В плане аграрного исследования восемь субстратов, включая имитаторы марсианского и лунного грунта. На 19 ноября 2026 года в репозитории исследования нет данных запланированного испытания.
+- **Replaces:** `hyperbolic-agricultural.substrate-matrix@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

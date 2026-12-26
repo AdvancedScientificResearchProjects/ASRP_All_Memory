@@ -9,14 +9,16 @@ facts:
   provenance: {"author": "unknown", "publisher": "International Journal of Dream Research", "archive": "unknown"}
   source: https://doi.org/10.11588/ijodr.2017.2.34888
   as_of: '2017'
-  checked: '2026-12-12'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: A 2017 meta-analysis of laboratory dream-telepathy studies reports a small pooled effect; it is a review of laboratory
-    target-matching studies, not of forecasting from dreams.
-  say_ru: Метаанализ 2017 года лабораторных исследований «телепатии во сне» сообщает о небольшом суммарном эффекте; это обзор
-    лабораторных опытов с мишенями, а не прогнозов по снам.
-  note: Read from the copy stored in the GFS study corner at research-hub 6a51575. A reanalysis exists but was not opened;
+  say_en: A 2017 meta-analysis of laboratory dream-ESP studies (telepathy, clairvoyance and precognition) reports a small
+    pooled effect; it is a review of laboratory target-matching studies, not of forecasting real events from dreams.
+  say_ru: Метаанализ 2017 года лабораторных исследований экстрасенсорного восприятия во сне (телепатия, ясновидение, предвидение)
+    сообщает о небольшом суммарном эффекте; это обзор лабораторных опытов с мишенями, а не прогнозов реальных событий по снам.
+  note: 'Read from the copy stored in the GFS study corner at research-hub 6a51575. A reanalysis exists but was not opened;
     do not cite its figure. Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held
-    the copy is private (ADR-0009 D4, A14).
-  supersedes: null
+    the copy is private (ADR-0009 D4, A14). New version 2026-12-25: "Dream-telepathy studies" → dream-ESP studies in three
+    modes, precognition included; "not of forecasting from dreams" narrowed to real events.'
+  supersedes: ref-storm-2017-dream-esp-meta.pooled-effect@2017
   origin: agent:2026-12-12
+  verified_by: agent:relready-2026-12-25

@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP.art**
 
-> Neuron `asrp-art` · kind `project` · 3 public facts (0 documented, 3 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/asrp-art.yaml`](../../brain/facts/asrp-art.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `asrp-art` · kind `project` · 3 public facts (0 documented, 3 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/asrp-art.yaml`](../../brain/facts/asrp-art.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#asrpart--asrp-art) · [research context](#research-context)
 
@@ -23,7 +23,7 @@ visibility: public
 # ASRP.art
 
 ## What it is
-ASRP.art is an ASRP project; ASRP describes its planned method as recording the EEG (electroencephalogram, a record of brain activity) of an artist and of viewers [f:asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan). The website calls its method SPR (Sensing Platform of Reactions); the patent-application title is expanded as "Axionetic Sensing Reactions Platform in Art" [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition). The article "Awakening of art: creativity through lucid dreams...", whose annotation names ASRP, appeared in the magazine "Russkaya Galereya XXI" no. 6, 2024, pp. 66-69 [f:asrp-art.printed-mention-2024](../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024). A public site is online with a catalogue of three works, and the Research Hub claims no results for the study [f:asrp-art.current-status](../../docs/facts/asrp-art.md#asrp-art.current-status). ASRP states that the project has a prototype platform and a bilingual podcast; the check of 17 November 2026 opened the project page but did not check this [f:asrp-art.prototype-and-podcast-stated-2026-11-17](../../docs/facts/asrp-art.md#asrp-art.prototype-and-podcast-stated-2026-11-17).
+ASRP.art is an ASRP project; ASRP describes its planned method as recording the EEG (electroencephalogram, a record of brain activity) of an artist and of viewers [f:asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan). The ecosystem map calls the measurable layer of ASRP.art SPR (Sensing Platform of Reactions); the patent-application title is expanded as "Axionetic Sensing Reactions Platform in Art" [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition). The article "Awakening of art: creativity through lucid dreams...", whose annotation names ASRP, appeared in the magazine "Russkaya Galereya XXI" no. 6, 2024, pp. 66-69 [f:asrp-art.printed-mention-2024](../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024). A public site is online with a catalogue of three works, and the Research Hub claims no results for the study [f:asrp-art.current-status](../../docs/facts/asrp-art.md#asrp-art.current-status). ASRP states that the project has a prototype platform and a bilingual podcast; the check of 17 November 2026 opened the project page but did not check this [f:asrp-art.prototype-and-podcast-stated-2026-11-17](../../docs/facts/asrp-art.md#asrp-art.prototype-and-podcast-stated-2026-11-17).
 
 ## Study card
 | Field | Value |
@@ -49,7 +49,7 @@ ASRP.art is an ASRP project; ASRP describes its planned method as recording the 
 
 ## Known problems recorded in memory
 - The label "Active" on the site contrasts with a plan-only record of the method [f:portfolio.site-status-labels-nine](../../docs/facts/portfolio.md#portfolio.site-status-labels-nine) [f:asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan).
-- The study repository does not use the abbreviation SPR that the website uses for the method [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition).
+- The study repository does not use the abbreviation SPR, which the ecosystem map uses for the measurable layer of ASRP.art [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition).
 - The PCT application is deemed withdrawn [f:kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12).
 
 ## What it does not show

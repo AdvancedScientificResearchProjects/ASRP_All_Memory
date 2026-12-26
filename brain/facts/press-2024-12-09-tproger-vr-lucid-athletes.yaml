@@ -10,14 +10,20 @@ facts:
   provenance: {"author": "unknown", "publisher": "tproger.ru", "archive": "unknown"}
   source: https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne
   as_of: '2024-12-09'
-  checked: '2026-11-21'
+  checked: '2026-12-25'
   external: caveat
   say_en: A December 2024 tproger.ru article by ASRP's CTO retells ASRP.media's interview with a sport scientist on lucid-dream
     training.
-  say_ru: Статья на tproger.ru (декабрь 2024) пересказывает интервью ASRP.media со спортивным учёным.
-  supersedes: null
+  say_ru: Статья технического директора (CTO) ASRP на tproger.ru (декабрь 2024) пересказывает интервью ASRP.media со спортивным
+    учёным о тренировках в осознанных снах.
+  supersedes: press-2024-12-09-tproger-vr-lucid-athletes.what@2024-12-09
   origin: agent:2026-11-21
   basis: press (fetched 2026-11-21)
   format: article
   language: ru
   paid: no label
+  also:
+  - sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/metadata.yaml:11
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Say_ru now says, as say_en does, that the author is ASRP''s CTO and that the topic is lucid-dream
+    training; a reference for the 2023 date of the interview added.'

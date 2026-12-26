@@ -2,15 +2,19 @@ entity: woolf-university
 visibility: public
 facts:
 - id: woolf-university.partner-collaborations-page
-  claim: Woolf University (education / accreditation) is listed as a partner on the collaborations page; the repo 'woolf'
-    is a dump of vendored external projects (code) and is NOT part of memory; the partnership is recorded here.
+  claim: Woolf University is listed on the ASRP collaborations page, which describes it as a blockchain-accredited university
+    platform and says that ASRP has collaborated with Woolf in educational and research initiatives.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://asrp.tech/en/collaborations
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Woolf University is listed as a collaboration partner on the ASRP site.
-  say_ru: Woolf University указан как партнёр на сайте ASRP.
-  supersedes: null
-  verified_by: provenance-auditor
+  say_en: The ASRP collaborations page lists Woolf University and says that ASRP has collaborated with it in educational and
+    research initiatives (page read on 25 December 2026). This is ASRP's own statement.
+  say_ru: На странице коллабораций ASRP указан Woolf University и сказано, что ASRP взаимодействовала с ним в образовательных
+    и исследовательских инициативах (страница прочитана 25 декабря 2026 года). Это заявление самой ASRP.
+  supersedes: woolf-university.partner-collaborations-page@2026-11-19
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Statement about a repository "woolf" removed (not in the cited source); "partner" → the literal
+    wording of the page, "has collaborated with Woolf"; page re-read 2026-12-25.'

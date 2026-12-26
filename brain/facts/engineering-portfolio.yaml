@@ -34,22 +34,27 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
   source: sources/engineering-portfolio/projects/ai-agent-platform/README.md:83
   also:
+  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:84
   - sources/engineering-portfolio/projects/ai-agent-platform/README.md:79
+  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:80
   - sources/engineering-portfolio/projects/ai-agent-platform/README.md:76
   - sources/engineering-portfolio/projects/ai-agent-platform/README.md:81
-  - sources/engineering-portfolio/projects/ai-agent-platform/README.md:82
+  - sources/engineering-portfolio/README.md:9
   as_of: '2026-08-20'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent
-    in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags
-    indexed knowledge by client. No independent audit is cited.
-  say_ru: По описанию портфолио, платформа собирает конфигурацию агента из текстового задания, запускает одного агента в трёх
-    каналах (чат на сайте, надстройка почты, автономный почтовый агент), изолирует данные каждого клиента в хранилище и помечает
-    проиндексированные знания по клиенту. Независимый аудит не указан.
-  supersedes: null
+  say_en: By ASRP's own portfolio description, the AI-agent platform in its anonymized case builds an agent configuration
+    from a plain-text brief, runs one agent in three channels (website chat, mail add-in, autonomous email agent), isolates
+    each client's data in storage and tags indexed knowledge by client. No independent audit is cited.
+  say_ru: По описанию в портфолио самой ASRP, платформа ИИ-агентов из анонимизированного кейса собирает конфигурацию агента
+    из текстового задания, запускает одного агента в трёх каналах (чат на сайте, надстройка почты, автономный почтовый агент),
+    изолирует данные каждого клиента в хранилище и помечает проиндексированные знания по клиенту. Независимый аудит не указан.
+  supersedes: engineering-portfolio.ai-agent-platform-functions@2026-08-20
   origin: agent:2026-12-24
-  note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
+  note: 'ASRP''s own account; the client is not named and no public document backs it. Do not guess the client. New version
+    2026-12-25: README.md:82 (no part of the claim) replaced by the lines that carry it (80, 84) and by the portfolio''s statement
+    that its texts are not independently verified; the short lines now say which platform is meant.'
+  verified_by: agent:relready-2026-12-25
 - id: engineering-portfolio.cloud-telephony-period
   claim: The portfolio gives November 2025 to July 2026 as the period of the cloud-telephony case; its last recorded status,
     on 11 July 2026, is pilot.
@@ -120,20 +125,25 @@ facts:
   origin: agent:2026-12-24
   note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
 - id: engineering-portfolio.two-anonymized-cases
-  claim: "The public ASRP Engineering Portfolio holds 2 anonymized cases; the texts are ASRP's own account and have not been independently verified. It is not the 18-project list on asrp.tech (neuron portfolio)."
+  claim: The public ASRP Engineering Portfolio holds 2 anonymized cases; the texts are ASRP's own account and have not been
+    independently verified. It is not the project list on asrp.tech (neuron portfolio), which shows 19 projects (as of 2026-12-25).
   status: stated
   provenance: {"author": "ASRP", "publisher": "ASRP", "archive": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public"}
   source: sources/engineering-portfolio/README.md:7
   also:
   - sources/engineering-portfolio/README.md:9
+  - https://asrp.tech/en/projects
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
   say_en: "The public engineering portfolio of ASRP holds two anonymized cases, told by ASRP itself."
   say_ru: "В публичном инженерном портфолио ASRP два анонимизированных кейса, это собственный рассказ ASRP."
-  supersedes: null
+  supersedes: engineering-portfolio.two-anonymized-cases@2026-12-24
   origin: agent:2026-12-24
-  note: "knowledge corner `portfolio`, standard 1.2; the corner was not imported"
+  note: 'knowledge corner `portfolio`, standard 1.2; the corner was not imported New version 2026-12-25: The asrp.tech list
+    has 19 projects, not 18 (EN and RU pages, and the web.archive.org copy of 2026-08-07); the page was added as a reference,
+    because no cited line spoke of that list.'
+  verified_by: agent:relready-2026-12-25
 - id: engineering-portfolio.ai-agent-platform-scope
   claim: "ASRP states that it worked on the multi-tenant backend, the operator dashboard and the agent-deployment layer of a client's platform for building and running AI agents."
   status: stated

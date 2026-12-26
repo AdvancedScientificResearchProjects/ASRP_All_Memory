@@ -5,36 +5,46 @@ facts:
   claim: Long first-person interview with publication_date 2025-08-10 (topic tag "Lucid Dreaming", no byline in the English
     text) covering short-video attention capture, "blocked" science topics, prehistoric civilisations, races, extraterrestrial
     civilisations, UAP reverse engineering and the EG&G company lineage, ASRP.art, gravitoelectromagnetism and time travel.
-    It is the house statement of the UAP line, not reporting.
+    The interviewee is Denis Banchenko, Founder & CEO of ASRP, and ASRP.media is ASRP's own media.
   status: proven
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:1-331
   also:
-  - sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:11
+  - sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:5-11
+  - sources/research-hub/README.md:129
   as_of: '2025-08-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: In August 2025 ASRP.media published a long programmatic interview with ASRP's founder on attention, UAP and art.
-  say_ru: В августе 2025 года ASRP.media опубликовало большое программное интервью основателя ASRP о внимании, UAP и искусстве.
-  supersedes: null
+  say_en: In August 2025 ASRP.media, ASRP's own media outlet, published a long interview with ASRP's founder on attention,
+    UAP and art.
+  say_ru: В августе 2025 года ASRP.media, собственное медиа ASRP, опубликовало большое интервью основателя ASRP о внимании,
+    UAP и искусстве.
+  supersedes: asrp-media-banchenko-uap-interview-2025.what@2025-08-10
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Removed the assessment ''It is the house statement of the UAP line, not reporting'' and the
+    word ''programmatic'', which no source states; replaced with who speaks and whose outlet it is; metadata.yaml:11 → :5-11
+    to cover the topic tag.'
 - id: asrp-media-banchenko-uap-interview-2025.own-memes-method
-  claim: 'On the dream-synchronisation study he says the group used "meme theory" to synchronise groups but did not take existing
-    memes: "we create our own memes ... In closed groups, we came up with our own jokes, our own short phrases, and took little-known
-    works of art."'
+  claim: 'Speaking of the article on dream synchronisation, he says "we try to use the scientific ''meme theory'' to synchronize
+    brain rhythms among groups of people" but do not take existing memes: "we create our own memes. The initial idea was this.
+    In closed groups, we came up with our own jokes, our own short phrases, and took little-known works of art."'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:63-65
   as_of: '2025-08-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: In the shared-dream study the group gave participants its own jokes, short phrases and little-known artworks to
-    share during the day (founder's description, 2025).
-  say_ru: В исследовании совместных снов группа давала участникам собственные шутки, короткие фразы и малоизвестные произведения
-    искусства для общего дня (описание основателя, 2025).
-  supersedes: null
+  say_en: 'In a 2025 ASRP.media interview Denis Banchenko said that for the dream-synchronisation work the group did not take
+    existing memes: in closed groups it came up with its own jokes and short phrases and took little-known works of art.'
+  say_ru: 'В интервью ASRP.media 2025 года Денис Банченко сказал, что для работы по синхронизации сновидений группа не брала
+    готовые мемы: в закрытых группах придумывали свои шутки и короткие фразы и брали малоизвестные произведения искусства.'
+  supersedes: asrp-media-banchenko-uap-interview-2025.own-memes-method@2025-08-10
   origin: agent:2026-11-20
+  also:
+  - sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:11
+  note: 'New version 2026-12-25: "Gave participants ... to share during the day" removed from both say lines (not in the interview);
+    "to synchronise groups" in the claim brought to the words of the interview (brain rhythms among groups, "we try").'
 - id: asrp-media-banchenko-uap-interview-2025.why-own-media
   claim: 'He explains why ASRP built its own media: journalists may not write about interesting topics under pressure, so
     "our independent research group, our alliance, created its own media system to give a voice to everyone who has something
@@ -43,13 +53,20 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:33-35
   as_of: '2025-08-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: ASRP says it built its own media outlet to give independent researchers a voice.
-  say_ru: ASRP говорит, что создало собственное СМИ, чтобы дать голос независимым исследователям.
-  supersedes: null
+  say_en: In an interview published by ASRP.media in August 2025, Denis Banchenko says that the ASRP alliance created its
+    own media system "to give a voice to everyone who has something to say".
+  say_ru: В интервью, опубликованном ASRP.media в августе 2025 года, Денис Банченко говорит, что альянс ASRP создал свою систему
+    СМИ, «чтобы дать высказаться всем, кому есть что сказать».
+  supersedes: asrp-media-banchenko-uap-interview-2025.why-own-media@2025-08-10
   origin: agent:2026-11-20
+  also:
+  - sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:11
+  note: 'New version 2026-12-25: Quotable text corrected: the stated purpose is a voice for "everyone who has something to
+    say", not for "independent researchers", and the words are now attributed to Denis Banchenko in the interview; pointer
+    to the publication date added (metadata.yaml:11).'
 - id: asrp-media-banchenko-uap-interview-2025.short-video-claims
   claim: He cites arXiv 2302.03714 and a Brown University student public-health journal page for claims that 15-45 second
     videos are "ideal timing" for dopamine reward and worsen prospective memory "by ~40%"; the numbers are not checked against
@@ -66,41 +83,51 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media-banchenko-uap-interview-2025.et-claims-as-fact
-  claim: The interview states as "an established fact" the existence of highly developed extraterrestrial civilisations, "sanctions"
-    by them against Earth states, hidden bases, a "tertiary market for extraterrestrial artifacts" (the link on "This market"
-    goes to a rarible.com NFT token), implants installed during "uncontrolled captures", control of time-travel knowledge
-    "from the very future", and physical elimination of journalists.
+  claim: The interview calls the existence of highly developed extraterrestrial civilisations "an established fact". It also
+    asserts "sanctions" by them against Earth states, hidden bases, a "tertiary market for extraterrestrial artifacts" (the
+    link on "This market" goes to a rarible.com NFT token), control "from the very future" over information about time travel,
+    and "physical elimination of carriers of critically important information" when researchers and journalists cover these
+    subjects; it speaks of "reports" of implants installed during "uncontrolled captures".
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:190-331
   as_of: '2025-08-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: 'Risky: the 2025 interview asserts extraterrestrial contact, hidden bases and a secret artefact market as fact,
     with no evidence. Never quote on a campaign page.'
   say_ru: 'Риск: интервью 2025 года подаёт как факт контакт с внеземными цивилизациями, скрытые базы и тайный рынок артефактов
     — без доказательств. На странице кампании не цитировать.'
-  supersedes: null
+  supersedes: asrp-media-banchenko-uap-interview-2025.et-claims-as-fact@2025-08-10
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Claim corrected: "an established fact" now covers only the existence of the civilisations,
+    as at content.en.md:190, not the whole list; the implants are given as reports (line 235) and the elimination phrase is
+    quoted literally (line 207).'
 - id: asrp-media-banchenko-uap-interview-2025.named-companies
-  claim: It names living companies (PerkinElmer, AECOM, Amentum, JT3, URS, Raytheon Technical Services) as continuing "UAP
-    reverse engineering", partly hedged with "presumably"; the corporate history items (URS bought EG&G Technical Services
-    in 2002; URS joined AECOM in 2014; Amentum spun out in 2020) are ordinary public business history, the reverse-engineering
-    attribution is not evidenced.
+  claim: It names living companies (PerkinElmer, AECOM, Amentum, JT3) as working on "UAP reverse engineering", partly hedged
+    with "presumably"; URS (part of AECOM since 2014) and Raytheon Technical Services (partner in the JT3 joint venture) appear
+    only in the corporate history. The corporate history items (URS bought EG&G Technical Services in 2002; URS joined AECOM
+    in 2014; the business that became Amentum was separated from AECOM in 2020) are ordinary public business history; the
+    passage gives no evidence for the reverse-engineering attribution.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258-272
   as_of: '2025-08-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: Do not repeat statements that named companies conduct UAP reverse engineering; only the public corporate lineage
     of EG&G is safe.
   say_ru: Не повторять утверждения, что названные компании ведут реверс-инжиниринг UAP; безопасна только публичная корпоративная
     история EG&G.
-  supersedes: null
+  supersedes: asrp-media-banchenko-uap-interview-2025.named-companies@2025-08-10
   origin: agent:2026-11-20
+  also:
+  - https://en.wikipedia.org/wiki/EG%26G
+  note: 'New version 2026-12-25: URS and Raytheon Technical Services removed from the companies said to work on reverse engineering:
+    the interview names them only in the corporate history; "not evidenced" narrowed to "the passage gives no evidence"; a
+    public reference for the corporate history added.'
 - id: asrp-media-banchenko-uap-interview-2025.public-events-cited
   claim: 'Checkable public events it cites: the US House Oversight hearing of 2023-07-26 where David Grusch testified under
     oath; the Galileo Project founded in 2021 by Avi Loeb (the interview adds "with the support of NASA", which is not accurate:
@@ -128,8 +155,8 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:226-288
   as_of: '2025-08-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: 'Risky money framing for ASRP.art (art as interstellar currency). For a campaign say only: ASRP.art studies how
     artworks affect viewers and treats art as a record of a civilisation''s level.'
@@ -137,51 +164,73 @@ facts:
     изучает воздействие произведений на зрителя и рассматривает искусство как свидетельство уровня цивилизации.'
   supersedes: null
   origin: agent:2026-11-20
+  also:
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml:33
+  note: 'New version 2026-12-25: Reference added for the say-line sentence on the effect of artworks on viewers: the ASRP.art
+    article card (metadata.yaml:33); texts unchanged.'
 - id: asrp-media-banchenko-uap-interview-2025.art-civilisation-quote
   claim: 'He says: "It is precisely by the surviving works of art that we assess how far a civilization has actually progressed"
-    and names Mozart, Bach, Beethoven and contemporary artists as what "we will be evaluated" by.'
+    and names Mozart, Bach, Beethoven and contemporary composers and poets, adding: "It seems to me that we will be evaluated
+    based on them."'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:286
   as_of: '2025-08-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: 'Founder''s line usable for ASRP.art: "It is precisely by the surviving works of art that we assess how far a civilization
-    has actually progressed."'
-  say_ru: 'Фраза основателя для ASRP.art: «Именно по сохранившимся произведениям искусства мы оцениваем, как далеко продвинулась
-    цивилизация».'
-  supersedes: null
+  say_en: 'In an interview published by ASRP.media on 10 August 2025, Denis Banchenko said: "It is precisely by the surviving
+    works of art that we assess how far a civilization has actually progressed."'
+  say_ru: 'В интервью, опубликованном ASRP.media 10 августа 2025 года, Денис Банченко сказал: «Именно по уцелевшим произведениям
+    искусства мы и оцениваем до какого уровня реально дошла цивилизация».'
+  supersedes: asrp-media-banchenko-uap-interview-2025.art-civilisation-quote@2025-08-10
   origin: agent:2026-11-20
+  also:
+  - sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.ru.md:286
+  - sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:11
+  note: 'New version 2026-12-25: The Russian quotation replaced by the words of the published Russian text (it was a back-translation);
+    speaker and interview named in both say lines; "contemporary artists" corrected to composers and poets.'
 - id: asrp-media-banchenko-uap-interview-2025.medicine-psionic
-  claim: The interview says recognition of "cognitive-psionic abilities" and a "bioinformational model of health" will revise
-    the competence criteria of clinical and evidence-based medicine and that staff "lacking sensory-extrasensory competencies"
-    may be displaced; it links two PubMed/PMC items as support.
+  claim: The interview says that recognition of "cognitive-psionic abilities" and a "bioinformational model of health" "radically
+    revises the criteria" of professional competence in clinical, integrative and evidence-based medicine and that staff "lacking
+    sensory-extrasensory competencies" "may be naturally displaced or marginalized"; it links two PubMed/PMC items as support.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:129-136
   as_of: '2025-08-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: Risky health framing (extrasensory competence in medicine); keep out of campaigns.
   say_ru: Рискованная медицинская рамка (экстрасенсорная компетентность в медицине); в кампании не брать.
-  supersedes: null
+  supersedes: asrp-media-banchenko-uap-interview-2025.medicine-psionic@2025-08-10
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The claim now follows the literal words of the interview: "will revise the competence criteria"
+    → "radically revises the criteria" (present tense), "may be displaced" → "may be naturally displaced or marginalized";
+    no assessment changed.'
 - id: asrp-media-banchenko-uap-interview-2025.gem-physics
-  claim: On gravity he presents gravitoelectromagnetism (weak-field GR analogy, frame dragging measured by Gravity Probe B)
-    correctly as established, then adds that "official science hides this topic" and links speculative electrogravity papers;
-    "two types of gravity" is his phrasing for the gravitoelectric and gravitomagnetic parts.
+  claim: On gravity he presents gravitoelectromagnetism (the weak-field analogy with electromagnetism in general relativity)
+    as "proven" and "confirmed by the Gravity Probe B mission" (the 'dragging' of space by the rotating Earth), then adds
+    that "official science hides this topic" and links electrogravity papers, one of which he calls "a hypothesis"; "two types
+    of gravity" is his phrasing for the gravitoelectric and gravitomagnetic parts.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
-  source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:299-307
+  source: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:290-307
   as_of: '2025-08-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: 'Safe physics anchor: frame dragging by the rotating Earth was measured by Gravity Probe B. "Hidden by official
-    science" is not accurate: gravitoelectromagnetism is textbook general relativity.'
-  say_ru: 'Безопасная физическая опора: увлечение систем отсчёта вращающейся Землёй измерено Gravity Probe B. «Скрывается
-    официальной наукой» неверно: гравитоэлектромагнетизм — учебная общая теория относительности.'
-  supersedes: null
+  say_en: 'Frame dragging by the rotating Earth was measured by Gravity Probe B: -37.2 ± 7.2 milliarcseconds per year against
+    -39.2 predicted by general relativity. The statement in a 2025 ASRP.media interview that "official science hides this
+    topic" does not hold for gravitoelectromagnetism: it is discussed in openly published papers.'
+  say_ru: 'Увлечение систем отсчёта вращающейся Землёй измерено спутником Gravity Probe B: −37,2 ± 7,2 угловой миллисекунды
+    в год при предсказании общей теории относительности −39,2. Слова из интервью ASRP.media 2025 года о том, что «официальная
+    наука скрывает эту тему», для гравитоэлектромагнетизма неверны: он обсуждается в открыто опубликованных статьях.'
+  supersedes: asrp-media-banchenko-uap-interview-2025.gem-physics@2025-08-10
   origin: agent:2026-11-20
+  also:
+  - https://arxiv.org/abs/1105.3456
+  - https://doi.org/10.3390/universe7110451
+  note: 'New version 2026-12-25: Pointer 299-307 → 290-307 ("two types of gravity" is at line 290); the assessment "correctly
+    as established" replaced by his own words; say lines made readable alone, with the measured value; references added for
+    Gravity Probe B and for the open literature on gravitoelectromagnetism.'

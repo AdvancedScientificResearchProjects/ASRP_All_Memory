@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `asrp-shop.current-status`
 
-The ecosystem map lists the shop as planned, technical launch pending.
+As of 24 December 2026, the ASRP ecosystem map lists the ASRPshop store as planned, with its technical launch pending.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L314
-- **Say (EN):** The ecosystem map lists the shop as planned, technical launch pending.
-- **Говорить (RU):** Карта экосистемы числит магазин запланированным, технический запуск впереди.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** As of 24 December 2026, the ASRP ecosystem map lists the ASRPshop store as planned, with its technical launch pending.
+- **Говорить (RU):** По состоянию на 24 декабря 2026 года карта экосистемы ASRP числит магазин ASRPshop запланированным, технический запуск впереди.
+- **Replaces:** `asrp-shop.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23

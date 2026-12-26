@@ -16,24 +16,24 @@ Kapustin (CTO)'s ORCID iD is 0009-0004-6680-7349. name-on-record 'Mykhailo Kapus
 - **State of the source** https://pub.orcid.org/v3.0/0009-0004-6680-7349: not checked automatically
 - **Say (EN):** ORCID iD: 0009-0004-6680-7349.
 - **Говорить (RU):** ORCID: 0009-0004-6680-7349.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-mykhailo-kapustin.press-titles"></a>
 <a id="mykhailo-kapustin.press-titles"></a>
 
 ### `mykhailo-kapustin.press-titles`
 
-Not for outside use (status: stated): Press gave Kapustin the titles 'CTO' and 'technical director'; these are press wording, not a registry title.
+Not for outside use (status: stated): Kapustin is called 'CTO' in his author byline on tproger and 'technical director' by Denis Banchenko in an AiF Samara interview; neither text is a registry record.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Not for outside use (status: stated): Press gave Kapustin the titles 'CTO' and 'technical director'; these are press wording, not a registry title.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Пресса называла Капустина «CTO» и «техническим директором»; это формулировки прессы, а не реестровая должность.
+- **Say (EN):** Not for outside use (status: stated): Kapustin is called 'CTO' in his author byline on tproger and 'technical director' by Denis Banchenko in an AiF Samara interview; neither text is a registry record.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Капустин назван «CTO» в его авторской подписи на tproger и «техническим директором» — в словах Дениса Банченко в интервью «АиФ — Самара»; ни один из этих текстов не является записью реестра.
 - **Replaces:** `mykhailo-kapustin.press-titles@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-mykhailo-kapustin.role-cto"></a>
 <a id="mykhailo-kapustin.role-cto"></a>
@@ -49,4 +49,4 @@ Kapustin is co-founder and CTO of ASRP per the team table and the Florida regist
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L26
 - **Say (EN):** Mykhailo Kapustin is co-founder and CTO of ASRP.
 - **Говорить (RU):** Михаил Капустин - сооснователь и CTO ASRP.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

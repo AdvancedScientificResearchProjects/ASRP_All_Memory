@@ -8,17 +8,19 @@ metadata:
   entity: asrp-media-interview-2023-dorokhov
   visibility: public
 sources:
-  s-c00f0aa4105419bff1af2f14f11a7ff614a1dd42c4a1cd6f5aa34061a7b3be9a: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:37-39
-  s-a1df7af29641df22d9d7d048923a74c7f18011c13291b682aa7641e7d2f5e1b8: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:43
+  s-113cd1cbb37cc55ee922f70ee08cdcc8ad39de8b378d3a98a213741625c8f614: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:1-39
+  s-fb7def187407816b2bee364f77dbfaa78ddb14a56eabe43e36b097de2d8b11db: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/metadata.yaml:11
+  s-67700954279453357c1bd2e91ba93a8095a85b266793b17fb4234b3489b491aa: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/metadata.yaml:30-31
+  s-2c85af0ebed18e1d0e9f34d04beb188acb35dd7cd752570d54a2fb54b8960241: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:3
+  s-245fb220e80834256f11eee0918512551dff11d5b49da8142086c32a25187f79: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:47
   s-ce7716e08aae6f9f08994ad96a4558479daf83625aeb8e62bed9cf437a8b358b: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:3-7
   s-5d98b95c3809292db613e74925a29d86b5cd55f02c2adfc3a1274a1da020cbf3: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:7
   s-a96931cc2d32a8c680c45c627c723e450b143e546731bd3017a08c308161a547: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:21
   s-04c87a6b0770330f30dd98018322580f4b4da981f4342944bd522458895b9951: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:35
-  s-f2b5e0c2b1e24eac65035d3110320433181b2b15bfcaaa3a7507fee0cb7e0b86: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:49
-  s-2c85af0ebed18e1d0e9f34d04beb188acb35dd7cd752570d54a2fb54b8960241: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:3
+  s-f2f1016d0e81ef6622c1f2dbe46ccda0b13be67ab3d4ffc465fa9ad0a04ad431: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:43-49
 statements:
 - id: asrp-media-interview-2023-dorokhov.what
-  revision: 9ed9e77e53cd61b15c2cc1b67409bee114ead51256edfd499d92cef696255543
+  revision: 97367d6c34c0c2285393a3443d5e4209fac888f3b89a2eee65b327baa79493e3
   order:
   - id
   - claim
@@ -33,43 +35,66 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Interview (3 questions) with sleep neurophysiologist Vladimir Dorokhov, publication_date 2023-04-18; byline: an
-      ASRP author, translation and editing Mykhailo Kapustin. The title calls him "a member of the Russian Academy of Sciences";
-      the 2021 AiF Samara article gives his position as Doctor of Biological Sciences, head of the Laboratory of Sleep and
-      Wakefulness Neurobiology, Institute of Higher Nervous Activity and Neurophysiology RAS.'
+      ASRP author, translation and editing Mykhailo Kapustin. The English title calls him "a member of the Russian Academy
+      of Sciences", the Russian title "профессор РАН" (Professor of the RAS); the 2021 AiF Samara article gives his position
+      as Doctor of Biological Sciences, head of the Laboratory of Sleep and Wakefulness Neurobiology, Institute of Higher
+      Nervous Activity and Neurophysiology RAS.'
     status: proven
     external: caveat
     say_en: In April 2023 ASRP.media published an interview with sleep researcher Vladimir Dorokhov (Institute of Higher Nervous
       Activity and Neurophysiology, RAS).
-    say_ru: В апреле 2023 года ASRP.media опубликовало интервью с сомнологом В. Б. Дороховым (ИВНД и НФ РАН).
+    say_ru: В апреле 2023 года ASRP.media опубликовало интервью с исследователем сна В. Б. Дороховым (ИВНД и НФ РАН).
   qualifiers:
     as_of: '2023-04-18'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-interview-2023-dorokhov.what@2023-04-18
   measurement: {}
   evidence:
     source:
-      source_id: s-c00f0aa4105419bff1af2f14f11a7ff614a1dd42c4a1cd6f5aa34061a7b3be9a
+      source_id: s-113cd1cbb37cc55ee922f70ee08cdcc8ad39de8b378d3a98a213741625c8f614
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-a1df7af29641df22d9d7d048923a74c7f18011c13291b682aa7641e7d2f5e1b8
+    - source_id: s-fb7def187407816b2bee364f77dbfaa78ddb14a56eabe43e36b097de2d8b11db
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-67700954279453357c1bd2e91ba93a8095a85b266793b17fb4234b3489b491aa
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2c85af0ebed18e1d0e9f34d04beb188acb35dd7cd752570d54a2fb54b8960241
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-245fb220e80834256f11eee0918512551dff11d5b49da8142086c32a25187f79
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointers corrected: press article line 43 (a heading) → 47, interview lines 37-39 → 1-39,
+      metadata.yaml:11 and 30-31 added for date and titles; the claim now says that the English and Russian titles differ,
+      and say_ru "сомнолог" → "исследователь сна" to match say_en.'
 - id: asrp-media-interview-2023-dorokhov.sleep-talk-anecdote
   revision: de88de704ace4e06c772684dfef3ff30510843c8d6736cb0cc9f2c54c3d06b1c
   order:
@@ -112,7 +137,7 @@ statements:
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -124,7 +149,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-interview-2023-dorokhov.academic-council
-  revision: dd7d34da3d0e5d9166c86b5ac020cf4a3de1b66b5e69b3ba5665b859f67b90b5
+  revision: 019d6485f26fc6450bc99ad801b67c26b146dc854baf5b7d383b4804adbb6d9e
   order:
   - id
   - claim
@@ -139,25 +164,27 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: Dorokhov says that about seven years before the interview his institute's academic council did not want to approve
-      a dissertation topic on lucid dreams, "considering it to be some sort of pseudoscience", that the council chairman had
-      witnessed the same episode and supported the topic, and that he believes this was the first official academic approval
-      of a lucid-dream dissertation topic in the country.
+    claim: Dorokhov says that about seven years before the interview his institute's academic council "did not want to support"
+      a dissertation topic on lucid dreams, "considering it to be some sort of pseudoscience", that the council chairman,
+      who had witnessed the same shared-dream episode as Dorokhov, supported him and the council then voted in favour, and
+      that he believes this was the first official academic approval of a lucid-dream dissertation topic in the country.
     status: stated
     external: caveat
-    say_en: Dorokhov says a lucid-dream dissertation topic was approved at his RAS institute after initial refusal, which
-      he believes was a first in Russia (his statement, not checked). Reuse of the interviewee's words on a campaign page
-      needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
-    say_ru: Дорохов говорит, что тема диссертации об осознанных снах была утверждена в его институте РАН после первоначального
-      отказа — по его мнению, впервые в России (его слова, не проверено). Цитировать на странице кампании только с разрешения
-      собеседника; это интервью ASRP.media, а не поддержка проекта.
+    say_en: Dorokhov says a lucid-dream dissertation topic was approved at his institute although the academic council at
+      first did not want to support it, which he believes was a first in Russia (his statement, not checked). Reuse of the
+      interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as
+      an endorsement.
+    say_ru: Дорохов говорит, что тема диссертации об осознанных снах была утверждена в его институте, хотя учёный совет сначала
+      не хотел её поддерживать, — по его мнению, впервые в России (его слова, не проверено). Цитировать на странице кампании
+      только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
   qualifiers:
     as_of: '2023-04-18'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-interview-2023-dorokhov.academic-council@2023-04-18
   measurement: {}
   evidence:
     source:
@@ -165,7 +192,7 @@ statements:
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -175,7 +202,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Changed "after initial refusal" / "после первоначального отказа" to "at first did not want
+      to support it": the interview describes unwillingness and then a vote in favour, not a refusal; the claim now quotes
+      "did not want to support" instead of "approve". Also: "at his RAS institute" / «в его институте РАН» -> "at his institute"
+      / «в его институте»: neither the claim nor the cited interview text names the institute or its Academy affiliation.'
 - id: asrp-media-interview-2023-dorokhov.dialogue-study-dropped
   revision: 3d56ed4ca0e9d4a3a8cab1753fbb97287504f23b73ec34034c424dcc80557528
   order:
@@ -218,7 +249,7 @@ statements:
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -269,7 +300,7 @@ statements:
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -281,7 +312,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-interview-2023-dorokhov.keys-2021-comment
-  revision: ad482ef2d35cd78f62cd3ab2119cee88644d078ba75534b4d1eb9bfbab96a496
+  revision: 8210fb1168360e0acffbe3a5ae04462044fc37c8e03666767974ec1228ba6f4d
   order:
   - id
   - claim
@@ -313,25 +344,25 @@ statements:
       (17.11.2021), а не поддержка проекта.'
   qualifiers:
     as_of: '2021-11-17'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: asrp-media-interview-2023-dorokhov.keys-2021-comment@2021-11-17
   measurement: {}
   evidence:
     source:
-      source_id: s-f2b5e0c2b1e24eac65035d3110320433181b2b15bfcaaa3a7507fee0cb7e0b86
+      source_id: s-f2f1016d0e81ef6622c1f2dbe46ccda0b13be67ab3d4ffc465fa9ad0a04ad431
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-2c85af0ebed18e1d0e9f34d04beb188acb35dd7cd752570d54a2fb54b8960241
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -341,6 +372,7 @@ statements:
       author: Марина Куцина
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: the words were given to AiF Samara, not to ASRP.media; pointer :45 -> :49.'
-checksum: 2900566feb23884fce604d4ddf848ff39298af3c4d0ac8984d2de4a2c309c8c7
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The source reference was widened to lines 43-49, so that it also covers the heading "Special
+      Opinion" and the speaker''s name. The words were given to the newspaper AiF Samara, not to ASRP.media.'
+checksum: 6c554f9f6445b1c4c002e178ac0dc948b1a3dc87063633f9eb1814f18fac3919

@@ -11,14 +11,15 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 Blokhin proposes a home observation: look at a light source inside a dream, wake up, and note the afterimage that lasts seconds to a minute although the eyes were closed; he retells, after LaBerge, Augustine's letter of 415 AD about the physician Gennadius ("with whose eyes do you see me?").
 
-- **Status:** stated · **source support:** supports · **as of** 2023-04-26 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2023-04-26 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L87
-- **Say (EN):** Blokhin describes a simple dream afterimage observation and retells Augustine's 415 AD account of Gennadius, an early written lucid dream. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
-- **Говорить (RU):** Блохин описывает простое наблюдение послеобраза после сна и пересказывает письмо Августина (415 г.) о сне врача Геннадия — раннее описание осознанного сна. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L87
+- **Say (EN):** Blokhin proposes a simple home observation of an afterimage on waking from a dream and retells, after LaBerge, Augustine's letter of 415 AD about the dream of the physician Gennadius, which Blokhin reads as evidence that the study of lucid dreams is an ancient question. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
+- **Говорить (RU):** Блохин предлагает простое домашнее наблюдение послеобраза при пробуждении от сна и пересказывает, по Лабержу, письмо Августина (415 г.) о сне врача Геннадия; сам Блохин видит в нём свидетельство того, что вопрос изучения осознанных снов — древний. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
+- **Replaces:** `asrp-media-interview-2023-blokhin.afterimage-experiment@2023-04-26`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-blokhin.no-em-telepathy"></a>
 <a id="asrp-media-interview-2023-blokhin.no-em-telepathy"></a>
@@ -31,10 +32,10 @@ Blokhin says cell-to-cell electromagnetic signalling could exist only in the far
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L43
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L43
 - **Say (EN):** Blokhin told ASRP.media that electromagnetic signalling between cells is too weak to leave the body, so it cannot carry "telepathy". Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Блохин сказал ASRP.media, что электромагнитные сигналы между клетками слишком слабы, чтобы выйти за пределы тела, и «телепатию» ими не объяснить. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-blokhin.not-dual-use"></a>
 <a id="asrp-media-interview-2023-blokhin.not-dual-use"></a>
@@ -43,14 +44,15 @@ Blokhin says cell-to-cell electromagnetic signalling could exist only in the far
 
 Asked whether lucid dreams can be a dual-use technology, Blokhin answers "More likely no than yes".
 
-- **Status:** stated · **source support:** supports · **as of** 2023-04-26 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2023-04-26 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L19
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L15-L19
 - **Say (EN):** Blokhin told ASRP.media that lucid dreaming is more likely not a dual-use technology.
 - **Говорить (RU):** Блохин сказал ASRP.media, что осознанные сны скорее не являются технологией двойного назначения.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `asrp-media-interview-2023-blokhin.not-dual-use@2023-04-26`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-blokhin.publication-growth"></a>
 <a id="asrp-media-interview-2023-blokhin.publication-growth"></a>
@@ -63,10 +65,10 @@ Blokhin says the annual growth in scientific publications on lucid dreaming exce
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L7-L9
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L7-L9
 - **Say (EN):** Blokhin says lucid-dream publications grow more than 5% a year (his figure). The interview dates the Hearne-Worsley eye-signal experiment to 1972; the usual date is 1975.
 - **Говорить (RU):** Блохин говорит, что число публикаций об осознанных снах растёт более чем на 5% в год (его цифра). В интервью опыт Хирна—Уорсли датирован 1972 годом; обычно называют 1975.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-blokhin.raduga-ufo-rem"></a>
 <a id="asrp-media-interview-2023-blokhin.raduga-ufo-rem"></a>
@@ -75,30 +77,32 @@ Blokhin says the annual growth in scientific publications on lucid dreaming exce
 
 Blokhin cites Raduga, Shashkov, Zhunusova, "Emulating alien and UFO encounters in REM sleep" (International Journal of Dream Research, 2021, DOI 10.11588/ijodr.2021.2.78599) for the view that UFO-contact experiences occur in lucid dreams, out-of-body experiences, sleep paralysis and false awakenings; he calls himself "a supporter of many conspiracy theories" and says these topics are "vectors for scientific exploration, not a statement of the fact of their existence".
 
-- **Status:** stated · **source support:** supports in part · **as of** 2023-04-26 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2023-04-26 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L53-L67
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L53-L67
 - **Say (EN):** The interview cites Raduga et al. 2021 on UFO-encounter experiences reproduced in REM sleep; Blokhin frames such topics as questions for research, not established facts.
-- **Говорить (RU):** Интервью ссылается на работу Радуги и соавт. (2021) о переживаниях «контакта с НЛО» в REM-сне; Блохин называет такие темы вопросами для исследования, а не фактами.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Говорить (RU):** Интервью ссылается на работу Радуги и соавт. (2021) о воспроизведении переживаний «контакта с НЛО» в REM-сне; Блохин называет такие темы вопросами для исследования, а не фактами.
+- **Replaces:** `asrp-media-interview-2023-blokhin.raduga-ufo-rem@2023-04-26`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-blokhin.reports-not-data"></a>
 <a id="asrp-media-interview-2023-blokhin.reports-not-data"></a>
 
 ### `asrp-media-interview-2023-blokhin.reports-not-data`
 
-Blokhin says dream reports "cannot be considered scientific data" because they do not meet Popper's falsifiability criterion, and that his own model (several sleepers pooling perception, "cells" with "sprite" and "adept" roles) is a hypothetical working model that cannot yet be tested: "we lack knowledge of how and by what mechanisms people could unite".
+Blokhin says dream reports "cannot be considered scientific data" because they do not meet Popper's falsifiability criterion, and that his own model (several sleepers pooling perception, "cells" with "sprite" and "adept" roles) is a hypothetical model that cannot yet be tested: "we lack knowledge of how and by what mechanisms people could 'unite'". He adds that in practice, in his view, its principles work and help the dreamer.
 
-- **Status:** stated · **source support:** supports · **as of** 2023-04-26 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2023-04-26 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L33
-- **Say (EN):** Blokhin himself calls his dreaming-cell idea a hypothetical working model that cannot yet be tested, and says dream reports are not scientific data. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
-- **Говорить (RU):** Сам Блохин называет идею «ячейки сновидящих» гипотетической рабочей моделью, которую пока нельзя проверить, а отчёты о снах — не научными данными. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L33
+- **Say (EN):** Blokhin himself calls his dreaming-cell idea a hypothetical model and says the knowledge needed to test it is still lacking, although in his view its principles work in practice; he also says dream reports cannot be considered scientific data. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
+- **Говорить (RU):** Сам Блохин называет свою идею «сот», в которые объединяются сновидцы, гипотетической моделью и говорит, что знаний для её проверки пока недостаточно, хотя на практике, по его мнению, её принципы работают; отчёты сновидцев, по его словам, нельзя считать научными данными. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
+- **Replaces:** `asrp-media-interview-2023-blokhin.reports-not-data@2023-04-26`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-blokhin.sleep-cube"></a>
 <a id="asrp-media-interview-2023-blokhin.sleep-cube"></a>
@@ -111,20 +115,21 @@ Not for outside use (status: stated): The Sleep Cube is an outside device descri
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L43
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L43
 - **Say (EN):** Not for outside use (status: stated): The Sleep Cube is an outside device described by its author; sleep-improvement and lucid-dream stimulation wording is his claim and is not an ASRP result.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): «Куб сна» — стороннее устройство в описании автора; слова об улучшении сна и стимуляции осознанных снов — его утверждение, не результат ASRP.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-blokhin.what"></a>
 <a id="asrp-media-interview-2023-blokhin.what"></a>
 
 ### `asrp-media-interview-2023-blokhin.what`
 
-Long interview (8 questions) with Ilya Blokhin on lucid-dream research, the "dreaming cell" model, weak electromagnetic fields and the "Dream Cube" / "Sleep Cube" device, publication_date 2023-04-26; byline: authors Denis Banchenko and an ASRP.media author, translation and editing Mykhailo Kapustin.
+Long interview (8 questions) with Ilya Blokhin on lucid-dream research, his hypothetical model of the structure of dreams (after a question on the "concept of cells"), weak electromagnetic fields and the "Dream Cube" / "Sleep Cube" device, publication_date 2023-04-26; byline: authors Denis Banchenko and an ASRP.media author, translation and editing Mykhailo Kapustin.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2023-04-26 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L89-L91
+- **Status:** documented · **source support:** supports in part · **as of** 2023-04-26 · checked 2026-12-25 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L1-L91
 - **Say (EN):** In April 2023 ASRP.media published an interview with Ilya Blokhin about dream research and his sleep device.
 - **Говорить (RU):** В апреле 2023 года ASRP.media опубликовало интервью с Ильёй Блохиным об исследовании снов и его устройстве для сна.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `asrp-media-interview-2023-blokhin.what@2023-04-26`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

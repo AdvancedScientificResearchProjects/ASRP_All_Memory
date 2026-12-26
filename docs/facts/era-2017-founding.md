@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `era-2017-founding.founded-2017-owner-statement`
 
-ASRP has existed since 2017 according to its owner (owner statement recorded 2026-12-22); no registration or founding document for this year is cited in this memory.
+ASRP has existed since 2017 according to its owner (owner statement recorded 2026-12-22). ASRP's own legal entities page lists the Florida company as filed on 10 October 2017 (document L17000209665) and marks this as stated: the registry link returned 403 and the record was not checked. No registration document itself is cited here.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-22 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-22 · checked 2026-12-25 · external: caveat
 - **Author:** ASRP owner
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** owner ruling 2026-12-22
-- **Say (EN):** ASRP has existed since 2017, according to its owner; this memory cites no registration document for that year.
-- **Говорить (RU):** ASRP существует с 2017 года — по словам владельца; документ о регистрации за этот год в памяти не приведён.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Say (EN):** ASRP has existed since 2017, according to its owner. ASRP's own legal page lists a Florida company filed on 10 October 2017; the registry record itself has not been checked.
+- **Говорить (RU):** ASRP существует с 2017 года — по словам владельца. На собственной странице ASRP о юридических лицах для компании во Флориде указана дата подачи 10 октября 2017 года; сама запись реестра не проверена.
+- **Replaces:** `era-2017-founding.founded-2017-owner-statement@2026-12-22`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —

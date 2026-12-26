@@ -10,10 +10,13 @@ metadata:
 sources:
   s-445b6fc85bfbcf3073a9f5b7176930ab9e63ffaf2caa9f835b92fc10815a0556: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:187
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-f0fcbe01bf643ed7d7379552790baea751deaf191098344c0869a1a71b1dac34: sources/ecosystem-map/graph/asrp_kumu.json:1701-1706
+  s-627ff3f6ee5f48b7fe71f971753c9765a7bc87a6b418cf39c03de80c0e1a5ee8: sources/ecosystem-map/graph/asrp_kumu.json:1715-1720
+  s-f7e7cfc70cd4b3f143a561c8f760c23110f514917ae12849b9df1a5fdfcf39a2: sources/ecosystem-map/graph/asrp_kumu.json:1729-1734
   s-72a71446896929e6c29cdbe90c29e08d55431dcd26e30ab4da632a167750edff: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:220
 statements:
 - id: pinterest-boards-planned.planned
-  revision: 338cadcb12a5eec3dac821cee0a56971a73576ddfb3a4e4c84ddaa657ec619f2
+  revision: fe9b88883db27fe1ce43adae4ea589925f325ffbe33463809e48d8c703d5796d
   order:
   - id
   - claim
@@ -30,18 +33,22 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: 'Planned, not launched: channels asrp.drift, asrp.exchange, asrp.fashion (TikTok only), kapusta.money, body_food_system,
-      inspira-x; Pinterest per-project boards with SEO hourly automation, VK (Clips/Video/Notes) and per-project Medium (status
-      planned).'
+    claim: 'Planned, not launched: per-project TikTok / YouTube channels for asrp.drift, asrp.exchange, asrp.fashion (TikTok
+      only), kapusta.money, body_food_system, inspira-x; Pinterest per-project boards with SEO hourly automation, VK (Clips/Video/Notes)
+      and per-project Medium (status planned).'
     status: stated
     external: ok
-    say_en: These channels are planned and not yet launched.
-    say_ru: Эти каналы запланированы, но ещё не запущены.
+    say_en: According to the ASRP ecosystem map (statuses as of the second quarter of 2026), separate TikTok and YouTube channels
+      for ASRP.drift, ASRP.exchange, Kapusta.money, Body Food System and Inspira-X and a TikTok channel for ASRP.fashion are
+      not yet launched; Pinterest boards, VK and per-project Medium publications are planned.
+    say_ru: По карте экосистемы ASRP (статусы на второй квартал 2026 года), отдельные каналы TikTok и YouTube для ASRP.drift,
+      ASRP.exchange, Kapusta.money, Body Food System и Inspira-X и канал TikTok для ASRP.fashion ещё не запущены; доски Pinterest,
+      VK и отдельные публикации проектов на Medium запланированы.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
-    supersedes: pinterest-boards-planned.planned@2026-11-19
+    supersedes: pinterest-boards-planned.planned@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -49,14 +56,32 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f0fcbe01bf643ed7d7379552790baea751deaf191098344c0869a1a71b1dac34
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-627ff3f6ee5f48b7fe71f971753c9765a7bc87a6b418cf39c03de80c0e1a5ee8
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f7e7cfc70cd4b3f143a561c8f760c23110f514917ae12849b9df1a5fdfcf39a2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -66,8 +91,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: provenance-auditor
-    note: self-description
+    verified_by: agent:relready-2026-12-25
+    note: This is a self-description from the ecosystem map. The claim holds, including VK Notes, which is in the public graph
+      file of the ecosystem map; references to the Pinterest, Medium and VK entries of that file were added, and the quotes
+      now name the channels and the period to which the page dates its statuses (second quarter of 2026).
 - id: pinterest-boards-planned.current-status
   revision: f276fd36699db073c19b2eaa65d2f6ac93a1168fde5afd59660df7ffdef3b781
   order:
@@ -123,4 +150,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-checksum: f5f78adb1ab6221db3046a96ed4d2a5e8161de57b64cc9191aef1745c76d76e3
+checksum: 4823416867ab35066d76f4d8a0c6ea3348ceb170cd59a045ba95ab6dd572fb82

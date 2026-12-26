@@ -8,11 +8,15 @@ metadata:
   entity: doe-los-alamos
   visibility: public
 sources:
-  s-0af4a71930211db9da57b7e248075fc112fb79ad3dccae9594bb28caa10bfebb: sources/research-hub/studies/uap-reverse-engineering/README.md:112
+  s-1bcca06bf9e6b6647522fe8dff9ec11eceef0aa42e75a44c1dd550f90c0bd54d: sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:53
   s-09582ba7782275339ae79d87a6b805ae61c96d5eb4b13ceb61ed71717780face: sources/research-hub/studies/uap-reverse-engineering/graph/uap_kumu.json:361
+  s-67978b0cb3e9e2378b35a06b8716daab0685037f8e727a4f9510d76446506969: sources/research-hub/studies/uap-reverse-engineering/graph/uap_kumu.json:534
+  s-0af4a71930211db9da57b7e248075fc112fb79ad3dccae9594bb28caa10bfebb: sources/research-hub/studies/uap-reverse-engineering/README.md:112
+  s-f9a3808ce56b12e6303eb274f315a6fc0109713559d36a0cf8106ee1e7a98cad: sources/ecosystem-map/docs/TRACK_RECORD.md:20
+  s-7dcfebb7138a0f822e330650397a5baa8c6869f86a4ad001a77df8134707f9f1: sources/ecosystem-map/docs/TRACK_RECORD.md:63
 statements:
 - id: doe-los-alamos.c22-first-reader
-  revision: ce73c1a37211a65b6ca7d03a486ec9641c5e89518ca41467524ecd7d4df3a8fa
+  revision: 1fe85cdbf1ca008d7e5ec427f16e4dfc369450bd9badea49c9d69e420f77de91
   order:
   - id
   - claim
@@ -30,33 +34,59 @@ statements:
   - ledger
   - supersedes
   assertion:
-    claim: 'Claim: DoE/LANL was the first federal reader of the repo within hours of publication. The UAP corpus has no letters
-      or replies; DoE/LANL appears as an issuer of PURSUE records and as an outreach node of the graph, whose description
-      asserts a ''first-reader event'' without a source or a date; absence is not refutation (LinkedIn correspondence possible).'
+    claim: 'Claim: DoE/LANL was the first federal reader of the repo within hours of publication. The UAP corpus has no letter
+      or reply for this outreach and no exact date: the event node of the graph gives only the year 2026. The Department of
+      Energy appears there as an issuer of PURSUE Release 02 records, and DoE / Los Alamos as an outreach node and an event
+      node of the graph, whose descriptions assert a ''first-reader event'' without a source or an exact date; the ecosystem
+      map calls the claim an inference and marks it not verified; absence is not refutation (LinkedIn correspondence possible).'
     status: stated
     external: 'no'
     say_en: No evidence supports the claim that DoE/LANL was a first reader of the repo.
     say_ru: Подтверждений того, что DoE/LANL был первым читателем репо, нет.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: doe-los-alamos.c22-first-reader@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-0af4a71930211db9da57b7e248075fc112fb79ad3dccae9594bb28caa10bfebb
+      source_id: s-1bcca06bf9e6b6647522fe8dff9ec11eceef0aa42e75a44c1dd550f90c0bd54d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-09582ba7782275339ae79d87a6b805ae61c96d5eb4b13ceb61ed71717780face
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-67978b0cb3e9e2378b35a06b8716daab0685037f8e727a4f9510d76446506969
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0af4a71930211db9da57b7e248075fc112fb79ad3dccae9594bb28caa10bfebb
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f9a3808ce56b12e6303eb274f315a6fc0109713559d36a0cf8106ee1e7a98cad
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7dcfebb7138a0f822e330650397a5baa8c6869f86a4ad001a77df8134707f9f1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -66,8 +96,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
-    verified_by: provenance-auditor
-    note: 'Re-pointed: README:112 lists DOE among PURSUE declassified record issuers. Corrected 2026-12-24: the graph node
-      does name a first-reader event.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: README.md:112 shows only that the Department of Energy is among the agencies whose records
+      are in PURSUE Release 02; it says nothing about a first reader. The first-reader event is asserted by two nodes of the
+      graph and is rated not verified in the ecosystem map.'
     ledger: C22
-checksum: d920d775dbef446762d7de6d2d6a484198ee444b6d6e706558b281ebdef9b484
+checksum: 551db77eaaa6542238891993e0ca5ea0b075ccff9d8f923954a4355439f7dcb3

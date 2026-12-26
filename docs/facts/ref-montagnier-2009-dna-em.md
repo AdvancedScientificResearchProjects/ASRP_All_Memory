@@ -9,10 +9,11 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `ref-montagnier-2009-dna-em.record`
 
-Crossref and PubMed (PMID 20640822): Interdisciplinary Sciences: Computational Life Sciences 1(2):81-90, online 4 March 2009. The abstract claims that some bacterial DNA sequences induce low-frequency electromagnetic waves at high aqueous dilutions.
+Crossref and PubMed (PMID 20640822): Interdisciplinary Sciences: Computational Life Sciences 1(2):81-90, online 4 March 2009. The abstract claims that some bacterial DNA sequences induce electromagnetic waves at high aqueous dilutions, and says this "appears to be a resonance phenomenon triggered by the ambient electromagnetic background of very low frequency waves".
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1007/s12539-009-0036-7
 - **Say (EN):** External reference: Montagnier et al. 2009, Interdiscip. Sci. 1:81.
-- **Говорить (RU):** Внешняя работа: Montagnier и др., 2009.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Говорить (RU):** Внешняя работа: Montagnier и др., 2009, Interdiscip. Sci. 1:81.
+- **Replaces:** `ref-montagnier-2009-dna-em.record@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

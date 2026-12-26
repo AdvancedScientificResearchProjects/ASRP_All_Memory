@@ -5,7 +5,7 @@
 
 [ASRP memory map](../README.md) › **Views**
 
-# Catalog of neurons (249)
+# Catalog of neurons (245)
 
 [Evidence history](evolution.md) · [Conflicts and open questions](conflicts.md)
 
@@ -72,28 +72,26 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 
 | id | name | facts | status |
 |---|---|---|---|
-| `era-2017-founding` | Era 2017-2019: founding and first copyrights | 1 | unknown |
+| `era-2017-founding` | Era 2017-2019: founding and first copyrights | 1 | closed |
 | `era-2020-school` | Era 2020-2022: Banchenko's courses on dreaming and artifacts; first press columns | 10 | closed |
-| `era-2023-dream-publications` | Era 2023: dream research and first publications | 2 | unknown |
+| `era-2023-dream-publications` | Era 2023: dream research and first publications | 2 | closed |
 | `era-2024-kz` | Era 2024: Kazakhstan entity, media licence | 0 | unknown |
 | `era-2025-patents` | Era 2025: patent filings, accreditations, LLC reinstatement | 0 | unknown |
 | `era-2026-studies` | Era 2026: hyperbolic-field studies, self-published journal | 0 | unknown |
 
-## event (12)
+## event (10)
 
 | id | name | facts | status |
 |---|---|---|---|
 | `jambyl-childhood-encounter` | Author's childhood UAP encounter in Jambul | 7 | closed |
-| `doe-los-alamos` | DoE / Los Alamos — first-reader event | 1 | unknown |
+| `doe-los-alamos` | DoE / Los Alamos: claimed first-reader event (no source found) | 1 | unknown |
 | `ecp-2026-04-04-session` | ECP-2026-04-04 session | 2 | unknown |
 | `asrp-journal-first-record-2026-04` | First article record in the ASRP self-published journal | 0 | unknown |
 | `genetic-bracelet-episode` | Genetic bracelet episode (author's account) | 7 | closed |
-| `gitex-ai-central-asia-2026` | GITEX AI Central Asia & Caucasus (4–5 May 2026, Almaty) | 0 | unknown |
 | `nswc-ihd-outreach` | NSWC IHD — LinkedIn engagement | 0 | unknown |
-| `stanford-nolan` | Stanford / Nolan Lab — admin handoff (Feb 2026) | 1 | unknown |
+| `stanford-nolan` | Stanford / Nolan Lab: claimed admin handoff, Feb 2026 (not documented) | 1 | unknown |
 | `taraz-sighting-1998` | Taraz sighting, April 1998 (author account) | 5 | closed |
-| `theta-hackathon-berlin` | Theta Network Hackathon — Berlin | 3 | unknown |
-| `traktor-camp-6` | Traktor CAMP 6 (5–7 June 2026, Moldova) | 0 | unknown |
+| `theta-hackathon-berlin` | Theta Network Hackathon — Berlin | 3 | closed |
 | `uap-proof-of-concept-berlin-2026` | UAP Proof of Concept session (21 May 2026, Berlin) | 1 | unknown |
 
 ## flow (6)
@@ -102,7 +100,7 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 |---|---|---|---|
 | `public-claims` | Flow: ASRP's public claims to outside audiences (register) | 50 | active |
 | `media-to-journal` | [Flow: media to journal](../pages/flows/media-to-journal.md) | 0 | unknown |
-| `media-to-school-to-journal` | [Flow: one account across media, school and journal (claim)](../pages/flows/media-to-school-to-journal.md) | 1 | unknown |
+| `media-to-school-to-journal` | [Flow: media, school and journal](../pages/flows/media-to-school-to-journal.md) | 1 | unknown |
 | `school-to-research-participants` | Flow: school to research participants and data | 3 | unknown |
 | `research-to-journal` | [Flow: studies to journal articles](../pages/flows/research-to-journal.md) | 0 | active |
 | `uap-media-to-study` | [Flow: UAP interviews to the UAP study](../pages/flows/uap-media-to-study.md) | 0 | unknown |
@@ -116,7 +114,7 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `blokhin-dreaming-cell` | Blokhin's Dreaming Cell Concept | 1 | unknown |
 | `channel-19-21-taxonomy` | Channel-19 / Channel-21 taxonomy | 0 | unknown |
 | `grivtsova-method` | Grivtsova stress diagnosis and correction method | 1 | unknown |
-| `hyperbolic-field-theory` | Hyperbolic field (H-field) theory | 2 | unknown |
+| `hyperbolic-field-theory` | Hyperbolic field theory (H-field) | 2 | unknown |
 | `brain-h-field-antenna` | Hypothesis "brain as an antenna of the H-field" | 0 | active |
 | `mental-object` | Mental Object | 3 | unknown |
 | `mnemonic-dream-synchronization` | [Mnemonic Dream Synchronization Method (Banchenko)](../pages/ideas/mnemonic-dream-synchronization.md) | 1 | unknown |
@@ -124,7 +122,7 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `sealed-log` | Sealed Log (sealed, pre-scored forecast test) | 0 | planned |
 | `spr-sensing-platform` | SPR — Sensing Platform of Reactions | 1 | unknown |
 | `temporal-desynchronization` | Temporal-desynchronization hypothesis | 1 | unknown |
-| `three-dimensional-time` | Three-Dimensional Time framework | 4 | unknown |
+| `three-dimensional-time` | Three-Dimensional Time framework by Kletetschka | 4 | unknown |
 
 ## ip-record (8)
 
@@ -147,12 +145,10 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `asrp-uk-entity` | ASRP UK entity (dissolved 2019) | 1 | unknown |
 | `asrp-too-pnir-kazakhstan` | ASRP ТОО ПНИР (Kazakhstan) | 0 | unknown |
 
-## method (4)
+## method (2)
 
 | id | name | facts | status |
 |---|---|---|---|
-| `dohoo` | DOHOO — multi-platform publisher class | 0 | unknown |
-| `pinterest-hourly-automation` | Pinterest hourly-automation — SEO discovery class | 0 | unknown |
 | `study-toolchain` | Shared study toolchain (providers, figure kit, blind protocol, agent roster) | 2 | active |
 | `vidrush` | Vidrush — AI production class | 1 | unknown |
 
@@ -169,7 +165,7 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `osf` | Open Science Framework (OSF) | 1 | unknown |
 | `patrons` | Patrons | 3 | unknown |
 | `rebis` | Rebis | 1 | unknown |
-| `uspto-copyright-office` | USPTO / U.S. Copyright Office | 0 | unknown |
+| `uspto-copyright-office` | U.S. Copyright Office | 0 | unknown |
 | `waverox` | Waverox | 1 | unknown |
 | `woolf-university` | Woolf University | 1 | unknown |
 
@@ -197,7 +193,7 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 
 | id | name | facts | status |
 |---|---|---|---|
-| `taro-app` | TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot) | 1 | unknown |
+| `taro-app` | TARO, tarot card reference app for Android | 1 | unknown |
 
 ## project (27)
 
@@ -212,7 +208,7 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `asrp-exchange` | ASRP.exchange / ASRP Market | 1 | planned |
 | `asrp-fashion` | ASRP.fashion | 1 | planned |
 | `asrp-media` | [ASRP.media](../pages/projects/asrp-media.md) | 47 | dormant |
-| `asrp-science` | [ASRP.science](../pages/projects/asrp-science-journal.md) | 15 | active |
+| `asrp-science` | [ASRP.science — ASRP's journal (self-published; peer review not documented)](../pages/projects/asrp-science-journal.md) | 15 | active |
 | `asrp-tech` | asrp.tech | 10 | active |
 | `asrp-shop` | ASRPshop | 1 | planned |
 | `banchenko-dream-research` | [Banchenko Dream Research Study](../pages/projects/banchenko-dream-research.md) | 11 | planned |
@@ -235,8 +231,8 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 
 | id | name | facts | status |
 |---|---|---|---|
-| `global-forecasting-system` | [GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ](../pages/projects/global-forecasting-system.md) | 2 | planned |
-| `hyperbolic-platform` | [Hyperbolic Field Platform Study / Исследование платформы гиперболических полей](../pages/projects/hyperbolic-platform.md) | 1 | planned |
+| `global-forecasting-system` | [Global Forecasting System Study](../pages/projects/global-forecasting-system.md) | 2 | planned |
+| `hyperbolic-platform` | [Hyperbolic Field Platform Study](../pages/projects/hyperbolic-platform.md) | 1 | planned |
 
 ## work (107)
 
@@ -246,7 +242,7 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `press-2024-12-09-tproger-vr-lucid-athletes` | "Lucid dreams and VR: training the Swiss Olympic team in their sleep", tproger.ru, 2024-12-09 (ASRP CTO) | 1 | active |
 | `press-2025-09-17-habr-gfs-hackathon` | "My first AI & Blockchain hackathon: building the Global Forecasting System at Theta EuroCon in Berlin", Habr, 2025-09-17 (ASRP CTO) | 1 | active |
 | `press-2024-12-05-tproger-hr-neurointerfaces` | "Neurointerfaces in HR: how technology changes recruitment", tproger.ru, 2024-12-05 (ASRP CTO with an outside co-author) | 2 | active |
-| `press-2024-06-10-economy-of-dreams` | "The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,… | 9 | active |
+| `press-2024-06-10-economy-of-dreams` | "The Economy of Dreams. How do our dreams influence global markets?", AiF Samara, 2024-06-10 | 9 | active |
 | `time-as-medicine-article-2026` | "Time as Medicine: promising ASRP research in biomedicine" (arcanum12th.education… | 0 | unknown |
 | `ai-agents` | AI agents: from theory to living systems (course repo ai-agents-course, draft) | 2 | active |
 | `arcanum12th-documents` | [Arcanum12th school documents (texts of the school; knowledge corner)](../pages/projects/arcanum12th-documents.md) | 37 | active |
@@ -254,6 +250,7 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `ref-aspy-2020-ildis` | Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020 | 3 | active |
 | `asrp-ecosystem-map` | ASRP Ecosystem map (self-portrait repository) | 54 | active |
 | `engineering-portfolio` | ASRP Engineering Portfolio (anonymized cases of delivered software; knowledge corner `portfolio`) | 9 | active |
+| `asrp-press` | [ASRP press archive (asrp.press: pieces by other outlets and ASRP's own publications, 2021-2026; knowledge corner `press`)](../pages/projects/asrp-press.md) | 41 | active |
 | `asrp-media-blockjam-interviews-2025` | ASRP.media "Innovating at BlockJam 2025" interviews with two THETA EuroCon organisers (2025-09-10 and 2025-10-07) | 2 | active |
 | `asrp-media-dubna-interview-2025` | ASRP.media article "Dubna against or together with Area S4..." (interview with an unnamed JINR representative recorded 2021-09-28; published 2025-12-09) | 6 | active |
 | `asrp-media-you-have-match-interview-2024` | ASRP.media conversation "You have match" (Denis Banchenko and Alexandra Bernadotte on brain-rhythm synchrony, HR and a market of states of consciousness; 2024-10-06) | 8 | active |
@@ -271,25 +268,26 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `asrp-media-2023-lucid-wave` | ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06) | 14 | active |
 | `science-documents` | [ASRP.science documents (journal articles; knowledge corner `science-documents`)](../pages/projects/science-documents.md) | 13 | active |
 | `asrpart-interview-2024-12` | ASRPART interview, 2024-12-18 (earliest located "mental object") | 0 | active |
-| `astanahub-asrp-blog-posts` | Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research") | 2 | unknown |
+| `astanahub-asrp-blog-posts` | Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research"; AI and lucid dreams; Berlin hackathon) | 2 | active |
 | `ref-babcock-2024-superradiance` | Babcock et al., "Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures", J. Phys. Chem. B 128(17):4035-4046, 2024 | 3 | active |
-| `pub-banchenko-business-model` | Banchenko Business Model (NFT-funding) | 3 | unknown |
+| `pub-banchenko-business-model` | Banchenko Business Model (NFT-funding) | 4 | active |
 | `sixth-channel-tarot-spread-article-2020` | Banchenko D., "The force of attraction, or the 6th system channel of the Genius of planet Earth, and the tarot spread reflecting its work" (school lesson, 2020-09-23) | 10 | active |
-| `assembly-point-lecture-2020` | Banchenko D., 'Assembly point' lecture, Arcanum12th course on the art of dreaming… | 0 | active |
-| `banchenko-tarot-book-2018` | Banchenko D., Brief course on Tarot card reading for beginners (2018, ISBN… | 0 | active |
+| `assembly-point-lecture-2020` | Banchenko D., 'Assembly point' lecture, Arcanum12th course on the art of dreaming (2020-11-07) | 0 | active |
+| `banchenko-tarot-book-2018` | Banchenko D., Brief course on Tarot card reading for beginners (ISBN 9785532081147) | 1 | active |
 | `school-essays-magic-worldview-2020-2023` | Banchenko D., essays on magic, castes and personal history on the school hub (2020-2023; collection of 21 articles) | 12 | closed |
-| `pub-dream-synchronisation` | Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept) | 14 | unknown |
-| `press-2022-01-25-fund-lucid-dream-research` | Banchenko, "What motivates the wealthy and influential to fund research on lucid… | 5 | active |
-| `pub-banchenko-market` | [Banchenko-Market — Funding for Fundamental Science via Blockchain](../pages/projects/pub-banchenko-market.md) | 13 | unknown |
-| `pub-bci-neural-review` | BCI Systems and Neural Interfaces — ASRP Research Group Technical Review | 4 | unknown |
+| `pub-dream-synchronisation` | Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept) | 15 | active |
+| `press-2022-01-25-fund-lucid-dream-research` | Banchenko, "What Motivates the Wealthy and Influential to Fund Research on Lucid Dreaming?", digital-report.ru, 2022-01-25 | 5 | active |
+| `pub-banchenko-market` | [Banchenko-Market — Funding for Fundamental Science via Blockchain](../pages/projects/pub-banchenko-market.md) | 13 | active |
+| `pub-bci-neural-review` | BCI Systems and Neural Interfaces — ASRP Research Group Technical Review | 4 | active |
 | `ref-beevers-lipson-1934-cuso4` | Beevers & Lipson, "The crystal structure of copper sulphate pentahydrate, CuSO4·5H2O", Proc. R. Soc. Lond. A 146(858):570-582, 1934 | 2 | active |
 | `press-2022-12-21-mospravda-insomnia` | Bodrienko, "Sleep in a Winter Night, or How to Beat Insomnia" (interview with Denis Banchenko), Moskovskaya Pravda, 2022-12-21 | 5 | active |
 | `body-building` | Body Building: biomechanics, technique and the training process (course repo body-building-course; catalogue card 'Bodybuilding for Women') | 2 | active |
 | `breathing-practices` | Breathing practices (course repo breathing-practices-course, draft) | 2 | active |
 | `ref-button-2013-power-failure` | Button et al., "Power failure: why small sample size undermines the reliability of neuroscience", Nat. Rev. Neurosci. 14(5):365-376, 2013 | 2 | active |
-| `pub-chrono-regulatory` | [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](../pages/projects/pub-chrono-regulatory.md) | 16 | unknown |
+| `pub-chrono-regulatory` | [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](../pages/projects/pub-chrono-regulatory.md) | 16 | active |
+| `pub-inspira-x-validation` | Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback (article) | 11 | active |
 | `communication-protocols` | Communication protocols and telemetry (course repo communication-protocols-telemetry-course, draft) | 2 | active |
-| `art-of-dreaming-first-gates-2020` | Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture… | 21 | closed |
+| `art-of-dreaming-first-gates-2020` | Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture fragments on the school hub | 21 | closed |
 | `creative-awakening-article-2024` | Creative Awakening: Art Through Lucid Dreams and New Technologies (Russian Gallery XXI Century 6/2024) | 0 | active |
 | `crystals-chakras-article-2025` | Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives | 17 | active |
 | `ref-derakhshani-2022-orch-or-bounds` | Derakhshani, Diósi, Laubenstein, Piscicchia & Curceanu, "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory", Phys. Life Rev. 42:8-14, 2022 | 2 | active |
@@ -297,14 +295,13 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `ref-erlacher-stumbrys-2020-wbtb-mild` | Erlacher & Stumbrys, "Wake Up, Work on Dreams, Back to Bed and Lucid Dream: A Sleep Laboratory Study", Front. Psychol. 11:1383, 2020 | 3 | active |
 | `ref-escola-gascon-2025-crystal-placebo` | Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025 | 4 | active |
 | `finsler-geometry` | Finsler geometry (course repo finsler-geometry-course, draft) | 2 | active |
-| `pub-forecasting-banchenko-technology` | Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology | 15 | unknown |
+| `pub-forecasting-banchenko-technology` | Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology | 15 | active |
 | `ref-french-2001-crystal-power` | French, O'Donnell & Williams, "Hypnotic susceptibility, paranormal belief and reports of 'crystal power'", British Psychological Society Centenary Annual Conference, Glasgow, 2001 | 2 | active |
 | `microelectronics` | Fundamentals of microelectronics and digital logic (course repo microelectronics-course, draft) | 2 | active |
 | `ref-garfinkel-2015-interoception` | Garfinkel et al., "Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness", Biol. Psychol. 104:65-74, 2015 | 2 | active |
-| `pub-grivtsova-stress` | [Grivtsova stress diagnostics & management](../pages/projects/pub-grivtsova-stress.md) | 7 | unknown |
-| `ref-hameroff-penrose-2014-orch-or` | Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.… | 2 | active |
+| `pub-grivtsova-stress` | [Grivtsova stress diagnostics & management](../pages/projects/pub-grivtsova-stress.md) | 7 | active |
+| `ref-hameroff-penrose-2014-orch-or` | Hameroff & Penrose, "Consciousness in the universe: A review of the 'Orch OR' theory", Phys. Life Rev. 11(1):39-78, 2014 | 2 | active |
 | `way-home-series` | How I found my way home (article series) | 13 | dormant |
-| `pub-inspira-x-validation` | Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via… | 11 | unknown |
 | `ref-jain-mills-2010-biofield` | Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis", Int. J. Behav. Med. 17(1):1-16, 2010 | 3 | active |
 | `ref-jorgensen-tyers-2004-growth-division` | Jorgensen & Tyers, "How Cells Coordinate Growth and Division", Curr. Biol. 14(23):R1014-R1027, 2004 | 2 | active |
 | `ref-kaptchuk-2010-open-label-placebo` | Kaptchuk et al., "Placebos without Deception: A Randomized Controlled Trial in Irritable Bowel Syndrome", PLoS ONE 5(12):e15591, 2010 | 3 | active |
@@ -320,16 +317,16 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `ref-laberge-1981-volitional-communication` | LaBerge, Nagel, Dement & Zarcone, "Lucid Dreaming Verified by Volitional Communication during REM Sleep", Percept. Mot. Skills 52(3):727-732, 1981 | 2 | active |
 | `ref-lai-2012-crystal-eeg` | Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy crystal", ICSAI 2012, pp. 143-147 | 1 | active |
 | `ref-lakens-2017-equivalence-tests` | Lakens, "Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses", Soc. Psychol. Personal. Sci. 8(4):355-362, 2017 | 2 | active |
+| `lucid-dreams` | Lucid Dreams: The First Transcendental Gates of Oneirology and Oneirohermeneutics | 1 | active |
 | `ref-montagnier-2009-dna-em` | Montagnier et al., "Electromagnetic signals are produced by aqueous nanostructures derived from bacterial DNA sequences", Interdiscip. Sci. 1(2):81-90, 2009 | 1 | active |
 | `extrasensory` | Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course) | 1 | active |
-| `pavlov-kokarev-2012-h-field-article` | Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of… | 0 | unknown |
+| `pavlov-kokarev-2012-h-field-article` | Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of spatio-temporal effects of the so-called hyperbolic, or H-field", Space and Time, 2012, (4) | 0 | unknown |
 | `ref-pavlov-2020-vacuum-diode` | Pavlov, Kokarev, Gorlova, Lapshin, Panchelyuga & Panchelyuga, "Hyperbolic fields. Search experiments with a vacuum diode", Metafizika 2020 No. 4, pp. 115-125 | 3 | active |
-| `asrp-press` | [Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)](../pages/projects/asrp-press.md) | 41 | active |
 | `press-2021-10-07-genetic-nutrition` | Press item "Nutrition Based on Genetic Code" (self-hosted, 2021-10-07) | 0 | active |
 | `press-mentions-archive-2021-2024` | Press-mentions archive, minor items 2021-2024 (expert comments, guest articles, self-hosted texts; one fact per item) | 22 | active |
 | `ref-radin-2006-water-crystals` | Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation", Explore 2(5):408-411, 2006 | 3 | active |
-| `pub-reincarnation` | [Reincarnation as an Object of Interdisciplinary Research](../pages/projects/pub-reincarnation.md) | 8 | unknown |
-| `pub-lucid-dreaming-induction` | Research on methods of inducing lucid dreaming (Banchenko Algorithm) | 18 | unknown |
+| `pub-reincarnation` | [Reincarnation as an Object of Interdisciplinary Research](../pages/projects/pub-reincarnation.md) | 8 | active |
+| `pub-lucid-dreaming-induction` | Research on methods of inducing lucid dreaming (Banchenko Algorithm) | 19 | active |
 | `ref-ritchie-2012-failing-the-future` | Ritchie, Wiseman & French, "Failing the Future: Three Unsuccessful Attempts to Replicate Bem's Retroactive Facilitation of Recall Effect", PLoS ONE 7(3): e33423, 2012 | 1 | active |
 | `robotics` | Robotics: systems design of robots (course repo robotics-course, draft) | 2 | active |
 | `ref-rosa-1998-therapeutic-touch` | Rosa, Rosa, Sarner & Barrett, "A Close Look at Therapeutic Touch", JAMA 279(13):1005-1010, 1998 | 3 | active |
@@ -341,11 +338,10 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `tarot` | Tarot course (12th Arcanum school; platform course and repo tarot-course) | 2 | active |
 | `ref-task-force-1996-hrv` | Task Force of the ESC and NASPE, "Heart Rate Variability: standards of measurement, physiological interpretation and clinical use", Circulation 93(5):1043-1065, 1996 | 2 | active |
 | `school-hub-tech-and-research-articles-2025-2026` | Technical and research articles on the school hub (electronics, AI agents, telephony, neurointerfaces; 2025-2026; collection of 21 articles) | 10 | active |
-| `pub-gms-gfs-whitepaper` | Technological Transformations — GMS / GFS architectural whitepaper | 5 | unknown |
+| `pub-gms-gfs-whitepaper` | Technological Transformations — GMS / GFS architectural whitepaper | 5 | active |
 | `ref-tegmark-2000-decoherence` | Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000 | 3 | active |
-| `artifacts-lecture-2020-03-22` | Telegra.ph lecture "Artifacts, creation and use" (2020-03-22; author not conclusively… | 0 | unknown |
-| `ref-tononi-2008-iit` | Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,… | 2 | active |
+| `artifacts-lecture-2020-03-22` | Telegra.ph lecture "Artifacts, creation and use" (2020-03-22; author not conclusively verified) | 0 | unknown |
+| `ref-tononi-2008-iit` | Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull. 215(3):216-242, 2008 | 2 | active |
 | `uap-literature-base` | UAP study literature base and references graph layer (references/, 20 Nov 2026) | 12 | active |
 | `ref-voss-2009-lucid-dreaming` | Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009 | 1 | active |
 | `ref-wager-atlas-2015-placebo` | Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci. 16(7):403-418, 2015 | 2 | active |
-| `lucid-dreams` | Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики… | 1 | unknown |

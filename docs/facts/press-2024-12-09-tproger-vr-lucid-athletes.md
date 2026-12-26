@@ -11,11 +11,12 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 tproger.ru article "Осознанные сны и VR: тренировки швейцарской олимпийской сборной во сне", 2024-12-09, Russian, bylined by ASRP's CTO; a retelling of the 2023 ASRP.media interview with sport scientist Daniel Erlacher (motor learning in lucid dreams, "at least 20%" frequent lucid dreamers, no universal induction method); adds without source that the Banchenko Algorithm is a stable induction method with promising early results. No advertising label. Live 2026-11-21.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2024-12-09 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2024-12-09 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** tproger.ru
 - **Archive:** unknown
 - **Source:** https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne
 - **Say (EN):** A December 2024 tproger.ru article by ASRP's CTO retells ASRP.media's interview with a sport scientist on lucid-dream training.
-- **Говорить (RU):** Статья на tproger.ru (декабрь 2024) пересказывает интервью ASRP.media со спортивным учёным.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Говорить (RU):** Статья технического директора (CTO) ASRP на tproger.ru (декабрь 2024) пересказывает интервью ASRP.media со спортивным учёным о тренировках в осознанных снах.
+- **Replaces:** `press-2024-12-09-tproger-vr-lucid-athletes.what@2024-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

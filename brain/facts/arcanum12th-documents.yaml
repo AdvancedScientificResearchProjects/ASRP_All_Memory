@@ -20,46 +20,63 @@ facts:
   supersedes: null
   origin: agent:2026-12-24
 - id: arcanum12th-documents.k-corpus-2026-12-12
-  claim: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2504 findings (core 618,
-    raw 1886; record status proven 920, stated 1389, open 195; basis study-text 1449, own-text 1040, own-data 15), 799 sources
-    (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
+  claim: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub) as of 2026-12-12: 68 document records, 2504 findings
+    (core 618, raw 1886; record status proven 920, stated 1389, open 195; basis study-text 1449, own-text 1040, own-data 15),
+    799 sources (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
-  source: sources/knowledge/arcanum12th-documents/knowledge/manifest.yaml:4
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/751a88c96ff810ee0b7978e53963b4741b40c9ed/knowledge/manifest.yaml#L6
   as_of: '2026-12-12'
-  checked: '2026-12-12'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2504 findings (core 618,
-    raw 1886; record status proven 920, stated 1389, open 195; basis study-text 1449, own-text 1040, own-data 15), 799 sources
-    (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
-  say_ru: 'Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб): записей документов 68, выводов 2504 (ядро 618,
-    сырьё 1886; статус записи proven 920, stated 1389, open 195; основа study-text 1449, own-text 1040, own-data 15), источников
-    799 (опознано 188, вероятно 294, не опознано 317; до слияния дублей 842), записей прогонов 65.'
+  say_en: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub) as of 2026-12-12: 68 document records, 2504
+    findings (core 618, raw 1886; record status proven 920, stated 1389, open 195; basis study-text 1449, own-text 1040, own-data
+    15), 799 sources (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
+  say_ru: 'Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб) на 12.12.2026: записей документов 68, выводов 2504
+    (ядро 618, сырьё 1886; статус записи proven 920, stated 1389, open 195; основа study-text 1449, own-text 1040, own-data
+    15), источников 799 (опознано 188, вероятно 294, не опознано 317; до слияния дублей 842), записей прогонов 65.'
   note: 'New version: the corner grew after the 2026-12-09 import (old: Knowledge corner arcanum12th-documents (standard 1.2,
     content hub): 68 document records, 2...). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner
     at 52d1e4f; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
-    agent-verified (ADR-0006 D8). The corner hub text still shows 2235 findings (knowledge/hub.md:24).'
-  supersedes: arcanum12th-documents.k-corpus@2026-12-09
+    agent-verified (ADR-0006 D8). The corner hub text still shows 2235 findings (knowledge/hub.md:24). New version 2026-12-25:
+    Counts dated in the text and the pointer pinned to the state of 2026-12-12: knowledge/manifest.yaml:4 at the current version
+    (2513 findings, 67 runs) -> the same file at commit 751a88c, which is 52d1e4f of the old history; every number recounted
+    there on 2026-12-25; the hub text showed 2235 findings only at that commit, it now shows 2513.'
+  supersedes: arcanum12th-documents.k-corpus-2026-12-12@2026-12-12
   origin: agent:2026-12-12
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/751a88c96ff810ee0b7978e53963b4741b40c9ed/knowledge/README.md#L13
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/751a88c96ff810ee0b7978e53963b4741b40c9ed/knowledge/findings
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.k-evidence-2026-12-12
-  claim: 'Findings of arcanum12th-documents by evidence level: E0 1331, E1 1173; core 618 by level E0 380, E1 238, by basis
-    study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
+  claim: 'Findings of arcanum12th-documents by evidence level as of 2026-12-12: E0 1331, E1 1173; core 618 by level E0 380,
+    E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document
+    says it.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
-  source: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/751a88c96ff810ee0b7978e53963b4741b40c9ed/knowledge/findings
   as_of: '2026-12-12'
-  checked: '2026-12-12'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: 'Findings of arcanum12th-documents by evidence level: E0 1331, E1 1173; core 618 by level E0 380, E1 238, by basis
-    study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
-  say_ru: 'Выводы arcanum12th-documents по уровню опоры: E0 1331, E1 1173; ядро 618 по уровню E0 380, E1 238, по основе study-text
-    308, own-text 307, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+  say_en: 'Findings of arcanum12th-documents by evidence level as of 2026-12-12: E0 1331, E1 1173; core 618 by level E0 380,
+    E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document
+    says it.'
+  say_ru: 'Выводы arcanum12th-documents по уровню опоры на 12.12.2026: E0 1331, E1 1173; ядро 618 по уровню E0 380, E1 238,
+    по основе study-text 308, own-text 307, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ
+    это говорит.'
   note: 'New version: the corner grew after the 2026-12-09 import (old: Findings of arcanum12th-documents by evidence level:
     E0 1331, E1 904; core 618 by level E0...). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner
     at 52d1e4f; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
-    agent-verified (ADR-0006 D8).'
-  supersedes: arcanum12th-documents.k-evidence@2026-12-09
+    agent-verified (ADR-0006 D8). New version 2026-12-25: Counts dated in the text and the pointer moved: knowledge/README.md:1
+    (only the title) -> the finding files at commit 751a88c (52d1e4f of the old history), where a recount on 2026-12-25 gives
+    every number, with hub.md of that commit for the core and README.md:28 for the meaning of proven.'
+  supersedes: arcanum12th-documents.k-evidence-2026-12-12@2026-12-12
   origin: agent:2026-12-12
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/751a88c96ff810ee0b7978e53963b4741b40c9ed/knowledge/hub.md#L26
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/751a88c96ff810ee0b7978e53963b4741b40c9ed/knowledge/hub.md#L24
+  - sources/knowledge/arcanum12th-documents/knowledge/README.md:28
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.society-of-magi-en-truncated
   claim: The English file of the school text 'The society of magi (a fragment of the artifacts course)' has 49 lines against
     116 in the Russian file; it ends with a note that the English machine translation is incomplete and points to the Russian
@@ -83,14 +100,19 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md:9
   as_of: '2026-12-12'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: 'no'
   say_en: "The school calls the Gaia hypothesis proven. The cited page does not."
   say_ru: "Школа назвала гипотезу Геи доказанной. Цитируемая страница этого не утверждает."
-  note: School line re-read at 52d1e4f; the outside page was read by a fetch tool in the deep study (readings + verify/src-19.yaml,
-    pass).
+  note: 'School line re-read at 52d1e4f; the outside page was read by a fetch tool in the deep study (readings + verify/src-19.yaml,
+    pass). New version 2026-12-25: References added for the second half of the claim: the link to the page (content.ru.md:17)
+    and the Russian Wikipedia page itself, read live 2026-12-25; text unchanged.'
   supersedes: arcanum12th-documents.gaia-proven-vs-cited-page@2026-12-12
   origin: agent:2026-12-12
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.ru.md:17
+  - https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D0%B7%D0%B0_%D0%93%D0%B5%D0%B8
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.reimann-2017-numbers-misstated
   claim: The school text 'Eleven or all twelve dimensions of your consciousness' says that in 2015 scientists modelled a cortex
     column of 0.3 cubic millimetres after recording the activity of 14 thousand neurons; the 2017 paper it draws on (Reimann
@@ -108,20 +130,29 @@ facts:
   supersedes: null
   origin: agent:2026-12-12
 - id: arcanum12th-documents.autonomic-text-kox-study-place
-  claim: The school course fragment on conscious control of the autonomic nervous system says 'American scientists' found
-    the cold-tolerance result; the 2014 PNAS endotoxin study it draws on was run at Radboud University Medical Centre, Nijmegen,
-    the Netherlands, as one randomised trial with 12 people per group and 10 days of training.
+  claim: The school course fragment on conscious control of the autonomic nervous system says the 2014 study was conducted
+    by 'American scientists'; the 2014 PNAS endotoxin study it links there was run at Radboud University Medical Centre, Nijmegen,
+    the Netherlands, as one randomised trial with 12 people in the trained group and 12 in the control group and 10 days of
+    training for the trained group.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
-  source: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:23
+  source: sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:47
   as_of: '2026-12-12'
-  checked: '2026-12-12'
+  checked: '2026-12-25'
   external: 'no'
   say_en: The 2014 study the text relies on was done in the Netherlands, in one small trial.
   say_ru: Исследование 2014 года, на которое опирается текст, проведено в Нидерландах, в одном небольшом испытании.
-  note: School line re-read at 52d1e4f; paper read in the deep study (verify/src-09.yaml, pass).
-  supersedes: null
+  note: 'School line re-read at 52d1e4f; paper read in the deep study (verify/src-09.yaml, pass). New version 2026-12-25:
+    The claim tied the words ''American scientists'' at content.en.md:23 to the 2014 study, but line 23 is about a different
+    paper (NeuroImage 2018, Wayne State University, Detroit), where they are right; the wrong credit for the 2014 study is
+    at line 47, so the pointer moved 23 -> 47 (read 2026-12-25).'
+  supersedes: arcanum12th-documents.autonomic-text-kox-study-place@2026-12-12
   origin: agent:2026-12-12
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md:13
+  - sources/knowledge/arcanum12th-documents/knowledge/hub.md:279
+  - https://doi.org/10.1073/pnas.1322174111
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.autonomic-text-brown-fat-abstract
   claim: The same school course fragment says scientists noted increased glucose uptake by brown adipose tissue; the abstract
     of the 2018 NeuroImage paper it draws on says brown adipose tissue activation 'was unremarkable'. Only the abstract was
@@ -139,68 +170,100 @@ facts:
   supersedes: null
   origin: agent:2026-12-12
 - id: arcanum12th-documents.k-corpus-2026-12-13
-  claim: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618,
-    raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text 1041, own-data 15), 799 sources
-    (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
+  claim: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub) at commit 98a3b14 of 2026-12-13: 68 document
+    records, 2513 findings (core 618, raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text
+    1041, own-data 15), 799 sources (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
-  source: sources/knowledge/arcanum12th-documents/knowledge/manifest.yaml:4
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/manifest.yaml#L6
   as_of: '2026-12-13'
-  checked: '2026-12-13'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618,
-    raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text 1041, own-data 15), 799 sources
-    (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
-  say_ru: 'Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб): записей документов 68, выводов 2513 (ядро 618,
-    сырьё 1895; статус записи proven 920, stated 1398, open 195; основа study-text 1457, own-text 1041, own-data 15), источников
-    799 (опознано 188, вероятно 294, не опознано 317; до слияния дублей 842), записей прогонов 65.'
+  say_en: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub) at commit 98a3b14 of 2026-12-13: 68 document
+    records, 2513 findings (core 618, raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text
+    1041, own-data 15), 799 sources (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.'
+  say_ru: 'Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб) на коммите 98a3b14 от 13.12.2026: записей документов
+    68, выводов 2513 (ядро 618, сырьё 1895; статус записи proven 920, stated 1398, open 195; основа study-text 1457, own-text
+    1041, own-data 15), источников 799 (опознано 188, вероятно 294, не опознано 317; до слияния дублей 842), записей прогонов
+    65.'
   note: 'New version: 7 passed ''partly'' source checks that had no check record were added on 2026-12-13 (5 placed by hand,
     2 on minimal findings; corner commit 09e7062) (old: Knowledge corner arcanum12th-documents (standard 1.2, content hub):
     68 document records, 2...). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner
     at 09e7062; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
-    agent-verified (ADR-0006 D8).'
-  supersedes: arcanum12th-documents.k-corpus-2026-12-12@2026-12-12
+    agent-verified (ADR-0006 D8). New version 2026-12-25: Counts dated in the text and the pointer pinned to the state of
+    2026-12-13: knowledge/manifest.yaml:4 at the current version (proven 919, stated 1399, 67 runs) -> the same file at commit
+    98a3b14, which is 09e7062 of the old history; every number recounted there on 2026-12-25.'
+  supersedes: arcanum12th-documents.k-corpus-2026-12-13@2026-12-13
   origin: agent:2026-12-13
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/README.md#L13
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/findings
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.k-evidence-2026-12-13
-  claim: 'Findings of arcanum12th-documents by evidence level: E0 1332, E1 1181; core 618 by level E0 380, E1 238, by basis
-    study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
+  claim: 'Findings of arcanum12th-documents by evidence level as of 2026-12-13: E0 1332, E1 1181; core 618 by level E0 380,
+    E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document
+    says it.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
-  source: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/findings
   as_of: '2026-12-13'
-  checked: '2026-12-13'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: 'Findings of arcanum12th-documents by evidence level: E0 1332, E1 1181; core 618 by level E0 380, E1 238, by basis
-    study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
-  say_ru: 'Выводы arcanum12th-documents по уровню опоры: E0 1332, E1 1181; ядро 618 по уровню E0 380, E1 238, по основе study-text
-    308, own-text 307, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
+  say_en: 'Findings of arcanum12th-documents by evidence level as of 2026-12-13: E0 1332, E1 1181; core 618 by level E0 380,
+    E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document
+    says it.'
+  say_ru: 'Выводы arcanum12th-documents по уровню опоры на 13.12.2026: E0 1332, E1 1181; ядро 618 по уровню E0 380, E1 238,
+    по основе study-text 308, own-text 307, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ
+    это говорит.'
   note: 'New version: 7 passed ''partly'' source checks that had no check record were added on 2026-12-13 (5 placed by hand,
     2 on minimal findings; corner commit 09e7062) (old: Findings of arcanum12th-documents by evidence level: E0 1331, E1 1173;
     core 618 by level E...). Counted with tools/import_corners.py content_corner() over corner branch feat/knowledge-corner
     at 09e7062; the generated block in this file is left as it was until the next full re-import. Corner is agent-made and
-    agent-verified (ADR-0006 D8).'
-  supersedes: arcanum12th-documents.k-evidence-2026-12-12@2026-12-12
+    agent-verified (ADR-0006 D8). New version 2026-12-25: Counts dated in the text and the pointer moved: knowledge/README.md:1
+    (only the title) -> the finding files at commit 98a3b14 (09e7062 of the old history), where a recount on 2026-12-25 gives
+    every number, with hub.md of that commit for the core and README.md:28 for the meaning of proven.'
+  supersedes: arcanum12th-documents.k-evidence-2026-12-13@2026-12-13
   origin: agent:2026-12-13
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/hub.md#L26
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/hub.md#L24
+  - sources/knowledge/arcanum12th-documents/knowledge/README.md:28
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.k-checks-2026-12-13
-  claim: 'arcanum12th-documents checks the repository''s own statements against outside sources in 276 findings: unconfirmed
-    176, consistent 88, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
+  claim: 'At commit 98a3b14 of 2026-12-13 the knowledge corner of arcanum12th-documents holds 276 findings that check what
+    the articles attribute to outside sources: unconfirmed 176, consistent 88, contradicted 12. Later the same day (commit
+    c06febd) 143 of the 176 were re-labelled partly and 33 stayed unconfirmed. Funding, valuation and legal-entity content
+    was removed from the corner.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
-  source: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/hub.md#L271
   as_of: '2026-12-13'
-  checked: '2026-12-13'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: 'arcanum12th-documents checks the repository''s own statements against outside sources in 276 findings: unconfirmed
-    176, consistent 88, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.'
-  say_ru: 'arcanum12th-documents сверяет собственные утверждения репозитория с внешними источниками в 276 выводах: unconfirmed
-    176, consistent 88, contradicted 12 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
+  say_en: 'At commit 98a3b14 of 2026-12-13 the knowledge corner of arcanum12th-documents holds 276 findings that check what
+    the articles attribute to outside sources: unconfirmed 176, consistent 88, contradicted 12. Later the same day (commit
+    c06febd) 143 of the 176 were re-labelled partly and 33 stayed unconfirmed. Funding, valuation and legal-entity content
+    was removed from the corner.'
+  say_ru: 'На коммите 98a3b14 от 13.12.2026 в уголке знаний arcanum12th-documents 276 выводов проверяют то, что статьи приписывают
+    внешним источникам: unconfirmed 176, consistent 88, contradicted 12. Позже в тот же день (коммит c06febd) 143 из 176 получили
+    метку partly, 33 остались unconfirmed. Сведения о финансировании, оценке стоимости и юрлицах из уголка удалены.'
   note: 'New fact: the corner now records check results (7 passed ''partly'' source checks that had no check record were added
     on 2026-12-13 (5 placed by hand, 2 on minimal findings; corner commit 09e7062)); ''partly'' readings are stored as unconfirmed
     with a partly note until the schema has a partly value (owner/proposals/deep-study-2026-12-12.md, 4.5). Counted with tools/import_corners.py
     content_corner() over corner branch feat/knowledge-corner at 09e7062; the generated block in this file is left as it was
-    until the next full re-import. Corner is agent-made and agent-verified (ADR-0006 D8).'
-  supersedes: null
+    until the next full re-import. Corner is agent-made and agent-verified (ADR-0006 D8). New version 2026-12-25: The split
+    176/88/12 held only at commit 98a3b14 (09e7062 of the old history) and was changed the same day by c06febd; the text now
+    says so, says ''what the articles attribute to outside sources'' instead of ''the repository''s own statements'' as the
+    hub does, drops the rule number A11, which has no public source, and the pointer moved from knowledge/README.md:1 (only
+    the title) to hub.md:271 at 98a3b14.'
+  supersedes: arcanum12th-documents.k-checks-2026-12-13@2026-12-13
   origin: agent:2026-12-13
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/findings
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/c06febd5098d7914817e28685ab52ca3cf29c636/knowledge/findings
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/README.md#L35
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/hub.md#L253
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.k-corpus-2026-12-19
   claim: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618,
     raw 1895; record status proven 919, stated 1399, open 195; basis study-text 1458, own-text 1040, own-data 15), 799 sources
@@ -216,18 +279,25 @@ facts:
     count (old: record status proven 920, stated 1398; basis study-text 1457, own-text 1041; sources resolved 188, probable
     294, unresolved 317; 65 runs). Counted with tools/import_corners.py content_corner() over corner main at c7f83ad (re-counted
     2026-12-19 after the history rewrite; equal to 0e7df17); the generated block in this file is regenerated at the same commit.
-    Corner is agent-made and agent-verified (ADR-0006 D8).'
+    Corner is agent-made and agent-verified (ADR-0006 D8). New version 2026-12-25: References added for the parts the manifest
+    does not carry: knowledge/README.md:10 (raw), :12 (basis), :13 (source resolution); every number recounted at c7f83ad
+    on 2026-12-25.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-19'
-  checked: '2026-12-19'
+  checked: '2026-12-25'
   external: 'no'
   supersedes: arcanum12th-documents.k-corpus-2026-12-13@2026-12-13
   origin: agent:2026-12-19
+  also:
+  - sources/knowledge/arcanum12th-documents/knowledge/README.md:10
+  - sources/knowledge/arcanum12th-documents/knowledge/README.md:12
+  - sources/knowledge/arcanum12th-documents/knowledge/README.md:13
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.k-evidence-2026-12-19
   claim: 'Findings of arcanum12th-documents by evidence level: E0 1336, E1 1177; core 618 by level E0 383, E1 235, by basis
     study-text 309, own-text 306, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
-  source: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
+  source: sources/knowledge/arcanum12th-documents/knowledge/hub.md:28
   say_en: 'Findings of arcanum12th-documents by evidence level: E0 1336, E1 1177; core 618 by level E0 383, E1 235, by basis
     study-text 309, own-text 306, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
   say_ru: 'Выводы arcanum12th-documents по уровню опоры: E0 1336, E1 1177; ядро 618 по уровню E0 383, E1 235, по основе study-text
@@ -235,14 +305,22 @@ facts:
   note: 'New version: the corner main (ASRP_Arcanum12th_Documents PR #6 merged, 0e7df17) was verified after the 2026-12-13
     count (old: E0 1332, E1 1181; core E0 380, E1 238; core by basis study-text 308, own-text 307). Counted with tools/import_corners.py
     content_corner() over corner main at c7f83ad (re-counted 2026-12-19 after the history rewrite; equal to 0e7df17); the
-    generated block in this file is regenerated at the same commit. Corner is agent-made and agent-verified (ADR-0006 D8).'
+    generated block in this file is regenerated at the same commit. Corner is agent-made and agent-verified (ADR-0006 D8).
+    New version 2026-12-25: Pointer moved: knowledge/README.md:1 (only the title) -> knowledge/hub.md:28 (core by level),
+    with hub.md:26 (core by basis), README.md:28 (meaning of proven) and the finding files at c7f83ad, where a recount on
+    2026-12-25 gives E0 1336, E1 1177.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-19'
-  checked: '2026-12-19'
+  checked: '2026-12-25'
   external: 'no'
-  supersedes: arcanum12th-documents.k-evidence-2026-12-13@2026-12-13
+  supersedes: arcanum12th-documents.k-evidence-2026-12-19@2026-12-19
   origin: agent:2026-12-19
+  also:
+  - sources/knowledge/arcanum12th-documents/knowledge/hub.md:26
+  - sources/knowledge/arcanum12th-documents/knowledge/README.md:28
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/c7f83ad44d1a2bae9d538725aed83f54b57e2373/knowledge/findings
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.k-corpus
   claim: 'Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618,
     raw 1895; record status proven 919, stated 1399, open 195; basis study-text 1458, own-text 1040, own-data 15), 799 sources
@@ -254,31 +332,49 @@ facts:
   say_ru: 'Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб): записей документов 68, выводов 2513 (ядро 618,
     сырьё 1895; статус записи proven 919, stated 1399, open 195; основа study-text 1458, own-text 1040, own-data 15), источников
     799 (опознано 212, вероятно 330, не опознано 257; до слияния дублей 842), записей прогонов 67.'
-  note: Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
-    and agent-verified (ADR-0006 D8).
+  note: 'Counted from the corner files (documents/, findings/, sources.yaml, runs/); manifest.yaml agrees. The corner is agent-made
+    and agent-verified (ADR-0006 D8). New version 2026-12-25: As_of corrected 2026-12-09 -> 2026-12-19: on 2026-12-09 (commit
+    4aaac52) the corner had 2235 findings and 63 runs, and the numbers given here are those of commit c7f83ad of 2026-12-19;
+    references added for the raw count, basis and source resolution (knowledge/README.md:10, :12, :13).'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
+  as_of: '2026-12-19'
+  checked: '2026-12-25'
   external: 'no'
   supersedes: null
   origin: agent:2026-12-09
+  also:
+  - sources/knowledge/arcanum12th-documents/knowledge/README.md:10
+  - sources/knowledge/arcanum12th-documents/knowledge/README.md:12
+  - sources/knowledge/arcanum12th-documents/knowledge/README.md:13
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.k-evidence
-  claim: 'Findings of arcanum12th-documents by evidence level: E0 1336, E1 1177; core 618 by level E0 383, E1 235, by basis
-    study-text 309, own-text 306, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
-  source: sources/knowledge/arcanum12th-documents/knowledge/README.md:1
-  say_en: 'Findings of arcanum12th-documents by evidence level: E0 1336, E1 1177; core 618 by level E0 383, E1 235, by basis
-    study-text 309, own-text 306, own-data 3. In a content hub `proven` on own-text means only that the document says it.'
-  say_ru: 'Выводы arcanum12th-documents по уровню опоры: E0 1336, E1 1177; ядро 618 по уровню E0 383, E1 235, по основе study-text
-    309, own-text 306, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.'
-  note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1.'
+  claim: 'Findings of arcanum12th-documents by evidence level as of 2026-12-09: E0 1331, E1 904 (2235 findings); core 618
+    by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means
+    only that the document says it.'
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/4aaac52626d82cdba4216557f8e1671e05e163ef/knowledge/hub.md#L26
+  say_en: 'Findings of arcanum12th-documents by evidence level as of 2026-12-09: E0 1331, E1 904 (2235 findings); core 618
+    by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means
+    only that the document says it.'
+  say_ru: 'Выводы arcanum12th-documents по уровню опоры на 2026-12-09: E0 1331, E1 904 (всего 2235); ядро 618 по уровню E0
+    380, E1 238, по основе study-text 308, own-text 307, own-data 3. В контент-хабе `proven` у собственного текста значит
+    лишь: документ это говорит.'
+  note: 'ADR-0008 D4: teaching, opinion and hypothesis stay E0; own-text at most E1. New version 2026-12-25: The counts were
+    those of 2026-12-19 under the date 2026-12-09; replaced by the counts of commit 4aaac52 of 2026-12-09 (E0 1336 → 1331,
+    E1 1177 → 904, core E0 383 → 380, E1 235 → 238, study-text 309 → 308, own-text 306 → 307), and the pointer README.md:1
+    (only the title) → hub.md at that commit and README.md:28.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-25'
   external: 'no'
-  supersedes: null
+  supersedes: arcanum12th-documents.k-evidence@2026-12-09
   origin: agent:2026-12-09
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/4aaac52626d82cdba4216557f8e1671e05e163ef/knowledge/hub.md#L24
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/4aaac52626d82cdba4216557f8e1671e05e163ef/knowledge/findings
+  - sources/knowledge/arcanum12th-documents/knowledge/README.md:28
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.k-bridges
   claim: 'Document records of arcanum12th-documents hold 47 links to research from 23 documents (relation same_topic 40, qualifies
     5, undermines 2; strength thematic 42, direct 5; target corners research-hub 19, hyperbolic-daat-crystal 12, uap-reverse-engineering
@@ -303,44 +399,59 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
 - id: arcanum12th-documents.k-checks
-  claim: 'arcanum12th-documents checks the repository''s own statements against outside sources in 276 findings: partly 143,
-    consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository
-    are not recorded.'
+  claim: 'As of 2026-12-24 the knowledge corner of arcanum12th-documents holds 276 claim-check findings that compare what
+    the articles attribute to outside sources with the text reached: partly 143, consistent 88, unconfirmed 33, contradicted
+    12 (standard 1.2 A11). Only passed checks with a verdict other than not-checkable are counted. Funding, valuation and
+    legal-entity content was removed from the corner.'
   source: sources/knowledge/arcanum12th-documents/knowledge/hub.md:272
-  say_en: 'arcanum12th-documents checks the repository''s own statements against outside sources in 276 findings: partly 143,
-    consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository
-    are not recorded.'
-  say_ru: 'arcanum12th-documents сверяет собственные утверждения репозитория с внешними источниками в 276 выводах: partly
-    143, consistent 88, unconfirmed 33, contradicted 12 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.'
+  say_en: 'As of 2026-12-24 the knowledge corner of arcanum12th-documents holds 276 claim-check findings that compare what
+    the articles attribute to outside sources with the text reached: partly 143, consistent 88, unconfirmed 33, contradicted
+    12 (standard 1.2 A11). Only passed checks with a verdict other than not-checkable are counted. Funding, valuation and
+    legal-entity content was removed from the corner.'
+  say_ru: 'На 2026-12-24 в разделе знаний arcanum12th-documents 276 выводов-проверок (claim-check), которые сравнивают то,
+    что статьи приписывают внешним источникам, с прочитанным текстом этих источников: partly 143, consistent 88, unconfirmed
+    33, contradicted 12 (стандарт 1.2 A11). Учтены только прошедшие проверки с любым итогом, кроме not-checkable. Сведения
+    о финансировании, оценке стоимости и юрлицах из раздела удалены.'
   note: 'Results: consistent · partly · contradicted · unconfirmed · not_checked · not_comparable (partly: A13). New version
-    2026-12-24: pointer: the first line of the README holds no count.'
+    2026-12-24: pointer: the first line of the README holds no count. New version 2026-12-25: As_of 2026-12-09 → 2026-12-24:
+    on 2026-12-09 the corner had no check findings, the split with `partly` first appears at commit c06febd of 2026-12-13
+    and was counted again unchanged at 3b479e3 of 2026-12-24; the wording now says that attributions to outside sources are
+    checked, not all statements of the repository.'
   status: stated
   provenance:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-  as_of: '2026-12-09'
-  checked: '2026-12-24'
+  as_of: '2026-12-24'
+  checked: '2026-12-25'
   external: 'no'
   supersedes: arcanum12th-documents.k-checks@2026-12-09
   origin: agent:2026-12-09
   also:
   - sources/knowledge/arcanum12th-documents/knowledge/README.md:37
-  verified_by: agent:fullcheck-2026-12-24
+  - sources/knowledge/arcanum12th-documents/knowledge/hub.md:254
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/findings
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.k-claims
-  claim: 'Hub claim registry of arcanum12th-documents: 48 claims; 20 passed the semantic check by a second agent, 28 failed
-    and stay open; memory holds 19 passing claims as facts and routes 1 to the owner (commerce, money, IP, legal, people).'
+  claim: 'Hub claim registry of arcanum12th-documents: 48 claims since 2026-12-19, when three were taken out; 20 passed the
+    semantic check by a second agent, 28 failed and stay open.'
   source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1
   say_en: The Arcanum12th documents corpus carries a register of 48 claims; 20 pass a semantic check and 28 stay open.
   say_ru: Корпус документов Arcanum12th ведёт реестр из 48 утверждений; 20 проходят смысловую проверку, 28 остаются открытыми.
-  note: Open (failed) claims are leads, not findings; they are never imported.
+  note: 'Open (failed) claims are leads, not findings; they are never imported. New version 2026-12-25: As_of 2026-12-09 ->
+    2026-12-19: on 2026-12-09 the registry held 51 claims (22 passed), and 48/20/28 hold since three claims were taken out
+    on 2026-12-19; the clause on how memory splits the passing claims (19 as facts, 1 to the owner) is removed because the
+    cited source does not state it; hub.md:5-10 added as the line that states the counts.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
-  as_of: '2026-12-09'
-  checked: '2026-12-09'
+  as_of: '2026-12-19'
+  checked: '2026-12-25'
   external: 'no'
-  supersedes: null
+  supersedes: arcanum12th-documents.k-claims@2026-12-09
   origin: agent:2026-12-09
+  also:
+  - sources/knowledge/arcanum12th-documents/knowledge/hub.md:5-10
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy
   claim: 'The basis of the caste doctrine shifts between documents: one text declares its caste statements axioms, another
     grounds castes in brain anatomy through a retold neuroscientist''s figure of fortyfold variation, and a third ties castes
@@ -382,25 +493,31 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
 - id: arcanum12th-documents.kc-gaia-peer-review-deferred
-  claim: Five documents say that peer-reviewed research or scientific proofs of Gaia are in the author's other articles but
+  claim: Seven documents say that peer-reviewed research or scientific proofs of Gaia are in the author's other articles but
     name no journal; the fragment they point to (Artifacts | Amulets) names Lenton's papers on planetary self-regulation,
     which do not state the Sephiroth structure or the system channels the teaching builds on them.
   source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:206
-  say_en: Five documents say that peer-reviewed research or scientific proofs of Gaia are in the author's other articles but
-    name no journal; the fragment they point to (Artifacts | Amulets) names Lenton's papers on planetary self-regulation,
+  say_en: Seven documents say that peer-reviewed research or scientific proofs of Gaia are in the author's other articles
+    but name no journal; the fragment they point to (Artifacts | Amulets) names Lenton's papers on planetary self-regulation,
     which do not state the Sephiroth structure or the system channels the teaching builds on them.
-  say_ru: Пять документов говорят, что рецензируемые исследования или научные доказательства Геи есть в других статьях автора,
+  say_ru: Семь документов говорят, что рецензируемые исследования или научные доказательства Геи есть в других статьях автора,
     но не называют ни одного журнала; фрагмент, на который они указывают («Артефакты | Амулеты»), называет статьи Лентона
     о саморегуляции планеты, а в них нет ни структуры Сефирот, ни системных каналов, которые на них строит учение.
-  note: Hub claim arcanum12th-documents:c-gaia-peer-review-deferred (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
-    A statement about what the corpus says, not about whether it is true.
+  note: 'Hub claim arcanum12th-documents:c-gaia-peer-review-deferred (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+    A statement about what the corpus says, not about whether it is true. New version 2026-12-26: seven documents, not the
+    five of the hub claim; the cocoon fragment and the market of magical forms text make the same statement and link the same
+    Artifacts | Amulets fragment.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-25'
   external: 'no'
-  supersedes: null
+  supersedes: arcanum12th-documents.kc-gaia-peer-review-deferred@2026-12-09
   origin: agent:2026-12-09
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.ru.md:39
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.ru.md:133
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.kc-assembly-point-central
   claim: 'Seven documents make the position of the assembly point the master variable of the teaching: it decides what a person
     perceives, which caste and abilities they have, and Magic is defined as its controlled movement by spells, artifacts and
@@ -422,24 +539,33 @@ facts:
   origin: agent:2026-12-09
 - id: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras
   claim: The assembly point rests on Castaneda for the term (a luminous point on the cocoon seen by seers), while the chakra
-    scale (Anahata, Ajna), the extrasensory channels and the link to castes are the author's own additions that the quoted
-    Castaneda passages do not contain.
+    scale (Anahata, Ajna), the extrasensory channels and the link to castes are not in the quoted Castaneda passages; the
+    author's texts give them without naming a text of a tradition or a teacher (one text links the Wikipedia article on chakras).
   source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:324
   say_en: The assembly point rests on Castaneda for the term (a luminous point on the cocoon seen by seers), while the chakra
-    scale (Anahata, Ajna), the extrasensory channels and the link to castes are the author's own additions that the quoted
-    Castaneda passages do not contain.
-  say_ru: Точка сборки опирается на Кастанеду в самом термине (светящаяся точка на коконе, видимая видящими), а шкала чакр
-    (Анахата, Аджна), экстрасенсорные каналы и связь с кастами — собственные добавления автора, которых нет в цитируемых отрывках
-    Кастанеды.
-  note: Hub claim arcanum12th-documents:c-assembly-point-castaneda-plus-chakras (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
-    A statement about what the corpus says, not about whether it is true.
+    scale (Anahata, Ajna), the extrasensory channels and the link to castes are not in the quoted Castaneda passages; the
+    author's texts give them without naming a text of a tradition or a teacher (one text links the Wikipedia article on chakras).
+  say_ru: Точка сборки опирается на Кастанеду в самом термине (светящаяся точка на коконе, видимая видящими), а шкалы чакр
+    (Анахата, Аджна), экстрасенсорных каналов и связи с кастами в цитируемых отрывках Кастанеды нет; тексты автора приводят
+    их, не называя ни текста какой-либо традиции, ни учителя (в одном тексте дана ссылка на статью Википедии о чакрах).
+  note: 'Hub claim arcanum12th-documents:c-assembly-point-castaneda-plus-chakras (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+    A statement about what the corpus says, not about whether it is true. New version 2026-12-25: "the author''s own additions"
+    -> "not in the quoted Castaneda passages; given without naming a source text or teacher": the hub''s own verification
+    says the phrase is not proof of invention, and its source list files the chakra terms under a tradition.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-25'
   external: 'no'
-  supersedes: null
+  supersedes: arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras@2026-12-09
   origin: agent:2026-12-09
+  also:
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:373-376
+  - sources/knowledge/arcanum12th-documents/knowledge/sources.yaml:8909-8910
+  - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:89
+  - sources/knowledge/arcanum12th-documents/documents/know-your-caste/content.ru.md:49
+  - sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:107
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden
   claim: One text teaches that the assembly point cannot jump and moves only smoothly, while a memoir tells of a one-night
     reading that left the author 'completely another' person and the Assembly Point lecture lists strong shifts by substances;
@@ -449,34 +575,58 @@ facts:
     reading that left the author 'completely another' person and the Assembly Point lecture lists strong shifts by substances;
     the stances differ in emphasis but are not shown to exclude each other.
   say_ru: Один текст учит, что точка сборки не может скачком переместиться и движется только плавно, а мемуар рассказывает
-    о чтении за одну ночь, после которого автор стал «совсем другим», и лекция о точке сборки называет сильные сдвиги от веществ;
-    акценты различны, но взаимоисключение не показано.
-  note: Hub claim arcanum12th-documents:c-assembly-point-gradual-vs-sudden (4 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
-    A statement about what the corpus says, not about whether it is true.
+    о чтении за одну ночь, после которого автор стал «абсолютно другим», и лекция о точке сборки называет сильные сдвиги от
+    веществ; акценты различны, но взаимоисключение не показано.
+  note: 'Hub claim arcanum12th-documents:c-assembly-point-gradual-vs-sudden (4 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+    A statement about what the corpus says, not about whether it is true. New version 2026-12-25: Russian quotation brought
+    to the memoir''s own words: «совсем другим» → «абсолютно другим»; the three documents behind the hub card are now cited
+    (none → also[0-2]).'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-25'
   external: 'no'
-  supersedes: null
+  supersedes: arcanum12th-documents.kc-assembly-point-gradual-vs-sudden@2026-12-09
   origin: agent:2026-12-09
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.ru.md:195
+  - sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/content.ru.md:29
+  - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:101
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.kc-seven-bodies
-  claim: 'Four documents teach the same anatomy: a person is a complex of seven bodies of which the physical is one, the subtle
-    bodies have their own organs, mass and structure, and the source given is the author''s own courses.'
-  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:426
-  say_en: 'Four documents teach the same anatomy: a person is a complex of seven bodies of which the physical is one, the
-    subtle bodies have their own organs, mass and structure, and the source given is the author''s own courses.'
-  say_ru: 'Четыре документа учат одной и той же анатомии: человек — комплекс из семи тел, физическое — лишь одно из них, тонкие
-    тела имеют свои органы, массу и структуру, а источником названы собственные курсы автора.'
-  note: Hub claim arcanum12th-documents:c-seven-bodies (6 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
-    A statement about what the corpus says, not about whether it is true.
+  claim: Three documents teach that a person is a complex of seven bodies of which the physical is one; two of them add that
+    each body has its own sense organs, and one of these two also gives the bodies mass and structure. The sources they name
+    are the author's own courses and book. A fourth document, on totems, speaks of an "Animal Mental Body" but does not name
+    seven bodies.
+  source: sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:97
+  say_en: Three documents teach that a person is a complex of seven bodies of which the physical is one; two of them add that
+    each body has its own sense organs, and one of these two also gives the bodies mass and structure. The sources they name
+    are the author's own courses and book. A fourth document, on totems, speaks of an "Animal Mental Body" but does not name
+    seven bodies.
+  say_ru: Три документа учат, что человек — комплекс из семи тел, физическое — лишь одно из них; два из них добавляют, что
+    у каждого тела свои органы чувств, а один из этих двух приписывает телам ещё массу и структуру. Источниками названы собственные
+    курсы и книга автора. Четвёртый документ, о тотемах, говорит об «Animal Mental Body» (животном ментальном теле), но семи
+    тел не называет.
+  note: 'Hub claim arcanum12th-documents:c-seven-bodies (6 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+    A statement about what the corpus says, not about whether it is true. New version 2026-12-25: Four documents → three:
+    the totem article does not name seven bodies; organs stand in two documents, mass and structure in one, and a book is
+    named next to the courses; the pointer now leads to the texts, the hub claim c-seven-bodies (which says four) is kept
+    as the last reference.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-25'
   external: 'no'
-  supersedes: null
+  supersedes: arcanum12th-documents.kc-seven-bodies@2026-12-09
   origin: agent:2026-12-09
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md:91
+  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:61
+  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:79
+  - sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:371
+  - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:125
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:426
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.kc-planet-wide-brain-sync
   claim: 'Four documents state that human brains are linked into one planet-wide system: the brains of all REM sleepers join
     into a ''biological mainframe'' (two texts, near-identical wording), and the Schumann resonance synchronises the brains
@@ -498,62 +648,79 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
 - id: arcanum12th-documents.kc-magic-lead-2000-vs-8000-years
-  claim: 'The corpus gives two incompatible figures for how far Magic is ahead of academic science: about 2000 years of continuous
+  claim: 'The corpus gives two different figures for how far Magic is ahead of academic science: about 2000 years of continuous
     development (Artifacts | Amulets, 2020-09) and 8000 years (For the chosen ones, part one, 2020-12).'
   source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1015
-  say_en: 'The corpus gives two incompatible figures for how far Magic is ahead of academic science: about 2000 years of continuous
+  say_en: 'The corpus gives two different figures for how far Magic is ahead of academic science: about 2000 years of continuous
     development (Artifacts | Amulets, 2020-09) and 8000 years (For the chosen ones, part one, 2020-12).'
-  say_ru: 'Корпус даёт две несовместимые цифры того, насколько Магия опережает академическую науку: около 2000 лет непрерывного
-    развития («Артефакты | Амулеты», 2020-09) и 8000 лет («Для избранных», часть первая, 2020-12).'
-  note: Hub claim arcanum12th-documents:c-magic-lead-2000-vs-8000-years (2 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
-    A statement about what the corpus says, not about whether it is true.
+  say_ru: 'Корпус даёт две разные цифры того, насколько Магия опережает академическую науку: около 2000 лет непрерывного развития
+    («Артефакты | Амулеты», 2020-09) и 8000 лет («Для избранных», часть первая, 2020-12).'
+  note: 'Hub claim arcanum12th-documents:c-magic-lead-2000-vs-8000-years (2 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+    A statement about what the corpus says, not about whether it is true. New version 2026-12-25: "two incompatible figures"
+    -> "two different figures": the hub''s own verification reads "incompatible" as "different figures", not a logical impossibility;
+    the two source texts are added as references.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-25'
   external: 'no'
-  supersedes: null
+  supersedes: arcanum12th-documents.kc-magic-lead-2000-vs-8000-years@2026-12-09
   origin: agent:2026-12-09
+  also:
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1050-1053
+  - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:91
+  - sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:145
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.kc-critics-explained-by-suppression
   claim: Eight documents explain the lack of public evidence or the existence of critics by suppression, disinformation, classification
-    or the critics' ignorance, and some pre-classify future critics as agents of the other side; this shields the claims from
-    ordinary objection.
+    or the critics' ignorance, and one of them (The Path to the Spirit) pre-classifies future critics as agents of the other
+    side; this shields the claims from ordinary objection.
   source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1056
   say_en: Eight documents explain the lack of public evidence or the existence of critics by suppression, disinformation,
-    classification or the critics' ignorance, and some pre-classify future critics as agents of the other side; this shields
-    the claims from ordinary objection.
+    classification or the critics' ignorance, and one of them (The Path to the Spirit) pre-classifies future critics as agents
+    of the other side; this shields the claims from ordinary objection.
   say_ru: Восемь документов объясняют отсутствие публичных доказательств или существование критиков подавлением, дезинформацией,
-    секретностью или невежеством критиков, а некоторые заранее записывают будущих критиков в агенты другой стороны; это защищает
-    утверждения от обычных возражений.
-  note: Hub claim arcanum12th-documents:c-critics-explained-by-suppression (11 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
-    A statement about what the corpus says, not about whether it is true.
+    секретностью или невежеством критиков, а один из них («Путь к Духу») заранее записывает будущих критиков в агенты другой
+    стороны; это защищает утверждения от обычных возражений.
+  note: 'Hub claim arcanum12th-documents:c-critics-explained-by-suppression (11 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
+    A statement about what the corpus says, not about whether it is true. New version 2026-12-25: ''Some pre-classify future
+    critics'' → ''one of them (The Path to the Spirit)'': of the nine supporting findings only this text speaks of future
+    critics; the text itself is added as a reference.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-25'
   external: 'no'
-  supersedes: null
+  supersedes: arcanum12th-documents.kc-critics-explained-by-suppression@2026-12-09
   origin: agent:2026-12-09
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:28
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles
-  claim: Six documents defer their key mechanisms (Gaia feedback, castes, the assembly point, the Spell, the seven bodies)
-    to the author's own other articles, posts and courses, which are linked but not reproduced; the corpus holds 102 own-publication
-    sources in 36 documents.
+  claim: Six documents refer readers for details of their key mechanisms (Gaia feedback, castes, the assembly point, the Spell,
+    the seven bodies) to the author's own other articles, posts and courses, which they link to; some of the linked articles,
+    for example on castes, are in the same corpus. The corpus holds 102 own-publication sources in 36 documents.
   source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:1392
-  say_en: Six documents defer their key mechanisms (Gaia feedback, castes, the assembly point, the Spell, the seven bodies)
-    to the author's own other articles, posts and courses, which are linked but not reproduced; the corpus holds 102 own-publication
-    sources in 36 documents.
-  say_ru: Шесть документов откладывают ключевые механизмы (обратная связь с Геей, касты, точка сборки, Заклинание, семь тел)
-    в другие статьи, посты и курсы автора, на которые даны ссылки, но содержание не воспроизведено; в корпусе 102 источника
-    вида own-publication в 36 документах.
-  note: Hub claim arcanum12th-documents:c-mechanisms-deferred-to-own-articles (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
-    A statement about what the corpus says, not about whether it is true.
+  say_en: Six documents refer readers for details of their key mechanisms (Gaia feedback, castes, the assembly point, the
+    Spell, the seven bodies) to the author's own other articles, posts and courses, which they link to; some of the linked
+    articles, for example on castes, are in the same corpus. The corpus holds 102 own-publication sources in 36 documents.
+  say_ru: Шесть документов за подробностями о ключевых механизмах (обратная связь с Геей, касты, точка сборки, Заклинание,
+    семь тел) отсылают к другим статьям, постам и курсам автора и дают на них ссылки; часть этих статей, например о кастах,
+    есть в том же корпусе. В корпусе 102 источника вида own-publication в 36 документах.
+  note: 'New version 2026-12-25: Based on hub claim arcanum12th-documents:c-mechanisms-deferred-to-own-articles (7 member
+    findings), but narrower: the hub wording "linked but not reproduced" is not repeated, because some of the linked articles
+    are in the same corpus. A statement about what the corpus says, not about whether it is true.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-25'
   external: 'no'
-  supersedes: null
+  supersedes: arcanum12th-documents.kc-mechanisms-deferred-to-own-articles@2026-12-09
   origin: agent:2026-12-09
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:173-179
+  - sources/knowledge/arcanum12th-documents/knowledge/sources.yaml:4527-4528
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.kc-castaneda-most-named-outside-author
   claim: 'Castaneda is the outside author the corpus leans on most (21 source records in 12 documents): he supplies the assembly
     point, the cocoon, recapitulation and the warrior''s path; one memoir prints that his claim of reality is doubted, while
@@ -636,22 +803,37 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
 - id: arcanum12th-documents.kc-decomposition-without-metric
-  claim: Two articles report that splitting one overloaded agent into several narrow agents improved quality, and neither
-    gives a metric for the decline or the improvement.
-  source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2346
-  say_en: Two articles report that splitting one overloaded agent into several narrow agents improved quality, and neither
-    gives a metric for the decline or the improvement.
-  say_ru: Две статьи сообщают, что разбиение одного перегруженного агента на несколько узких улучшило качество, и ни одна
-    не даёт метрики ни для ухудшения, ни для улучшения.
-  note: Hub claim arcanum12th-documents:c-decomposition-without-metric (4 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
-    A statement about what the corpus says, not about whether it is true.
+  claim: Two articles describe splitting one overloaded agent into several narrow agents. The voice-agent article says that
+    quality fell as one agent's scope grew and that only the first narrow agent has shipped; the Google ADK article says that
+    the split helped reduce the load on each agent and made the processes more reliable, and that a team of specialized agents
+    gives better accuracy and scalability. Neither gives a metric for the decline or the improvement.
+  source: sources/knowledge/arcanum12th-documents/documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:66
+  say_en: Two articles describe splitting one overloaded agent into several narrow agents. The voice-agent article says that
+    quality fell as one agent's scope grew and that only the first narrow agent has shipped; the Google ADK article says that
+    the split helped reduce the load on each agent and made the processes more reliable, and that a team of specialized agents
+    gives better accuracy and scalability. Neither gives a metric for the decline or the improvement.
+  say_ru: Две статьи описывают разбиение одного перегруженного агента на несколько узких. Статья о голосовом агенте говорит,
+    что качество падало с ростом зоны ответственности одного агента и что выпущен только первый узкий агент; статья о Google
+    ADK говорит, что разбиение помогло снизить нагрузку на каждого агента и сделало процессы надёжнее, а команда специализированных
+    агентов даёт лучшую точность и масштабируемость. Ни одна не даёт метрики ни для ухудшения, ни для улучшения.
+  note: 'New version 2026-12-25: "Improved quality" as a common result of both articles removed: the voice-agent article reports
+    a decline before the split and one shipped narrow agent; the Google ADK article speaks of load, reliability and, in its
+    lessons, better accuracy. The pointer now leads to the articles; the hub claim, which keeps the old wording, is the last
+    reference.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-25'
   external: 'no'
-  supersedes: null
+  supersedes: arcanum12th-documents.kc-decomposition-without-metric@2026-12-09
   origin: agent:2026-12-09
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md:77
+  - sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:11
+  - sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:13
+  - sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:63
+  - sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2346
+  verified_by: agent:relready-2026-12-25
 - id: arcanum12th-documents.kc-lm-studio-guide-twice
   claim: The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing
     claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; both texts label themselves
@@ -665,18 +847,22 @@ facts:
     себя черновиками.
   note: 'Hub claim arcanum12th-documents:c-lm-studio-guide-twice (7 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
     A statement about what the corpus says, not about whether it is true. New version 2026-12-24: the English text is marked
-    Draft too; the hub claim still names only the Russian one.'
+    Draft too; the hub claim still names only the Russian one. New version 2026-12-25: References to the draft label of both
+    texts added (content.en.md:6 and content.ru.md:6); the hub claim names only the Russian one. Text unchanged.'
   status: stated
   provenance:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
   as_of: '2026-12-09'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: 'no'
   supersedes: arcanum12th-documents.kc-lm-studio-guide-twice@2026-12-09
   origin: agent:2026-12-09
-  verified_by: agent:fullcheck-2026-12-24
+  verified_by: agent:relready-2026-12-25
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:6
+  - sources/knowledge/arcanum12th-documents/documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/content.ru.md:6
 - id: arcanum12th-documents.kc-electronics-lessons-unsourced
   claim: The five electronics lessons state standard textbook facts (bit and byte, protocols, I2C, flip-flops and the RS latch)
     against unidentified sources — numbered markers with no reference list, one video file, or nothing — and the RS-latch
@@ -698,19 +884,29 @@ facts:
   supersedes: null
   origin: agent:2026-12-09
 - id: arcanum12th-documents.kc-totem-earthquake-consistent
-  claim: The teaching that a species Totem withdraws its consciousness from animals before an earthquake, leaving them in
-    a state like suspended animation, is told the same way in the Covid memoir (2020-10) and the Totem lecture (2021-03).
+  claim: 'The Covid memoir (2020-10) and the Totem lecture (2021-03) share the core of one teaching: before an earthquake
+    a species Totem withdraws its consciousness from animals, leaving them in a state like suspended animation. Details differ:
+    in the lecture the Totem also leads the animals to a safe place; in the memoir birds do not enter that state but fly to
+    a safe place.'
   source: sources/knowledge/arcanum12th-documents/knowledge/claims.yaml:2598
-  say_en: The teaching that a species Totem withdraws its consciousness from animals before an earthquake, leaving them in
-    a state like suspended animation, is told the same way in the Covid memoir (2020-10) and the Totem lecture (2021-03).
-  say_ru: Учение о том, что Тотем вида перед землетрясением выводит своё сознание из животных, оставляя их в состоянии, подобном
-    анабиозу, изложено одинаково в мемуаре о Covid (2020-10) и в лекции о Тотеме (2021-03).
-  note: Hub claim arcanum12th-documents:c-totem-earthquake-consistent (2 member findings; verified by agent:sonnet:run-arcanum12th-documents-0702).
-    A statement about what the corpus says, not about whether it is true.
+  say_en: 'The Covid memoir (2020-10) and the Totem lecture (2021-03) share the core of one teaching: before an earthquake
+    a species Totem withdraws its consciousness from animals, leaving them in a state like suspended animation. Details differ:
+    in the lecture the Totem also leads the animals to a safe place; in the memoir birds do not enter that state but fly to
+    a safe place.'
+  say_ru: 'В мемуаре о Covid (2020-10) и в лекции о Тотеме (2021-03) совпадает суть одного учения: перед землетрясением Тотем
+    вида выводит своё сознание из животных, оставляя их в состоянии, подобном анабиозу. Детали различаются: в лекции Тотем
+    ещё и уводит животных в укромное место; в мемуаре птицы не впадают в это состояние, а перелетают в безопасное место.'
+  note: 'New version 2026-12-25: Based on hub claim arcanum12th-documents:c-totem-earthquake-consistent (2 member findings),
+    which says "told the same way"; the differences in detail were read directly in the two texts. A statement about what
+    the corpus says, not about whether it is true.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-25'
   external: 'no'
-  supersedes: null
+  supersedes: arcanum12th-documents.kc-totem-earthquake-consistent@2026-12-09
   origin: agent:2026-12-09
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:91
+  - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:121
+  verified_by: agent:relready-2026-12-25

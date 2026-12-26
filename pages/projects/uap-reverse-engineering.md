@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **UAP Reverse Engineering Study**
 
-> Neuron `uap-reverse-engineering` · kind `project` · 35 public facts (15 documented, 15 stated, 5 open, 0 refuted), as of 2026-12-24, in [`brain/facts/uap-reverse-engineering.yaml`](../../brain/facts/uap-reverse-engineering.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `uap-reverse-engineering` · kind `project` · 35 public facts (15 documented, 15 stated, 5 open, 0 refuted), as of 2026-12-26, in [`brain/facts/uap-reverse-engineering.yaml`](../../brain/facts/uap-reverse-engineering.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#uap-reverse-engineering-study--uap-reverse-engineering) · [chronology](../chronology.md) (2 dated events) · research context: [Taraz sky observation (1998) and UAP archives](../context/taraz-sighting-and-archives.md), [ECP session with percipients](../context/uap-ecp-percipient-protocol.md), [Fragment UAP-FRAG-001](../context/uap-fragment-material-analysis.md)
 
@@ -42,7 +42,7 @@ Each item starts with the answer to one question: does the published number repr
 | Intervention | None (descriptive study) [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1) |
 | Outcome measures | Percipients' answers matched against 10 reference parameters (descriptive matches only) [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1); classifier score on a "bio/organic" prompt [f:uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers) |
 | Pre-registration | None: OSF registration is not done [f:uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7) |
-| Raw data public | The source photo is absent from the repository, so the pipeline cannot be reproduced from a clone [f:uap-reverse-engineering.s-uap-3](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3); the repository holds the protocols, reports and processed outputs [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory) |
+| Raw data public | The input photo is absent at the path the pipeline requires, so the pipeline does not run from a clone as committed; the study README says a copy of the photo sits in data/raw/control-images/ [f:uap-reverse-engineering.s-uap-3](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3); the repository holds the protocols, reports and processed outputs [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory) |
 | Code public | A 10-stage computer-vision pipeline exists as code with stage outputs committed [f:uap-reverse-engineering.s-uap-3](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3) |
 | Independent replication | None: a repeat session with individual blinding is not done [f:uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7) |
 | Publication | Not documented in public facts (no DOI or article). Peer-review record: not documented |
@@ -51,7 +51,7 @@ Each item starts with the answer to one question: does the published number repr
 ## Reported numbers
 | Number | What it is | n behind it | Caveat |
 |---|---|---|---|
-| 7 exact, 2 partial, 1 miss (of 10 parameters) | Matches between percipients' answers and the reference | 3 percipients, 1 session | Descriptive only; the report itself rejects independent convergence; blinding broken for 2 of 3 percipients; the first percipient saw the object earlier; no chance baseline [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1) |
+| 7 exact, 2 partial, 1 miss (of 10 parameters) | Matches between percipients' answers and the reference | 3 percipients, 1 session | Descriptive only; these are the report's summary counts, while its own table shows 6 exact, 2 partial or indirect and 2 with no match; the report says the counts do not establish independent convergence; blinding broken for 2 of 3 percipients; the first percipient saw the object earlier; no chance baseline [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1) |
 | 0.8912 | Fragment picture's score on the "bio/organic" prompt | 1 picture | Five echinoid fossils score 0.4441-0.9870 (mean 0.7320, population SD 0.1738), so the fragment sits at z = 0.916. Among dissimilar biological images the highest score is 0.2093 (a living sea urchin); the two non-biological negative controls score 0.0226 (a stone) and 0.0001 (rusty metal) [f:uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers) |
 | 0.98 | Earlier score in the README | 1 cropped picture | Obtained on a crop (0.89 on the full photo) [f:uap-reverse-engineering.s-uap-4](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4) |
 | 11 tracks, 1517 tracked files | Size of the hub | not applicable | One track is the experiment [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.tracks-eleven) |
@@ -66,12 +66,12 @@ Each item starts with the answer to one question: does the published number repr
 - The pipeline cannot be reproduced: the source photo is missing [f:uap-reverse-engineering.s-uap-3](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-3).
 - The artefact's function and "biometal" and "variable radioactivity" properties are unsupported by any measurement [f:uap-reverse-engineering.s-uap-4](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4).
 - Outreach and funding-target claims are graph nodes only; no correspondence is documented [f:uap-reverse-engineering.s-uap-5](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-5).
-- The graph's patent anchor and course-licence loop are not supported [f:uap-reverse-engineering.s-uap-6](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-6).
+- The graph's patent anchor is not supported; the course-licence loop is described in the study's README, not in the graph, and only as a stated model [f:uap-reverse-engineering.s-uap-6](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-6).
 - The front page states a commercialisation loop; the page itself calls it a stated model, not a result [f:uap-reverse-engineering.patrons-and-course-loop](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.patrons-and-course-loop).
 - Not done: repeat blinded session, lab analysis, chance baseline, OSF registration, patent application [f:uap-reverse-engineering.s-uap-7](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7).
 
 ## What it does not show
-- Independent convergence between percipients: the report rejects it [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
+- Independent convergence between percipients: the report says the counts do not establish it [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-1).
 - An anomalous origin of the artefact: the control test neither confirms nor excludes it [f:uap-reverse-engineering.s-uap-2](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-2).
 - Any laboratory measurement of the object: none is in the repository [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory).
 

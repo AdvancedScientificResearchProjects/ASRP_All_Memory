@@ -9,26 +9,28 @@ Around these facts: [story page](../../pages/projects/banchenko-dream-research.m
 
 ### `banchenko-dream-research.current-status`
 
-The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction (2023) and dream synchronisation (2024) are published.
+As of 24 December 2026, the ASRP Research Hub lists the Banchenko Dream Research study as planned and claims no results for it; separate earlier papers on lucid-dream induction (2023) and dream synchronisation (2024) are published.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/banchenko-dream-research.md#L34
-- **Say (EN):** The Research Hub lists the study as planned and claims no results; separate earlier papers on lucid-dream induction (2023) and dream synchronisation (2024) are published.
-- **Говорить (RU):** Research Hub числит исследование запланированным и результатов не заявляет; отдельно опубликованы более ранние статьи об индукции осознанных снов (2023) и синхронизации снов (2024).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** As of 24 December 2026, the ASRP Research Hub lists the Banchenko Dream Research study as planned and claims no results for it; separate earlier papers on lucid-dream induction (2023) and dream synchronisation (2024) are published.
+- **Говорить (RU):** По состоянию на 24 декабря 2026 года ASRP Research Hub числит исследование Banchenko Dream Research запланированным и результатов по нему не заявляет; отдельно опубликованы более ранние статьи об индукции осознанных снов (2023) и синхронизации снов (2024).
+- **Replaces:** `banchenko-dream-research.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
 
 <a id="f-banchenko-dream-research.dream-sync-experiment-2023"></a>
 <a id="banchenko-dream-research.dream-sync-experiment-2023"></a>
 
 ### `banchenko-dream-research.dream-sync-experiment-2023`
 
-Dream-synchronisation experiment May-July 2023: 8 participants, 366 dreams (before/after 164/202); published in 2024 as #6.
+Dream-synchronisation experiment, analysis period 5 May to 30 July 2023: 8 participants, 366 dreams (164 in the 30 days before the start of synchronisation, 202 in the 30 days from its start); published in 2024, row 6 of the ASRP publication registry.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2023-05 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2023-05 · checked 2026-12-25 · external: ok
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
 - **Say (EN):** A 2023 dream-synchronisation experiment involved 8 participants and 366 recorded dreams.
 - **Говорить (RU):** В 2023 г. эксперимент по синхронизации снов: 8 участников, 366 записанных снов.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `banchenko-dream-research.dream-sync-experiment-2023@2023-05`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-banchenko-dream-research.induction-paper-consent-line"></a>
 <a id="banchenko-dream-research.induction-paper-consent-line"></a>
@@ -41,7 +43,7 @@ The 2023 induction paper states (p. 4) that all experimental procedures complied
 - **Source:** https://doi.org/10.15761/JBN.1000134
 - **Say (EN):** The 2023 induction paper states that all participants consented to data processing and publication of results.
 - **Говорить (RU):** В статье 2023 года об индукции указано, что все участники дали согласие на обработку данных и публикацию результатов.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-banchenko-dream-research.k-content-change"></a>
 <a id="banchenko-dream-research.k-content-change"></a>
@@ -58,7 +60,7 @@ Not for outside use (status: stated): The dream synchronisation pilot reports th
 - **Say (EN):** Not for outside use (status: stated): The dream synchronisation pilot reports that, from the 30 days before synchronisation began to the first 30 days after it began, recorded dreams featuring the group or any of its members rose from 21 to 55, and total dream records rose from 164 to 202. These counts do not establish what caused the changes.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В отчёте о пилотном исследовании синхронизации сновидений сказано, что при сравнении 30 дней до начала синхронизации с первыми 30 днями после её начала число записей о снах с участием группы или отдельных её членов выросло с 21 до 55, а общее число записей о снах — со 164 до 202. Эти подсчёты не устанавливают причину изменений.
 - **Replaces:** `banchenko-dream-research.k-content-change@2026-12-07`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-banchenko-dream-research.k-lucid-not-raised"></a>
 <a id="banchenko-dream-research.k-lucid-not-raised"></a>
@@ -67,7 +69,7 @@ Not for outside use (status: stated): The dream synchronisation pilot reports th
 
 Not for outside use (status: stated): The dream synchronisation pilot reports that lucid dream records fell from 62 to 48 between the 30 days before synchronisation began and the first 30 days after it began. Among dreams featuring the group or any of its members, lucid dreams fell from 20 of 21 to 10 of 55. The comparison does not establish a causal effect on lucid dreaming.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-07 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** Opast Group LLC
 - **Archive:** unknown
@@ -75,24 +77,24 @@ Not for outside use (status: stated): The dream synchronisation pilot reports th
 - **Say (EN):** Not for outside use (status: stated): The dream synchronisation pilot reports that lucid dream records fell from 62 to 48 between the 30 days before synchronisation began and the first 30 days after it began. Among dreams featuring the group or any of its members, lucid dreams fell from 20 of 21 to 10 of 55. The comparison does not establish a causal effect on lucid dreaming.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): По отчёту о пилотном исследовании синхронизации сновидений, при сравнении 30 дней до начала синхронизации с первыми 30 днями после её начала число записей об осознанных снах снизилось с 62 до 48. Среди снов с участием группы или отдельных её членов число осознанных снов снизилось с 20 из 21 до 10 из 55. Сравнение не устанавливает причинного влияния на осознанные сновидения.
 - **Replaces:** `banchenko-dream-research.k-lucid-not-raised@2026-12-07`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-banchenko-dream-research.k-pilot-small-uncontrolled"></a>
 <a id="banchenko-dream-research.k-pilot-small-uncontrolled"></a>
 
 ### `banchenko-dream-research.k-pilot-small-uncontrolled`
 
-Not for outside use (status: stated): The dream study reports a pilot with eight participants in six countries and 366 dream records. The design compares two periods in the same group and describes no separate control group, so it cannot isolate a causal effect of synchronisation.
+Not for outside use (status: stated): The dream study reports data from eight participants in six countries and 366 dream records. The design compares two periods in the same group and describes no separate control group, so it cannot isolate a causal effect of synchronisation.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-21 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-07 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** Opast Group LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
-- **Say (EN):** Not for outside use (status: stated): The dream study reports a pilot with eight participants in six countries and 366 dream records. The design compares two periods in the same group and describes no separate control group, so it cannot isolate a causal effect of synchronisation.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В отчёте об исследовании сновидений описан пилот с восемью участниками из шести стран и 366 записями о снах. В исследовании сравнили два периода в одной группе. Отдельная контрольная группа не описана, поэтому выделить причинный эффект синхронизации нельзя.
+- **Say (EN):** Not for outside use (status: stated): The dream study reports data from eight participants in six countries and 366 dream records. The design compares two periods in the same group and describes no separate control group, so it cannot isolate a causal effect of synchronisation.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В отчёте об исследовании сновидений приведены данные восьми участников из шести стран и 366 записей о снах. В исследовании сравнили два периода в одной группе. Отдельная контрольная группа не описана, поэтому выделить причинный эффект синхронизации нельзя.
 - **Replaces:** `banchenko-dream-research.k-pilot-small-uncontrolled@2026-12-07`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-banchenko-dream-research.s-drm-1"></a>
 <a id="banchenko-dream-research.s-drm-1"></a>
@@ -106,57 +108,60 @@ Track 2: 366 dreams 2023-05-05..2023-07-30; 164 before and 202 after synchronisa
 - **Say (EN):** Dream-synchronisation Track 2 (366 dreams) recorded more dreams but fewer lucid ones after synchronisation began; the paper says it does not raise lucidity, and its authors note the small sample.
 - **Говорить (RU):** В треке 2 синхронизации снов (366 снов) после начала синхронизации записано больше снов, но меньше осознанных; в статье сказано, что синхронизация не повышает осознанность, а авторы отмечают малую выборку.
 - **Replaces:** `banchenko-dream-research.s-drm-1@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-banchenko-dream-research.s-drm-2"></a>
 <a id="banchenko-dream-research.s-drm-2"></a>
 
 ### `banchenko-dream-research.s-drm-2`
 
-Track 1 PDF: 18 volunteers started and 11 dropped out before the midpoint (p. 4); p. 5 then says "of the remaining 11 participants, 7 completed", which contradicts 18 - 11 = 7; the 90 %/10 % shares (p. 7) are given without a stated denominator.
+The 2023 paper on inducing lucid dreams with the "Banchenko Algorithm" (PDF): 18 volunteers started and 11 dropped out before the midpoint (p. 4); p. 5 then says "of the remaining 11 participants, 7 completed", which contradicts 18 - 11 = 7; the 90 %/10 % shares (p. 7: better sleep quality and more vivid dreams / increased anxiety) are given without a stated denominator.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-21 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
-- **Say (EN):** Track 1 is a small self-report group: 18 started, 11 dropped out, 7 completed; the paper's 90 %/10 % shares do not state their denominator.
-- **Говорить (RU):** Трек 1 — малая группа с самоотчётом: начали 18, выбыли 11, завершили 7; для долей 90 %/10 % в статье не указан знаменатель.
+- **Say (EN):** The 2023 paper on inducing lucid dreams with the "Banchenko Algorithm" describes a small self-report group: 18 people started, 11 dropped out and 7 completed, although one sentence of the paper speaks of "the remaining 11 participants". The paper does not say how many people its shares for changes in sleep (90 %) and anxiety (10 %) are counted from.
+- **Говорить (RU):** В статье 2023 года об индукции осознанных сновидений по «алгоритму Банченко» описана малая группа с самоотчётом: начали 18 человек, выбыли 11, завершили 7, хотя в одной фразе статьи говорится об «оставшихся 11 участниках». От какого числа людей посчитаны доли по изменениям сна (90 %) и тревожности (10 %), в статье не указано.
 - **Replaces:** `banchenko-dream-research.s-drm-2@2026-11-19`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-banchenko-dream-research.sync-map-figure"></a>
 <a id="banchenko-dream-research.sync-map-figure"></a>
 
 ### `banchenko-dream-research.sync-map-figure`
 
-Figure 2 of the synchronisation paper (rendered copy in the study) is a world map with pins and local-time clocks for Mexico, England, Germany, Switzerland, Cyprus and Russia and male/female icons; it shows no names or photographs.
+Figure 2 of the synchronisation paper (rendered copy in the research hub) is a world map with pins and local-time clocks for Mexico, England, Germany, Switzerland, Cyprus and Russia and male/female icons; it shows no names or photographs.
 
-- **Status:** documented · **source support:** not checked · **as of** 2024-01-29 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2024-01-29 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
-- **Say (EN):** The 2023 pilot linked participants in six countries across time zones.
-- **Говорить (RU):** Пилот 2023 года связал участников из шести стран в разных часовых поясах.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Figure 2 of the 2024 dream-synchronisation paper is a world map of participants from six countries who watched a series at the same time; it shows no names or photographs.
+- **Говорить (RU):** Рисунок 2 в статье 2024 года о синхронизации сновидений — карта мира с участниками из шести стран, которые одновременно смотрели сериал; имён и фотографий на нём нет.
+- **Replaces:** `banchenko-dream-research.sync-map-figure@2024-01-29`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-banchenko-dream-research.sync-pilot-adherence"></a>
 <a id="banchenko-dream-research.sync-pilot-adherence"></a>
 
 ### `banchenko-dream-research.sync-pilot-adherence`
 
-In the 2023 synchronisation pilot only 4 of 8 participants kept dream journals regularly and 5 of 8 attended the shared viewings regularly; dreams featuring the group rose from 21 before to 55 after.
+In the 2023 synchronisation pilot only 4 of 8 participants kept dream journals regularly and 5 of 8 attended the shared viewings regularly; dreams featuring the group or its members rose from 21 (of 164 recorded) in the 30 days before synchronisation to 55 (of 202) in the 30 days after its start. The authors do not rule out an effect of dream-recall training and more disciplined journaling.
 
-- **Status:** documented · **source support:** not checked · **as of** 2024-01-29 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2024-01-29 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
-- **Say (EN):** In the 2023 pilot half of the eight participants kept their journals regularly; dreams featuring other group members rose from 21 to 55.
-- **Говорить (RU):** В пилоте 2023 года регулярно вели дневник половина из восьми участников; число снов с участниками группы выросло с 21 до 55.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** In the 2023 pilot half of the eight participants kept their journals regularly. Dreams featuring the group or its members numbered 21 of 164 recorded in the 30 days before synchronisation and 55 of 202 in the 30 days after its start; the authors do not rule out an effect of dream-recall training and more disciplined journaling.
+- **Говорить (RU):** В пилоте 2023 года регулярно вели дневник половина из восьми участников. Снов с группой или её участниками было 21 из 164 записанных за 30 дней до синхронизации и 55 из 202 за 30 дней после её начала; авторы не исключают влияния тренировки запоминания снов и более дисциплинированного ведения дневника.
+- **Replaces:** `banchenko-dream-research.sync-pilot-adherence@2024-01-29`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-banchenko-dream-research.sync-viewing-dates-2023"></a>
 <a id="banchenko-dream-research.sync-viewing-dates-2023"></a>
 
 ### `banchenko-dream-research.sync-viewing-dates-2023`
 
-Track 2: synchronised viewing 2023-06-04..2023-06-24 (21 calendar days; the text says '16 days'); dream collection 2023-05-05..2023-07-30.
+The paper on dream synchronisation (published 2024) gives the synchronised viewing as 2023-06-04..2023-06-24 (21 calendar days; the text also says '16 days, one episode per day') and the analysis period of the dream database as 2023-05-05..2023-07-30.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.33140/iimj.02.01.06
-- **Say (EN):** The synchronised-viewing window ran from 4 to 24 June 2023; the '16 days' figure in the text does not match the dates.
-- **Говорить (RU):** Окно синхронного просмотра — с 4 по 24 июня 2023; «16 дней» в тексте не совпадает с датами.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The paper on dream synchronisation (DOI 10.33140/iimj.02.01.06) dates the synchronised viewing to 4-24 June 2023, which is 21 calendar days, and also says that it took 16 days, one episode per day; the two figures do not match.
+- **Говорить (RU):** В статье о синхронизации сновидений (DOI 10.33140/iimj.02.01.06) синхронный просмотр датирован 4–24 июня 2023 года, то есть 21 календарным днём, и там же сказано, что он занял 16 дней, по серии в день; эти цифры не совпадают.
+- **Replaces:** `banchenko-dream-research.sync-viewing-dates-2023@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

@@ -96,7 +96,7 @@ _HUB = "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Mar
 AUDIENCES = {  # README "Start here" by audience (reports/r-ia.md): who, first link, what they find, second click
     "en": [
         ("Journalist", "[Media brief](views/briefs/media.md)", "only externally cleared facts, approved wording, caveats",
-         "[Press corpus](pages/projects/asrp-press.md)"),
+         "[Press archive](pages/projects/asrp-press.md)"),
         ("Researcher", "[Publications](publications/README.md)",
          "works with a DOI: own imprint vs external journals, preprints; patent applications",
          "[Directions](pages/directions/README.md) · [Claims](views/claims.md)"),
@@ -120,7 +120,7 @@ AUDIENCES = {  # README "Start here" by audience (reports/r-ia.md): who, first l
     ],
     "ru": [
         ("Журналист", "[Справка для прессы](views/ru/briefs/media.md)",
-         "только факты, допущенные наружу, утверждённая формулировка, оговорки", "[Корпус прессы (EN)](pages/projects/asrp-press.md)"),
+         "только факты, допущенные наружу, утверждённая формулировка, оговорки", "[Архив прессы (EN)](pages/projects/asrp-press.md)"),
         ("Исследователь", "[Публикации](publications/README.ru.md)",
          "работы с DOI: собственный импринт и внешние журналы, препринты; патентные заявки",
          "[Направления](pages/directions/README.ru.md) · [Утверждения](views/ru/claims.md)"),

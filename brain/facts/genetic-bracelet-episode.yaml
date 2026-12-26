@@ -90,8 +90,9 @@ facts:
   supersedes: null
   origin: agent:bio-2026-11-20
 - id: genetic-bracelet-episode.films-and-hollywood
-  claim: The author says two screen works (District 9 and the series Taken) and a former intelligence officer's remark that
-    Hollywood adapts real stories helped him fit his stories into one picture.
+  claim: The author says he could not tie the stories of the series into one picture until two screen works came out (the
+    film District 9 and the miniseries Taken); he then cites a retired intelligence officer's interview remark that the US
+    film industry adapts real stories or the probable real development of future events.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:33
@@ -99,9 +100,14 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:37
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:43
   as_of: '2021-06-23'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: He cites two films as helping him connect his stories.
-  say_ru: Он называет два фильма, помогшие ему связать свои истории.
-  supersedes: null
+  say_en: In part nine of the memoir series "How I found my way home" the author writes that two screen works, the film District
+    9 and the miniseries Taken, helped him connect his stories.
+  say_ru: В девятой части мемуаров «Как я нашёл дорогу домой» автор пишет, что связать свои истории ему помогли фильм «Район
+    № 9» и мини-сериал Taken.
+  supersedes: genetic-bracelet-episode.films-and-hollywood@2021-06-23
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The officer''s remark is no longer listed among the things that helped the author: the text
+    credits only the two screen works and cites the remark afterwards; say_* name the speaker, the text and the two works.'

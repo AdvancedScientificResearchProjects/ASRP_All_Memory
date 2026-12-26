@@ -18,7 +18,7 @@ Not for outside use (status: stated): The author presents the 2001 Chilbolton cr
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md#L49
 - **Say (EN):** Not for outside use (status: stated): The author presents the 2001 Chilbolton crop pictogram as an alien reply to Arecibo.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Автор представляет пиктограмму Чилболтона 2001 года как ответ иной цивилизации на Аресибо.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arecibo-response-claim.crabwood-2002"></a>
 <a id="arecibo-response-claim.crabwood-2002"></a>
@@ -34,7 +34,7 @@ Not for outside use (status: stated): A 2002 formation is read as an ASCII warni
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md#L13
 - **Say (EN):** Not for outside use (status: stated): A 2002 formation is read as an ASCII warning message.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Формация 2002 года прочитана как предупреждение в ASCII.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arecibo-response-claim.information-war-claim"></a>
 <a id="arecibo-response-claim.information-war-claim"></a>
@@ -50,7 +50,7 @@ Not for outside use (status: stated): The author claims coverage of the reply is
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md#L7
 - **Say (EN):** Not for outside use (status: stated): The author claims coverage of the reply is being suppressed.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Автор утверждает, что освещение ответа подавляется.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arecibo-response-claim.reply-content-reading"></a>
 <a id="arecibo-response-claim.reply-content-reading"></a>
@@ -66,20 +66,21 @@ Not for outside use (status: stated): He reads the pictogram as describing a sil
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md#L73
 - **Say (EN):** Not for outside use (status: stated): He reads the pictogram as describing a silicon-using, shorter, more numerous species.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он читает пиктограмму как описание кремний-использующего, более низкого и многочисленного вида.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arecibo-response-claim.silicon-life-link"></a>
 <a id="arecibo-response-claim.silicon-life-link"></a>
 
 ### `arecibo-response-claim.silicon-life-link`
 
-Not for outside use (status: stated): He links the reply to silicon-biology research.
+Not for outside use (status: stated): He sets the reply next to theories of silicon-based life and to 1969 research on silicon in carbon-based life.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-06-30 · checked 2026-11-20 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2021-06-30 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md#L17
-- **Say (EN):** Not for outside use (status: stated): He links the reply to silicon-biology research.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он связывает ответ с исследованиями кремниевой биологии.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): He sets the reply next to theories of silicon-based life and to 1969 research on silicon in carbon-based life.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он ставит ответ рядом с теориями кремниевой жизни и с исследованием 1969 года о роли кремния в углеродной жизни.
+- **Replaces:** `arecibo-response-claim.silicon-life-link@2021-06-30`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

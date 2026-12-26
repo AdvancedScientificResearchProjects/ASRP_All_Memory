@@ -12,7 +12,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Banchenko-Market (funding fundamental science via blockchain)**
 
-> Neuron `pub-banchenko-market` · kind `work` · 13 public facts (11 documented, 2 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/pub-banchenko-market.yaml`](../../brain/facts/pub-banchenko-market.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `pub-banchenko-market` · kind `work` · 13 public facts (11 documented, 2 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/pub-banchenko-market.yaml`](../../brain/facts/pub-banchenko-market.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#paper-banchenko-market--pub-banchenko-market) · [chronology](../chronology.md) (1 dated event)
 
@@ -21,14 +21,14 @@ visibility: public
 # Banchenko-Market (funding fundamental science via blockchain)
 
 ## What it is
-A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers' own digital tokens; it describes an idea, not a result [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is). It was published in the Moscow Economic Journal in August 2023, DOI 10.55186/2413046X_2023_8_8_414 [f:pub-banchenko-market.published-2023-08](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.published-2023-08) [f:pub-banchenko-market.doi](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.doi). It is a 27-page text with 48 references [f:pub-banchenko-market.full-text-located](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.full-text-located).
+A 2023 essay in an economics journal proposing that lucid-dream research could be funded by selling researchers' own digital tokens; it describes an idea, not a result [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is). It was published in the Moscow Economic Journal in August 2023, DOI 10.55186/2413046X_2023_8_8_414 [f:pub-banchenko-market.published-2023-08](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.published-2023-08) [f:pub-banchenko-market.doi](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.doi). It is a 26-page text with 48 references [f:pub-banchenko-market.full-text-located](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.full-text-located).
 
 ## Study card
 | Field | Value |
 |---|---|
 | Question as stated | Whether the sale of authors' own NFT tokens can fund lucid-dream research; it names four NFT business models and defines a "Banchenko Market" as the sum of adjacent markets [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is) |
 | Kind | Conceptual: market essay, "not an empirical study" [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is) |
-| Design | None empirical; a comparison table of thirteen lucid-dream induction devices credited to a 2022 review [f:pub-banchenko-market.device-comparison-table](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.device-comparison-table) |
+| Design | None empirical; a comparison table of thirteen lucid-dream induction devices, marked as compiled by the author; the text credits ten of the devices to a 2022 review [f:pub-banchenko-market.device-comparison-table](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.device-comparison-table) |
 | Sample | Not applicable; it restates a 2023 induction pilot of 18 participants [f:pub-banchenko-market.induction-result-as-restated](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.induction-result-as-restated) |
 | Intervention | None [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is) |
 | Outcome measures | None; it reports no sale, no token and no money raised [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is) |
@@ -45,7 +45,7 @@ A 2023 essay in an economics journal proposing that lucid-dream research could b
 | 7 of 18 | Participants who reported a lucid dream in the 2023 pilot, five of them between two and six times | 18 | Restated from the induction paper; matches its Table 2 [f:pub-banchenko-market.induction-result-as-restated](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.induction-result-as-restated) |
 | 13 | Devices in the comparison table | 13 devices | Prices are "last reported" and undated [f:pub-banchenko-market.device-comparison-table](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.device-comparison-table) |
 | 38 working days | Average time to prepare a grant proposal (Herbert et al. 2013) | 285 respondents | The article writes "among 285 biomedical researchers", which is the survey's respondent count, and omits that the 550 working years refer to 3,727 proposals [f:pub-banchenko-market.grant-time-statistic](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.grant-time-statistic) |
-| 27 pages, 48 references, 6 authors | Size of the document | not applicable | Not a result [f:pub-banchenko-market.full-text-located](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.full-text-located) |
+| 26 pages, 48 references, 6 authors | Size of the document | not applicable | Not a result [f:pub-banchenko-market.full-text-located](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.full-text-located) |
 | No funding number | No sale, token or money raised is reported | not applicable | [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.md#pub-banchenko-market.what-it-is) |
 
 ## Known problems recorded in memory

@@ -9,23 +9,26 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `ref-jorgensen-tyers-2004-growth-division.asrp-use`
 
-The density-analysis report of the yeast study cites these two papers (Di Talia 2007; Jorgensen & Tyers 2004) to say that faster division giving smaller cells is "biologically coherent" in budding yeast; the same paragraph cites two more outside papers (Schmidt-Glenewinkel & Barkai 2014 on division rate and biomass; Kato 2021 on area loss in dying cells). The two papers are textbook-level cell-size control; they say nothing about any field. The plasma and plant studies cite no outside literature in the files read (their only DOIs are ASRP's own OSF records).
+The density-analysis report of the yeast study (2026-06-09) calls its CH19 prediction, accelerated division yielding smaller cells without a biomass or count increase, "biologically coherent", and cites Di Talia 2007 and Jorgensen & Tyers 2004 for accelerated Start passage producing smaller daughter cells in budding yeast; the same paragraph cites two more outside papers (Schmidt-Glenewinkel & Barkai 2014 on division rate and biomass; Kato 2021 on area loss in dying cells). The abstracts of the first two papers deal with cell-size control and the cell cycle and mention no field; their full texts were not read. The report says its own endpoint dataset does not support accelerated division.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-22 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L203
-- **Say (EN):** That yeast can divide faster into smaller cells is ordinary cell biology (Jorgensen & Tyers, 2004); whether the device causes it is the open question.
-- **Говорить (RU):** То, что дрожжи могут делиться быстрее на более мелкие клетки, — обычная клеточная биология (Jorgensen & Tyers, 2004); вызывает ли это устройство — открытый вопрос.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-22
+- **State of the source** https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=15589139,17713537&rettype=abstract&retmode=text: not checked automatically
+- **Say (EN):** The ASRP yeast report of June 2026 calls faster division giving smaller cells "biologically coherent" in budding yeast, citing Jorgensen & Tyers (2004) and Di Talia et al. (2007). This is a prediction, not a result: the report says its own data do not support accelerated division and that a proper test is still needed.
+- **Говорить (RU):** Отчёт ASRP по дрожжам (июнь 2026) называет ускоренное деление с более мелкими клетками биологически связным предположением для почкующихся дрожжей и ссылается на Jorgensen & Tyers (2004) и Di Talia et al. (2007). Это предсказание, а не результат: по словам отчёта, его собственные данные не подтверждают ускоренного деления и нужна надлежащая проверка.
+- **Replaces:** `ref-jorgensen-tyers-2004-growth-division.asrp-use@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-jorgensen-tyers-2004-growth-division.record"></a>
 <a id="ref-jorgensen-tyers-2004-growth-division.record"></a>
 
 ### `ref-jorgensen-tyers-2004-growth-division.record`
 
-Crossref: Current Biology 14(23):R1014-R1027, Dec 2004, a review; 522 citing works in Crossref on 2026-11-20. Its companion in the ASRP text, Di Talia et al. 2007 (Nature 448:947-951, DOI 10.1038/nature06072, "The effects of molecular noise and size control on variability in the budding yeast cell cycle"), also resolves in Crossref.
+Crossref: Current Biology 14(23):R1014-R1027, Dec 2004; PubMed (PMID 15589139) lists it as a review; 522 citing works in Crossref on 2026-11-20. Its companion in the ASRP text, Di Talia et al. 2007 (Nature 448:947-951, DOI 10.1038/nature06072, "The effects of molecular noise and size control on variability in the budding yeast cell cycle"), also resolves in Crossref.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.cub.2004.11.027
 - **Say (EN):** External reference: Jorgensen & Tyers 2004, Curr. Biol. 14:R1014.
-- **Говорить (RU):** Внешняя работа: Jorgensen & Tyers, 2004, Curr. Biol.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Говорить (RU):** Внешняя работа: Jorgensen & Tyers, 2004, Curr. Biol. 14:R1014.
+- **Replaces:** `ref-jorgensen-tyers-2004-growth-division.record@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

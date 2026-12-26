@@ -2,14 +2,31 @@ entity: neurointerface
 visibility: public
 facts:
 - id: neurointerface.definition
-  claim: 'Neurointerface (deliberately NOT ''BCI''): transfer of states of consciousness between biological subjects.'
+  claim: 'In the 2025 GMS/GFS paper (J Invest Bank Finance, vol. 3, issue 1) the ASRP authors deliberately use the term ''neurointerface'',
+    not ''brain-computer interface'', as the closest to the goal of their research: seeking technological solutions for transferring
+    states from one biologically conditioned subject to another. Section 6 of the same paper uses the word in its ordinary
+    sense, for devices that allow interaction between the brain and external devices.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
-  source: closed ASRP materials
+  source: sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p2
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-12-25'
   external: caveat
-  say_en: In ASRP usage, 'neurointerface' means transfer of states of consciousness between subjects; it is a concept, not
-    a product.
-  say_ru: В терминологии ASRP «нейроинтерфейс» — перенос состояний сознания между субъектами; это концепция, не продукт.
-  supersedes: null
+  say_en: 'In their 2025 GMS/GFS paper, ASRP''s authors chose the word ''neurointerface'' as the closest to their research
+    goal: seeking technology to transfer states of consciousness from one subject to another. That is an aim of research,
+    not a working technology; elsewhere in the same paper the word has its ordinary meaning, a device linking the brain with
+    external devices.'
+  say_ru: 'В статье 2025 года о GMS/GFS авторы из ASRP выбрали слово «нейроинтерфейс» как самое близкое к цели своего исследования:
+    поиску технологий переноса состояний сознания от одного субъекта к другому. Это цель исследования, а не работающая технология;
+    в другом месте той же статьи слово употреблено в обычном смысле: устройство, связывающее мозг с внешними устройствами.'
+  supersedes: neurointerface.definition@2026-11-19
+  also:
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p4
+  - sources/ecosystem-map/whitepaper/README.md:98
+  - sources/ecosystem-map/whitepaper/README.md:110
+  - closed ASRP materials
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The definition now follows the 2025 GMS/GFS paper: the term is chosen for a research goal
+    (seeking technology for transfer), and the same paper also uses the word in its ordinary sense. ASRP''s own summary of
+    the paper (whitepaper/README.md:110) is wider and defines the word as the technology for the transfer. Source closed ->
+    the paper''s PDF p2, with p4 and whitepaper/README.md:98, :110 added.'

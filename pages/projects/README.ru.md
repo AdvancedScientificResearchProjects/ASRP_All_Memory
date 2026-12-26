@@ -20,7 +20,7 @@ generated: tools/build_public.py
 
 Под именем — состояние самого нейрона, как оно записано в памяти; «не установлено» значит, что состояние не записано.
 
-В этой папке есть ещё страницы вида `work` (8), здесь они не посчитаны: [Документы школы Arcanum12th](arcanum12th-documents.md) (EN), [Документы ASRP.media](media-documents.md) (EN), [Документы ASRP.science (собственный импринт ASRP)](science-documents.md) (EN), [Banchenko-Market — финансирование фундаментальной науки на блокчейне](pub-banchenko-market.md) (EN), [Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях](pub-chrono-regulatory.md) (EN), [Гривцова — диагностика и управление стрессом](pub-grivtsova-stress.md) (EN), [Корпус прессы об ASRP](asrp-press.md) (EN), [Реинкарнация как объект междисциплинарного исследования](pub-reincarnation.md) (EN).
+В этой папке есть ещё страницы вида `work` (8), здесь они не посчитаны: [Документы школы Arcanum12th](arcanum12th-documents.md) (EN), [Архив прессы ASRP](asrp-press.md) (EN), [Документы ASRP.media](media-documents.md) (EN), [Документы ASRP.science (собственный импринт ASRP)](science-documents.md) (EN), [Banchenko-Market — финансирование фундаментальной науки на блокчейне](pub-banchenko-market.md) (EN), [Хронорегуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях](pub-chrono-regulatory.md) (EN), [Гривцова — диагностика и управление стрессом](pub-grivtsova-stress.md) (EN), [Реинкарнация как объект междисциплинарного исследования](pub-reincarnation.md) (EN).
 
 ## `project` (27)
 
@@ -35,9 +35,9 @@ generated: tools/build_public.py
 | [ASRP.art — нейрофизиологическая оценка искусства](asrp-art.md) (EN)<br>действует | 3 | ■ 0 · □ 3 · ┄ 0 · ✕ 0 |
 | [ASRP.drift (PlayOne)](asrp-drift.md) (EN)<br>запланировано | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
 | ASRP.exchange / ASRP Market<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| ASRP.fashion — живые биосовместимые ткани<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| ASRP.fashion<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | [ASRP.media — официальное СМИ](asrp-media.md) (EN)<br>затихло | 47 | ■ 8 · □ 38 · ┄ 1 · ✕ 0 |
-| [ASRP.science — журнал (собственный импринт ASRP)](asrp-science-journal.md) (EN)<br>действует | 15 | ■ 5 · □ 7 · ┄ 3 · ✕ 0 |
+| [ASRP.science — собственный журнал ASRP (собственный импринт ASRP)](asrp-science-journal.md) (EN)<br>действует | 15 | ■ 5 · □ 7 · ┄ 3 · ✕ 0 |
 | asrp.tech — портфолио проектов и патентов<br>действует | 10 | ■ 6 · □ 4 · ┄ 0 · ✕ 0 |
 | ASRPshop — B2C-витрина<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | [Banchenko Dream Research Study](banchenko-dream-research.md) (EN)<br>запланировано | 11 | ■ 8 · □ 3 · ┄ 0 · ✕ 0 |
@@ -45,7 +45,7 @@ generated: tools/build_public.py
 | DAAT Crystal<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | GFS — Глобальная система прогнозирования<br>запланировано | 8 | ■ 5 · □ 2 · ┄ 0 · ✕ 1 |
 | [Global Mental System](gms.md) (EN)<br>запланировано | 4 | ■ 1 · □ 3 · ┄ 0 · ✕ 0 |
-| [Hyperbolic Field Agricultural Study — агро-полевые испытания](hyperbolic-agricultural.md) (EN)<br>запланировано | 39 | ■ 16 · □ 18 · ┄ 4 · ✕ 1 |
+| [Hyperbolic Field Agricultural Study — агро-исследование](hyperbolic-agricultural.md) (EN)<br>запланировано | 39 | ■ 16 · □ 18 · ┄ 4 · ✕ 1 |
 | [Hyperbolic Field BloodPlasma Study — исследование плазмы крови](hyperbolic-blood-plasma.md) (EN)<br>действует | 42 | ■ 18 · □ 17 · ┄ 6 · ✕ 1 |
 | [Hyperbolic Field DAAT Crystal Study — исследование кристалла](hyperbolic-daat-crystal.md) (EN)<br>не установлено | 3 | ■ 1 · □ 0 · ┄ 1 · ✕ 1 |
 | [Hyperbolic Field Fish Caviar Study](hyperbolic-fish-caviar.md) (EN)<br>запланировано | 3 | ■ 2 · □ 0 · ┄ 0 · ✕ 1 |
@@ -53,7 +53,7 @@ generated: tools/build_public.py
 | [Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи](hyperbolic-saccharomyces.md) (EN)<br>действует | 49 | ■ 22 · □ 22 · ┄ 4 · ✕ 1 |
 | [Inspira-X — двухканальный пневмограф + ЭКГ](inspira-x.md) (EN)<br>запланировано | 4 | ■ 2 · □ 2 · ┄ 0 · ✕ 0 |
 | Kapusta.money — субстрат рейтинговой системы<br>запланировано | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
-| [QTDSA — массив датчиков отклонения времени](qtdsa.md) (EN)<br>запланировано | 26 | ■ 7 · □ 14 · ┄ 4 · ✕ 1 |
+| [QTDSA (Quantum-Grade Time Deviation Sensor Array)](qtdsa.md) (EN)<br>запланировано | 26 | ■ 7 · □ 14 · ┄ 4 · ✕ 1 |
 | [UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом](uap-reverse-engineering.md) (EN)<br>действует | 35 | ■ 15 · □ 15 · ┄ 5 · ✕ 0 |
 
 ## `product` (1)
@@ -70,8 +70,8 @@ generated: tools/build_public.py
 
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
-| [Global forecasting system study](global-forecasting-system.md) (EN)<br>запланировано | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
-| [Hyperbolic Field Platform Study](hyperbolic-platform.md) (EN)<br>запланировано | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
+| [Исследование глобальной системы прогнозирования](global-forecasting-system.md) (EN)<br>запланировано | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
+| [Исследование платформы гиперболических полей](hyperbolic-platform.md) (EN)<br>запланировано | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
 
 ## `channel` (24)
 
@@ -82,10 +82,10 @@ generated: tools/build_public.py
 | Facebook /asrp.tech/<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | Instagram @asrp.media<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
-| Medium (CTO engineering blog)<br>не установлено | 1 | ■ 0 · □ 0 · ┄ 1 · ✕ 0 |
-| Medium (planned per-project)<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Medium — инженерный блог технического директора<br>не установлено | 1 | ■ 0 · □ 0 · ┄ 1 · ✕ 0 |
+| Medium — публикации по проектам<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Medium @lorddenisbanchenko<br>затихло | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
-| Pinterest boards<br>запланировано | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
+| Доски Pinterest<br>запланировано | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
 | ResearchGate Lab<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | Telegram @asrpmedia<br>затихло | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Telegram @ASRPtech<br>затихло | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
@@ -95,8 +95,8 @@ generated: tools/build_public.py
 | TikTok @asrp.media<br>затихло | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | TikTok @asrp.science<br>затихло | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | TikTok @asrp.tech<br>действует | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
-| Udemy instructor profile denis-banchenko<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
-| VK (planned)<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Udemy — профиль преподавателя denis-banchenko<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
+| VK (в планах)<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | X (Twitter) @ASRPtech<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | YouTube @Arcanum12th<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | YouTube @ASRPart<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
@@ -107,6 +107,6 @@ generated: tools/build_public.py
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-24**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-26**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

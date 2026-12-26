@@ -13,21 +13,28 @@ sources:
   s-fdc40297813f4bd63f145280271ddbc76ca5106ec07ba38913dc52b4861301f5: https://api.osf.io/v2/registrations/jgubd/
   s-9652255f6dce992f0232fb45861de93cda3d3420d9c3f04625d5c632a8e37c58: https://api.datacite.org/dois/10.17605/osf.io/jgubd
   s-30525eba133a22ed7c2807ca54a674a55312e2207bcd20de0ba77f9ffcc462b7: sources/research-hub/metadata.yaml:531
+  s-744a1523a6b9ab086d7b12cbdca44aa7041c7568a0aaa0d657f30700a7e3f177: sources/research-hub/metadata.yaml:533
   s-aed716eaf52aa65dc23eae72a377310a9173134ee6a81f2ca1e64b4cc9b45c37: https://api.crossref.org/works/10.31219/osf.io/trbq5_v1
   s-4828408a8a7b22b92dc122763a18c95585ee24e9cd5a371ace96c593958aeae2: https://api.osf.io/v2/preprints/trbq5/
   s-b9e2143c74bcf04c5f91d1eb0b3162fc1dddfc51cd03a09683b89a7ad1cba8ca: https://doi.org/10.31219/osf.io/trbq5_v1
   s-e090fa4b6ac6c2ae132681bbe6c50072ee3f42aad3b71cb6a47c30ded880e676: https://doi.org/10.31219/osf.io/trbq5
+  s-711b88248a52c73ec5103d6750d55b5ab64c7afbcba71009052a43106817fbf5: sources/research-hub/reports/grivtsova-stress-diagnostics/metadata.yaml:35
   s-65d7c7163c6d9f443de6f225de84b7e247cc9e6a0dfacf45e734d096a1379616: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10
+  s-89abf4be10159739e1ea0b600c364767d9a4368809eac8a612739aee42c0b7b7: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p6
+  s-045c241deeda84f6aad974d0bd9be1624251d94c4a1025ec63a2bdcb6678e2ce: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p9
   s-13460e808c9fba7349b51bf0adc23893361192c47ee181d3a99d4d3482d85419: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p13
   s-4739a3e6f0909c9fe79f3db4bfb91cfb126cfd51ecdd036312b64e0a0412dd60: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12
+  s-dbbb0c5a7507bf00dd69014e7321a66101ce0d276414c5c4020c22d96e833183: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3
   s-78b49b1155fac971b763d0af9b1b358ae06bd438dc086c5000f1684b212db433: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p5
+  s-a6aceb6dc9e3b8032049451e9b29b6f03baa9e51d18582d9b19ed9d1686e6e95: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p8
+  s-e58d410262aef40902166323c1e15323951e7e0d1cd36b80c38fd590a3dfe612: https://ajmcrr.com/index.php/pub/article/view/229
   s-95a026ef5c222ac1720dedc68da68604f1eccc0423bf189ac682bdc2484b6c83: https://api.crossref.org/works/10.58372/2835-6276.1206
   s-c314dabbf760dcc8225b8b6d4e0d9d6cf2412586249757ac6406e05dd048299d: https://ajmcrr.com/
   s-73dd1fe0667888b0ae95d55c9170cceff20ffb0b206c30a4f641f06c21d03dd3: https://portal.issn.org/resource/ISSN/2835-6276
   s-f2e4c6a305e5ad1db8b38364cd765d9e2cea567704841451a85946a35dd2b2ca: https://api.openalex.org/sources/issn:2835-6276
 statements:
 - id: pub-grivtsova-stress.doi
-  revision: 4b6b7f6fc971be2631eb8ce665cf621a220bbfcd25255cbe4b3569742c32601f
+  revision: 0247188081853e8b6a577fa00c94058cdec8a2d8d71279871f6a27f838fcb189
   order:
   - id
   - claim
@@ -43,6 +50,7 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live OSF registration 10.17605/OSF.IO/JGUBD;
       ResearchGate 394039715.
@@ -52,7 +60,7 @@ statements:
     say_ru: Диагностика стресса по Гривцовой. DOI журнальной статьи — 10.58372/2835-6276.1206. DOI регистрации OSF — 10.17605/OSF.IO/JGUBD.
   qualifiers:
     as_of: '2026-07-14'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: pub-grivtsova-stress.doi@2026-07-14
@@ -61,34 +69,40 @@ statements:
     source:
       source_id: s-34eb01e4c42a0ff20bdd753710de445047c947daf4bee6fc3173a3828dcd605c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-e05ca6b7b6576afaa2b9e2b2130fbff994fdb496458d63bb9eedce02e89533c9
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-fdc40297813f4bd63f145280271ddbc76ca5106ec07ba38913dc52b4861301f5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-9652255f6dce992f0232fb45861de93cda3d3420d9c3f04625d5c632a8e37c58
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-30525eba133a22ed7c2807ca54a674a55312e2207bcd20de0ba77f9ffcc462b7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-744a1523a6b9ab086d7b12cbdca44aa7041c7568a0aaa0d657f30700a7e3f177
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -99,11 +113,14 @@ statements:
         Sofya Mykhailovna Reshetnyak
       publisher: American Journal of Medical and Clinical Research & Reviews
       archive: unknown
-    note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
-      resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is
-      private (ADR-0009 D4, A14). Secondary DOI pointer corrected from line 519 to 531 at hub pin 353b63e. The author field
-      follows the five-author byline on PDF page 1. The suggested citation lists only the first author. The Research Hub summary
-      at docs/publications/grivtsova-stress-diagnostics.md:22 (353b63e) lists only authors two through five.
+    note: 'New version 2026-12-25: Checked 2026-12-25: the journal DOI resolves to the article page of AJMCRR and has a Crossref
+      record; the OSF registration is public and its DOI is findable in DataCite. The ResearchGate number is taken from the
+      Research Hub registry (sources/research-hub/metadata.yaml:533). Re-sourced 2026-12-19 to the public record (DOI / hub
+      registry); the study repository that held the copy is private (ADR-0009 D4, A14). Secondary DOI pointer corrected from
+      line 519 to 531 at hub pin 353b63e. The author field follows the five-author byline on PDF page 1. The suggested citation
+      lists only the first author. The Research Hub summary at docs/publications/grivtsova-stress-diagnostics.md:22 (353b63e)
+      lists only authors two through five.'
+    verified_by: agent:relready-2026-12-25
 - id: pub-grivtsova-stress.osf-trbq5-dead
   revision: c82d2c0ec29a63e5a1e1983d4c319d5bd28a3e9e0a7ffef085af6428e4d84bab
   order:
@@ -139,28 +156,28 @@ statements:
     source:
       source_id: s-aed716eaf52aa65dc23eae72a377310a9173134ee6a81f2ca1e64b4cc9b45c37
       relation: cited
-      support: not_supported
+      support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-4828408a8a7b22b92dc122763a18c95585ee24e9cd5a371ace96c593958aeae2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-b9e2143c74bcf04c5f91d1eb0b3162fc1dddfc51cd03a09683b89a7ad1cba8ca
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e090fa4b6ac6c2ae132681bbe6c50072ee3f42aad3b71cb6a47c30ded880e676
       relation: cited
-      support: not_supported
+      support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -169,7 +186,7 @@ statements:
     note: 'New version 2026-12-24: narrowed from "the DOI does not resolve" to the form without a version. The word "dead"
       in the ID is historical: neither the preprint nor its page is dead. 10.17605/OSF.IO/JGUBD is a separate OSF registration.'
 - id: pub-grivtsova-stress.published-2024
-  revision: 7b26d6f0955c18da1741b0fd1188b33157856dcb1e3e49253bdb1fc812d26b13
+  revision: b2aa5194d474756b0bf317584f52e4e3497589a5ecc25df7d87da1a6067c6a4b
   order:
   - id
   - claim
@@ -185,6 +202,7 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: 'Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024.'
     status: stated
@@ -193,7 +211,7 @@ statements:
     say_ru: Статья о диагностике стресса (Гривцова) опубликована в 2024 г. (DOI 10.58372/2835-6276.1206).
   qualifiers:
     as_of: '2024'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: pub-grivtsova-stress.published-2024@2024
@@ -204,14 +222,20 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-e05ca6b7b6576afaa2b9e2b2130fbff994fdb496458d63bb9eedce02e89533c9
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-711b88248a52c73ec5103d6750d55b5ab64c7afbcba71009052a43106817fbf5
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -222,11 +246,14 @@ statements:
         Sofya Mykhailovna Reshetnyak
       publisher: American Journal of Medical and Clinical Research & Reviews
       archive: unknown
-    note: The author field follows the five-author byline on PDF page 1. The suggested citation lists only the first author.
+    note: 'The author field follows the five-author byline on PDF page 1. The suggested citation lists only the first author.
       The Research Hub summary at docs/publications/grivtsova-stress-diagnostics.md:22 (353b63e) lists only authors two through
-      five.
+      five. New version 2026-12-25: Pointer added 2026-12-25: ''Publication #4'' is the row number in the Research Hub card
+      (sources/research-hub/reports/grivtsova-stress-diagnostics/metadata.yaml:35) and was in neither cited reference; the
+      text is unchanged.'
+    verified_by: agent:relready-2026-12-25
 - id: pub-grivtsova-stress.no-group-statistics
-  revision: ef81780c1e64b55669be1f808e161068aab36022450cc8ca815bbe7d294e35d0
+  revision: 22bda0f2fc9d1c0772cafd01d998216f59b70d9602c2d2733577be58a1a67c96
   order:
   - id
   - claim
@@ -241,45 +268,67 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: The paper prints no group statistics. Figure 7 shows alpha-range values for 'some participants', chosen 'due to
-      the availability of clear data'; 'not all participants returned to the lab and provided reports ... in the final phase';
-      an average blood-pressure drop 'of 10 units' is given 'without displaying tables and graphs'. The conclusion nevertheless
-      says 'The proposed hypotheses have been confirmed', adding that a larger group and 'rigorous laboratory studies' are
-      needed.
+    claim: 'The paper reports no statistical tests, p-values, confidence intervals or measures of spread for its results,
+      and gives no group sizes (25 people in all). It does chart values for seven groups named by health condition: Figure
+      5 shows the percentage of notes in participants'' diaries on improved sleep quality, reduced anxiety and improved memory;
+      Figure 8 shows ''brainwave oscillation frequency'', without a unit, at the beginning, a month later and at the end.
+      Figure 7 shows alpha-range values for ''some participants'', chosen ''due to the availability of clear data and a significant
+      deviation from the “golden ratio”''; ''not all participants returned to the lab and provided reports on their work in
+      the final phase''; an average blood-pressure drop ''of 10 units'' in patients with arterial hypertension is given ''without
+      displaying tables and graphs''. The conclusion nevertheless says ''The proposed hypotheses have been confirmed'', adding
+      that a larger group and ''rigorous laboratory studies'' are needed.'
     status: proven
     external: 'no'
-    say_en: The paper reports selected individual EEG readings and no statistics; it does not establish that the method works.
-    say_ru: В статье приведены отдельные индивидуальные показатели ЭЭГ без статистики; эффективность метода она не устанавливает.
+    say_en: The paper charts EEG readings of selected participants and values by group of participants, without statistical
+      tests or group sizes; it does not establish that the method works.
+    say_ru: В статье на графиках приведены показатели ЭЭГ отдельных участников и значения по группам участников, без статистических
+      проверок и без численности групп; эффективность метода она не устанавливает.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-grivtsova-stress.no-group-statistics@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-65d7c7163c6d9f443de6f225de84b7e247cc9e6a0dfacf45e734d096a1379616
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-89abf4be10159739e1ea0b600c364767d9a4368809eac8a612739aee42c0b7b7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-045c241deeda84f6aad974d0bd9be1624251d94c4a1025ec63a2bdcb6678e2ce
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
     - source_id: s-13460e808c9fba7349b51bf0adc23893361192c47ee181d3a99d4d3482d85419
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Prints no group statistics" and "selected individual EEG readings" were wrong: Figures
+      5 and 8 (seen on the page images, absent from the text layer) chart values for seven groups of participants; what the
+      paper lacks is statistical tests, measures of spread and group sizes.'
 - id: pub-grivtsova-stress.state-transfer-not-tested
-  revision: c648ae0b5a58ddf0a938ca8b5727b1f016eef6a1152edf3f066c9044a066bd29
+  revision: 12f0beceb527d1d7e1cd787c362b522f0f3949bdc0e833e873e9465493483da0
   order:
   - id
   - claim
@@ -294,50 +343,75 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: The title and conclusions present EEG-derived audio as 'a means of transferring transcendental states of consciousness'
-      from one person to another within the 'Banchenko-Technology Set' (Figure 2). The study itself plays each person their
-      own EEG-derived track; no donor-to-recipient transfer is tested or measured. The paper also says stress correction prepares
-      a person to take part 'as a biological element of the GFS (biological multifunctional sensor)'.
+    claim: The title presents the stress-management methodology as 'a means of transferring transcendental states of consciousness
+      within the “Bancheko-Technology Set”' (spelling as printed). The conclusions name EEG-based audio recordings, with EEG
+      analysis of 'the donor and recipient', as a method for transferring transcendental states from one biological entity
+      to another, including from one person to another; Figure 2 illustrates such a transfer. In the study itself the patients'
+      EEG data are converted into an audio file that is given to the patient to listen to; the paper reports no test or measurement
+      of a donor-to-recipient transfer. The paper also says that stress correction ultimately leads to mastering states 'necessary
+      for participation as a biological element of the GFS (biological multifunctional sensor) system'.
     status: proven
     external: 'no'
     say_en: The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
     say_ru: Статья предлагает, но не проверяет идею передачи состояния от одного человека другому через звук.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-grivtsova-stress.state-transfer-not-tested@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-4739a3e6f0909c9fe79f3db4bfb91cfb126cfd51ecdd036312b64e0a0412dd60
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-e05ca6b7b6576afaa2b9e2b2130fbff994fdb496458d63bb9eedce02e89533c9
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-dbbb0c5a7507bf00dd69014e7321a66101ce0d276414c5c4020c22d96e833183
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-78b49b1155fac971b763d0af9b1b358ae06bd438dc086c5000f1684b212db433
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a6aceb6dc9e3b8032049451e9b29b6f03baa9e51d18582d9b19ed9d1686e6e95
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-13460e808c9fba7349b51bf0adc23893361192c47ee181d3a99d4d3482d85419
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The title calls the methodology, not the audio, the means of transfer, and prints ''Bancheko-Technology
+      Set'' (it was quoted as ''Banchenko-Technology Set''); audio recordings are named as the transfer method in the conclusions,
+      not in the title. Pages 3, 8 and 13 added to pages 1, 5 and 12.'
 - id: pub-grivtsova-stress.dates-and-pages
-  revision: d4fe7ec76837d0c16fc6070013c530013982de224a2fbb11adbe22e100bcbd1c
+  revision: 2dc9a1d7ab22a67d249a1df5cc1570ddee92c3542060dd5af5f8fba2611b196c
   order:
   - id
   - claim
@@ -351,34 +425,56 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: 'American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 2024, volume 3, issue 9: received
-      15 Aug 2024, accepted 25 Aug 2024, published 5 Sep 2024 (ten days from receipt to acceptance). The citation line gives
-      pages 1-11; the PDF has 15 pages. Five authors.'
+    claim: 'American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 2024, volume 3, issue 9. The PDF
+      prints: received 15 Aug 2024, accepted 25 Aug 2024 (ten days from receipt to acceptance), published 5 Sep 2024; the
+      publisher''s article page gives 26 Aug 2024 as the publication date (checked 2026-12-25). The citation line in the PDF
+      gives pages 1-11, while the PDF has 15 pages and the publisher''s page and Crossref give 1-15. The PDF names five authors.'
     status: proven
     external: caveat
-    say_en: Published 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9.
-    say_ru: Опубликовано 5 сентября 2024 года в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9.
+    say_en: The paper on Grivtsova's method for diagnosing and managing stress was published in 2024 in the American Journal
+      of Medical and Clinical Research & Reviews, vol. 3, issue 9. The PDF gives 5 September 2024 as the publication date;
+      the journal's web page gives 26 August 2024.
+    say_ru: Статья о методике Гривцовой для диагностики стресса и управления им опубликована в 2024 году в American Journal
+      of Medical and Clinical Research & Reviews, т. 3, вып. 9. В PDF указана дата публикации 5 сентября 2024 года, на странице
+      журнала — 26 августа 2024 года.
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-11-21'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-grivtsova-stress.dates-and-pages@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-e05ca6b7b6576afaa2b9e2b2130fbff994fdb496458d63bb9eedce02e89533c9
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-e58d410262aef40902166323c1e15323951e7e0d1cd36b80c38fd590a3dfe612
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-95a026ef5c222ac1720dedc68da68604f1eccc0423bf189ac682bdc2484b6c83
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 5 Sep 2024 and pages 1-11 are what the PDF prints; the publisher''s article page gives
+      26 Aug 2024 and pages 1-15 (Crossref also 01-15); both are now stated with their source, and the quotes name the article.'
 - id: pub-grivtsova-stress.venue-status-2026-11-20
   revision: 4024ba374da024607edf5021900f104cc66dada13aa1f17a4a47099a65ccabac
   order:
@@ -451,4 +547,4 @@ statements:
   disputes: []
   extensions:
     verified_by: agent:memory-verify-2026-11-21
-checksum: e3faa5bcde92598110e05bcd46842fa5899b6b21eb25f3c4607f801426597e62
+checksum: a3d0a128ea616b41b31b08a85951aa16d7b5cb859513206ae436e1eb970c0ccd

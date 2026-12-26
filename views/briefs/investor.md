@@ -17,7 +17,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 - ROR record 03v7hjb52, created on 15 December 2025, lists ASRP in Baikonur, Kazakhstan. This entry does not establish legal identity. (caveat) <sub>[asrp.ror-id](../../docs/facts/asrp.md#asrp.ror-id)</sub>
 - Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page). (caveat) <sub>[asrp.team-cbe-cofounder](../../docs/facts/asrp.md#asrp.team-cbe-cofounder)</sub>
-- ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. (caveat) <sub>[asrp.three-cores](../../docs/facts/asrp.md#asrp.three-cores)</sub>
+- An internal summary, not a company statement, groups the work of ASRP into three idea cores: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses. (caveat) <sub>[asrp.three-cores](../../docs/facts/asrp.md#asrp.three-cores)</sub>
 
 </details>
 
@@ -60,7 +60,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Waverox</b> (1)</summary>
 
-- Waverox is listed as a collaboration partner on the ASRP site. (caveat) <sub>[waverox.partner-collaborations-page](../../docs/facts/waverox.md#waverox.partner-collaborations-page)</sub>
+- The ASRP site lists "Neiry / Waverox", which it describes as a group of companies specializing in neurointerfaces, among its collaborations (page read on 25 December 2026). This is ASRP's own statement. (caveat) <sub>[waverox.partner-collaborations-page](../../docs/facts/waverox.md#waverox.partner-collaborations-page)</sub>
 
 </details>
 
@@ -75,7 +75,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Medical Center / Stress Relief Center «Strategy»</b> (1)</summary>
 
-- Medical Center 'Strategy' is listed as a partner on asrp.tech (not confirmed by the centre). (caveat) <sub>[strategy-medical-center.partner-collaborations-page](../../docs/facts/strategy-medical-center.md#strategy-medical-center.partner-collaborations-page)</sub>
+- ASRP presents Medical Center 'Strategy' as a partner on its own collaborations page (asrp.tech, as of 25 December 2026); this is ASRP's statement, and the page carries no confirmation from the centre. (caveat) <sub>[strategy-medical-center.partner-collaborations-page](../../docs/facts/strategy-medical-center.md#strategy-medical-center.partner-collaborations-page)</sub>
 
 </details>
 
@@ -92,7 +92,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 - The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and the authority to dispose of each application are established by each application's own documents; a confirmed chain of title is not presented in this overview. (caveat) <sub>[kazpatent.filed-by-individuals-no-assignment](../../docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment)</sub>
 - The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents. (caveat) <sub>[kazpatent.hub-7-applications-6-families](../../docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families)</sub>
-- No grant is documented for any of them; all are applications, not patents. (caveat) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
+- The ASRP Patents Hub lists 7 patent applications, not patents; no grant is documented for any of them as of each card's source date (the latest is 14 July 2026), and nothing is confirmed after those dates. (caveat) <sub>[kazpatent.no-grant-documented](../../docs/facts/kazpatent.md#kazpatent.no-grant-documented)</sub>
 - The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026. (caveat) <sub>[kazpatent.pct-deemed-withdrawn-2026-05-12](../../docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12)</sub>
 
 </details>
@@ -108,7 +108,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Woolf University</b> (1)</summary>
 
-- Woolf University is listed as a collaboration partner on the ASRP site. (caveat) <sub>[woolf-university.partner-collaborations-page](../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
+- The ASRP collaborations page lists Woolf University and says that ASRP has collaborated with it in educational and research initiatives (page read on 25 December 2026). This is ASRP's own statement. (caveat) <sub>[woolf-university.partner-collaborations-page](../../docs/facts/woolf-university.md#woolf-university.partner-collaborations-page)</sub>
 
 </details>
 
@@ -117,19 +117,19 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Flow: ASRP's public claims to outside audiences (register)</b> (7)</summary>
 
-- Stated only: "preliminary, not proof" is fair; "reproducible" is not shown (a single published p = 0.027, recalculated as 0.024, that does not survive multiplicity; plant RCT not run). (caveat) <sub>[public-claims.chrono-reproducible-signal-2026](../../docs/facts/public-claims.md#public-claims.chrono-reproducible-signal-2026)</sub>
-- Stated only: architecture described by its author; code not re-read for this register. (caveat) <sub>[public-claims.dream-matching-stack-2023](../../docs/facts/public-claims.md#public-claims.dream-matching-stack-2023)</sub>
-- Supported: the interviews exist and are published; they are not endorsements of ASRP's methods. (caveat) <sub>[public-claims.first-media-interviews-2023](../../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)</sub>
+- ASRP's 2026 combined report on experiments with a hyperbolic field on blood plasma, yeast and plants calls its result "a reproducible but preliminary cross-system signal, not proof". "Preliminary" and "not proof" are fair; reproducibility is not shown. In plasma only one blinded AI detector gave a significant result: it picked the sample from field channel 19 as the most coagulated in 11 of 19 sets (published p = 0.027, recalculated as 0.024), and the report itself says this does not survive correction for multiple comparisons. In yeast, field channel 17 gave the highest cell density and field channel 21 the lowest in two cycles, but in the remaining cycle channel 21 was the densest and channel 17 second. The planned randomised plant trial was not conducted. (caveat) <sub>[public-claims.chrono-reproducible-signal-2026](../../docs/facts/public-claims.md#public-claims.chrono-reproducible-signal-2026)</sub>
+- In an article on tproger.ru (16 June 2023), an ASRP author writes that the dream-matching system uses Elasticsearch, Pinecone and an OpenAI model; this is the author's own statement, and the code was not checked. (caveat) <sub>[public-claims.dream-matching-stack-2023](../../docs/facts/public-claims.md#public-claims.dream-matching-stack-2023)</sub>
+- Between March and November 2023 ASRP.media published interviews with researchers, among them Michael Schredl, Mikhail Raduga, Alexis Karkotis, Vladimir Dorokhov, Ilya Blokhin, Samuel Gorelik and Daniel Erlacher. An interview is not an endorsement of ASRP's methods. (caveat) <sub>[public-claims.first-media-interviews-2023](../../docs/facts/public-claims.md#public-claims.first-media-interviews-2023)</sub>
 - ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin on 11 September 2025. The report does not document a win. (caveat) <sub>[public-claims.gfs-presented-hackathon-2025](../../docs/facts/public-claims.md#public-claims.gfs-presented-hackathon-2025)</sub>
-- Supported as a publication record; the year (2022 in Crossref vs 2023 in the PDF) is open. (caveat) <sub>[public-claims.induction-paper-doi](../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
-- The original archive listed 29 press mentions from 2021–2024. Of the 28 reviewed, 8 were written or co-written by ASRP contributors. The review found no independent reporting on ASRP research in those 28 items. Use “published in” or “quoted by”. (caveat) <sub>[public-claims.press-third-party-mentions](../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
-- Stated only (overstated): the interview says seven people; the 2024 synchronisation paper reports 8 participants and counts of shared dream elements, with no control group, and itself allows that longer dream journaling may explain the rise in recorded dreams. (caveat) <sub>[public-claims.seven-person-sync-2024](../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)</sub>
+- The study of the Banchenko Algorithm, a method of inducing lucid dreams, is published in the journal Brain and Nerves (DOI 10.15761/JBN.1000134). Sources differ on the year: the Crossref record gives 2022, and the PDF of the article gives 24 March 2023. (caveat) <sub>[public-claims.induction-paper-doi](../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
+- The archived README of ASRP's press repository calls the archive third-party press coverage, but some of its original 29 items from 2021–2024 were written by ASRP people. A reading of these items found no independent reporting on ASRP's research among them. Use “published in” or “quoted by”. (caveat) <sub>[public-claims.press-third-party-mentions](../../docs/facts/public-claims.md#public-claims.press-third-party-mentions)</sub>
+- Stated only: in a June 2024 interview with AiF Samara, the ASRP founder said "We have already learned to partially synchronize dreams" and spoke of a group of seven people. The team's 2024 paper on dream synchronisation reports 8 participants and compares counts of dream elements over two 30-day periods, before and after synchronisation began. It describes no control group and says that the possible effect of dream recall training and more disciplined dream journaling should not be ruled out. (caveat) <sub>[public-claims.seven-person-sync-2024](../../docs/facts/public-claims.md#public-claims.seven-person-sync-2024)</sub>
 
 </details>
 
-<details><summary><b>Flow: one account across media, school and journal (claim)</b> (1)</summary>
+<details><summary><b>Flow: media, school and journal</b> (1)</summary>
 
-- Describe these as ASRP's own picture of how the parts should connect. (caveat) <sub>[media-to-school-to-journal.reinforce-claim](../../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim)</sub>
+- In its ecosystem map ASRP says its sub-products reinforce each other: the bot feeds the forecasting system, the journal links to project repositories, and the media turns research into mass content. This is the project's own description; the page says its statements have not been independently re-verified. (caveat) <sub>[media-to-school-to-journal.reinforce-claim](../../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim)</sub>
 
 </details>
 
@@ -156,7 +156,7 @@ These records are marked external ok or caveat: ok = may be said outside as writ
 
 <details><summary><b>Patrons</b> (2)</summary>
 
-- ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company. (fact dated 2026-12-21) <sub>[patrons.c4-165k](../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
+- ASRP's public funding page gives patron gifts of about $165k from 22 named patrons (its itemised list adds up to $164.1k). The figure is self-reported by the company and not independently verified. (fact dated 2026-12-21) <sub>[patrons.c4-165k](../../docs/facts/patrons.md#patrons.c4-165k)</sub> <!-- vis:ok patrons.c4-165k -->
 - The patron figure is the sum of the public list on the company site. <sub>[patrons.table-sums-164k](../../docs/facts/patrons.md#patrons.table-sums-164k)</sub> <!-- vis:ok patrons.table-sums-164k -->
 
 </details>

@@ -11,11 +11,11 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Not for outside use (status: documented): The course has a card in the school catalogue.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-07-09 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-11-21 · external: no
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): The course has a card in the school catalogue.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У курса есть карточка в каталоге школы.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-security-ssh-debugging.public-catalog-entry-2026-12-21"></a>
 <a id="security-ssh-debugging.public-catalog-entry-2026-12-21"></a>
@@ -24,9 +24,9 @@ Not for outside use (status: documented): The course has a card in the school ca
 
 ASRP_Courses_Catalog lists the course "Security, SSH and Debugging" as on sale on the Arcanum12th school website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme (4 modules, no lessons listed (0)).
 
-- **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/security-ssh-debugging.yaml#L6
-- **Say (EN):** As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the page); details and purchase on the school site.
-- **Говорить (RU):** На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы.
+- **Say (EN):** As of 21 Dec 2026 the course "Security, SSH and Debugging" is on sale on the Arcanum12th school website (4 modules, no lessons listed on the page); details and purchase on the school site.
+- **Говорить (RU):** На 21.12.2026 курс «Безопасность, SSH и отладка» продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы.
 - **Replaces:** `security-ssh-debugging.public-catalog-entry-2026-12-21@2026-12-21`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

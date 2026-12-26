@@ -9,9 +9,10 @@ metadata:
   visibility: public
 sources:
   s-b9f4da39055c465e28f135da93b908ae374847d1a3ef2688c59ca2138ffae892: https://medium.com/@lorddenisbanchenko
+  s-7f774127505f696143ae3a72a7c4dede9eabbcb9f9efa5d82dd2eb2993e6bb70: https://medium.com/feed/@lorddenisbanchenko
 statements:
 - id: medium-lorddenisbanchenko.profile
-  revision: 2293c479f06ac1498a45eaa35fbeb883f79e06672c06472ee1897af12266c0bf
+  revision: fa15294aab250a202d929d4e7243556cc9b95cd29521552dbb9764e685e4d951
   order:
   - id
   - claim
@@ -24,17 +25,20 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: Medium @lorddenisbanchenko is dormant since 05.2023, 27 followers, mirrors of interviews; canon is asrp.media.
+    claim: Medium @lorddenisbanchenko is dormant since 05.2023, 27 followers, mostly mirrors of interviews; canon is asrp.media.
     status: stated
     external: 'no'
     say_en: A dormant Medium mirror of interviews.
     say_ru: Неактивное зеркало интервью на Medium.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-19'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: medium-lorddenisbanchenko.profile@2026-11-19
   measurement: {}
   evidence:
     source:
@@ -42,7 +46,14 @@ statements:
       relation: cited
       support: unknown
       availability: unavailable
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-7f774127505f696143ae3a72a7c4dede9eabbcb9f9efa5d82dd2eb2993e6bb70
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -52,6 +63,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Checked 2026-12-25: "mirrors of interviews" became "mostly mirrors of interviews" (8 of
+      the 10 items in the account feed are interviews, 2 announce ASRP papers), and the feed was added as a reference because
+      the profile page returns 403; the follower count was not re-checked.'
 - id: medium-lorddenisbanchenko.current-status
   revision: 840cbe762f6b81619b9911be617f263e991d8370263131c0380d49fb51d52e09
   order:
@@ -96,4 +111,4 @@ statements:
       author: unknown
       publisher: medium.com
       archive: unknown
-checksum: fdedfc2d6ed24fc61fe4922372f9711cb2e91ae6d0ea42a32ebfc0623c956be7
+checksum: fbf218fb13bd07991b3ab01298bd39635802e5106f8f3de6fcbdbc1e8257fa3c

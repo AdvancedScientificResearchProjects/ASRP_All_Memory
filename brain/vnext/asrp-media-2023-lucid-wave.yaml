@@ -12,22 +12,48 @@ sources:
   s-334eb12678d486bfbad25dada41548c37404c10272a0e962c3cdb04e15b402dd: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:25-27
   s-1f25cabcd9e061923af9f1516e3fe92734941b3b068ab20985f5307991ddde90: sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
   s-a26fe724a3fe6cbf3dc42687699cb768ecf6d88b78547381664c54ccd7003aa2: sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md:5-27
+  s-58e3ec99197e22d9b4392c2c7fb4741afd54255d513814506d4bd2190b0ec4d5: sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.ru.md:5-25
+  s-2daab15ced9c8f07b938825c626b144e938b4bb8ce9135a337a37eb88c530c84: sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/metadata.yaml:11
+  s-bb4ac033bc072a328f13fae6fd23028806288390c94c88f9fe9b5f6628143dbf: sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:5
   s-06353426311410c8f29369cbb1c5acf6feddad1bbea2a1bb2070f10712f8944c: sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7-30
-  s-db0375aa9b3024397697c26a6521a79cc1469abe24c5e09c37e48eb0426d2114: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:7-88
-  s-c4a7946ed2341c36df4008ac7e66d0355dc653317c116f87c34b18ebdce3ac69: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:23-24
-  s-438a3d5c689cdc637ef31e6b4cffe5e9c67033c6a6c794ace9e8d235ae09f5a2: sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:25-26
+  s-6e91f15dcfc219d16ad840cd02629c4eb8d54ffd5ff330a44465078750b2507e: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:7-90
+  s-57413e1b145e688235ed34fa0e1f2caf994e483cc77e6a1d179dfc8f2d0c25d7: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/metadata.yaml:11
+  s-b5f417a4daf4f7038fe8f6c884aea352770656ba45192ffc770130641042bda9: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/metadata.yaml:30
+  s-507ee750cc0d6f391aca0d6598c7c4befb499ff977005b5d4aa05226828207ae: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:21-24
+  s-dd69b3dfaeca61e83aab36541895b1cf588a94dcf1fc2eea7c0dfdca9b7933f1: sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:23-26
+  s-21d316bcd6af79b43855d2ad3af95835db20b1f87e6e9566f640dccdc4002d8c: sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7
+  s-a3aefc9689a3ab858d417b0fdbcf2998830078156211c520a36893b5d5902c3a: sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/metadata.yaml:11
   s-e34664b7ac030203125a6b72c937667508aabb65ecb7a72709447ed969f89b07: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md:1-17
   s-0d0e960e6769315c68b89151e6c40daf3f735624ddcb52bb86bd9b7f318c1867: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:1
   s-b315077ef9aab37689d2ee4ff0592870b8caf7ed8e4fe575b6eb8bc1e0314152: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:33
+  s-5247160c2b863b5d32036f9d1be05ae9122ff1848d653ea4b58ca7d895aaaf0c: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/metadata.yaml:11
+  s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55: https://api.crossref.org/works/10.15761/JBN.1000134
   s-46b9950f881fa5b8aefa0af8618157f43d8b2a2a2ee4f083e97b6427bb4a5e36: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:6-25
+  s-c3c001a05977d166a790cac9329ae1e617cef6c0a8c9d8d045717ee8a376ed72: sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:13-69
+  s-4861c468cf69c58d11b6fe1a132e5f36fdc85b908959d9293698bb018f64e51f: sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/metadata.yaml:11
+  s-08c097905e1fe6ace828d473d4b86a778102dc5b5d51350f6b71a67df4deabcc: sources/ecosystem-map/README.md:287
   s-d94c17f1dcc524c2794f78b623b7f50cf5e26c3edbe2a3ea30f50950848df42e: sources/knowledge/media-documents/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md:1-53
   s-ae2b9334116babb5f4a56f6edcbe9b0b0c4006e6721731c3da38264b6bc30c85: sources/knowledge/media-documents/documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:5-17
   s-00036e771eb55ef015a9ae72da3ac39fad46e0ad4df1b853050da3c6dc964512: sources/knowledge/media-documents/documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:3-7
+  s-e2ec39fd4f19490d38c9c66e2e7aba2ba83daacc512ec12580b3ae4c6b786de1: sources/knowledge/media-documents/documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/metadata.yaml:11
+  s-ead8fe0a9086b49da0935e2e7b21cbe4f646f234afd601a0790b1c5418153a4e: sources/knowledge/media-documents/documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/metadata.yaml:11
+  s-b4e24e3ad5bfaa0d40ba16dd236415e51de4154ebb8da39e94e7b0c66ae1c41b: sources/knowledge/media-documents/documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/metadata.yaml:11
+  s-6cefb8359668f0b466ced109395c498e21f9147da2ebb293d78d0c48eb4d13b6: sources/knowledge/media-documents/documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/metadata.yaml:11
+  s-c01e487ef9c15aaefd8afaf51fc44e837737a542ed009a46defd038f981ddb6c: https://doi.org/10.2466/pms.1981.52.3.727
   s-36b9b5c2ebc8c5d38ed30bc4161d96fe5c289ee988a58bac54c5d5ceea135873: sources/knowledge/media-documents/documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md:8-23
   s-f84c3602fbaf63abd53a7a46763f74ff42da8cb22a3487ec47c804bd8e9fc1eb: sources/knowledge/media-documents/documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:1-28
+  s-e3fe0e712da9b7bbf1b4d5c1f651b2a92bec5af1fb2ffddf41edfcb5c22bbe1c: https://classics.mit.edu/Aristotle/dreams.html
+  s-0f72758ecffc288582015313f39fc96d4eb10ed650f5b7b5692cbc3e3224f780: https://classics.mit.edu/Aristotle/sleep.html
+  s-71edba84290e4f62080ac95fe7c2a448d27e6dd8a74dbf67bdbf6de22cab4a33: https://classics.mit.edu/Aristotle/prophesying.html
+  s-d6ebd9522cd26f0db138a3eae82e6da0c971be91f551c77f925fe4dd180121b0: https://en.wikipedia.org/wiki/On_Divination_in_Sleep
   s-9ad3e38d3f1f632c4a74e76a51b66ac637b636d9d544c338673ff4c633a9f0f4: sources/knowledge/media-documents/documents/lucid-dreams-neurophysiological-research-methods/content.en.md:1-27
   s-afe116a4c155e00859c25b97d271ca8e803f008ff3cd9ca6b2199cfbfa531079: sources/knowledge/media-documents/documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:1-25
+  s-57cdb2f40d031f87a7903981a9a5e0fd150f5070bf7f7b1bb3aa10f5c61c875b: sources/knowledge/media-documents/documents/lucid-dreams-neurophysiological-research-methods/metadata.yaml:11
+  s-d1cc645bfb22c9b0ec617c61a0d8b32a0f95b30585ed916085d4443ae73aabc4: sources/knowledge/media-documents/documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/metadata.yaml:11
   s-6db5a4077b19b01d4ed593c5a30d5cbacefdf8ce542d02dc3810604efbe97d4f: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:89-91
+  s-2dc0a523ff26750241d85e17952f1fd0f7eadf04d69c4f2743f3ff24796c46d7: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:52
+  s-a0d6b3cbb291edd82c48e8b12cb1947a07b53bc08efa6a5b157a5bb47a852d16: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.ru.md:52
+  s-521014f19b53bad6b0ca75602af40c096e7a2f863b7c8d84aac492303f59c125: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:1-27
 statements:
 - id: asrp-media-2023-lucid-wave.composition
   revision: ffe205cae99bb1496fc44f468e2406f8e539407f749ef8629d3ac235e1fcc1ee
@@ -92,7 +118,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-2023-lucid-wave.nelin-interview
-  revision: a0df04413bc557a1c08bf8da72d277249ef1e702e5c494896d2e9a9634cd36b6
+  revision: a1eaac5a71dadeb151e4e1e624ef3119b1ce8b5326357bbf136ca3666d3cea4f
   order:
   - id
   - claim
@@ -108,32 +134,52 @@ statements:
   - note
   - supersedes
   - origin
+  - also
   assertion:
     claim: 'Interview "Exiting the sandbox" (2023-05-18) with a Russian-language author of lucid-dream fiction and courses:
       defines the "Sandbox" as the dreamer''s inner personal world inside a lucid dream, lists "archetypal locations" from
       dream-hacker maps (Bridge, Arena, Eternal City and others) and portal techniques. In both the English and the Russian
-      text all three answers are labelled with a different person''s name (the interviewee of another article), an editing
-      or migration error.'
+      text all three answers are labelled with a different person''s name (the interviewee of another article); the text does
+      not explain why.'
     status: stated
     external: 'no'
-    say_en: A 2023 interview with a lucid-dream fiction author describes dream-map folklore; the English version mislabels
-      the speaker. Practitioner lore, not research.
-    say_ru: Интервью 2023 года с автором книг об осознанных снах описывает фольклор «карт сновидений»; в английской версии
-      перепутано имя отвечающего. Это практика, не исследование.
+    say_en: A 2023 interview with a lucid-dream fiction author describes dream-map folklore; both the English and the Russian
+      versions mislabel the speaker. Practitioner lore, not research.
+    say_ru: Интервью 2023 года с автором книг об осознанных снах описывает фольклор «карт сновидений»; и в английской, и в
+      русской версии перепутано имя отвечающего. Это практика, не исследование.
   qualifiers:
     as_of: '2023-05-18'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-2023-lucid-wave.nelin-interview@2023-05-18
   measurement: {}
   evidence:
     source:
       source_id: s-a26fe724a3fe6cbf3dc42687699cb768ecf6d88b78547381664c54ccd7003aa2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-58e3ec99197e22d9b4392c2c7fb4741afd54255d513814506d4bd2190b0ec4d5
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2daab15ced9c8f07b938825c626b144e938b4bb8ce9135a337a37eb88c530c84
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bb4ac033bc072a328f13fae6fd23028806288390c94c88f9fe9b5f6628143dbf
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -143,9 +189,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Verifier 2026-11-21: the wrong speaker label is in the Russian text too (content.ru.md:5,15,25), not only in the
-      English one.'
+      English one. New version 2026-12-25: Say_en and say_ru corrected: the wrong speaker label is in both language versions,
+      not only in the English one; "an editing or migration error" removed from the claim (the source gives no cause); references
+      added for the Russian text, the date and the other article.'
 - id: asrp-media-2023-lucid-wave.participant-interview
   revision: 76d913d9015a9967533b2df6a252855890de76aaac033000c78645fb17f0d3a2
   order:
@@ -199,7 +247,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-2023-lucid-wave.fan-tan-interview
-  revision: d9aced2f9a528ac87972bc396a6794a6eb8e39b7e5edc9a65a7d8baa4a91d2cb
+  revision: 5d4b0a208c12d8dbeb03208f2f0a4a9326373beaa8b94837ee92665c3c710dcb
   order:
   - id
   - claim
@@ -214,8 +262,10 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: 'Interview "In the future dreams will be prescribed as medicine" (2023-06-01, byline Irina Bukach) with two Chinese
+    claim: 'Interview "In the future, dreams will be prescribed as medicine" (2023-06-01, byline Irina Bukach) with two Chinese
       researchers named only as Professors Fan and Tan: they have worked on lucid dreaming about two years, have not yet induced
       a lucid dream in the laboratory, expect a combination of methods "from all four sections of the classification system"
       to work best, and name the main obstacle: "the difficulty in inducing lucid dreams and maintaining lucidity, which limits
@@ -228,18 +278,31 @@ statements:
       из-за чего выборки малы. Заголовок о снах как лекарстве — не их слова.
   qualifiers:
     as_of: '2023-06-01'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-2023-lucid-wave.fan-tan-interview@2023-06-01
   measurement: {}
   evidence:
     source:
-      source_id: s-db0375aa9b3024397697c26a6521a79cc1469abe24c5e09c37e48eb0426d2114
+      source_id: s-6e91f15dcfc219d16ad840cd02629c4eb8d54ffd5ff330a44465078750b2507e
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-57413e1b145e688235ed34fa0e1f2caf994e483cc77e6a1d179dfc8f2d0c25d7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b5f417a4daf4f7038fe8f6c884aea352770656ba45192ffc770130641042bda9
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -249,9 +312,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer content.en.md:7-88 → 7-90 (the byline is on line 90); references for the date and
+      the title added (metadata.yaml:11, :30); the comma of the title restored.'
 - id: asrp-media-2023-lucid-wave.fan-tan-contamination
-  revision: 797ea376047f07cde39c7453d548dc066684be4eed6c5a64d3d6bfd4d20fbd70
+  revision: 0eef4b6d3f61d9f4791cdae19df55c0a03f820e01155420629fbb847e346c6a7
   order:
   - id
   - claim
@@ -270,43 +335,61 @@ statements:
   assertion:
     claim: 'In the Fan and Tan interview one answer (lines 23-24) is the same passage, in a slightly different English wording,
       that the course participant speaks in the 2023-05-28 interview (lines 25-26: "This was the concluding phase of the research
-      under the guidance of Denis Banchenko. For two months, our team ..."). The passage is an editing or migration contamination
-      and must not be read as the Chinese researchers saying they worked under ASRP guidance.'
+      under the guidance of Denis Banchenko. For two months, our team ..."). The duplication looks like an editing or migration
+      error, but no source read states its cause. The passage must not be used as evidence that the Chinese researchers worked
+      under Denis Banchenko''s guidance.'
     status: proven
     external: 'no'
-    say_en: 'Page correction: a paragraph in the Fan and Tan interview belongs to another interview; the Chinese researchers
-      did not say they worked under ASRP guidance.'
-    say_ru: 'Правка страницы: абзац в интервью с Фань и Тань принадлежит другому интервью; китайские исследователи не говорили,
-      что работали под руководством ASRP.'
+    say_en: 'Internal: a paragraph printed as the answer of Fan and Tan is nearly the same as a course participant''s answer
+      in another ASRP.media interview; probably an editing error, the cause is not stated. Do not use it as evidence that
+      the Chinese researchers worked under Denis Banchenko''s guidance.'
+    say_ru: 'Внутреннее: абзац, напечатанный как ответ Фань и Тань, почти совпадает с ответом участницы курса в другом интервью
+      ASRP.media; вероятно, это ошибка редактирования, причина в источниках не указана. Не использовать его как доказательство
+      того, что китайские исследователи работали под руководством Дениса Банченко.'
   qualifiers:
     as_of: '2023-06-01'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-2023-lucid-wave.fan-tan-contamination@2023-06-01
   measurement: {}
   evidence:
     source:
-      source_id: s-c4a7946ed2341c36df4008ac7e66d0355dc653317c116f87c34b18ebdce3ac69
+      source_id: s-507ee750cc0d6f391aca0d6598c7c4befb499ff977005b5d4aa05226828207ae
       relation: cited
-      support: partial
+      support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-438a3d5c689cdc637ef31e6b4cffe5e9c67033c6a6c794ace9e8d235ae09f5a2
+    - source_id: s-dd69b3dfaeca61e83aab36541895b1cf588a94dcf1fc2eea7c0dfdca9b7933f1
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-21d316bcd6af79b43855d2ad3af95835db20b1f87e6e9566f640dccdc4002d8c
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a3aefc9689a3ab858d417b0fdbcf2998830078156211c520a36893b5d5902c3a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Verifier 2026-11-21: "word for word" was wrong: the two English texts word the passage differently ("final phase"
-      / "concluding phase"); the substance is the same.'
+      / "concluding phase"); the substance is the same. New version 2026-12-25: The cause ("is an editing or migration contamination")
+      and "did not say" were inferences given as fact → "looks like an error, cause not stated"; the page still printed the
+      paragraph under the names of Fan and Tan on 2026-12-25; pointers widened to include the speaker headings (:23-24 → :21-24,
+      :25-26 → :23-26).'
 - id: asrp-media-2023-lucid-wave.algorithm-explainer
   revision: 13e1247ca4106cbcf42bac22d1f15def562ea1d1924c50c9c7095e0de8ad49bf
   order:
@@ -361,7 +444,7 @@ statements:
     verified_by: agent:fullcheck-2026-12-24
     note: 'New version 2026-12-24: only the routine is called daily.'
 - id: asrp-media-2023-lucid-wave.prestigious-journal-wording
-  revision: c5ddf393afab5b83dfbce69c147634f68f6cd07c2ab8fa6b2f3d41d2a6733d3e
+  revision: dd89ce88c80819940e20003399caae448310ea4769b611d6195abab2f82b718c
   order:
   - id
   - claim
@@ -380,9 +463,9 @@ statements:
   - note
   assertion:
     claim: The dream-dictionary explainer (2023-09-11) says the induction study was "published in the prestigious British
-      scientific journal 'Brain and Nerves'"; tproger texts say "an article from a British journal". The paper is in the journal
-      Brain and Nerves (OAText, DOI 10.15761/JBN.1000134; Crossref-checked 2026-11-20, issue year 2022), an open-access publisher's
-      journal; "prestigious" is the article's own adjective.
+      scientific journal 'Brain and Nerves'"; one tproger text says "An article from a British journal". The paper is in the
+      journal Brain and Nerves (OAText, DOI 10.15761/JBN.1000134; Crossref-checked 2026-11-20, issue year 2022), an open-access
+      publisher's journal; "prestigious" is the article's own adjective.
     status: stated
     external: 'no'
     say_en: Say "published in the journal Brain and Nerves (OAText; Crossref issue year 2022)"; do not say "prestigious British
@@ -391,7 +474,7 @@ statements:
       британский журнал».
   qualifiers:
     as_of: '2023-09-11'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: asrp-media-2023-lucid-wave.prestigious-journal-wording@2023-09-11
@@ -400,16 +483,28 @@ statements:
     source:
       source_id: s-0d0e960e6769315c68b89151e6c40daf3f735624ddcb52bb86bd9b7f318c1867
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-b315077ef9aab37689d2ee4ff0592870b8caf7ed8e4fe575b6eb8bc1e0314152
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-5247160c2b863b5d32036f9d1be05ae9122ff1848d653ea4b58ca7d895aaaf0c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0202d53c413f25198e7a22dda39e072f4e1e64552fc10901b1df47bd71332d55
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -419,10 +514,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: pointer :29 -> :33.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-24: pointer :29 -> :33. New version 2026-12-25: "tproger texts" → "one tproger text": a search
+      of the press archive finds the wording in a single tproger article; the explainer''s date and the Crossref record are
+      now cited. The publisher''s page gives "Published: March 24, 2023", while Crossref gives issue year 2022 (both read
+      2026-12-25).'
 - id: asrp-media-2023-lucid-wave.dream-dictionary-bot
-  revision: 6cb4f42bd5ddba8f6c9e1ac28727cf9212721b81acd9c775da7f5ce8fc2b7402
+  revision: b3bc1349def8178473c63974de3796825d3407bf3c076fad5d2da47ec49fe121
   order:
   - id
   - claim
@@ -438,6 +536,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The dream-dictionary explainer presents the Arcanum12th Telegram bot as an electronic dream diary that stores dreams,
       keeps statistics, compares a user's dreams with those of other users and shows shared symbols; it says the bot "can
@@ -446,11 +545,13 @@ statements:
       manipulation devices".
     status: stated
     external: caveat
-    say_en: According to the explainers, the 2023 Telegram bot stores dreams and shows symbols shared across users.
-    say_ru: По материалам медиа, Telegram-бот 2023 года хранит сны и показывает общие символы у разных пользователей.
+    say_en: According to two 2023 articles on ASRP.media, ASRP's own outlet, the Arcanum12th Telegram bot, which ASRP released
+      in 2023, stores users' dreams and shows symbols shared across users.
+    say_ru: По двум статьям 2023 года на ASRP.media, собственной площадке ASRP, Telegram-бот Arcanum12th, выпущенный ASRP
+      в 2023 году, хранит сны пользователей и показывает общие символы в снах разных людей.
   qualifiers:
     as_of: '2023-09-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: asrp-media-2023-lucid-wave.dream-dictionary-bot@2023-09-20
@@ -459,16 +560,34 @@ statements:
     source:
       source_id: s-46b9950f881fa5b8aefa0af8618157f43d8b2a2a2ee4f083e97b6427bb4a5e36
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-1f25cabcd9e061923af9f1516e3fe92734941b3b068ab20985f5307991ddde90
+    - source_id: s-c3c001a05977d166a790cac9329ae1e617cef6c0a8c9d8d045717ee8a376ed72
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4861c468cf69c58d11b6fe1a132e5f36fdc85b908959d9293698bb018f64e51f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-5247160c2b863b5d32036f9d1be05ae9122ff1848d653ea4b58ca7d895aaaf0c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-08c097905e1fe6ace828d473d4b86a778102dc5b5d51350f6b71a67df4deabcc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -478,7 +597,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotable lines were changed to name the bot, its maker and the outlet, because the
+      earlier wording ("the explainers") could be read as independent coverage; ASRP.media is ASRP''s own outlet. References
+      for both article dates, for the order of the gadget list and for the status of the outlet were added.'
 - id: asrp-media-2023-lucid-wave.market-explainer
   revision: a559727e5aa67b6293f39107ec9ac3f660373e7c4ced4e6aa9339af9e9ceb751
   order:
@@ -530,7 +652,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-2023-lucid-wave.history-explainers
-  revision: 6c6d5389a617b1dd0ba0ed8bb436a3a21f5a8b50712da33bc501f28d39f26452
+  revision: 14684a432cda53fcb0cb2fc03b8a6f6082643d6e1ced54cd870a89ef5dd2faf1
   order:
   - id
   - claim
@@ -546,38 +668,72 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'Four history explainers of September 2023: Freud and LaBerge ("The history of lucid dreaming research", 2023-09-16);
-      "Stephen LaBerge" (2023-09-27: MILD, reality checks, wake-back-to-sleep); Aristotle (2023-09-17); Ibn al-Haytham (2023-09-21).
-      The LaBerge piece says his experiments showed that participants could "communicate with researchers from a state of
-      lucid dreaming", which matches the eye-signal studies.'
+    claim: 'Four history explainers of September 2023 on ASRP.media: Freud and LaBerge ("The History of Lucid Dreaming Research",
+      2023-09-16); Aristotle (2023-09-17); Ibn al-Haytham (2023-09-21); "Stephen LaBerge" (2023-09-27: MILD, reality checks,
+      waking early and going back to sleep). The LaBerge piece says participants of his experiments "were able to freely communicate
+      with researchers from a state of lucid dreaming" and names no study; the abstract of the 1981 paper by LaBerge and co-authors
+      reports something narrower: 5 selected subjects gave signals agreed before sleep.'
     status: stated
     external: caveat
-    say_en: ASRP.media has short history pieces on Freud, LaBerge, Aristotle and Ibn al-Haytham; only the LaBerge and Freud
-      pieces are safe to reuse without re-checking.
-    say_ru: У ASRP.media есть короткие исторические тексты о Фрейде, ЛаБерже, Аристотеле и Ибн аль-Хайсаме; без перепроверки
-      можно использовать только тексты о ЛаБерже и Фрейде.
+    say_en: 'In September 2023 ASRP.media published four short history pieces: on Freud and LaBerge, on Aristotle, on Ibn
+      al-Haytham and on Stephen LaBerge. The LaBerge piece says sleepers could "freely communicate" with researchers; the
+      abstract of the 1981 paper by LaBerge and co-authors reports only signals agreed before sleep, from 5 selected subjects.'
+    say_ru: 'В сентябре 2023 года ASRP.media опубликовало четыре коротких исторических текста: о Фрейде и ЛаБерже, об Аристотеле,
+      об Ибн аль-Хайсаме и о Стивене ЛаБерже. В тексте о ЛаБерже сказано, что спящие могли «свободно общаться» с исследователями;
+      в аннотации статьи ЛаБержа с соавторами 1981 года речь только об условленных до сна сигналах пяти отобранных участников.'
   qualifiers:
     as_of: '2023-09-27'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-2023-lucid-wave.history-explainers@2023-09-27
   measurement: {}
   evidence:
     source:
       source_id: s-ae2b9334116babb5f4a56f6edcbe9b0b0c4006e6721731c3da38264b6bc30c85
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-00036e771eb55ef015a9ae72da3ac39fad46e0ad4df1b853050da3c6dc964512
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e2ec39fd4f19490d38c9c66e2e7aba2ba83daacc512ec12580b3ae4c6b786de1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ead8fe0a9086b49da0935e2e7b21cbe4f646f234afd601a0790b1c5418153a4e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b4e24e3ad5bfaa0d40ba16dd236415e51de4154ebb8da39e94e7b0c66ae1c41b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-6cefb8359668f0b466ced109395c498e21f9147da2ebb293d78d0c48eb4d13b6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c01e487ef9c15aaefd8afaf51fc44e837737a542ed009a46defd038f981ddb6c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -587,7 +743,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Safe to reuse without re-checking" removed (no source); the dropped word "freely" restored
+      in the quotation, and "matches the eye-signal studies" replaced by what the abstract of the 1981 paper reports (pre-agreed
+      signals, 5 selected subjects); references added for the four dates and the paper.'
 - id: asrp-media-2023-lucid-wave.ibn-al-haytham-unverified
   revision: 76777a0d1bd26516847286ab300fbacf70a8903072822c1fd3b135694a6d739a
   order:
@@ -635,7 +794,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-2023-lucid-wave.aristotle-partly-wrong
-  revision: c47325bf3e36d3210ad4513522795f74dc6a738fb618bf6534f9a67108274458
+  revision: 6d84f626ca2d010119b153e32796ab5217089b3dca918746b01b7469889179c4
   order:
   - id
   - claim
@@ -649,11 +808,15 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: The Aristotle explainer attributes to him memory consolidation during sleep, slower regular breathing as a sign
       of restoration, and a named state "enypnion" from which "consciousness can control the course of events". Aristotle's
-      On Dreams does say that a sleeper sometimes perceives that what appears is only a dream; the control claim, the memory-consolidation
-      claim and the Greek title given for On Divination in Sleep are not accurate.
+      On Dreams does say that a sleeper is often aware that what appears is only a dream. The control claim and the memory-consolidation
+      claim were not found in the English texts of On Dreams, On Sleep and Sleeplessness and On Divination in Sleep (searched
+      2026-12-25), and the Greek title the explainer gives for On Divination in Sleep is not the title of that work (Περὶ
+      τῆς καθ᾽ ὕπνον μαντικῆς).
     status: open
     external: 'no'
     say_en: 'Safe to say: Aristotle noted that a sleeper can be aware that what he sees is a dream (On Dreams). Do not reuse
@@ -662,26 +825,54 @@ statements:
       статьи не использовать.'
   qualifiers:
     as_of: '2023-09-17'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-2023-lucid-wave.aristotle-partly-wrong@2023-09-17
   measurement: {}
   evidence:
     source:
       source_id: s-f84c3602fbaf63abd53a7a46763f74ff42da8cb22a3487ec47c804bd8e9fc1eb
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-e3fe0e712da9b7bbf1b4d5c1f651b2a92bec5af1fb2ffddf41edfcb5c22bbe1c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0f72758ecffc288582015313f39fc96d4eb10ed650f5b7b5692cbc3e3224f780
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-71edba84290e4f62080ac95fe7c2a448d27e6dd8a74dbf67bdbf6de22cab4a33
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d6ebd9522cd26f0db138a3eae82e6da0c971be91f551c77f925fe4dd180121b0
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: References to Aristotle''s texts and to the title of the treatise added; ''not accurate''
+      narrowed to what was checked (not found in the three treatises on sleep and dreams); ''sometimes'' → ''often'', as in
+      the translation.'
 - id: asrp-media-2023-lucid-wave.methods-explainer
-  revision: 664030d22e7001b366ee31340a4082ddbde0d6d4d8f9319693b053c09f55a077
+  revision: 988a56e706350b79af1ab8d6eab847e2bf6ecebec250ea6aeeae418469e2b68e
   order:
   - id
   - claim
@@ -697,36 +888,49 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Explainer "Lucid dreams: neurophysiological research methods" (2023-09-14) lists MRI, fNIRS, EMG, fMRI and ECoG
-      with one general sentence each and no references; it ends "in the future, dreams may be prescribed as medicine". The
-      six-life-hacks piece (2023-10-09) repeats its first section twice and recommends reality checks, MILD, meditation and
-      reminder devices.'
+      in one short general paragraph each and gives no references; its conclusion says "in the future, dreams may be prescribed
+      as medicine". The six-life-hacks piece (2023-10-09) prints its first section, "Reality check", twice and recommends
+      reality checks, MILD, meditation and reminder devices.'
     status: stated
     external: 'no'
     say_en: The methods explainer has no references; cite the primary studies instead.
     say_ru: В статье о методах нет ссылок; цитировать первичные исследования.
   qualifiers:
     as_of: '2023-10-09'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-2023-lucid-wave.methods-explainer@2023-10-09
   measurement: {}
   evidence:
     source:
       source_id: s-9ad3e38d3f1f632c4a74e76a51b66ac637b636d9d544c338673ff4c633a9f0f4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-afe116a4c155e00859c25b97d271ca8e803f008ff3cd9ca6b2199cfbfa531079
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-57cdb2f40d031f87a7903981a9a5e0fd150f5070bf7f7b1bb3aa10f5c61c875b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d1cc645bfb22c9b0ec617c61a0d8b32a0f95b30585ed916085d4443ae73aabc4
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -736,9 +940,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "One general sentence each" → one short paragraph each (two or three sentences); "ends"
+      → "its conclusion says", because one more sentence follows; "repeats twice" → "prints twice"; dates now cited.'
 - id: asrp-media-2023-lucid-wave.bylines
-  revision: f125fea9da35d1bb436198766c524b65070cfa00127df3fea3c65fcb1b07c6ba
+  revision: 942217276b9fcd5da7723652a6f888c3565b5b423b6351127041bae718fbf8f2
   order:
   - id
   - claim
@@ -753,19 +959,20 @@ statements:
   - note
   - supersedes
   - origin
+  - also
   assertion:
     claim: 'Public bylines of the 2023 wave: several named ASRP authors and Denis Banchenko (co-author of the Blokhin interview);
-      18 of the 20 pieces are signed "Translation and editing: Mykhailo Kapustin", the Raduga interview "Mikhail Kapustin",
-      and the dream-dictionary explainer carries no translator line.'
+      in the English texts 18 of the 20 pieces are signed "Translation and editing: Mykhailo Kapustin", the Raduga interview
+      "Mikhail Kapustin", and the dream-dictionary explainer carries no translator line.'
     status: proven
     external: caveat
-    say_en: Of 20 pieces in 2023, 18 credit Mykhailo Kapustin for translation and editing, the Raduga interview credits Mikhail
-      Kapustin and the dream dictionary has no translator credit.
-    say_ru: В 18 из 20 текстов 2023 года перевод и редактура подписаны Mykhailo Kapustin, в интервью Радуги — Mikhail Kapustin,
-      в статье о соннике подписи переводчика нет.
+    say_en: In the English texts of the 20 ASRP.media pieces dated 2023, 18 credit Mykhailo Kapustin for translation and editing,
+      the Raduga interview spells the name Mikhail Kapustin, and the dream-dictionary article has no translator credit.
+    say_ru: В английских версиях 20 материалов ASRP.media 2023 года перевод и редактура в 18 случаях подписаны Mykhailo Kapustin,
+      в интервью Радуги имя написано как Mikhail Kapustin, а в статье о соннике подписи переводчика нет.
   qualifiers:
     as_of: '2023-11-06'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: asrp-media-2023-lucid-wave.bylines@2023-11-06
@@ -774,15 +981,36 @@ statements:
     source:
       source_id: s-6db5a4077b19b01d4ed593c5a30d5cbacefdf8ce542d02dc3810604efbe97d4f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-2dc0a523ff26750241d85e17952f1fd0f7eadf04d69c4f2743f3ff24796c46d7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a0d6b3cbb291edd82c48e8b12cb1947a07b53bc08efa6a5b157a5bb47a852d16
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-521014f19b53bad6b0ca75602af40c096e7a2f863b7c8d84aac492303f59c125
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Verifier 2026-11-21: "every piece is signed" was wrong: the Raduga interview spells the name "Mikhail" and the
-      dream-dictionary explainer has no translator line (counted over the 20 2023 folders).'
-checksum: ee90e9c2d28533e5c8c100944c8a3e88511971faf8dc4a0aae9f53befd194a37
+      dream-dictionary explainer has no translator line (counted over the 20 2023 folders). New version 2026-12-25: The count
+      is now limited to the English texts: the Russian text of the Raduga interview is signed "Mykhailo", so there it would
+      be 19 of 20; references for the Raduga and dream-dictionary pieces added.'
+checksum: 301689f539cfb299f0295469e946265145987c8fa4839d56b21f6b08e04da24e

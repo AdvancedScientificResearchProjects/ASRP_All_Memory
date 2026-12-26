@@ -11,15 +11,15 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · r
 
 BCI report is dated 2025-10 in the hub record of the report.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-10 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2025-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/metadata.yaml#L10
-- **Say (EN):** The BCI neural review is dated October 2025.
-- **Говорить (RU):** Обзор по BCI датирован октябрём 2025 г.
+- **Say (EN):** The ASRP Research Hub record dates the BCI neural review October 2025.
+- **Говорить (RU):** В записи исследовательского хаба ASRP обзор по BCI датирован октябрём 2025 г.
 - **Replaces:** `pub-bci-neural-review.dated-2025-10@2025-10`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-pub-bci-neural-review.no-doi"></a>
 <a id="pub-bci-neural-review.no-doi"></a>
@@ -36,7 +36,7 @@ The BCI / Neural Interfaces review is a technical report with no DOI; ResearchGa
 - **State of the source** https://www.researchgate.net/publication/396126506: not checked automatically
 - **Say (EN):** A technical report without a DOI.
 - **Говорить (RU):** Технический отчёт без DOI.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-pub-bci-neural-review.no-own-experiment"></a>
 <a id="pub-bci-neural-review.no-own-experiment"></a>
@@ -45,21 +45,23 @@ The BCI / Neural Interfaces review is a technical report with no DOI; ResearchGa
 
 Not for outside use (status: documented): The BCI review is a technology overview; it contains no ASRP experiment.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: no
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf
 - **Say (EN):** Not for outside use (status: documented): The BCI review is a technology overview; it contains no ASRP experiment.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Обзор BCI — это технологический обзор; экспериментов ASRP в нём нет.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `pub-bci-neural-review.no-own-experiment@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-pub-bci-neural-review.what-it-is"></a>
 <a id="pub-bci-neural-review.what-it-is"></a>
 
 ### `pub-bci-neural-review.what-it-is`
 
-The document is a 184-page Russian-language slide report titled 'Technological review of BCI systems and neural interfaces', issued under the ASRP name with three project leads on the title page. Its content is an overview: why neurointerfaces matter (including a short part on dreams, virtual reality and creativity, pp. 15-26), a market section (pp. 35-45), then device-by-device cards of third-party consumer and research EEG products (among them Muse, NeuroPlay, an implant, OpenBCI, Emotiv, Bitbrain) and, at the end, third-party patent descriptions (the last page describes an Apple earphone-electrode patent application).
+The document is a 184-page Russian-language slide report titled 'Technological review of BCI systems and neural interfaces', issued under the ASRP name with three project leads on the title page. Its content is an overview: why neurointerfaces matter (including a short part on dreams, virtual reality and creativity, pp. 15-26), a market section (pp. 35-45), then device-by-device cards of third-party consumer and research products, mostly EEG (among them Muse, NeuroPlay, an implant, OpenBCI, Emotiv, Bitbrain) and, on the last two pages, one third-party patent description (an Apple earphone-electrode application, US 2023/0225659).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf
 - **Say (EN):** A 184-page ASRP overview, in Russian, of brain-computer interface devices made by other companies.
-- **Говорить (RU):** Обзор ASRP на 184 страницах об устройствах «мозг-компьютер» других производителей.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Говорить (RU):** Обзор ASRP на 184 страницах, на русском языке, об устройствах «мозг-компьютер» других производителей.
+- **Replaces:** `pub-bci-neural-review.what-it-is@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

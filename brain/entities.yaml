@@ -20,6 +20,7 @@
   v1_type: project
   direction: education
   status: active
+  since: 2023
   v1_status: verified
   visibility: public
 - id: arcanum12th-documents
@@ -67,7 +68,9 @@
   origin: agent:bio-2026-11-20
   visibility: public
 - id: art-of-dreaming-first-gates-2020
-  name: Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…
+  name: Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture fragments on the school
+    hub
+  name_ru: Курс «Искусство сновиденья — Первые врата» (2020-06-27 — 2020-08-08) и фрагменты его лекций
   kind: work
   direction: education
   status: closed
@@ -76,7 +79,7 @@
   visibility: public
 - id: artifacts
   name: 'Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course)'
-  name_ru: 'Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины — производство и использование'
+  name_ru: 'Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины (курс школы; лекции 2020 года и репозиторий artifacts-course 2026 года)'
   kind: work
   direction: education
   status: active
@@ -84,7 +87,7 @@
   v1_status: draft
   visibility: public
 - id: artifacts-lecture-2020-03-22
-  name: Telegra.ph lecture "Artifacts, creation and use" (2020-03-22; author not conclusively…
+  name: Telegra.ph lecture "Artifacts, creation and use" (2020-03-22; author not conclusively verified)
   kind: work
   direction: education
   status: unknown
@@ -169,7 +172,7 @@
   visibility: public
 - id: asrp-fashion
   name: ASRP.fashion
-  name_ru: ASRP.fashion — живые биосовместимые ткани
+  name_ru: ASRP.fashion
   aliases:
   - ASRP Fashion
   - ASRP.fashion
@@ -189,6 +192,7 @@
   visibility: public
 - id: asrp-llc-florida
   name: ASRP LLC (Florida)
+  name_ru: ASRP LLC (Флорида)
   aliases:
   - ASRP LLC
   - Advanced Scientific Research Projects LLC
@@ -222,6 +226,7 @@
   visibility: public
 - id: asrp-media-2023-lucid-wave
   name: ASRP.media lucid-dreaming article wave (20 articles dated 2023-03-10 .. 2023-11-06)
+  name_ru: Серия статей ASRP.media об осознанных снах (20 статей, 2023-03-10 — 2023-11-06)
   kind: work
   direction: school-media-journal
   status: active
@@ -344,8 +349,10 @@
   origin: agent:2026-11-20
   visibility: public
 - id: asrp-press
-  name: 'Press corpus about ASRP (asrp.press: outside press pieces 2021-2024; knowledge corner `press`)'
-  name_ru: 'Корпус прессы об ASRP (asrp.press: публикации сторонних изданий 2021-2024; уголок знаний `press`)'
+  name: 'ASRP press archive (asrp.press: pieces by other outlets and ASRP''s own publications, 2021-2026; knowledge corner
+    `press`)'
+  name_ru: 'Архив прессы ASRP (asrp.press: материалы других изданий и собственные публикации ASRP, 2021-2026; уголок знаний
+    `press`)'
   aliases:
   - asrp.press
   - press corner
@@ -354,13 +361,13 @@
   kind: work
   direction: school-media-journal
   status: active
-  since: null
+  since: '2021-08-10'
   home: pages/projects/asrp-press.md
   origin: agent:2026-12-09
   visibility: public
 - id: asrp-science
-  name: ASRP.science
-  name_ru: ASRP.science — журнал (self-published; peer review не задокументирован)
+  name: ASRP.science — ASRP's journal (self-published; peer review not documented)
+  name_ru: ASRP.science — собственный журнал ASRP (издаёт сама ASRP; рецензирование не задокументировано)
   aliases:
   - ASRP Science
   - ASRP.science
@@ -402,6 +409,9 @@
   direction: media
   status: active
   v1_status: verified
+  folded:
+  - gitex-ai-central-asia-2026
+  - traktor-camp-6
   visibility: public
 - id: asrp-too-pnir-kazakhstan
   name: ASRP ТОО ПНИР (Kazakhstan)
@@ -414,6 +424,7 @@
   v1_type: legal-entity
   status: unknown
   ids: {}
+  since: '2024-01-27'
   v1_status: verified
   visibility: public
 - id: asrp-trademark-kz-94456
@@ -453,7 +464,7 @@
   note: Media piece that cites the GMS/GFS whitepaper and describes a mental object attached to a physical carrier (canvas).
   visibility: public
 - id: assembly-point-lecture-2020
-  name: Banchenko D., 'Assembly point' lecture, Arcanum12th course on the art of dreaming…
+  name: Banchenko D., 'Assembly point' lecture, Arcanum12th course on the art of dreaming (2020-11-07)
   name_ru: Банченко Д., лекция «Точка Сборки», курс «Искусство сновиденья», Arcanum12th (2020-11-07)
   aliases:
   - Assemblage Point lecture
@@ -464,11 +475,13 @@
   origin: fill:G2
   visibility: public
 - id: astanahub-asrp-blog-posts
-  name: Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research")
-  name_ru: Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»)
+  name: Astana Hub blog posts by ASRP (BCI overview; "From pet project to scientific research"; AI and lucid dreams; Berlin
+    hackathon)
+  name_ru: Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»; ИИ и осознанные сновидения;
+    хакатон в Берлине)
   kind: work
   direction: school-media-journal
-  status: unknown
+  status: active
   since: null
   origin: agent:2026-11-21
   visibility: public
@@ -505,12 +518,17 @@
 - id: banchenko-market
   name: Banchenko-Market (concept)
   name_ru: Banchenko-Market (концепция)
+  aliases:
+  - Banchenko-Market
+  - Banchenko Market
+  - Банченко-Маркет
+  - рынок Банченко
   kind: concept
   status: unknown
   since: null
   visibility: public
 - id: banchenko-tarot-book-2018
-  name: Banchenko D., Brief course on Tarot card reading for beginners (2018, ISBN…
+  name: Banchenko D., Brief course on Tarot card reading for beginners (ISBN 9785532081147)
   kind: work
   direction: education
   status: active
@@ -519,7 +537,7 @@
   visibility: public
 - id: banchenko-tarot-copyright
   name: Banchenko tarot book/course copyright TXu 2-122-428
-  name_ru: Авторское право US на курс/книгу по Таро (TXu 2-122-428)
+  name_ru: Авторское право US на курс/книгу по Таро, TXu 2-122-428
   aliases:
   - TXu 2-122-428
   - TXu 2–122–428
@@ -530,6 +548,7 @@
   status: unknown
   ids:
     us_copyright: TXu002122428
+  since: '2018-10-23'
   v1_status: draft
   visibility: public
 - id: blokhin-dreaming-cell
@@ -609,7 +628,7 @@
   direction: consciousness-dreams
   status: active
   ids: {}
-  since: 2025
+  since: '2024-07-04'
   visibility: public
 - id: breathing-practices
   name: Breathing practices (course repo breathing-practices-course, draft)
@@ -622,6 +641,7 @@
   visibility: public
 - id: channel-19-21-taxonomy
   name: Channel-19 / Channel-21 taxonomy
+  name_ru: Классификация каналов 19 и 21
   aliases:
   - CH17
   - CH19
@@ -660,6 +680,7 @@
   visibility: public
 - id: copyright-txu002114560
   name: US Copyright TXu002114560 - Global Foresight System
+  name_ru: Регистрация авторского права США TXu002114560 — Global Foresight System
   kind: ip-record
   direction: null
   status: active
@@ -669,6 +690,7 @@
   visibility: public
 - id: copyright-txu002116250
   name: US Copyright TXu002116250 - Body Food System
+  name_ru: Регистрация авторского права США TXu002116250 — Body Food System
   kind: ip-record
   direction: null
   status: active
@@ -678,6 +700,7 @@
   visibility: public
 - id: copyright-vau001586295
   name: US Copyright VAu001586295 - Bearer of Souls (painting)
+  name_ru: Регистрация авторского права США VAu001586295 — Bearer of Souls (картина)
   kind: ip-record
   direction: null
   status: active
@@ -746,20 +769,12 @@
   v1_status: verified
   visibility: public
 - id: doe-los-alamos
-  name: DoE / Los Alamos — first-reader event
+  name: 'DoE / Los Alamos: claimed first-reader event (no source found)'
   kind: event
   v1_type: outreach
   direction: rnd
   status: unknown
   v1_status: external-unverified
-  visibility: public
-- id: dohoo
-  name: DOHOO — multi-platform publisher class
-  kind: method
-  v1_type: tooling-class
-  direction: media
-  status: unknown
-  v1_status: verified
   visibility: public
 - id: drift-patent
   name: ASRP.drift patent application (Kazakhstan)
@@ -818,19 +833,16 @@
   name: 'Era 2017-2019: founding and first copyrights'
   name_ru: 'Эра 2017-2019: основание и первые копирайты'
   kind: era
-  status: unknown
+  status: closed
   since: '2017'
-  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
-    does not show a school milestone).
   visibility: public
 - id: era-2020-school
   name: 'Era 2020-2022: Banchenko''s courses on dreaming and artifacts; first press columns'
   name_ru: 'Эпоха 2020-2022: курсы Банченко по сновидениям и артефактам; первые колонки в прессе'
   kind: era
   status: closed
-  since: '2020-06-27'
+  since: '2020-02-07'
   aliases:
-  - 'Era 2020-2021: esoteric school content'
   - era-2020-school-of-magic
   folded:
   - era-2020-school-of-magic
@@ -841,10 +853,8 @@
   name: 'Era 2023: dream research and first publications'
   name_ru: 'Эра 2023: исследования снов и первые публикации'
   kind: era
-  status: unknown
+  status: closed
   since: '2023'
-  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
-    does not show a school milestone).
   visibility: public
 - id: era-2024-kz
   name: 'Era 2024: Kazakhstan entity, media licence'
@@ -852,8 +862,6 @@
   kind: era
   status: unknown
   since: '2024'
-  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
-    does not show a school milestone).
   visibility: public
 - id: era-2025-patents
   name: 'Era 2025: patent filings, accreditations, LLC reinstatement'
@@ -861,8 +869,6 @@
   kind: era
   status: unknown
   since: '2025'
-  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
-    does not show a school milestone).
   visibility: public
 - id: era-2026-studies
   name: 'Era 2026: hyperbolic-field studies, self-published journal'
@@ -870,8 +876,6 @@
   kind: era
   status: unknown
   since: '2026'
-  desc: Era neuron created from the chronology; chronology has no entries for 2020-2022 (so no 2020-school era; the chronology
-    does not show a school milestone).
   visibility: public
 - id: extrasensory
   name: 'Neuroengineering: metaphysical activation of extrasensory perception (school course; repo ASRP_Arcanum12th_Extrasensory_Course)'
@@ -953,21 +957,9 @@
     kz_patent: KZ 2025/1096.1
   v1_status: verified
   visibility: public
-- id: gitex-ai-central-asia-2026
-  name: GITEX AI Central Asia & Caucasus (4–5 May 2026, Almaty)
-  name_ru: GITEX AI Central Asia & Caucasus (4–5 мая 2026, Алматы)
-  aliases:
-  - GITEX AI Central Asia
-  - GITEX AI Central Asia & Caucasus
-  kind: event
-  v1_type: event
-  direction: media
-  status: unknown
-  v1_status: draft
-  visibility: public
 - id: global-forecasting-system
-  name: GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ
-  name_ru: GLOBAL FORECASTING SYSTEM STUDY / ИССЛЕДОВАНИЕ ГЛОБАЛЬНОЙ СИСТЕМЫ ПРОГНОЗИРОВАНИЯ
+  name: Global Forecasting System Study
+  name_ru: Исследование глобальной системы прогнозирования (GFS)
   kind: study
   status: planned
   v1_status: draft
@@ -1008,7 +1000,8 @@
   visibility: public
 - id: hyperbolic-agricultural
   name: Hyperbolic_Field_Agricultural_Study
-  name_ru: Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)
+  name_ru: 'Hyperbolic_Field_Agricultural_Study — агро-исследование: план рандомизированного опыта и предварительные пилотные
+    данные'
   aliases:
   - HFAS
   - Hyperbolic Field Agricultural
@@ -1067,14 +1060,12 @@
   home: pages/directions/hyperbolic-field.md
   visibility: public
 - id: hyperbolic-field-theory
-  name: Hyperbolic field (H-field) theory
+  name: Hyperbolic field theory (H-field)
   name_ru: Теория гиперболического поля (H-поле)
   aliases:
   - H-field
   - H-field theory
   - H-поле
-  - Hyperbolic field (H-field
-  - Pavlov–Kokarev
   - hyperbolic fields
   - гиперболических полей
   - гиперболического поля
@@ -1086,7 +1077,7 @@
   visibility: public
 - id: hyperbolic-fish-caviar
   name: Hyperbolic Field Fish Caviar Study
-  name_ru: Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)
+  name_ru: Hyperbolic Field Fish Caviar Study — икра рыбы
   aliases:
   - Hyperbolic Field Fish Caviar Study
   - fish caviar
@@ -1099,7 +1090,7 @@
   visibility: public
 - id: hyperbolic-plants
   name: Hyperbolic Field Plants Study
-  name_ru: Hyperbolic Field Plants Study — растения (OSF)
+  name_ru: Hyperbolic Field Plants Study — растения
   aliases:
   - Hyperbolic Field Plants Study
   kind: project
@@ -1110,8 +1101,8 @@
   home: pages/projects/hyperbolic-plants.md
   visibility: public
 - id: hyperbolic-platform
-  name: Hyperbolic Field Platform Study / Исследование платформы гиперболических полей
-  name_ru: Hyperbolic Field Platform Study / Исследование платформы гиперболических полей
+  name: Hyperbolic Field Platform Study
+  name_ru: Исследование платформы гиперболических полей
   kind: study
   status: planned
   v1_status: draft
@@ -1235,6 +1226,7 @@
   visibility: public
 - id: jinr-dubna
   name: JINR Dubna
+  name_ru: ОИЯИ, Дубна
   aliases:
   - Dubna
   - JINR
@@ -1280,7 +1272,7 @@
   visibility: public
 - id: kokarev-pavlov-book
   name: Kokarev S.S., Pavlov D.G. - Geometry and Physics of Two-Dimensional Algebras (2022-2024)
-  name_ru: Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр
+  name_ru: Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр (2022-2024)
   aliases:
   - book-pavlov
   kind: work
@@ -1291,7 +1283,7 @@
   visibility: public
 - id: kz-media-license
   name: KZ media license KZ20VPY00087939 (2024-02-21)
-  name_ru: Медиа-лицензия РК KZ20VPY00087939
+  name_ru: Медиа-лицензия РК KZ20VPY00087939 (2024-02-21)
   aliases:
   - KZ20VPY00087939
   - Media License No. KZ20VPY00087939
@@ -1313,15 +1305,16 @@
   folded:
   - linkedin-asrp-second-company
 - id: lucid-dreams
-  name: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…'
-  name_ru: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики…'
+  name: 'Lucid Dreams: The First Transcendental Gates of Oneirology and Oneirohermeneutics'
+  name_ru: 'Осознанные Сновидения: Первые Трансцендентальные Врата Онейрологии и Онейрогерменевтики'
   kind: work
   direction: education
-  status: unknown
+  status: active
   v1_status: draft
   visibility: public
 - id: market-of-magic-lecture-2020
   name: '"Closed Market of Artifacts" - fragment of the Artifacts course (2020-10-21)'
+  name_ru: «Закрытый рынок артефактов» — фрагмент курса «Артефакты» (2020-10-21)
   kind: work
   direction: education
   status: active
@@ -1352,8 +1345,8 @@
   origin: fill:G4
   visibility: public
 - id: media-to-school-to-journal
-  name: 'Flow: one account across media, school and journal (claim)'
-  name_ru: 'Поток: один аккаунт для медиа, школы и журнала (заявление)'
+  name: 'Flow: media, school and journal'
+  name_ru: 'Поток: медиа, школа и журнал'
   kind: flow
   direction: school-media-journal
   status: unknown
@@ -1363,6 +1356,7 @@
   visibility: public
 - id: medium-cto-blog
   name: Medium (CTO engineering blog)
+  name_ru: Medium — инженерный блог технического директора
   kind: channel
   direction: media
   status: unknown
@@ -1379,6 +1373,7 @@
   visibility: public
 - id: medium-planned
   name: Medium (planned per-project)
+  name_ru: Medium — публикации по проектам (в планах)
   kind: channel
   v1_type: channel
   direction: media
@@ -1488,7 +1483,8 @@
   origin: sleep:B1
   visibility: public
 - id: pavlov-kokarev-2012-h-field-article
-  name: Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of…
+  name: Pavlov D.G., Kokarev S.S., Panchelyuga M.S., Panchelyuga V.A., "Exploratory studies of spatio-temporal effects of
+    the so-called hyperbolic, or H-field", Space and Time, 2012, (4)
   kind: work
   direction: hyperbolic-field
   status: unknown
@@ -1497,19 +1493,14 @@
   visibility: public
 - id: pinterest-boards-planned
   name: Pinterest boards (planned)
+  name_ru: Доски Pinterest (в планах)
   kind: channel
   v1_type: channel
   direction: media
   status: planned
   v1_status: verified
-  visibility: public
-- id: pinterest-hourly-automation
-  name: Pinterest hourly-automation — SEO discovery class
-  kind: method
-  v1_type: tooling-class
-  direction: media
-  status: unknown
-  v1_status: verified
+  folded:
+  - pinterest-hourly-automation
   visibility: public
 - id: portfolio
   name: ASRP project portfolio (the 18 projects on asrp.tech/projects)
@@ -1551,7 +1542,8 @@
   origin: agent:2026-11-20
   visibility: public
 - id: press-2022-01-25-fund-lucid-dream-research
-  name: Banchenko, "What motivates the wealthy and influential to fund research on lucid…
+  name: Banchenko, "What Motivates the Wealthy and Influential to Fund Research on Lucid Dreaming?", digital-report.ru, 2022-01-25
+  name_ru: Банченко Д., эссе о финансировании исследований осознанных снов, digital-report.ru, 2022-01-25
   kind: work
   direction: consciousness-dreams
   status: active
@@ -1579,6 +1571,7 @@
   visibility: public
 - id: press-2023-06-16-tproger-ai-lucid-dreams
   name: Kapustin, "How AI helps to study lucid dreaming", tproger.ru, 2023-06-16
+  name_ru: Капустин, «Как ИИ помогает изучать осознанные сновидения», tproger.ru, 2023-06-16
   kind: work
   direction: consciousness-dreams
   status: active
@@ -1586,7 +1579,8 @@
   origin: sleep:B1
   visibility: public
 - id: press-2024-06-10-economy-of-dreams
-  name: '"The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,…'
+  name: '"The Economy of Dreams. How do our dreams influence global markets?", AiF Samara, 2024-06-10'
+  name_ru: «Экономика сновидений», интервью с Денисом Банченко, «АиФ-Самара», 2024-06-10
   kind: work
   direction: consciousness-dreams
   status: active
@@ -1658,9 +1652,10 @@
   kind: work
   v1_type: publication
   direction: science
-  status: unknown
+  status: active
   ids:
     doi: 10.31219/osf.io/3k7tn
+  since: '2024-06-27'
   v1_status: draft
   visibility: public
 - id: pub-banchenko-market
@@ -1668,17 +1663,14 @@
   name_ru: Banchenko-Market — финансирование фундаментальной науки на блокчейне
   aliases:
   - 10.55186/2413046X_2023_8_8_414
-  - Banchenko Market
-  - Banchenko-Market
   - banchenko-market-nft-funding
-  - Банченко-Маркет
-  - рынок Банченко
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     doi: 10.55186/2413046X_2023_8_8_414
     registry_url: https://www.researchgate.net/publication/378492156
+  since: '2023-08-21'
   v1_status: verified
   home: pages/projects/pub-banchenko-market.md
   visibility: public
@@ -1692,9 +1684,10 @@
   - bci-systems-and-neural-interfaces-review
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     registry_url: https://www.researchgate.net/publication/396126506
+  since: 2025
   v1_status: verified
   visibility: public
 - id: pub-chrono-regulatory
@@ -1707,15 +1700,16 @@
   kind: work
   v1_type: publication
   direction: rnd
-  status: unknown
+  status: active
   ids:
     doi: 10.66082/asrp-2026-003
+  since: '2026-07-19'
   v1_status: draft
   home: pages/projects/pub-chrono-regulatory.md
   visibility: public
 - id: pub-dream-synchronisation
   name: Banchenko's Mnemonic Dream Synchronization Method (Blokhin Cell Concept)
-  name_ru: Метод мнемонической синхронизации сновидений Банченко
+  name_ru: Метод мнемонической синхронизации сновидений Банченко (концепция ячейки Блохина)
   aliases:
   - 10.33140/IIMJ.02.01.06
   - Dream Synchronization
@@ -1726,15 +1720,16 @@
   - синхронизация сновидений
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     doi: 10.33140/IIMJ.02.01.06
     registry_url: https://www.researchgate.net/publication/378492219
+  since: '2024-01-29'
   v1_status: verified
   visibility: public
 - id: pub-forecasting-banchenko-technology
   name: Forecasting Social, Geopolitical and Economic Events — Banchenko-Technology
-  name_ru: Прогнозирование социально-геополитических событий — Banchenko-Technology
+  name_ru: Прогнозирование социальных, геополитических и экономических событий — Banchenko-Technology
   aliases:
   - 10.33425/2690-8077.1119
   - Banchenko Technology
@@ -1743,25 +1738,27 @@
   - Банченко-технолог
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     doi: 10.33425/2690-8077.1119
     registry_url: https://www.researchgate.net/publication/381995064
+  since: '2024-07-04'
   v1_status: verified
   visibility: public
 - id: pub-gms-gfs-whitepaper
   name: Technological Transformations — GMS / GFS architectural whitepaper
-  name_ru: Архитектурная статья GMS / GFS
+  name_ru: Technological Transformations — архитектурная статья GMS / GFS
   aliases:
   - 10.33140/JIBF.03.01.03
   - Technological Transformations
   - gms-gfs-architectural-whitepaper
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     doi: 10.33140/JIBF.03.01.03
     registry_url: https://www.researchgate.net/publication/388438082
+  since: '2025-01-23'
   v1_status: verified
   visibility: public
 - id: pub-grivtsova-stress
@@ -1774,25 +1771,27 @@
   - Диагностика стресса по методу Гривцовой
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     doi: 10.58372/2835-6276.1206
     registry_url: https://www.researchgate.net/publication/394039715
+  since: '2024-09-05'
   v1_status: verified
   home: pages/projects/pub-grivtsova-stress.md
   visibility: public
 - id: pub-inspira-x-validation
-  name: Inspira-X Clinical Validation — Methodology for Correcting Breathing Patterns via…
+  name: 'Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback (article)'
   name_ru: Inspira-X — клиническая валидация (статья)
   aliases:
   - 10.66082/asrp-2026-001
   - Clinical Validation of Inspira-X
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     doi: 10.66082/asrp-2026-001
     registry_url: https://www.researchgate.net/publication/404163473
+  since: '2026-04-11'
   v1_status: verified
   visibility: public
 - id: pub-lucid-dreaming-induction
@@ -1805,10 +1804,11 @@
   - Индукция осознанных сновидений
   kind: work
   v1_type: publication
-  status: unknown
+  status: active
   ids:
     doi: 10.15761/JBN.1000134
     registry_url: https://www.researchgate.net/publication/370913525
+  since: '2023-03-24'
   v1_status: verified
   visibility: public
 - id: pub-reincarnation
@@ -1820,15 +1820,16 @@
   kind: work
   v1_type: publication
   direction: science
-  status: unknown
+  status: active
   ids:
     doi: 10.66082/asrp-2026-002
+  since: '2026-05-17'
   v1_status: draft
   home: pages/projects/pub-reincarnation.md
   visibility: public
 - id: public-claims
   name: 'Flow: ASRP''s public claims to outside audiences (register)'
-  name_ru: 'Поток: публичные заявления ASRP (реестр)'
+  name_ru: 'Поток: публичные заявления ASRP для внешней аудитории (реестр)'
   aliases:
   - public claims register
   - реестр публичных заявлений
@@ -1840,12 +1841,12 @@
   visibility: public
 - id: qtdsa
   name: QTDSA — Quantum-Grade Time Deviation Sensor Array
-  name_ru: QTDSA — массив датчиков отклонения времени
+  name_ru: QTDSA (Quantum-Grade Time Deviation Sensor Array) — массив датчиков отклонения времени
   aliases:
   - QTDSA
-  - Quantum Time Deviation Sensor Array (прежний заголовок README до 2026-07)
+  - Quantum Time Deviation Sensor Array
   - Quantum-Grade Time Deviation Sensor Array
-  - qtdsa-quantum-time-deviation-sensor-array (прежнее планируемое имя репо)
+  - qtdsa-quantum-time-deviation-sensor-array
   kind: project
   v1_type: project
   direction: rnd
@@ -1854,6 +1855,8 @@
   v1_extra:
   - maps/studies/qtdsa.md
   home: pages/projects/qtdsa.md
+  note: '"Quantum Time Deviation Sensor Array" was the README title until 2026-07-18; qtdsa-quantum-time-deviation-sensor-array
+    was the planned repository name, removed the same day.'
   visibility: public
 - id: quantum-resistant-ledger
   name: Quantum Resistant Ledger (QRL)
@@ -1980,13 +1983,14 @@
   origin: agent:2026-11-20
   visibility: public
 - id: ref-hameroff-penrose-2014-orch-or
-  name: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev.…
+  name: 'Hameroff & Penrose, "Consciousness in the universe: A review of the ''Orch OR'' theory", Phys. Life Rev. 11(1):39-78,
+    2014'
   kind: work
   direction: null
   status: active
   ids:
     doi: 10.1016/j.plrev.2013.08.002
-  since: null
+  since: 2014
   visibility: public
 - id: ref-jain-mills-2010-biofield
   name: 'Jain & Mills, "Biofield Therapies: Helpful or Full of Hype? A Best Evidence Synthesis", Int. J. Behav. Med. 17(1):1-16,
@@ -2070,7 +2074,7 @@
   status: active
   ids:
     doi: 10.1017/S0140525X00574020
-  since: null
+  since: 2000
   visibility: public
 - id: ref-lai-2012-crystal-eeg
   name: Lai, Liao, Shih & Chen, "EEG power spectrum analysis to the human impact of energy crystal", ICSAI 2012, pp. 143-147
@@ -2202,13 +2206,13 @@
   origin: agent:2026-11-20
   visibility: public
 - id: ref-tononi-2008-iit
-  name: 'Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull.,…'
+  name: 'Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull. 215(3):216-242, 2008'
   kind: work
   direction: null
   status: active
   ids:
     doi: 10.2307/25470707
-  since: null
+  since: 2008
   visibility: public
 - id: ref-voss-2009-lucid-dreaming
   name: 'Voss et al., "Lucid Dreaming: a State of Consciousness...", Sleep 32(9), 2009'
@@ -2217,7 +2221,7 @@
   status: active
   ids:
     doi: 10.1093/sleep/32.9.1191
-  since: null
+  since: 2009
   visibility: public
 - id: ref-wager-atlas-2015-placebo
   name: 'Wager & Atlas, "The neuroscience of placebo effects: connecting context, learning and health", Nat. Rev. Neurosci.
@@ -2260,7 +2264,7 @@
   visibility: public
 - id: robotics
   name: 'Robotics: systems design of robots (course repo robotics-course, draft)'
-  name_ru: Робототехника
+  name_ru: 'Робототехника: системное проектирование роботов (репозиторий курса robotics-course, черновик)'
   kind: work
   direction: education
   status: active
@@ -2313,7 +2317,7 @@
   visibility: public
 - id: school-to-research-participants
   name: 'Flow: school to research participants and data'
-  name_ru: 'Поток: школа — участники исследований и данные'
+  name_ru: 'Поток: от школы к участникам исследований и данным'
   kind: flow
   direction: school-media-journal
   status: unknown
@@ -2382,7 +2386,8 @@
   v1_status: draft
   visibility: public
 - id: stanford-nolan
-  name: Stanford / Nolan Lab — admin handoff (Feb 2026)
+  name: 'Stanford / Nolan Lab: claimed admin handoff, Feb 2026 (not documented)'
+  name_ru: 'Stanford / Nolan Lab: заявленная «admin-передача» (admin handoff), февраль 2026 (не задокументирована)'
   kind: event
   v1_type: outreach
   direction: rnd
@@ -2422,7 +2427,7 @@
   visibility: public
 - id: study-toolchain
   name: Shared study toolchain (providers, figure kit, blind protocol, agent roster)
-  name_ru: Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр…
+  name_ru: Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр агентов)
   aliases:
   - readme-figure-toolchain
   - llm-vision-provider-layer
@@ -2443,7 +2448,7 @@
   origin: agent:bio-2026-11-20
   visibility: public
 - id: taro-app
-  name: TARO, tarot card reference app for Android (2018; rebuilt 2026 as tech.asrp.tarot)
+  name: TARO, tarot card reference app for Android
   name_ru: TARO — справочник по картам Таро, приложение для Android
   aliases:
   - tech.asrp.tarot
@@ -2456,7 +2461,7 @@
   visibility: public
 - id: tarot
   name: Tarot course (12th Arcanum school; platform course and repo tarot-course)
-  name_ru: Курс по технологии взаимодействия и синергии в системе Таро как области исследования
+  name_ru: Курс по Таро (школа Arcanum12th; курс на платформе и репозиторий tarot-course)
   kind: work
   direction: education
   status: active
@@ -2468,7 +2473,7 @@
   direction: media
   status: dormant
   ids: {}
-  since: 2023-04
+  since: '2023-02-14'
   visibility: public
 - id: telegram-asrptech
   name: Telegram @ASRPtech
@@ -2480,6 +2485,8 @@
   visibility: public
 - id: telegram-electronics-md
   name: Telegram @electronics_MD
+  aliases:
+  - Enigma
   kind: channel
   v1_type: channel
   direction: media
@@ -2488,6 +2495,7 @@
   visibility: public
 - id: temporal-desynchronization
   name: Temporal-desynchronization hypothesis
+  name_ru: Гипотеза временной десинхронизации
   aliases:
   - temporal desynchronisation
   - temporal desynchronization
@@ -2508,21 +2516,22 @@
   visibility: public
 - id: theta-hackathon-berlin
   name: Theta Network Hackathon — Berlin
+  name_ru: Хакатон Theta Network, Берлин
   aliases:
   - Theta EuroCon
-  - Theta Network
   - Theta hackathon
   kind: event
   v1_type: event
   direction: rnd
-  status: unknown
+  status: closed
+  since: '2025-09-07'
   v1_status: verified
   visibility: public
 - id: three-dimensional-time
-  name: Three-Dimensional Time framework
+  name: Three-Dimensional Time framework by Kletetschka
+  name_ru: Модель трёхмерного времени Kletetschka
   aliases:
   - 3D-Time
-  - Kletetschka
   - Three-Dimensional Time
   - three-dimensional time
   - трёхмерное время
@@ -2582,21 +2591,9 @@
   since: '2026-01-26'
   origin: sleep:B1
   visibility: public
-- id: traktor-camp-6
-  name: Traktor CAMP 6 (5–7 June 2026, Moldova)
-  name_ru: Traktor CAMP 6 (5–7 июня 2026, Молдова)
-  aliases:
-  - Traktor CAMP
-  - Traktor CAMP 6
-  kind: event
-  v1_type: event
-  direction: media
-  status: unknown
-  v1_status: draft
-  visibility: public
 - id: uap
   name: UAP direction (unidentified aerial phenomena)
-  name_ru: Направление UAP (неопознанные аномальные явления)
+  name_ru: Направление UAP (неопознанные воздушные явления)
   aliases:
   - UAP
   - НЛО
@@ -2662,6 +2659,7 @@
   visibility: public
 - id: udemy-denis-banchenko
   name: Udemy instructor profile denis-banchenko
+  name_ru: Udemy — профиль преподавателя denis-banchenko
   kind: channel
   direction: education
   status: unknown
@@ -2679,23 +2677,21 @@
   since: 2018
   visibility: public
 - id: uspto-copyright-office
-  name: USPTO / U.S. Copyright Office
+  name: U.S. Copyright Office
   aliases:
   - U.S. Copyright Office
-  - US Copyright
   - Бюро по авторским правам США
   kind: organization
   v1_type: institution
   direction: science
   status: unknown
   v1_status: verified
+  note: The U.S. Patent and Trademark Office (USPTO) is a separate office; the id keeps the earlier combined name.
   visibility: public
 - id: vadim-chernobrov
   name: Vadim Chernobrov
   aliases:
   - Chernobrov
-  - Kosmopoisk
-  - Космопоиск
   - Чернобров
   kind: person
   v1_type: person·external
@@ -2720,14 +2716,18 @@
   visibility: public
 - id: vidrush
   name: Vidrush — AI production class
+  name_ru: Vidrush — класс инструментов для производства материалов с ИИ
   kind: method
   v1_type: tooling-class
   direction: media
   status: unknown
   v1_status: verified
+  folded:
+  - dohoo
   visibility: public
 - id: vk-planned
   name: VK (planned)
+  name_ru: VK (в планах)
   kind: channel
   v1_type: channel
   direction: media

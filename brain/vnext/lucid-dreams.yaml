@@ -9,15 +9,17 @@ metadata:
   visibility: public
 sources:
   s-66995579ae177d58c8c1268492f16ab7ae0d2d49be66d893a25366187f9b05fd: ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:6
+  s-b6e5d0e0c417984d8b6a4a1a082cd7b6df0d9b519880e26bad9d790c0eb59422: ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:6-8
   s-e5893e1362e3e821f75799a7e365484928817801fcedf61066fe8f3438fa66d7: ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:10
   s-f557ba83effef0711f019b29707fcce45c16b2e4c7eace732539e79a3caf262e: ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:59
   s-b7165455e10c55fd2c0d40099ebf32975278d96d0a5a91050295b5f6a965f808: ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:62
   s-fbdffe1fcb9deb4eaf5388a37c23ec5c5566df2ee4f95158eda1680e78a98e39: ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:39
   s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
-  s-a958c622fa3cdaa2727352d8f4b61fc72c70808b46f426bf1bcd7cb8758ba807: ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:31
+  s-6cfc60ba0eb4ef333aba39654651fa9f3135f9119ae674f3f2c953d76f30bbab: ext/ASRP_Courses_Catalog/metadata.yaml:77-80
+  s-b9443d9a37d992ecd21e927bf6d2f1f7983b35dc2156b2f08083768346393558: ext/ASRP_Courses_Catalog/metadata.yaml:82-85
 statements:
 - id: lucid-dreams.public-catalog-entry-2026-12-21
-  revision: d67260ae89889798978749ce89e9d293c74a7deb4bd4f16ad4a1f90c31259ba6
+  revision: 4e6f84c7b86905c83326cd75f0ae6ca2b37664593b73c5f9376998d107e05857
   order:
   - id
   - claim
@@ -32,68 +34,82 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: 'ASRP_Courses_Catalog lists the course "Lucid Dreams (full title on the school site)" as on sale on the Arcanum12th
       school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric and health); per the school page
       it is a multi-module programme (10 modules, 56 lessons).'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (10 modules); details and purchase on
-      the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method,
-      and is not medical advice.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (10 модулей); подробности и покупка - на сайте школы.
-      Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод; это не медицинская рекомендация.
+    say_en: As of 21 Dec 2026 the Lucid Dreams course is on sale on the Arcanum12th school website (10 modules); details and
+      purchase on the school site. The ASRP course catalog describes it as practice, tradition and the author's approach of
+      the school, not a scientifically confirmed method, and as educational content, not medical advice.
+    say_ru: На 21.12.2026 курс «Осознанные сновидения» продаётся на сайте школы Arcanum12th (10 модулей); подробности и покупка
+      - на сайте школы. Каталог курсов ASRP описывает его как практику, традицию и авторский подход школы, а не научно подтверждённый
+      метод, и как образовательный материал, а не медицинскую рекомендацию.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: lucid-dreams.public-catalog-entry-2026-12-21@2026-12-21
   measurement: {}
   evidence:
     source:
       source_id: s-66995579ae177d58c8c1268492f16ab7ae0d2d49be66d893a25366187f9b05fd
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
     also:
+    - source_id: s-b6e5d0e0c417984d8b6a4a1a082cd7b6df0d9b519880e26bad9d790c0eb59422
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
     - source_id: s-e5893e1362e3e821f75799a7e365484928817801fcedf61066fe8f3438fa66d7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-f557ba83effef0711f019b29707fcce45c16b2e4c7eace732539e79a3caf262e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-b7165455e10c55fd2c0d40099ebf32975278d96d0a5a91050295b5f6a965f808
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-fbdffe1fcb9deb4eaf5388a37c23ec5c5566df2ee4f95158eda1680e78a98e39
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-    - source_id: s-a958c622fa3cdaa2727352d8f4b61fc72c70808b46f426bf1bcd7cb8758ba807
+    - source_id: s-6cfc60ba0eb4ef333aba39654651fa9f3135f9119ae674f3f2c953d76f30bbab
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b9443d9a37d992ecd21e927bf6d2f1f7983b35dc2156b2f08083768346393558
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -101,5 +117,12 @@ statements:
   extensions:
     note: 'New version 2026-12-21 (round 4 narrowing): health frame: "not medical advice" added to both languages. Review
       fixes (PR #89): also catalog :31 (audience note, not medical advice); same-day re-edit of a version created today: supersedes
-      left empty. pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 607b2b03e9c40267279811ddc1de8d2902b41d14edc9e4c4168008d96735974a
+      left empty. pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25:
+      The course is now named in say_en/say_ru; pointer CHANGELOG.md:31 (blank line) -> :36; source line 6 -> 6-8 (status,
+      group, frame); metadata.yaml:77 and :82 added for "not a scientifically confirmed method" and "not medical advice".
+      Also: say_en and say_ru now name the ASRP course catalog as the author of the words "not a scientifically confirmed
+      method" and "not medical advice"; no such words were found on the school course page (EN and RU, checked 2026-12-26).
+      lucid-dreams.yaml:31 (audience) removed; metadata.yaml:77 -> 77-80 and :82 -> 82-85, so that the Russian wording is
+      covered. The change log reference is line 31.'
+    verified_by: agent:relready-2026-12-25
+checksum: 1b6764f4003db37e91f3a28788abd4fd621c7cd0cdcd2787f06fd15ef26e9589

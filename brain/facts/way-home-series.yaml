@@ -25,62 +25,105 @@ facts:
   supersedes: null
   origin: agent:bio-2026-11-20
 - id: way-home-series.author-byline
-  claim: The text credits the author of the articles (photo and hashtags) as 'Lord Banchenko Denis Yurievich'; the metadata
-    field author_id is empty.
+  claim: 'In parts two, eight and nine a photo caption names the author of the articles as ''Lord Banchenko Denis Yurievich'',
+    and the hashtags include #LordDenisBanchenko; the metadata field author_id is empty.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
-  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:70
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:72
   also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:74
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:78
-  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:62
-  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:72
-  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml:12
-  as_of: '2021-06-08'
-  checked: '2026-11-20'
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:64
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.ru.md:72
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/metadata.yaml:12
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/metadata.yaml:12
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/metadata.yaml:12
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:80
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:66
+  as_of: '2021-06-23'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Photos in the series are credited to Denis Y. Banchenko.
-  say_ru: Фотографии в серии подписаны Денисом Юрьевичем Банченко.
-  supersedes: null
+  say_en: In the series "How I found my way home", photo captions in parts two, eight and nine name Denis Yurievich Banchenko
+    as the author of the articles.
+  say_ru: В серии «Как я нашёл дорогу домой» подписи к фото во второй, восьмой и девятой частях называют автором статей Дениса
+    Юрьевича Банченко.
+  supersedes: way-home-series.author-byline@2021-06-08
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Say_* no longer present the captions as photo credits for the whole series: they name the
+    author of the articles under a photo in parts two, eight and nine; pointers part two :70 → :72, part nine :62 → :64, hashtags
+    added at part two :74. Also: as_of 2021-06-08 (part two) -> 2021-06-23 (part nine, the latest of the three parts named);
+    hashtag pointers added for part eight :80 and part nine :66. New version 2026-12-25: Say_* no longer present the captions
+    as photo credits for the whole series: they name the author of the articles under a photo in parts two, eight and nine;
+    pointers part two :70 → :72, part nine :62 → :64, hashtags added at part two :74. Also: as_of 2021-06-08 (part two) ->
+    2021-06-23 (part nine, the latest of the three parts named); hashtag pointers added for part eight :80 and part nine :66.'
 - id: way-home-series.parts-overview
-  claim: 'Overview of the arc: parts 1-3 the Arecibo message and an alleged reply; part 4 official UK/US government UFO/UAP
-    records; part 5 the author''s childhood encounter; parts 6-7 Area 51 and Bob Lazar; part 8 a 1998 sighting and Soviet-disc
-    claims; part 9 the ''genetic bracelet'' episode; part 10 silicon-based life and Mars; part 10 II background on Cosmopoisk,
-    CAUS and a Soviet popular-science publisher.'
+  claim: 'Overview of the arc: part 1 the Arecibo message and an alleged reply; part 2 the 1962 radio message from Evpatoria
+    and an 1876 book on contact with extraterrestrial civilizations; part 3 the alleged reply and a second pictogram; part
+    4 official UK/US government UFO/UAP records; part 5 the author''s childhood encounter; parts 6-7 Area 51 and Bob Lazar;
+    part 8 a 1998 sighting and Soviet-disc claims; part 9 the ''genetic bracelet'' episode; part 10 silicon-based life and
+    Mars; part 10 II background on Cosmopoisk, CAUS and a Soviet popular-science publisher.'
   status: proven
-  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:55
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:3
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:43
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:3
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:31
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:7
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:13
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:33
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:5
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:9
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:5
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:43
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:9
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:5
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:29
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:1
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:23
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:32
   as_of: '2021-06-30'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: ok
-  say_en: The series moves from interstellar messages, through official UFO records and the author's own sightings, to the
-    author's ideas about other civilizations.
-  say_ru: Серия идёт от межзвёздных сообщений через официальные документы об НЛО и собственные наблюдения автора к его идеям
-    о других цивилизациях.
-  supersedes: null
+  say_en: The series "How I found my way home" moves from interstellar messages, through official UFO records and the author's
+    own sightings, to the author's ideas about other civilizations.
+  say_ru: Серия «Как я нашёл дорогу домой» идёт от межзвёздных сообщений через официальные документы об НЛО и собственные
+    наблюдения автора к его идеям о других цивилизациях.
+  supersedes: way-home-series.parts-overview@2021-06-30
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Part 2 is about the 1962 Evpatoria message and an 1876 book, not the Arecibo message and
+    its alleged reply; source part ten :55 (a navigation link) → part one :3, with references for every part; say_* now name
+    the series.'
 - id: way-home-series.unfinished
-  claim: Part ten ends with the words 'To be continued...'; no later part exists in the document set.
+  claim: The first text of part ten ends with the words 'To be continued...'. The document set also holds 'Part ten Part II',
+    with the same publication date (2021-06-30), and no part after it (as of 2026-12-25).
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:65
-  as_of: '2021-06-30'
-  checked: '2026-12-21'
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
   external: ok
-  say_en: The series was left open-ended after part ten.
-  say_ru: Серия осталась незавершённой после десятой части.
-  supersedes: null
+  say_en: In the series "How I found my way home", part ten ends with "To be continued..."; a second text, "Part ten Part
+    II", has the same date, 30 June 2021. The ASRP document set holds no part after it (as of 25 December 2026).
+  say_ru: В серии «Как я нашёл дорогу домой» десятая часть кончается словами «Продолжение следует…»; второй текст, «часть
+    десятая часть II», имеет ту же дату, 30 июня 2021 года. Более поздних частей в наборе документов ASRP нет (на 25 декабря
+    2026 года).
+  supersedes: way-home-series.unfinished@2021-06-30
   origin: agent:bio-2026-11-20
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/metadata.yaml:17
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/guide/series/how-i-found-my-way-home.md:7
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: "No later part exists" is corrected: the document set also holds "Part ten Part II" of the
+    same date, 2021-06-30, and nothing after it. References to that text and to the series page are added; the date of the
+    fact is moved from 2021-06-30 to 2026-12-25, the day the document set was checked.'
 - id: way-home-series.title-meaning-open
-  claim: No passage explaining what 'my way home' means was found in parts 1-11 of the series (searched 2026-11-20); the title
-    is not elaborated.
+  claim: No passage explaining what 'my way home' means was found in the eleven texts of the series (parts one to ten, part
+    ten in two texts; searched 2026-11-20); the title is not elaborated.
   status: open
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/content.en.md:1-97
   also:
@@ -94,28 +137,48 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:1-66
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten/content.en.md:1-65
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:1-71
-  as_of: '2021-06-09'
-  checked: '2026-12-24'
+  - sources/knowledge/arcanum12th-documents/guide/series/how-i-found-my-way-home.md:7-9
+  as_of: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The text does not say what 'home' refers to in the title.
-  say_ru: В тексте не объясняется, что именно значит «дорога домой» в названии.
-  supersedes: null
+  say_en: In the eleven texts of the series "How I found my way home", searched on 20 November 2026, no passage was found
+    that explains what "my way home" means.
+  say_ru: В одиннадцати текстах серии «Как я нашёл дорогу домой» при поиске 20 ноября 2026 года не найдено места, где объясняется,
+    что значит «дорога домой».
+  supersedes: way-home-series.title-meaning-open@2021-06-09
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The quotes now name the series, the scope and the date of the search; ''parts 1-11'' → eleven
+    texts in ten parts; as_of 2021-06-09 → 2021-06-30, the date of the last text.'
 - id: way-home-series.part2-messaging-history
-  claim: Part two recounts earlier deliberate radio and light-signal proposals (1962 Evpatoria message; an 1876 book by a
-    Russian-Finnish engineer) as precursors to the Arecibo message.
+  claim: 'Part two recounts two episodes earlier than the Arecibo message: the radio transmission of the words ''Peace'',
+    ''Lenin'' and ''USSR'' from Evpatoria in November 1962, which the text calls a precursor to interstellar radio messages
+    while noting that the experiment did not aim to communicate with extraterrestrial civilizations; and an 1876 book by Edvard
+    Neovius, a military engineer born in Helsingfors (now Helsinki), which proposed light signals for contact with possible
+    inhabitants of Mars.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:3
   also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:13
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:31
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:35
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:37
   as_of: '2021-06-08'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Part two gives the history of earlier attempts to signal other worlds.
-  say_ru: Вторая часть излагает историю более ранних попыток послать сигнал другим мирам.
-  supersedes: null
+  say_en: Part two of the series "How I found my way home" tells of the 1962 radio transmission from Evpatoria, which it calls
+    a precursor to interstellar radio messages though not aimed at extraterrestrial civilizations, and of an 1876 book by
+    Edvard Neovius that proposed contacting possible inhabitants of Mars with light signals.
+  say_ru: Вторая часть серии «Как я нашёл дорогу домой» рассказывает о радиопередаче из Евпатории 1962 года, которую называет
+    предшественником межзвёздных радиосообщений, хотя связь с внеземными цивилизациями не была её задачей, и о книге Эдварда
+    Неовиуса 1876 года, где предлагалось связаться с возможными обитателями Марса с помощью световых сигналов.
+  supersedes: way-home-series.part2-messaging-history@2021-06-08
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The 1962 Evpatoria message was sent, not proposed, and the text calls only it a precursor,
+    of interstellar radio messages in general; the 1876 book is described separately; the quotes no longer say ''attempts
+    to signal other worlds''.'
 - id: way-home-series.part4-official-records
   claim: Part four presents UK Ministry of Defence UFO files released through 2010 and a 2020 US Department of Defense announcement
     of a UAP task force as evidence that governments take the topic seriously.
@@ -125,26 +188,37 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:60
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:3
   as_of: '2021-06-10'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Part four cites government UFO/UAP records from the UK and the US.
-  say_ru: Четвёртая часть приводит государственные документы об НЛО/НЯВ из Великобритании и США.
-  supersedes: null
+  say_en: Part four of the series "How I found my way home" cites UFO files of the UK Ministry of Defence and a 2020 US Department
+    of Defense announcement of a task force on unidentified aerial phenomena (UAP).
+  say_ru: Четвёртая часть серии «Как я нашёл дорогу домой» приводит документы Министерства обороны Великобритании об НЛО и
+    заявление Министерства обороны США 2020 года о создании целевой группы по неопознанным воздушным явлениям (НВЯ).
+  supersedes: way-home-series.part4-official-records@2021-06-10
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Say_ru: НЯВ → НВЯ, the abbreviation used in the source; say_* now name the series and say
+    what is cited from each country; reference part four :3 added for "takes the topic seriously".'
 - id: way-home-series.part6-7-area51
   claim: Parts six and seven describe the history of the Area 51 test site and the account of Bob Lazar.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:3
   also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:5
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:27
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:11
   as_of: '2021-06-21'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: ok
-  say_en: Parts six and seven cover Area 51 and the Bob Lazar story.
-  say_ru: Шестая и седьмая части посвящены Зоне 51 и истории Боба Лазара.
-  supersedes: null
+  say_en: Parts six and seven of the series "How I found my way home" cover Area 51 and the Bob Lazar story.
+  say_ru: Шестая и седьмая части серии «Как я нашёл дорогу домой» посвящены Зоне 51 и истории Боба Лазара.
+  supersedes: way-home-series.part6-7-area51@2021-06-21
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The quotes now name the series; references added for the history of the site (part six, lines
+    5 and 27), since line 3 is a caption about Lazar.'
 - id: way-home-series.part10-silicon-mars
   claim: In part ten the author argues that silicon-hydrogen life is plausible (citing a 1969 silicon-biology study) and that
     the international race to Mars suggests Mars is not as uninhabited as many assume.
@@ -167,29 +241,48 @@ facts:
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:1
   also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:6-10
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:15
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:34
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:47
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:57
   as_of: '2021-06-30'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: ok
-  say_en: Part ten II collects background on UFO research groups and disclosure lawsuits.
-  say_ru: Часть десятая II собирает справочный материал об НЛО-организациях и судах о раскрытии документов.
-  supersedes: null
+  say_en: The second text of part ten of the series "How I found my way home" collects background on UFO research groups and
+    disclosure lawsuits.
+  say_ru: Второй текст десятой части серии «Как я нашёл дорогу домой» собирает справочный материал об НЛО-организациях и судах
+    о раскрытии документов.
+  supersedes: way-home-series.part10ii-background@2021-06-30
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The quotes now name the series; references added for the 1979 newspaper report (lines 6-10),
+    the childhood reading (line 15) and the lawsuits (line 47).'
 - id: way-home-series.license
-  claim: The metadata marks the material as free public material from the source export, with copyright belonging to the original
-    authors or right holders.
+  claim: The metadata gives the licence CC BY 4.0 and marks the material as free public material from the source export, with
+    copyright belonging to the original authors or right holders; the repository NOTICE says that third-party material is
+    not covered by the licence.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml:48
   also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml:49
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/metadata.yaml:48
-  as_of: '2025-05-12'
-  checked: '2026-11-20'
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/metadata.yaml:49
+  - sources/knowledge/arcanum12th-documents/NOTICE:13
+  as_of: '2026-12-19'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The series is public material; copyright stays with its author.
-  say_ru: Серия — публичный материал; авторские права остаются у автора.
-  supersedes: null
+  say_en: The series "How I found my way home" is published as free public material under CC BY 4.0; copyright belongs to
+    the original authors or right holders. Third-party material in it is not covered by that licence.
+  say_ru: Серия «Как я нашёл дорогу домой» опубликована как свободный публичный материал по лицензии CC BY 4.0; авторские
+    права принадлежат первоначальным авторам или правообладателям. На сторонние материалы в ней эта лицензия не распространяется.
+  supersedes: way-home-series.license@2025-05-12
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The lines for quoting said that copyright "stays with its author"; the source says that it
+    belongs to the original authors or right holders. The licence CC BY 4.0 and the exclusion of third-party material are
+    now stated, with references to the metadata and the NOTICE; the date is moved from 2025-05-12 to 2026-12-19, the day the
+    licence was added to the metadata and the NOTICE.'
 - id: way-home-series.moscovium-naming-year
   claim: Part seven says element 115 'in 2015 was named Moscovium'; IUPAC only recognised the discovery on 2015-12-30 (temporary
     name ununpentium) and approved the name moscovium on 2016-11-28.
@@ -197,31 +290,46 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
   as_of: '2026-12-12'
-  checked: '2026-12-12'
+  checked: '2026-12-25'
   external: 'no'
   say_en: Moscovium got its name in November 2016; in 2015 only the discovery was recognised.
   say_ru: Название «московий» утверждено в ноябре 2016 года; в 2015 году лишь признано открытие.
-  note: School line re-read at 52d1e4f; IUPAC pages read in the deep study (verify/src-12.yaml, pass; covers the 'named in
-    2015' part only).
+  note: 'School line re-read at 52d1e4f; IUPAC pages read in the deep study (verify/src-12.yaml, pass; covers the ''named
+    in 2015'' part only). New version 2026-12-25: Text unchanged; the two IUPAC pages (archived copies, because the live pages
+    refuse scripts) are added, since the school article carries only the wrong year and none of the IUPAC dates.'
   supersedes: null
   origin: agent:2026-12-12
+  also:
+  - https://web.archive.org/web/20210124130826/https://iupac.org/discovery-and-assignment-of-elements-with-atomic-numbers-113-115-117-and-118/
+  - https://web.archive.org/web/20201130021927/https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/
+  verified_by: agent:relready-2026-12-25
 - id: way-home-series.cited-en-wikipedia-pages-missing
-  claim: Four English Wikipedia pages cited in the series (Biogenic_radiation, National_Center_for_Space_Communications, Oleg_Rzhiga,
-    Cosmopoisk) return HTTP 404; the quoted wording exists on Russian-language Wikipedia pages, so the links point to missing
-    English pages.
+  claim: 'Some English Wikipedia pages cited in the series do not exist. National_Center_for_Space_Communications, Oleg_Rzhiga
+    and Cosmopoisk return HTTP 404 (checked 2026-12-25), and so does Biogenic_radiation, cited in a separate article on psychokinesis;
+    for these four the quoted wording exists on Russian-language Wikipedia pages. For Cosmopoisk an English article exists
+    under the spelling Kosmopoisk. The list is not complete: other English pages cited in the series also return 404, for
+    example A_Message_to_the_Aliens (part two) and Discoid_Aircraft (part eight).'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:13
   also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:3
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:13
   - sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:5
-  as_of: '2026-12-12'
-  checked: '2026-12-12'
+  - https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D0%BC%D0%BE%D0%BF%D0%BE%D0%B8%D1%81%D0%BA
+  - https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D0%BB%D0%B0%D0%BD%D0%B8%D0%B5_%C2%AB%D0%9C%D0%B8%D1%80%C2%BB%2C_%C2%AB%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%C2%BB%2C_%C2%AB%D0%A1%D0%A1%D0%A1%D0%A0%C2%BB
+  - https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D0%BE%D0%B3%D0%B5%D0%BD%D0%B5%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%B8%D0%B7%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5
+  - https://en.wikipedia.org/wiki/Kosmopoisk
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:43
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
   external: 'no'
   say_en: Some English Wikipedia links in the series are dead; the Russian pages hold the quoted text.
   say_ru: Часть ссылок серии на английскую Википедию не работает; цитируемый текст есть на русских страницах.
-  note: HTTP status of all four URLs re-run by the writer on 2026-12-12 (404 each). Russian-page wording checked in the deep
-    study (verify/src-19.yaml; planes3 attack-supported N5). The psychokinesis article is not part of this series but cites
-    one of the four pages.
-  supersedes: null
+  note: 'New version 2026-12-25: Biogenic_radiation is cited in a separate article on psychokinesis, not in the series, so
+    the count of four pages in the series is removed. All four pages were checked again on 2026-12-25 (404 each); other pages
+    cited in the series are missing too, so the list is marked as not complete. The English article Kosmopoisk and the Russian
+    pages with the quoted wording are added.'
+  supersedes: way-home-series.cited-en-wikipedia-pages-missing@2026-12-12
   origin: agent:2026-12-12
+  verified_by: agent:relready-2026-12-25

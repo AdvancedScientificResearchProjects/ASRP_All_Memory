@@ -29,8 +29,8 @@ facts:
   supersedes: null
   origin: agent:2026-12-24
 - id: gms.definition
-  claim: 'GMS - Global Mental System: synchronisation of cognitive processes (the focus given in the public ecosystem map).
-    Dream and biosensor input is listed there for GFS, not for GMS.'
+  claim: 'GMS - Global Mental System: synchronisation of cognitive processes (the focus given in the component list of the
+    public ecosystem map). In that list dream and biosensor input is named for GFS, not for GMS.'
   status: stated
   provenance:
     author: unknown
@@ -38,15 +38,19 @@ facts:
     archive: unknown
   source: closed ASRP materials
   as_of: '2026-11-19'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people.
-  say_ru: GMS (Global Mental System) — концепция ASRP синхронизации когнитивных процессов между людьми.
+  say_en: GMS (Global Mental System) is an ASRP project; ASRP's public ecosystem map gives its focus as cognitive process
+    synchronisation.
+  say_ru: GMS (Global Mental System) — проект ASRP; публичная карта экосистемы ASRP называет его фокусом синхронизацию когнитивных
+    процессов.
   supersedes: gms.definition@2026-11-19
   also:
   - sources/ecosystem-map/docs/ECOSYSTEM.md:109-110
-  note: 'New version 2026-12-24: the dream and biosensor input belongs to GFS on the public map.'
-  verified_by: agent:fullcheck-2026-12-24
+  note: 'New version 2026-12-24: the dream and biosensor input belongs to GFS on the public map. New version 2026-12-25: Removed
+    "across people" / "между людьми" from say_en and say_ru: neither the claim nor the public map says it; the claim now names
+    the component list, the place where the focus and the GFS input are given.'
+  verified_by: agent:relready-2026-12-25
 - id: gms.current-status
   claim: The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it
     Development.

@@ -2,15 +2,22 @@ entity: waverox
 visibility: public
 facts:
 - id: waverox.partner-collaborations-page
-  claim: Waverox (neurointerface / cognitive analytics) is co-mentioned with another neurointerface maker on the collaborations
-    page (neurophysiological studies); no repo docs.
+  claim: The ASRP collaborations page has one joint entry "Neiry / Waverox", described as a group of companies specializing
+    in neurointerfaces (cognitive analytics and neurophysiological research), with which ASRP says it develops projects. An
+    ASRP media article says that the Neiry brand is called "WaveRox" in the American market.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://asrp.tech/en/collaborations
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Waverox is listed as a collaboration partner on the ASRP site.
-  say_ru: Waverox указан как партнёр на сайте ASRP.
-  supersedes: null
-  verified_by: provenance-auditor
+  say_en: The ASRP site lists "Neiry / Waverox", which it describes as a group of companies specializing in neurointerfaces,
+    among its collaborations (page read on 25 December 2026). This is ASRP's own statement.
+  say_ru: Сайт ASRP указывает среди своих коллабораций «Neiry / Waverox» и описывает их как группу компаний, специализирующихся
+    на нейроинтерфейсах (страница прочитана 25 декабря 2026 года). Это заявление самой ASRP.
+  supersedes: waverox.partner-collaborations-page@2026-11-19
+  verified_by: agent:relready-2026-12-25
+  also:
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35
+  note: 'New version 2026-12-25: Waverox "co-mentioned with another neurointerface maker" → one joint entry "Neiry / Waverox",
+    a group of companies; "no repo docs" removed, because a public ASRP article names the WaveRox brand; page re-read 2026-12-25.'

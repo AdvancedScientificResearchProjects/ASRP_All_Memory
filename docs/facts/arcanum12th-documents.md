@@ -18,7 +18,7 @@ Not for outside use (status: stated): The cited paper's abstract does not suppor
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md#L59
 - **Say (EN):** Not for outside use (status: stated): The cited paper's abstract does not support the brown-fat statement.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Аннотация цитируемой статьи не подтверждает фразу о буром жире.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.autonomic-text-kox-study-place"></a>
 <a id="arcanum12th-documents.autonomic-text-kox-study-place"></a>
@@ -27,14 +27,15 @@ Not for outside use (status: stated): The cited paper's abstract does not suppor
 
 Not for outside use (status: stated): The 2014 study the text relies on was done in the Netherlands, in one small trial.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-12 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md#L23
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md#L47
 - **Say (EN):** Not for outside use (status: stated): The 2014 study the text relies on was done in the Netherlands, in one small trial.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследование 2014 года, на которое опирается текст, проведено в Нидерландах, в одном небольшом испытании.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `arcanum12th-documents.autonomic-text-kox-study-place@2026-12-12`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.gaia-proven-vs-cited-page"></a>
 <a id="arcanum12th-documents.gaia-proven-vs-cited-page"></a>
@@ -43,7 +44,7 @@ Not for outside use (status: stated): The 2014 study the text relies on was done
 
 Not for outside use (status: stated): The school calls the Gaia hypothesis proven. The cited page does not.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -51,7 +52,7 @@ Not for outside use (status: stated): The school calls the Gaia hypothesis prove
 - **Say (EN):** Not for outside use (status: stated): The school calls the Gaia hypothesis proven. The cited page does not.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Школа назвала гипотезу Геи доказанной. Цитируемая страница этого не утверждает.
 - **Replaces:** `arcanum12th-documents.gaia-proven-vs-cited-page@2026-12-12`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.k-bridges"></a>
 <a id="arcanum12th-documents.k-bridges"></a>
@@ -67,40 +68,41 @@ Not for outside use (status: stated): Document records of arcanum12th-documents 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/de1618cec6e19305422cb91c6f409819d1aed429/knowledge/documents
 - **Say (EN):** Not for outside use (status: stated): Document records of arcanum12th-documents hold 47 links to research from 23 documents (relation same_topic 40, qualifies 5, undermines 2; strength thematic 42, direct 5; target corners research-hub 19, hyperbolic-daat-crystal 12, uap-reverse-engineering 12, global-forecasting-system 3, hyperbolic-blood-plasma 1); document records verified: pass 35, pending 21, none 12.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Записи документов arcanum12th-documents содержат связей с исследованиями 47 из 23 документов (отношение same_topic 40, qualifies 5, undermines 2; сила thematic 42, direct 5; уголки-цели research-hub 19, hyperbolic-daat-crystal 12, uap-reverse-engineering 12, global-forecasting-system 3, hyperbolic-blood-plasma 1); проверка записей документов: pass 35, pending 21, none 12.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.k-checks"></a>
 <a id="arcanum12th-documents.k-checks"></a>
 
 ### `arcanum12th-documents.k-checks`
 
-Not for outside use (status: stated): arcanum12th-documents checks the repository's own statements against outside sources in 276 findings: partly 143, consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
+Not for outside use (status: stated): As of 2026-12-24 the knowledge corner of arcanum12th-documents holds 276 claim-check findings that compare what the articles attribute to outside sources with the text reached: partly 143, consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Only passed checks with a verdict other than not-checkable are counted. Funding, valuation and legal-entity content was removed from the corner.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/hub.md#L272
-- **Say (EN):** Not for outside use (status: stated): arcanum12th-documents checks the repository's own statements against outside sources in 276 findings: partly 143, consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): arcanum12th-documents сверяет собственные утверждения репозитория с внешними источниками в 276 выводах: partly 143, consistent 88, unconfirmed 33, contradicted 12 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.
+- **Say (EN):** Not for outside use (status: stated): As of 2026-12-24 the knowledge corner of arcanum12th-documents holds 276 claim-check findings that compare what the articles attribute to outside sources with the text reached: partly 143, consistent 88, unconfirmed 33, contradicted 12 (standard 1.2 A11). Only passed checks with a verdict other than not-checkable are counted. Funding, valuation and legal-entity content was removed from the corner.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): На 2026-12-24 в разделе знаний arcanum12th-documents 276 выводов-проверок (claim-check), которые сравнивают то, что статьи приписывают внешним источникам, с прочитанным текстом этих источников: partly 143, consistent 88, unconfirmed 33, contradicted 12 (стандарт 1.2 A11). Учтены только прошедшие проверки с любым итогом, кроме not-checkable. Сведения о финансировании, оценке стоимости и юрлицах из раздела удалены.
 - **Replaces:** `arcanum12th-documents.k-checks@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.k-checks-2026-12-13"></a>
 <a id="arcanum12th-documents.k-checks-2026-12-13"></a>
 
 ### `arcanum12th-documents.k-checks-2026-12-13`
 
-Not for outside use (status: stated): arcanum12th-documents checks the repository's own statements against outside sources in 276 findings: unconfirmed 176, consistent 88, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
+Not for outside use (status: stated): At commit 98a3b14 of 2026-12-13 the knowledge corner of arcanum12th-documents holds 276 findings that check what the articles attribute to outside sources: unconfirmed 176, consistent 88, contradicted 12. Later the same day (commit c06febd) 143 of the 176 were re-labelled partly and 33 stayed unconfirmed. Funding, valuation and legal-entity content was removed from the corner.
 
-- **Status:** stated · **source support:** not found in the part that was read · **as of** 2026-12-13 · checked 2026-12-13 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L1
-- **Say (EN):** Not for outside use (status: stated): arcanum12th-documents checks the repository's own statements against outside sources in 276 findings: unconfirmed 176, consistent 88, contradicted 12 (standard 1.2 A11). Money and legal-entity statements of the repository are not recorded.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): arcanum12th-documents сверяет собственные утверждения репозитория с внешними источниками в 276 выводах: unconfirmed 176, consistent 88, contradicted 12 (стандарт 1.2 A11). Утверждения о деньгах и юрлицах не записаны.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/hub.md#L271
+- **Say (EN):** Not for outside use (status: stated): At commit 98a3b14 of 2026-12-13 the knowledge corner of arcanum12th-documents holds 276 findings that check what the articles attribute to outside sources: unconfirmed 176, consistent 88, contradicted 12. Later the same day (commit c06febd) 143 of the 176 were re-labelled partly and 33 stayed unconfirmed. Funding, valuation and legal-entity content was removed from the corner.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): На коммите 98a3b14 от 13.12.2026 в уголке знаний arcanum12th-documents 276 выводов проверяют то, что статьи приписывают внешним источникам: unconfirmed 176, consistent 88, contradicted 12. Позже в тот же день (коммит c06febd) 143 из 176 получили метку partly, 33 остались unconfirmed. Сведения о финансировании, оценке стоимости и юрлицах из уголка удалены.
+- **Replaces:** `arcanum12th-documents.k-checks-2026-12-13@2026-12-13`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.k-claims"></a>
 <a id="arcanum12th-documents.k-claims"></a>
@@ -109,14 +111,15 @@ Not for outside use (status: stated): arcanum12th-documents checks the repositor
 
 Not for outside use (status: stated): The Arcanum12th documents corpus carries a register of 48 claims; 20 pass a semantic check and 28 stay open.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L1
 - **Say (EN):** Not for outside use (status: stated): The Arcanum12th documents corpus carries a register of 48 claims; 20 pass a semantic check and 28 stay open.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Корпус документов Arcanum12th ведёт реестр из 48 утверждений; 20 проходят смысловую проверку, 28 остаются открытыми.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `arcanum12th-documents.k-claims@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.k-corpus"></a>
 <a id="arcanum12th-documents.k-corpus"></a>
@@ -125,48 +128,48 @@ Not for outside use (status: stated): The Arcanum12th documents corpus carries a
 
 Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618, raw 1895; record status proven 919, stated 1399, open 195; basis study-text 1458, own-text 1040, own-data 15), 799 sources (resolved 212, probable 330, unresolved 257; 842 before merging duplicates), 67 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/manifest.yaml#L4
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618, raw 1895; record status proven 919, stated 1399, open 195; basis study-text 1458, own-text 1040, own-data 15), 799 sources (resolved 212, probable 330, unresolved 257; 842 before merging duplicates), 67 run records.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб): записей документов 68, выводов 2513 (ядро 618, сырьё 1895; статус записи proven 919, stated 1399, open 195; основа study-text 1458, own-text 1040, own-data 15), источников 799 (опознано 212, вероятно 330, не опознано 257; до слияния дублей 842), записей прогонов 67.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.k-corpus-2026-12-12"></a>
 <a id="arcanum12th-documents.k-corpus-2026-12-12"></a>
 
 ### `arcanum12th-documents.k-corpus-2026-12-12`
 
-Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2504 findings (core 618, raw 1886; record status proven 920, stated 1389, open 195; basis study-text 1449, own-text 1040, own-data 15), 799 sources (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.
+Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub) as of 2026-12-12: 68 document records, 2504 findings (core 618, raw 1886; record status proven 920, stated 1389, open 195; basis study-text 1449, own-text 1040, own-data 15), 799 sources (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-12 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/manifest.yaml#L4
-- **Say (EN):** Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2504 findings (core 618, raw 1886; record status proven 920, stated 1389, open 195; basis study-text 1449, own-text 1040, own-data 15), 799 sources (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб): записей документов 68, выводов 2504 (ядро 618, сырьё 1886; статус записи proven 920, stated 1389, open 195; основа study-text 1449, own-text 1040, own-data 15), источников 799 (опознано 188, вероятно 294, не опознано 317; до слияния дублей 842), записей прогонов 65.
-- **Replaces:** `arcanum12th-documents.k-corpus@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/751a88c96ff810ee0b7978e53963b4741b40c9ed/knowledge/manifest.yaml#L6
+- **Say (EN):** Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub) as of 2026-12-12: 68 document records, 2504 findings (core 618, raw 1886; record status proven 920, stated 1389, open 195; basis study-text 1449, own-text 1040, own-data 15), 799 sources (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб) на 12.12.2026: записей документов 68, выводов 2504 (ядро 618, сырьё 1886; статус записи proven 920, stated 1389, open 195; основа study-text 1449, own-text 1040, own-data 15), источников 799 (опознано 188, вероятно 294, не опознано 317; до слияния дублей 842), записей прогонов 65.
+- **Replaces:** `arcanum12th-documents.k-corpus-2026-12-12@2026-12-12`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.k-corpus-2026-12-13"></a>
 <a id="arcanum12th-documents.k-corpus-2026-12-13"></a>
 
 ### `arcanum12th-documents.k-corpus-2026-12-13`
 
-Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618, raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text 1041, own-data 15), 799 sources (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.
+Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub) at commit 98a3b14 of 2026-12-13: 68 document records, 2513 findings (core 618, raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text 1041, own-data 15), 799 sources (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-13 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/manifest.yaml#L4
-- **Say (EN):** Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618, raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text 1041, own-data 15), 799 sources (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб): записей документов 68, выводов 2513 (ядро 618, сырьё 1895; статус записи proven 920, stated 1398, open 195; основа study-text 1457, own-text 1041, own-data 15), источников 799 (опознано 188, вероятно 294, не опознано 317; до слияния дублей 842), записей прогонов 65.
-- **Replaces:** `arcanum12th-documents.k-corpus-2026-12-12@2026-12-12`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/manifest.yaml#L6
+- **Say (EN):** Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub) at commit 98a3b14 of 2026-12-13: 68 document records, 2513 findings (core 618, raw 1895; record status proven 920, stated 1398, open 195; basis study-text 1457, own-text 1041, own-data 15), 799 sources (resolved 188, probable 294, unresolved 317; 842 before merging duplicates), 65 run records.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб) на коммите 98a3b14 от 13.12.2026: записей документов 68, выводов 2513 (ядро 618, сырьё 1895; статус записи proven 920, stated 1398, open 195; основа study-text 1457, own-text 1041, own-data 15), источников 799 (опознано 188, вероятно 294, не опознано 317; до слияния дублей 842), записей прогонов 65.
+- **Replaces:** `arcanum12th-documents.k-corpus-2026-12-13@2026-12-13`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.k-corpus-2026-12-19"></a>
 <a id="arcanum12th-documents.k-corpus-2026-12-19"></a>
@@ -175,7 +178,7 @@ Not for outside use (status: stated): Knowledge corner arcanum12th-documents (st
 
 Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618, raw 1895; record status proven 919, stated 1399, open 195; basis study-text 1458, own-text 1040, own-data 15), 799 sources (resolved 212, probable 330, unresolved 257; 842 before merging duplicates), 67 run records.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-19 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -183,57 +186,58 @@ Not for outside use (status: stated): Knowledge corner arcanum12th-documents (st
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner arcanum12th-documents (standard 1.2, content hub): 68 document records, 2513 findings (core 618, raw 1895; record status proven 919, stated 1399, open 195; basis study-text 1458, own-text 1040, own-data 15), 799 sources (resolved 212, probable 330, unresolved 257; 842 before merging duplicates), 67 run records.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний arcanum12th-documents (стандарт 1.2, контент-хаб): записей документов 68, выводов 2513 (ядро 618, сырьё 1895; статус записи proven 919, stated 1399, open 195; основа study-text 1458, own-text 1040, own-data 15), источников 799 (опознано 212, вероятно 330, не опознано 257; до слияния дублей 842), записей прогонов 67.
 - **Replaces:** `arcanum12th-documents.k-corpus-2026-12-13@2026-12-13`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.k-evidence"></a>
 <a id="arcanum12th-documents.k-evidence"></a>
 
 ### `arcanum12th-documents.k-evidence`
 
-Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level: E0 1336, E1 1177; core 618 by level E0 383, E1 235, by basis study-text 309, own-text 306, own-data 3. In a content hub `proven` on own-text means only that the document says it.
+Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level as of 2026-12-09: E0 1331, E1 904 (2235 findings); core 618 by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L1
-- **Say (EN):** Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level: E0 1336, E1 1177; core 618 by level E0 383, E1 235, by basis study-text 309, own-text 306, own-data 3. In a content hub `proven` on own-text means only that the document says it.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы arcanum12th-documents по уровню опоры: E0 1336, E1 1177; ядро 618 по уровню E0 383, E1 235, по основе study-text 309, own-text 306, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/4aaac52626d82cdba4216557f8e1671e05e163ef/knowledge/hub.md#L26
+- **Say (EN):** Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level as of 2026-12-09: E0 1331, E1 904 (2235 findings); core 618 by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы arcanum12th-documents по уровню опоры на 2026-12-09: E0 1331, E1 904 (всего 2235); ядро 618 по уровню E0 380, E1 238, по основе study-text 308, own-text 307, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
+- **Replaces:** `arcanum12th-documents.k-evidence@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.k-evidence-2026-12-12"></a>
 <a id="arcanum12th-documents.k-evidence-2026-12-12"></a>
 
 ### `arcanum12th-documents.k-evidence-2026-12-12`
 
-Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level: E0 1331, E1 1173; core 618 by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.
+Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level as of 2026-12-12: E0 1331, E1 1173; core 618 by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-12 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L1
-- **Say (EN):** Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level: E0 1331, E1 1173; core 618 by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы arcanum12th-documents по уровню опоры: E0 1331, E1 1173; ядро 618 по уровню E0 380, E1 238, по основе study-text 308, own-text 307, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
-- **Replaces:** `arcanum12th-documents.k-evidence@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/751a88c96ff810ee0b7978e53963b4741b40c9ed/knowledge/findings
+- **Say (EN):** Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level as of 2026-12-12: E0 1331, E1 1173; core 618 by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы arcanum12th-documents по уровню опоры на 12.12.2026: E0 1331, E1 1173; ядро 618 по уровню E0 380, E1 238, по основе study-text 308, own-text 307, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
+- **Replaces:** `arcanum12th-documents.k-evidence-2026-12-12@2026-12-12`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.k-evidence-2026-12-13"></a>
 <a id="arcanum12th-documents.k-evidence-2026-12-13"></a>
 
 ### `arcanum12th-documents.k-evidence-2026-12-13`
 
-Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level: E0 1332, E1 1181; core 618 by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.
+Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level as of 2026-12-13: E0 1332, E1 1181; core 618 by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-13 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L1
-- **Say (EN):** Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level: E0 1332, E1 1181; core 618 by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы arcanum12th-documents по уровню опоры: E0 1332, E1 1181; ядро 618 по уровню E0 380, E1 238, по основе study-text 308, own-text 307, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
-- **Replaces:** `arcanum12th-documents.k-evidence-2026-12-12@2026-12-12`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/findings
+- **Say (EN):** Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level as of 2026-12-13: E0 1332, E1 1181; core 618 by level E0 380, E1 238, by basis study-text 308, own-text 307, own-data 3. In a content hub `proven` on own-text means only that the document says it.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы arcanum12th-documents по уровню опоры на 13.12.2026: E0 1332, E1 1181; ядро 618 по уровню E0 380, E1 238, по основе study-text 308, own-text 307, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
+- **Replaces:** `arcanum12th-documents.k-evidence-2026-12-13@2026-12-13`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.k-evidence-2026-12-19"></a>
 <a id="arcanum12th-documents.k-evidence-2026-12-19"></a>
@@ -242,15 +246,15 @@ Not for outside use (status: stated): Findings of arcanum12th-documents by evide
 
 Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level: E0 1336, E1 1177; core 618 by level E0 383, E1 235, by basis study-text 309, own-text 306, own-data 3. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-19 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L1
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/hub.md#L28
 - **Say (EN):** Not for outside use (status: stated): Findings of arcanum12th-documents by evidence level: E0 1336, E1 1177; core 618 by level E0 383, E1 235, by basis study-text 309, own-text 306, own-data 3. In a content hub `proven` on own-text means only that the document says it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Выводы arcanum12th-documents по уровню опоры: E0 1336, E1 1177; ядро 618 по уровню E0 383, E1 235, по основе study-text 309, own-text 306, own-data 3. В контент-хабе `proven` у собственного текста значит лишь: документ это говорит.
-- **Replaces:** `arcanum12th-documents.k-evidence-2026-12-13@2026-12-13`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `arcanum12th-documents.k-evidence-2026-12-19@2026-12-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-asrp-self-description-varies"></a>
 <a id="arcanum12th-documents.kc-asrp-self-description-varies"></a>
@@ -266,23 +270,24 @@ Not for outside use (status: stated): When ASRP is named, it is described differ
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L2091
 - **Say (EN):** Not for outside use (status: stated): When ASRP is named, it is described differently from text to text: a transatlantic research infrastructure for AI, blockchain and consciousness research, a transatlantic holding of companies, a company developing educational projects, the builder of the journal ASRP.science, and a house with a biomedical department developing time-based therapies.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Когда ASRP названа, она описывается по-разному от текста к тексту: трансатлантическая исследовательская инфраструктура для ИИ, блокчейна и исследований сознания; трансатлантический холдинг компаний; компания, развивающая образовательные проекты; создатель журнала ASRP.science; организация с биомедицинским отделом, разрабатывающим терапии на основе времени.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras"></a>
 <a id="arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras"></a>
 
 ### `arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras`
 
-Not for outside use (status: stated): The assembly point rests on Castaneda for the term (a luminous point on the cocoon seen by seers), while the chakra scale (Anahata, Ajna), the extrasensory channels and the link to castes are the author's own additions that the quoted Castaneda passages do not contain.
+Not for outside use (status: stated): The assembly point rests on Castaneda for the term (a luminous point on the cocoon seen by seers), while the chakra scale (Anahata, Ajna), the extrasensory channels and the link to castes are not in the quoted Castaneda passages; the author's texts give them without naming a text of a tradition or a teacher (one text links the Wikipedia article on chakras).
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L324
-- **Say (EN):** Not for outside use (status: stated): The assembly point rests on Castaneda for the term (a luminous point on the cocoon seen by seers), while the chakra scale (Anahata, Ajna), the extrasensory channels and the link to castes are the author's own additions that the quoted Castaneda passages do not contain.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Точка сборки опирается на Кастанеду в самом термине (светящаяся точка на коконе, видимая видящими), а шкала чакр (Анахата, Аджна), экстрасенсорные каналы и связь с кастами — собственные добавления автора, которых нет в цитируемых отрывках Кастанеды.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): The assembly point rests on Castaneda for the term (a luminous point on the cocoon seen by seers), while the chakra scale (Anahata, Ajna), the extrasensory channels and the link to castes are not in the quoted Castaneda passages; the author's texts give them without naming a text of a tradition or a teacher (one text links the Wikipedia article on chakras).
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Точка сборки опирается на Кастанеду в самом термине (светящаяся точка на коконе, видимая видящими), а шкалы чакр (Анахата, Аджна), экстрасенсорных каналов и связи с кастами в цитируемых отрывках Кастанеды нет; тексты автора приводят их, не называя ни текста какой-либо традиции, ни учителя (в одном тексте дана ссылка на статью Википедии о чакрах).
+- **Replaces:** `arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-assembly-point-central"></a>
 <a id="arcanum12th-documents.kc-assembly-point-central"></a>
@@ -298,7 +303,7 @@ Not for outside use (status: stated): Seven documents make the position of the a
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L267
 - **Say (EN):** Not for outside use (status: stated): Seven documents make the position of the assembly point the master variable of the teaching: it decides what a person perceives, which caste and abilities they have, and Magic is defined as its controlled movement by spells, artifacts and practice.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Семь документов делают положение точки сборки главной переменной учения: оно определяет, что человек воспринимает, какова его каста и способности, а Магия определяется как её управляемое смещение заклинаниями, артефактами и практикой.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-assembly-point-gradual-vs-sudden"></a>
 <a id="arcanum12th-documents.kc-assembly-point-gradual-vs-sudden"></a>
@@ -307,14 +312,15 @@ Not for outside use (status: stated): Seven documents make the position of the a
 
 Not for outside use (status: stated): One text teaches that the assembly point cannot jump and moves only smoothly, while a memoir tells of a one-night reading that left the author 'completely another' person and the Assembly Point lecture lists strong shifts by substances; the stances differ in emphasis but are not shown to exclude each other.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L379
 - **Say (EN):** Not for outside use (status: stated): One text teaches that the assembly point cannot jump and moves only smoothly, while a memoir tells of a one-night reading that left the author 'completely another' person and the Assembly Point lecture lists strong shifts by substances; the stances differ in emphasis but are not shown to exclude each other.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Один текст учит, что точка сборки не может скачком переместиться и движется только плавно, а мемуар рассказывает о чтении за одну ночь, после которого автор стал «совсем другим», и лекция о точке сборки называет сильные сдвиги от веществ; акценты различны, но взаимоисключение не показано.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Один текст учит, что точка сборки не может скачком переместиться и движется только плавно, а мемуар рассказывает о чтении за одну ночь, после которого автор стал «абсолютно другим», и лекция о точке сборки называет сильные сдвиги от веществ; акценты различны, но взаимоисключение не показано.
+- **Replaces:** `arcanum12th-documents.kc-assembly-point-gradual-vs-sudden@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-castaneda-most-named-outside-author"></a>
 <a id="arcanum12th-documents.kc-castaneda-most-named-outside-author"></a>
@@ -330,7 +336,7 @@ Not for outside use (status: stated): Castaneda is the outside author the corpus
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L1517
 - **Say (EN):** Not for outside use (status: stated): Castaneda is the outside author the corpus leans on most (21 source records in 12 documents): he supplies the assembly point, the cocoon, recapitulation and the warrior's path; one memoir prints that his claim of reality is doubted, while another says the author's group confirmed practically all of it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Кастанеда — внешний автор, на которого корпус опирается больше всего (21 запись источника в 12 документах): от него — точка сборки, кокон, перепросмотр и путь воина; один мемуар печатает, что его заявление о реальности описанного оспаривается, а другой говорит, что группа автора подтвердила практически всё.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy"></a>
 <a id="arcanum12th-documents.kc-caste-basis-axiom-vs-anatomy"></a>
@@ -346,7 +352,7 @@ Not for outside use (status: stated): The basis of the caste doctrine shifts bet
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L75
 - **Say (EN):** Not for outside use (status: stated): The basis of the caste doctrine shifts between documents: one text declares its caste statements axioms, another grounds castes in brain anatomy through a retold neuroscientist's figure of fortyfold variation, and a third ties castes to twelve zodiac stages.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Основание кастовой доктрины меняется от документа к документу: один текст объявляет свои утверждения о кастах аксиомами, другой обосновывает касты анатомией мозга через пересказанную цифру нейробиолога о сорокакратной вариации, третий связывает касты с двенадцатью зодиакальными ступенями.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-chakra-gland-map"></a>
 <a id="arcanum12th-documents.kc-chakra-gland-map"></a>
@@ -363,39 +369,41 @@ Not for outside use (status: stated): The chakra-to-plexus-and-gland map is stat
 - **Say (EN):** Not for outside use (status: stated): The chakra-to-plexus-and-gland map is stated in the crystals article as a hypothesis in its own voice, and the pineal gland is tied to Ajna and 'true vision' in the 2020 teaching.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Карта «чакра — сплетение — железа» дана в статье о кристаллах как гипотеза собственным голосом, а эпифиз связан с Аджной и «истинным видением» в учении 2020 года.
 - **Replaces:** `arcanum12th-documents.kc-chakra-gland-map@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-critics-explained-by-suppression"></a>
 <a id="arcanum12th-documents.kc-critics-explained-by-suppression"></a>
 
 ### `arcanum12th-documents.kc-critics-explained-by-suppression`
 
-Not for outside use (status: stated): Eight documents explain the lack of public evidence or the existence of critics by suppression, disinformation, classification or the critics' ignorance, and some pre-classify future critics as agents of the other side; this shields the claims from ordinary objection.
+Not for outside use (status: stated): Eight documents explain the lack of public evidence or the existence of critics by suppression, disinformation, classification or the critics' ignorance, and one of them (The Path to the Spirit) pre-classifies future critics as agents of the other side; this shields the claims from ordinary objection.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L1056
-- **Say (EN):** Not for outside use (status: stated): Eight documents explain the lack of public evidence or the existence of critics by suppression, disinformation, classification or the critics' ignorance, and some pre-classify future critics as agents of the other side; this shields the claims from ordinary objection.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Восемь документов объясняют отсутствие публичных доказательств или существование критиков подавлением, дезинформацией, секретностью или невежеством критиков, а некоторые заранее записывают будущих критиков в агенты другой стороны; это защищает утверждения от обычных возражений.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): Eight documents explain the lack of public evidence or the existence of critics by suppression, disinformation, classification or the critics' ignorance, and one of them (The Path to the Spirit) pre-classifies future critics as agents of the other side; this shields the claims from ordinary objection.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Восемь документов объясняют отсутствие публичных доказательств или существование критиков подавлением, дезинформацией, секретностью или невежеством критиков, а один из них («Путь к Духу») заранее записывает будущих критиков в агенты другой стороны; это защищает утверждения от обычных возражений.
+- **Replaces:** `arcanum12th-documents.kc-critics-explained-by-suppression@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-decomposition-without-metric"></a>
 <a id="arcanum12th-documents.kc-decomposition-without-metric"></a>
 
 ### `arcanum12th-documents.kc-decomposition-without-metric`
 
-Not for outside use (status: stated): Two articles report that splitting one overloaded agent into several narrow agents improved quality, and neither gives a metric for the decline or the improvement.
+Not for outside use (status: stated): Two articles describe splitting one overloaded agent into several narrow agents. The voice-agent article says that quality fell as one agent's scope grew and that only the first narrow agent has shipped; the Google ADK article says that the split helped reduce the load on each agent and made the processes more reliable, and that a team of specialized agents gives better accuracy and scalability. Neither gives a metric for the decline or the improvement.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L2346
-- **Say (EN):** Not for outside use (status: stated): Two articles report that splitting one overloaded agent into several narrow agents improved quality, and neither gives a metric for the decline or the improvement.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Две статьи сообщают, что разбиение одного перегруженного агента на несколько узких улучшило качество, и ни одна не даёт метрики ни для ухудшения, ни для улучшения.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md#L66
+- **Say (EN):** Not for outside use (status: stated): Two articles describe splitting one overloaded agent into several narrow agents. The voice-agent article says that quality fell as one agent's scope grew and that only the first narrow agent has shipped; the Google ADK article says that the split helped reduce the load on each agent and made the processes more reliable, and that a team of specialized agents gives better accuracy and scalability. Neither gives a metric for the decline or the improvement.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Две статьи описывают разбиение одного перегруженного агента на несколько узких. Статья о голосовом агенте говорит, что качество падало с ростом зоны ответственности одного агента и что выпущен только первый узкий агент; статья о Google ADK говорит, что разбиение помогло снизить нагрузку на каждого агента и сделало процессы надёжнее, а команда специализированных агентов даёт лучшую точность и масштабируемость. Ни одна не даёт метрики ни для ухудшения, ни для улучшения.
+- **Replaces:** `arcanum12th-documents.kc-decomposition-without-metric@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-electronics-lessons-unsourced"></a>
 <a id="arcanum12th-documents.kc-electronics-lessons-unsourced"></a>
@@ -411,7 +419,7 @@ Not for outside use (status: stated): The five electronics lessons state standar
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L2544
 - **Say (EN):** Not for outside use (status: stated): The five electronics lessons state standard textbook facts (bit and byte, protocols, I2C, flip-flops and the RS latch) against unidentified sources — numbered markers with no reference list, one video file, or nothing — and the RS-latch lesson repeats the flip-flop part of the electronics outline.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Пять уроков электроники излагают стандартные учебные факты (бит и байт, протоколы, I2C, триггеры и RS-защёлка) со ссылками на неопознанные источники — нумерованные метки без списка литературы, один видеофайл или ничего, — а урок о RS-защёлке повторяет раздел о триггерах из обзора электроники.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-gaia-conscious-planet"></a>
 <a id="arcanum12th-documents.kc-gaia-conscious-planet"></a>
@@ -427,23 +435,24 @@ Not for outside use (status: stated): Eight documents present Earth as a conscio
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L136
 - **Say (EN):** Not for outside use (status: stated): Eight documents present Earth as a conscious superorganism (Gaia, the System, the Genius of the Earth) of which people are elements; its status drifts from 'a proven hypothesis' to 'not a hypothesis but an axiom' to an agent that manages individual lives and judges payments.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Восемь документов представляют Землю как сознательный суперорганизм (Гея, Система, Гений Земли), элементами которого являются люди; его статус дрейфует от «доказанной гипотезы» к «не гипотезе, а аксиоме» и к субъекту, который управляет отдельными жизнями и оценивает платежи.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-gaia-peer-review-deferred"></a>
 <a id="arcanum12th-documents.kc-gaia-peer-review-deferred"></a>
 
 ### `arcanum12th-documents.kc-gaia-peer-review-deferred`
 
-Not for outside use (status: stated): Five documents say that peer-reviewed research or scientific proofs of Gaia are in the author's other articles but name no journal; the fragment they point to (Artifacts | Amulets) names Lenton's papers on planetary self-regulation, which do not state the Sephiroth structure or the system channels the teaching builds on them.
+Not for outside use (status: stated): Seven documents say that peer-reviewed research or scientific proofs of Gaia are in the author's other articles but name no journal; the fragment they point to (Artifacts | Amulets) names Lenton's papers on planetary self-regulation, which do not state the Sephiroth structure or the system channels the teaching builds on them.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L206
-- **Say (EN):** Not for outside use (status: stated): Five documents say that peer-reviewed research or scientific proofs of Gaia are in the author's other articles but name no journal; the fragment they point to (Artifacts | Amulets) names Lenton's papers on planetary self-regulation, which do not state the Sephiroth structure or the system channels the teaching builds on them.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Пять документов говорят, что рецензируемые исследования или научные доказательства Геи есть в других статьях автора, но не называют ни одного журнала; фрагмент, на который они указывают («Артефакты | Амулеты»), называет статьи Лентона о саморегуляции планеты, а в них нет ни структуры Сефирот, ни системных каналов, которые на них строит учение.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): Seven documents say that peer-reviewed research or scientific proofs of Gaia are in the author's other articles but name no journal; the fragment they point to (Artifacts | Amulets) names Lenton's papers on planetary self-regulation, which do not state the Sephiroth structure or the system channels the teaching builds on them.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Семь документов говорят, что рецензируемые исследования или научные доказательства Геи есть в других статьях автора, но не называют ни одного журнала; фрагмент, на который они указывают («Артефакты | Амулеты»), называет статьи Лентона о саморегуляции планеты, а в них нет ни структуры Сефирот, ни системных каналов, которые на них строит учение.
+- **Replaces:** `arcanum12th-documents.kc-gaia-peer-review-deferred@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-lazar-reference-point"></a>
 <a id="arcanum12th-documents.kc-lazar-reference-point"></a>
@@ -459,7 +468,7 @@ Not for outside use (status: stated): Bob Lazar's account is the reference point
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L1686
 - **Say (EN):** Not for outside use (status: stated): Bob Lazar's account is the reference point of the 'How I found my way home' series: parts five to nine match a childhood sighting, a friend's story of a soft-metal craft and the author's own bracelet to Lazar's craft, element 115 and Zeta Reticuli.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рассказ Боба Лазара — точка отсчёта серии «Как я нашёл дорогу домой»: части с пятой по девятую сопоставляют с кораблём Лазара, элементом 115 и Дзетой Сетки детское наблюдение, рассказ друга о корабле из мягкого металла и браслет самого автора.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-lm-studio-guide-twice"></a>
 <a id="arcanum12th-documents.kc-lm-studio-guide-twice"></a>
@@ -468,7 +477,7 @@ Not for outside use (status: stated): Bob Lazar's account is the reference point
 
 Not for outside use (status: stated): The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; both texts label themselves drafts.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-24 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
@@ -476,39 +485,41 @@ Not for outside use (status: stated): The LM Studio guide exists as two document
 - **Say (EN):** Not for outside use (status: stated): The LM Studio guide exists as two documents (English and Russian) carrying the same mission, the same own-testing claim that 4-bit models reach near-FP16 quality with no measurement, and the same verdict; both texts label themselves drafts.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Руководство по LM Studio существует как два документа (английский и русский) с одной миссией, одним утверждением по собственным тестам, что 4-битные модели достигают качества почти FP16, без измерений, и одним выводом; оба текста называют себя черновиками.
 - **Replaces:** `arcanum12th-documents.kc-lm-studio-guide-twice@2026-12-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-magic-lead-2000-vs-8000-years"></a>
 <a id="arcanum12th-documents.kc-magic-lead-2000-vs-8000-years"></a>
 
 ### `arcanum12th-documents.kc-magic-lead-2000-vs-8000-years`
 
-Not for outside use (status: stated): The corpus gives two incompatible figures for how far Magic is ahead of academic science: about 2000 years of continuous development (Artifacts | Amulets, 2020-09) and 8000 years (For the chosen ones, part one, 2020-12).
+Not for outside use (status: stated): The corpus gives two different figures for how far Magic is ahead of academic science: about 2000 years of continuous development (Artifacts | Amulets, 2020-09) and 8000 years (For the chosen ones, part one, 2020-12).
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L1015
-- **Say (EN):** Not for outside use (status: stated): The corpus gives two incompatible figures for how far Magic is ahead of academic science: about 2000 years of continuous development (Artifacts | Amulets, 2020-09) and 8000 years (For the chosen ones, part one, 2020-12).
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Корпус даёт две несовместимые цифры того, насколько Магия опережает академическую науку: около 2000 лет непрерывного развития («Артефакты | Амулеты», 2020-09) и 8000 лет («Для избранных», часть первая, 2020-12).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): The corpus gives two different figures for how far Magic is ahead of academic science: about 2000 years of continuous development (Artifacts | Amulets, 2020-09) and 8000 years (For the chosen ones, part one, 2020-12).
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Корпус даёт две разные цифры того, насколько Магия опережает академическую науку: около 2000 лет непрерывного развития («Артефакты | Амулеты», 2020-09) и 8000 лет («Для избранных», часть первая, 2020-12).
+- **Replaces:** `arcanum12th-documents.kc-magic-lead-2000-vs-8000-years@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-mechanisms-deferred-to-own-articles"></a>
 <a id="arcanum12th-documents.kc-mechanisms-deferred-to-own-articles"></a>
 
 ### `arcanum12th-documents.kc-mechanisms-deferred-to-own-articles`
 
-Not for outside use (status: stated): Six documents defer their key mechanisms (Gaia feedback, castes, the assembly point, the Spell, the seven bodies) to the author's own other articles, posts and courses, which are linked but not reproduced; the corpus holds 102 own-publication sources in 36 documents.
+Not for outside use (status: stated): Six documents refer readers for details of their key mechanisms (Gaia feedback, castes, the assembly point, the Spell, the seven bodies) to the author's own other articles, posts and courses, which they link to; some of the linked articles, for example on castes, are in the same corpus. The corpus holds 102 own-publication sources in 36 documents.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L1392
-- **Say (EN):** Not for outside use (status: stated): Six documents defer their key mechanisms (Gaia feedback, castes, the assembly point, the Spell, the seven bodies) to the author's own other articles, posts and courses, which are linked but not reproduced; the corpus holds 102 own-publication sources in 36 documents.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Шесть документов откладывают ключевые механизмы (обратная связь с Геей, касты, точка сборки, Заклинание, семь тел) в другие статьи, посты и курсы автора, на которые даны ссылки, но содержание не воспроизведено; в корпусе 102 источника вида own-publication в 36 документах.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): Six documents refer readers for details of their key mechanisms (Gaia feedback, castes, the assembly point, the Spell, the seven bodies) to the author's own other articles, posts and courses, which they link to; some of the linked articles, for example on castes, are in the same corpus. The corpus holds 102 own-publication sources in 36 documents.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Шесть документов за подробностями о ключевых механизмах (обратная связь с Геей, касты, точка сборки, Заклинание, семь тел) отсылают к другим статьям, постам и курсам автора и дают на них ссылки; часть этих статей, например о кастах, есть в том же корпусе. В корпусе 102 источника вида own-publication в 36 документах.
+- **Replaces:** `arcanum12th-documents.kc-mechanisms-deferred-to-own-articles@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-planet-wide-brain-sync"></a>
 <a id="arcanum12th-documents.kc-planet-wide-brain-sync"></a>
@@ -524,39 +535,41 @@ Not for outside use (status: stated): Four documents state that human brains are
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L799
 - **Say (EN):** Not for outside use (status: stated): Four documents state that human brains are linked into one planet-wide system: the brains of all REM sleepers join into a 'biological mainframe' (two texts, near-identical wording), and the Schumann resonance synchronises the brains of all living beings (two texts); none cites a study of sleeping or synchronised humans.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Четыре документа утверждают, что мозги людей связаны в единую планетарную систему: мозги всех спящих в фазе REM объединяются в «биологический мейнфрейм» (два текста, почти одинаковая формулировка), а резонанс Шумана синхронизирует мозги всех живых существ (два текста); ни один не ссылается на исследование спящих или синхронизированных людей.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-seven-bodies"></a>
 <a id="arcanum12th-documents.kc-seven-bodies"></a>
 
 ### `arcanum12th-documents.kc-seven-bodies`
 
-Not for outside use (status: stated): Four documents teach the same anatomy: a person is a complex of seven bodies of which the physical is one, the subtle bodies have their own organs, mass and structure, and the source given is the author's own courses.
+Not for outside use (status: stated): Three documents teach that a person is a complex of seven bodies of which the physical is one; two of them add that each body has its own sense organs, and one of these two also gives the bodies mass and structure. The sources they name are the author's own courses and book. A fourth document, on totems, speaks of an "Animal Mental Body" but does not name seven bodies.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L426
-- **Say (EN):** Not for outside use (status: stated): Four documents teach the same anatomy: a person is a complex of seven bodies of which the physical is one, the subtle bodies have their own organs, mass and structure, and the source given is the author's own courses.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Четыре документа учат одной и той же анатомии: человек — комплекс из семи тел, физическое — лишь одно из них, тонкие тела имеют свои органы, массу и структуру, а источником названы собственные курсы автора.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L97
+- **Say (EN):** Not for outside use (status: stated): Three documents teach that a person is a complex of seven bodies of which the physical is one; two of them add that each body has its own sense organs, and one of these two also gives the bodies mass and structure. The sources they name are the author's own courses and book. A fourth document, on totems, speaks of an "Animal Mental Body" but does not name seven bodies.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Три документа учат, что человек — комплекс из семи тел, физическое — лишь одно из них; два из них добавляют, что у каждого тела свои органы чувств, а один из этих двух приписывает телам ещё массу и структуру. Источниками названы собственные курсы и книга автора. Четвёртый документ, о тотемах, говорит об «Animal Mental Body» (животном ментальном теле), но семи тел не называет.
+- **Replaces:** `arcanum12th-documents.kc-seven-bodies@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.kc-totem-earthquake-consistent"></a>
 <a id="arcanum12th-documents.kc-totem-earthquake-consistent"></a>
 
 ### `arcanum12th-documents.kc-totem-earthquake-consistent`
 
-Not for outside use (status: stated): The teaching that a species Totem withdraws its consciousness from animals before an earthquake, leaving them in a state like suspended animation, is told the same way in the Covid memoir (2020-10) and the Totem lecture (2021-03).
+Not for outside use (status: stated): The Covid memoir (2020-10) and the Totem lecture (2021-03) share the core of one teaching: before an earthquake a species Totem withdraws its consciousness from animals, leaving them in a state like suspended animation. Details differ: in the lecture the Totem also leads the animals to a safe place; in the memoir birds do not enter that state but fly to a safe place.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-09 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L2598
-- **Say (EN):** Not for outside use (status: stated): The teaching that a species Totem withdraws its consciousness from animals before an earthquake, leaving them in a state like suspended animation, is told the same way in the Covid memoir (2020-10) and the Totem lecture (2021-03).
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Учение о том, что Тотем вида перед землетрясением выводит своё сознание из животных, оставляя их в состоянии, подобном анабиозу, изложено одинаково в мемуаре о Covid (2020-10) и в лекции о Тотеме (2021-03).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): The Covid memoir (2020-10) and the Totem lecture (2021-03) share the core of one teaching: before an earthquake a species Totem withdraws its consciousness from animals, leaving them in a state like suspended animation. Details differ: in the lecture the Totem also leads the animals to a safe place; in the memoir birds do not enter that state but fly to a safe place.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): В мемуаре о Covid (2020-10) и в лекции о Тотеме (2021-03) совпадает суть одного учения: перед землетрясением Тотем вида выводит своё сознание из животных, оставляя их в состоянии, подобном анабиозу. Детали различаются: в лекции Тотем ещё и уводит животных в укромное место; в мемуаре птицы не впадают в это состояние, а перелетают в безопасное место.
+- **Replaces:** `arcanum12th-documents.kc-totem-earthquake-consistent@2026-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.public-release-1-0-0-and-licence"></a>
 <a id="arcanum12th-documents.public-release-1-0-0-and-licence"></a>
@@ -569,7 +582,7 @@ The library of Arcanum12th school texts has been public since 19 December 2026 (
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/CHANGELOG.md#L20
 - **Say (EN):** The library of Arcanum12th school texts has been public since 19 December 2026 (version 1.0.0) under CC BY 4.0; third-party material is not covered by the licence.
 - **Говорить (RU):** Библиотека текстов школы Arcanum12th открыта с 19 декабря 2026 года (версия 1.0.0) под CC BY 4.0; на материалы третьих лиц лицензия не распространяется.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.reimann-2017-numbers-misstated"></a>
 <a id="arcanum12th-documents.reimann-2017-numbers-misstated"></a>
@@ -585,7 +598,7 @@ Not for outside use (status: stated): The brain-model paper reports a reconstruc
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L11
 - **Say (EN):** Not for outside use (status: stated): The brain-model paper reports a reconstructed model of about 31,000 neurons, not 14,000 recorded neurons.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В статье о модели мозга — реконструированная модель примерно из 31 000 нейронов, а не запись 14 000 нейронов.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-documents.society-of-magi-en-truncated"></a>
 <a id="arcanum12th-documents.society-of-magi-en-truncated"></a>
@@ -599,4 +612,4 @@ Not for outside use (status: documented): The English version of 'The society of
 - **Say (EN):** Not for outside use (status: documented): The English version of 'The society of magi' is incomplete; the Russian original is the full text.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Английская версия «Общества магов» неполная; полный текст — русский оригинал.
 - **Replaces:** `arcanum12th-documents.society-of-magi-en-truncated@2026-12-12`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

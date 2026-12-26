@@ -22,52 +22,77 @@ facts:
   note: 'New version 2026-12-21 (round 4 not_supported recheck): say limited to the archived README (the conclusion is about
     that document only); pointer: README lines 5, 56-71, 98.'
 - id: qtdsa.c24-readme-only
-  claim: The repo is a single README (409 lines of spec); no hardware, firmware, data, patent, DOI or OSF; it does not tie
-    to any ASRP Kazpatent filing.
+  claim: At tag pre-showcase-2026-11, before the restructuring of 2026-11-19, the QTDSA repository was a single README of
+    409 lines with a specification; it held no hardware, firmware or data files and named no DOI or OSF record. That README
+    says that there is no patent filing yet and that QTDSA does not tie to any existing ASRP Kazpatent filing.
   status: proven
   source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:333
   also:
   - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:335
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:230
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:62-64
+  - sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:18
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: ok
-  say_en: QTDSA exists only as a specification; it is not tied to any ASRP patent filing.
-  say_ru: QTDSA существует только как спецификация и не связан с патентными заявками ASRP.
+  say_en: 'QTDSA is a concept and specification: its README, as archived on 19 November 2026, says that no hardware has been
+    built and that the project does not tie to any existing ASRP filing with Kazpatent, the patent office of Kazakhstan.'
+  say_ru: 'QTDSA — это концепция и спецификация: в README проекта, сохранённом в архиве 19 ноября 2026 года, сказано, что
+    оборудование ещё не построено и что проект не привязан ни к одной из существующих заявок ASRP в Казпатенте, патентном
+    ведомстве Казахстана.'
   ledger: C24
-  supersedes: null
-  verified_by: provenance-auditor
+  supersedes: qtdsa.c24-readme-only@2026-11-19
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Present tense "the repo is a single README" dated to the tag pre-showcase-2026-11 (the repository
+    has held more files since 2026-11-19); "any ASRP patent filing" in say_* narrowed to the README''s "existing ASRP Kazpatent
+    filing"; pointers :230, :62-64 and EVIDENCE.md:18 added.'
 - id: qtdsa.s-qtd-1
-  claim: The repo tracks one README.md; no code, data, hardware or firmware; no QTDSA patent application. The document itself
-    says hardware is not built, firmware not written, data not collected.
+  claim: At tag pre-showcase-2026-11 (the state before the restructuring of 2026-11-19) the QTDSA repository tracked one file,
+    README.md; there was no code, data, hardware or firmware file. The README itself says that no hardware has been built,
+    no firmware written and no measurement data collected yet, and that there is no patent filing yet.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:333
   as_of: 2026-11-19
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: 'QTDSA is a concept document only: no hardware, firmware, data or patent application.'
-  say_ru: 'Репо отслеживает один файл README.md; нет кода/данных/железа/прошивки; патентной заявки QTDSA нет - Документ сам:
-    железо не построено, прошивка не написана, данные не собраны'
+  say_en: 'QTDSA is at the concept and design stage: its README, as archived on 19 November 2026, says that no hardware has
+    been built, no firmware written, no measurement data collected and that there is no patent filing yet.'
+  say_ru: 'QTDSA находится на стадии концепции и проектирования: в README проекта, сохранённом в архиве 19 ноября 2026 года,
+    сказано, что оборудование не построено, прошивка не написана, измерительные данные не собраны, а патентной заявки пока
+    нет.'
   ledger: S-QTD-1
-  supersedes: null
+  supersedes: qtdsa.s-qtd-1@2026-11-19
   also:
-  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:11
-  verified_by: provenance-auditor
-  note: absence in corpus
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:62-64
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:230
+  - ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/guide/EVIDENCE.md:24
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Dated to the state before the restructuring of 2026-11-19, because the repository has held
+    more than one file since then. The README itself states that nothing has been built, written or collected and that there
+    is no patent filing yet.'
 - id: qtdsa.s-qtd-2
-  claim: 'Claim: minimum 8 channels (target 16-64); resolution 10-50 ps; delay model T_corrected; 4 phases with atomic clocks
+  claim: 'Claim: minimum 8 channels (target 16-64); resolution ≤ 10-50 ps; delay model T_corrected; 4 phases with atomic clocks
     last. Design targets without hardware or measurements; formula not validated; no phase started.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
-  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:126
+  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:126-127
   as_of: 2026-11-19
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
   say_en: "QTDSA lists design targets. There is no hardware or measurement data, the formula is unvalidated and no phase has started."
   say_ru: "В QTDSA заявлены проектные цели. Аппаратуры и измерений нет, формула не проверена, этапы не начаты."
   ledger: S-QTD-2
   supersedes: qtdsa.s-qtd-2@2026-11-19
-  verified_by: provenance-auditor
+  verified_by: agent:relready-2026-12-25
+  also:
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:134
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:148
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:218-223
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:62-65
+  - sources/research-hub/studies/qtdsa/guide/DESIGN.md:64-65
+  note: 'New version 2026-12-25: Pointer 126 -> 126-127 and references added for resolution, delay model, phases, status and
+    the unvalidated formula; the "≤" of the specification restored before 10-50 ps.'
 - id: qtdsa.s-qtd-3
   claim: 'Claim: the term ''Quantum-Grade'' in the name. It is not defined in the text.'
   status: stated
@@ -108,45 +133,74 @@ facts:
   status: open
   source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:126
   as_of: 2026-11-19
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: "QTDSA documents disagree on minimum channels (8 in the specification, 4-8 in Phase 1), resolution (≤10-50 ps and ≤50 ps) and the Phase 4 time references. Unresolved; cite these data only with this caveat."
-  say_ru: "В QTDSA расходятся минимум каналов (8 в ТЗ, 4–8 в Фазе 1), разрешение (≤10–50 пс и ≤50 пс) и эталоны времени Фазы 4. Не устранено; эти данные приводить только с оговоркой."
+  say_en: 'The documents of QTDSA (a design for a time-deviation sensor array; no hardware built) disagree. Channels: the
+    specification sets a minimum of 8, Phase 1 plans 4-8. Resolution: ≤10-50 ps in the specification, ≤50 ps in the issue
+    template. Time reference: Phase 4 plans atomic clocks, while the reference system lists GPSDO, a rubidium standard and
+    OCXO. Unresolved; cite these data only with this caveat.'
+  say_ru: 'Документы QTDSA (проект массива датчиков отклонения времени; оборудование не построено) расходятся. Каналы: в спецификации
+    минимум 8, в фазе 1 — 4–8. Разрешение: ≤10–50 пс в спецификации, ≤50 пс в шаблоне задачи. Эталон времени: в фазе 4 — атомные
+    часы, а в составе эталонной системы названы GPSDO, рубидиевый эталон и OCXO. Не устранено; эти данные приводить только
+    с этой оговоркой.'
   ledger: QTD-1
   supersedes: qtdsa.oq-qtd-1@2026-11-19
   also:
-  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:218
-  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:275
-  verified_by: provenance-auditor
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:134
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:139-141
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:218-221
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:275-276
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: References were added for the resolution values, the list of reference clocks and Phase 4,
+    and the short lines now explain what QTDSA is and where each value stands. The questions are still open, so the caveat
+    stays.'
 - id: qtdsa.oq-qtd-2
   claim: Security level for the public repo (four levels defined, none assigned); who fills in the team composition ('TBD')
     and when; investment contact ('pending', no URL).
   status: open
   source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:314
   as_of: 2026-11-19
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: "In QTDSA no security level is assigned to the public repository, the team composition is 'TBD' and the investment contact is 'pending'. Unresolved; cite these data only with this caveat."
-  say_ru: "В QTDSA не присвоен уровень безопасности публичного репозитория, состав команды помечен «TBD», контакт для инвестиций — «pending». Не устранено; эти данные приводить только с оговоркой."
+  say_en: The QTDSA repository defines four security levels but does not say which one applies to itself; its team composition
+    is marked "TBD", and the investment contact reads "pending", with no URL. Unresolved; cite these data only with this caveat.
+  say_ru: В репозитории QTDSA описаны четыре уровня безопасности, но не сказано, какой относится к нему самому; состав команды
+    помечен «TBD», а вместо контакта для инвесторов стоит «pending», без ссылки. Не устранено; эти данные приводить только
+    с этой оговоркой.
   ledger: QTD-2
   supersedes: qtdsa.oq-qtd-2@2026-11-19
   also:
-  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:324
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:322-327
   - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:29
-  verified_by: provenance-auditor
+  - sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:57-58
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: References were added for all four security levels and for the statement that none of them
+    is assigned, and the short lines now say this plainly. The questions are still open, so the caveat stays.'
 - id: qtdsa.oq-qtd-3
   claim: Planned files (metadata.yaml, three docs/) are not created and no creation date is given; 'Last Updated' July 2026;
     the repo has no OPEN/FIGURES pages (only EVIDENCE).
   status: open
-  source: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:396
+  source: sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:59-60
   as_of: 2026-11-19
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: "The planned QTDSA files (`metadata.yaml` and three in `docs/`) are not created and no date is given; the repository has no OPEN or FIGURES pages. Unresolved; cite these data only with this caveat."
-  say_ru: "Планируемые файлы QTDSA (`metadata.yaml` и три в `docs/`) не созданы, срок не указан; страниц OPEN и FIGURES в репозитории нет. Не устранено; эти данные приводить только с оговоркой."
+  say_en: The planned files of the QTDSA repository (`metadata.yaml` and three documents in `docs/`) have not been created,
+    and no creation date is given. The repository also has no separate pages for open questions or figures (OPEN, FIGURES).
+    Unresolved; cite these data only with this caveat.
+  say_ru: Запланированные файлы репозитория QTDSA (`metadata.yaml` и три документа в `docs/`) не созданы, срок их создания
+    не указан. Отдельных страниц об открытых вопросах и о рисунках (OPEN, FIGURES) в репозитории тоже нет. Не устранено; эти
+    данные приводить только с оговоркой.
   ledger: QTD-3
   supersedes: qtdsa.oq-qtd-3@2026-11-19
-  verified_by: provenance-auditor
+  verified_by: agent:relready-2026-12-25
+  also:
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:243
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:258-261
+  - sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:396
+  - sources/research-hub/studies/qtdsa/README.md:47-57
+  note: 'New version 2026-12-25: The main reference was corrected: line 396 of the archived README gives only the "Last Updated"
+    date, while the missing files and the missing creation date are stated in guide/EVIDENCE.md, lines 59-60. The short lines
+    were made clearer; the meaning is unchanged.'
 - id: qtdsa.definition
   claim: 'QTDSA - Quantum-Grade Time Deviation Sensor Array: a README spec of a metrological instability detector for an oscillator
     array; NOT a ''biochronal sensor line'' and not part of the hyperbolic family (C24).'
@@ -160,19 +214,26 @@ facts:
   say_ru: QTDSA — ТЗ метрологической сенсорной матрицы отклонения времени, не биологический сенсор.
   supersedes: null
 - id: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa
-  claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA (public;
-    role: QTDSA (концепт-ТЗ); last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/qtdsa.'
+  claim: The public GitHub repository AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
+    holds the concept and design-stage specification of QTDSA. On 2026-12-25 GitHub gave 2026-12-24 as the date of its last
+    push. The ASRP Research Hub connects it as the submodule studies/qtdsa.
   status: proven
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
-  as_of: '2026-11-19'
-  checked: '2026-11-20'
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
   external: ok
-  say_en: The ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA repository belongs to this project's codebase.
-  say_ru: Репозиторий ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA относится к кодовой базе проекта.
-  supersedes: null
+  say_en: QTDSA has a public GitHub repository, ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA, which holds its concept
+    and design-stage specification.
+  say_ru: У QTDSA есть публичный репозиторий на GitHub — ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA; в нём лежат
+    концепция и спецификация на стадии проектирования.
+  supersedes: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa@2026-11-19
   also:
-  - closed ASRP materials
-  verified_by: provenance-auditor
+  - https://api.github.com/repos/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
+  - sources/research-hub/.gitmodules:13-15
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Last push 2026-07-18 → 2026-12-24 (GitHub API, read 2026-12-25; 2026-07-18 is the date of
+    the last commit before the restructuring of 2026-11-19); role label replaced by the repository''s own description; the
+    reference that cannot be opened replaced by the GitHub API record and the hub .gitmodules.'
 - id: qtdsa.design-components
   claim: 'The specification lists as design values: sensors (quartz resonators 32 kHz to 50 MHz, TCXO, OCXO, and MCU clocks
     as an auxiliary experimental channel), a measurement core with FPGA and time-to-digital converter, references (GPSDO,
@@ -205,20 +266,29 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: qtdsa.showcase-files-2026-11
-  claim: Since the showcase restructuring of 2026-11-19 the public QTDSA repository holds 24 tracked files (verifier recount
-    at head 791127a; the writer counted 25) (README in two languages, guide pages DESIGN, ECOSYSTEM, EVIDENCE, STUDY, four
-    diagrams, tools, tests, the archived README) and still no hardware, firmware, software or data; the live head is 791127a
-    (2026-11-20), whose change only rewords 'holds only README.md today' to refer to the pre-showcase tag.
+  claim: 'After the showcase restructuring of 2026-11-19 the public QTDSA repository holds more than the README: at commit
+    791127a (2026-11-20) it had 24 tracked files - the README in two languages, the archived README, the guide pages DESIGN,
+    ECOSYSTEM, EVIDENCE and STUDY, two diagrams and a banner (each in two languages), documentation tools and a test. It held
+    no hardware, firmware, product software or measurement data. The merge 791127a rewords "holds only README.md today" to
+    refer to the pre-showcase tag and also removes some remarks from the ECOSYSTEM pages.'
   status: proven
-  source: ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/guide/EVIDENCE.md:18
+  source: ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/guide/EVIDENCE.md:18-19
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The public QTDSA repository contains documentation only.
-  say_ru: Публичный репозиторий QTDSA содержит только документацию.
-  supersedes: null
+  say_en: As of 20 November 2026 the public QTDSA repository held documentation, diagrams, the scripts that build and check
+    them, and a test file; it held no hardware, firmware or measurement data.
+  say_ru: По состоянию на 20 ноября 2026 года в публичном репозитории QTDSA были документация, схемы, скрипты для их сборки
+    и проверки и файл с тестами; оборудования, прошивки и измерительных данных в нём не было.
+  supersedes: qtdsa.showcase-files-2026-11@2026-11-20
   origin: agent:2026-11-20
-  note: Updates qtdsa.c24-readme-only / qtdsa.s-qtd-1 ('single README'), which describe the pre-showcase tag.
+  note: 'New version 2026-12-25: The fact is now dated to commit 791127a of 2026-11-20 instead of "live head" (the head has
+    since moved on), and the file list and the description of that commit were made exact; line numbers refer to that commit.
+    It updates qtdsa.c24-readme-only and qtdsa.s-qtd-1 ("single README"), which describe the state before the showcase.'
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/tree/791127a
+  - ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/guide/DESIGN.md:118
+  verified_by: agent:relready-2026-12-25
 - id: qtdsa.delay-model-three-terms-four-sources
   claim: The archived specification's delay model subtracts three terms (T_corrected = T_measured - T_cable - T_hw - T_comm)
     while its list of delay sources has four (cables, connectors, FPGA latency, communication); connectors have no term of
@@ -321,8 +391,9 @@ facts:
   supersedes: qtdsa.k-principle@2026-12-07
   origin: corner:qtdsa:p-principle
 - id: qtdsa.k-heterogeneous-array
-  claim: A heterogeneous array of quartz, TCXO, OCXO and experimental MCU-based oscillators, with at least 8 channels and
-    a 16-64 channel target, gives independent instability data from which time deviation can be inferred.
+  claim: 'QTDSA design premise, not tested (no hardware has been built): a heterogeneous array of quartz, TCXO, OCXO and experimental
+    MCU-based oscillators, with at least 8 channels and a 16-64 channel target, would give independent instability data from
+    which time deviation can be inferred.'
   status: stated
   provenance:
     author: unknown
@@ -330,21 +401,26 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:48
   as_of: '2026-12-07'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: 'no'
   say_en: The QTDSA concept assumes that an array of different oscillator types can yield independent instability readings
     for estimating time deviation. The cited record supplies no instrument test of that independence.
   say_ru: Концепция QTDSA предполагает, что массив генераторов разных типов может давать независимые данные о нестабильности
     для оценки отклонения времени. В цитируемой записи нет испытаний прибора, проверяющих эту независимость.
   note: 'Global id qtdsa:p-heterogeneous-array; supports: qtdsa:f-spec-heterogeneous-array, qtdsa:f-spec-quartz-range, qtdsa:f-spec-channels-min8-target16-64.
-    New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template. New
-    version 2026-12-21 (round 4 narrowing): "pinned record" (internal process wording) replaced by "the cited record" in both
-    languages. Review fixes (PR #89): same-day re-edit: the existing supersedes chain is kept.'
+    On 2026-12-26 the claim was changed to say that this is an untested premise of a design for which no hardware has been
+    built; references for both points were added.'
   supersedes: qtdsa.k-heterogeneous-array@2026-12-07
   origin: corner:qtdsa:p-heterogeneous-array
+  also:
+  - sources/research-hub/studies/qtdsa/knowledge/argument.yaml:49
+  - sources/research-hub/studies/qtdsa/knowledge/argument.yaml:51
+  - sources/research-hub/studies/qtdsa/README.md:76
+  - sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:28
+  verified_by: agent:relready-2026-12-25
 - id: qtdsa.k-delay-compensation
-  claim: Cable, hardware and communication delays can be subtracted from the measured time so that the residual reflects oscillator
-    instability.
+  claim: 'QTDSA design premise, not validated: cable, hardware and communication delays can be subtracted from the measured
+    time so that the residual reflects oscillator instability.'
   status: stated
   provenance:
     author: unknown
@@ -352,7 +428,7 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:76
   as_of: '2026-12-07'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: 'no'
   say_en: The QTDSA concept assumes that cable, hardware and communication delays can be compensated for so that the remaining
     timing variation reflects oscillator instability. The cited record contains no instrument measurements validating the
@@ -360,12 +436,15 @@ facts:
   say_ru: Концепция QTDSA предполагает, что задержки в кабелях, оборудовании и каналах связи можно компенсировать так, чтобы
     остаточные вариации времени отражали нестабильность генераторов. В цитируемой записи нет измерений прибора, подтверждающих
     это допущение.
-  note: 'Global id qtdsa:p-delay-compensation; supports: qtdsa:f-spec-delay-model. New version 2026-12-21 (round 3 verify):
-    say_en/say_ru state the verdict instead of the "Critical premise" template. New version 2026-12-21 (round 4 narrowing):
-    "pinned record" (internal process wording) replaced by "the cited record" in both languages. Review fixes (PR #89): same-day
-    re-edit: the existing supersedes chain is kept.'
+  note: 'Global id qtdsa:p-delay-compensation; supports: qtdsa:f-spec-delay-model. On 2026-12-26 the claim was changed to
+    say that this is a premise of the design and is not validated; references for both points were added.'
   supersedes: qtdsa.k-delay-compensation@2026-12-07
   origin: corner:qtdsa:p-delay-compensation
+  also:
+  - sources/research-hub/studies/qtdsa/knowledge/argument.yaml:77
+  - sources/research-hub/studies/qtdsa/knowledge/argument.yaml:79
+  - sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:31
+  verified_by: agent:relready-2026-12-25
 - id: qtdsa.k-measurement-core
   claim: An FPGA with a time-to-digital converter and synchronous multi-channel processing can reach the target resolution
     of 10-50 ps and report standard stability metrics.
@@ -431,13 +510,14 @@ facts:
   supersedes: null
   origin: corner:qtdsa
 - id: qtdsa.k-context
-  claim: 'No independent literature tests QTDSA itself or its claims, because it is a concept with no hardware. Independent
-    work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators in a set,
-    and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against the thesis
-    is limited to the known weak points of those blocks (no rigorous confidence intervals for the three-cornered hat at long
-    integration times, divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does not refute
-    the concept. The literature was found by a keyword search of arXiv (OpenAlex refused requests because its free daily budget
-    was used up), so it is a sample of preprints, not a systematic review.'
+  claim: 'The search found no independent literature that tests QTDSA itself or its claims; QTDSA is a concept with no hardware.
+    Independent work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators
+    in a set, and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against
+    the thesis is limited to known weak points of those blocks (a lack of reliable confidence intervals for the three-cornered
+    hat at long integration times; divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does
+    not refute the concept; the preprints that name these weak points also propose methods to overcome them (arXiv:1904.05849,
+    arXiv:2605.24419). The literature was found by a keyword search of arXiv on 2026-12-07 (OpenAlex refused requests because
+    its free daily budget was used up), so it is a sample of preprints, not a systematic review.'
   status: stated
   provenance:
     author: unknown
@@ -445,25 +525,34 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
   source: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:19
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: 'No independent literature tests QTDSA itself or its claims, because it is a concept with no hardware. Independent
-    work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators in a set,
-    and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against the thesis
-    is limited to the known weak points of those blocks (no rigorous confidence intervals for the three-cornered hat at long
-    integration times, divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does not refute
-    the concept. The literature was found by a keyword search of arXiv (OpenAlex refused requests because its free daily budget
-    was used up), so it is a sample of preprints, not a systematic review.'
-  say_ru: 'Независимой литературы, проверяющей сам QTDSA или его утверждения, нет: это концепция без оборудования. Независимые
-    работы поддерживают отдельные блоки: метод «трёх шапок» для оценки стабильности отдельных генераторов в наборе, а также
-    TDC на FPGA с точностью 3-26 пс и многоканальные конструкции. Независимые работы «против» ограничиваются известными слабыми
-    местами этих блоков (нет строгих доверительных интервалов метода «трёх шапок» на больших временах усреднения, расходимость
-    ковариации обычного фильтра Калмана в ансамблях разнородных часов) и концепцию не опровергают. Литература найдена по ключевым
-    словам в arXiv (OpenAlex отказал: исчерпан бесплатный дневной лимит), поэтому это выборка препринтов, а не систематический
-    обзор.'
-  note: 'Independent literature for the thesis: 5 for, 3 against (ADR-0007 D8; a sample, not a full review).'
-  supersedes: null
+  say_en: 'The search found no independent literature that tests QTDSA itself or its claims; QTDSA is a concept with no hardware.
+    Independent work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators
+    in a set, and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against
+    the thesis is limited to known weak points of those blocks (a lack of reliable confidence intervals for the three-cornered
+    hat at long integration times; divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does
+    not refute the concept; the preprints that name these weak points also propose methods to overcome them (arXiv:1904.05849,
+    arXiv:2605.24419). The literature was found by a keyword search of arXiv on 2026-12-07 (OpenAlex refused requests because
+    its free daily budget was used up), so it is a sample of preprints, not a systematic review.'
+  say_ru: 'Поиск не нашёл независимой литературы, проверяющей сам QTDSA или его утверждения; QTDSA — концепция без оборудования.
+    Независимые работы поддерживают отдельные блоки: метод «трёх шапок» для оценки стабильности отдельных генераторов в наборе,
+    а также TDC на FPGA с точностью 3-26 пс и многоканальные конструкции. Независимые работы «против» ограничиваются известными
+    слабыми местами этих блоков (нехватка надёжных доверительных интервалов для метода «трёх шапок» на больших временах усреднения;
+    расходимость ковариации обычного фильтра Калмана в ансамблях разнородных часов) и концепцию не опровергают; препринты,
+    где названы эти слабые места, предлагают и способы их преодолеть (arXiv:1904.05849, arXiv:2605.24419). Литература найдена
+    по ключевым словам в arXiv 2026-12-07 (OpenAlex отказал: исчерпан бесплатный дневной лимит), поэтому это выборка препринтов,
+    а не систематический обзор.'
+  note: 'Independent literature for the thesis: 5 for, 3 against (ADR-0007 D8; a sample, not a full review). New version 2026-12-25:
+    "No independent literature tests QTDSA" -> "the search found none" (a keyword sample of arXiv cannot show more); the weak
+    points are no longer given as unsolved, because the cited preprints propose methods for them (arXiv abstracts read 2026-12-25).'
+  supersedes: qtdsa.k-context@2026-12-07
   origin: corner:qtdsa:t-main
+  also:
+  - https://arxiv.org/abs/1904.05849
+  - https://arxiv.org/abs/2605.24419
+  - sources/research-hub/studies/qtdsa/knowledge/runs/run-qtdsa-0801.yaml:21
+  verified_by: agent:relready-2026-12-25
 # --- end of generated block ---
 - id: qtdsa.reanalysis-readout
   claim: The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be
@@ -472,7 +561,7 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"}
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134
   as_of: '2026-12-21'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
   say_en: The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be
     checked against readings.
@@ -485,6 +574,11 @@ facts:
     code: tools/reproductions/qtdsa/reproduce.py
     result: results.tsv:20
     metric: resolution_observed
+  also:
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L63
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Reference added to line 63 of the same file, which says that no measurement data have been
+    collected; line 134 carries only the proposed resolution.'
 - id: qtdsa.current-status
   claim: 'Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements.'
   status: proven
@@ -492,9 +586,14 @@ facts:
   also:
   - sources/research-hub/docs/studies/qtdsa.md:34
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: 'Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements.'
-  say_ru: 'Стадия концепции и проекта: есть спецификация и дорожная карта; оборудования, прошивки и измерений нет.'
-  supersedes: null
+  say_en: 'QTDSA is at the concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements
+    (as of 2026-12-24).'
+  say_ru: 'QTDSA — на стадии концепции и проекта: есть спецификация и дорожная карта; оборудования, прошивки и измерений нет
+    (на 2026-12-24).'
+  supersedes: qtdsa.current-status@2026-12-24
   origin: agent:2026-12-24
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The quotes now name the project and the date, so that they can stand alone; the reference
+    to README line 75 is right at the pinned commit 791127a and is kept (the text is at lines 81-82 only in the current version).'

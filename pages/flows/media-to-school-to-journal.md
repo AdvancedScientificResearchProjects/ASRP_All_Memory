@@ -12,11 +12,11 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Flows](README.md) › **Flow: media, school and journal**
 
-> Neuron `media-to-school-to-journal` · kind `flow` · 1 public fact (0 documented, 1 stated, 0 open, 0 refuted), as of 2026-12-24, in [`brain/facts/media-to-school-to-journal.yaml`](../../brain/facts/media-to-school-to-journal.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `media-to-school-to-journal` · kind `flow` · 1 public fact (0 documented, 1 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/media-to-school-to-journal.yaml`](../../brain/facts/media-to-school-to-journal.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 
-# Media to school to journal
+# Flow: media, school and journal
 
 **What it is.** The ecosystem map says that ASRP's parts reinforce each other: the bot feeds the forecasting system, the journal links to project repositories, and the media turns research into mass content
 [f:media-to-school-to-journal.reinforce-claim](../../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim). This is ASRP's own picture of how the parts should connect. This page separates what the documents show from the claim.
@@ -36,7 +36,7 @@ link between the media and the school documented here.
 
 ## Leads to
 - The school-to-research flow: article 003 describes the yeast work as a laboratory study at arcanum12th.education, the April 2026 cohort [f:school-to-research-participants.yeast-cohort-at-school](../../docs/facts/school-to-research-participants.md#school-to-research-participants.yeast-cohort-at-school).
-- The journal as a long-form channel [f:asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel).
+- The journal, which the ecosystem map lists as a long-form channel [f:asrp-media.journal-listed-as-channel](../../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel).
 
 ## Honest status
 Documented: the cross-promotion [f:arcanum12th-education.landing-cross-promotes-media](../../docs/facts/arcanum12th-education.md#arcanum12th-education.landing-cross-promotes-media) [f:asrp-media.bot-cta-in-articles](../../docs/facts/asrp-media.md#asrp-media.bot-cta-in-articles). The links alone do not show that one account works on all of these sites. Stated: that the parts reinforce each other [f:media-to-school-to-journal.reinforce-claim](../../docs/facts/media-to-school-to-journal.md#media-to-school-to-journal.reinforce-claim).

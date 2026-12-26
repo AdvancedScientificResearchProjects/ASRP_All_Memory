@@ -18,7 +18,7 @@ A public site is online with a catalogue of three works and no creation records;
 - **Source:** https://asrp.art/en
 - **Say (EN):** A public site is online with a catalogue of three works and no creation records; some of its author and expert profiles are test entries. The Research Hub claims no results for the study.
 - **Говорить (RU):** Публичный сайт открыт: в каталоге три работы, записей создания нет; часть профилей авторов и экспертов тестовые. Research Hub результатов исследования не заявляет.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22
 
 <a id="f-asrp-art.printed-mention-2024"></a>
 <a id="asrp-art.printed-mention-2024"></a>
@@ -27,7 +27,7 @@ A public site is online with a catalogue of three works and no creation records;
 
 The article 'Awakening of art: creativity through lucid dreams...' appeared in the magazine 'Russkaya Galereya XXI' no. 6/2024, pp. 66-69 (panor.ru). The published annotation names ASRP; whether the text names ASRP.art was not checked.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2024 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2024 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
@@ -35,7 +35,7 @@ The article 'Awakening of art: creativity through lucid dreams...' appeared in t
 - **Say (EN):** An article on art and lucid dreams whose annotation names ASRP was printed in 'Russkaya Galereya XXI' no. 6, 2024 (pp. 66-69).
 - **Говорить (RU):** Статья об искусстве и осознанных снах, в аннотации которой назван ASRP, вышла в журнале «Русская галерея XXI» №6/2024, стр. 66–69.
 - **Replaces:** `asrp-art.printed-mention-2024@2024`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-art.prototype-and-podcast-stated-2026-11-17"></a>
 <a id="asrp-art.prototype-and-podcast-stated-2026-11-17"></a>
@@ -51,4 +51,4 @@ ASRP states that ASRP.art has a prototype platform and a bilingual podcast. The 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L183
 - **Say (EN):** ASRP states that ASRP.art has a prototype platform and a bilingual podcast. The check of 17 November 2026 opened the project page without re-checking its content; the study repository is not public.
 - **Говорить (RU):** ASRP заявляет, что у ASRP.art есть прототип платформы и двуязычный подкаст. При проверке 17 ноября 2026 года страница проекта открылась, но содержание не сверяли; репозиторий исследования не публичный.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

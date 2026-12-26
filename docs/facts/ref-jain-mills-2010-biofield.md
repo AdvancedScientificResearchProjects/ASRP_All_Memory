@@ -11,12 +11,12 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Not for outside use (status: documented): A 2010 systematic review of 66 clinical studies of biofield therapies found evidence from strong to equivocal depending on the outcome and called for more high-quality studies.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: no
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://doi.org/10.1007/s12529-009-9062-4
 - **Say (EN):** Not for outside use (status: documented): A 2010 systematic review of 66 clinical studies of biofield therapies found evidence from strong to equivocal depending on the outcome and called for more high-quality studies.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Систематический обзор 2010 года (66 клинических исследований биополевых методик) нашёл данные от сильных до неоднозначных в зависимости от исхода и призвал к новым качественным исследованиям.
 - **Replaces:** `ref-jain-mills-2010-biofield.finding@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-24
 
 <a id="f-ref-jain-mills-2010-biofield.reading"></a>
 <a id="ref-jain-mills-2010-biofield.reading"></a>
@@ -32,7 +32,7 @@ The review covers practitioner-delivered biofield therapies (Reiki, therapeutic 
 - **Source:** https://doi.org/10.1007/s12529-009-9062-4
 - **Say (EN):** The Jain and Mills review is about practitioner therapies, not crystals or devices.
 - **Говорить (RU):** Обзор Jain, Mills — о практиках целителей, а не о кристаллах или устройствах.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-20
 
 <a id="f-ref-jain-mills-2010-biofield.record"></a>
 <a id="ref-jain-mills-2010-biofield.record"></a>
@@ -46,4 +46,4 @@ Crossref and PubMed (PMID 19856109): International Journal of Behavioral Medicin
 - **Say (EN):** External reference: Jain & Mills, Int. J. Behav. Med. 17:1, 2010 (online 24 October 2009). PubMed lists a 2011 erratum.
 - **Говорить (RU):** Внешняя работа: Jain & Mills, Int. J. Behav. Med. 17:1, 2010 (онлайн 24.10.2009). В PubMed указано исправление 2011 года.
 - **Replaces:** `ref-jain-mills-2010-biofield.record@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-24
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-24

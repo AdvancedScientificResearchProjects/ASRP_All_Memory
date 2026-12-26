@@ -12,7 +12,7 @@ sources:
   s-133594ab4978c82fe321a25f80e0d04ce0bb087eb8ad2c78f2a9ca8e9b772577: https://pubmed.ncbi.nlm.nih.gov/27337287/
 statements:
 - id: ref-saunders-2016-incidence.record
-  revision: e859a656e61cfc25b232101017a01530d1ec7a3f9c404a159ac8d7124a9157d3
+  revision: f3b83a01bcf141c0e5c43bdbe4e461ff5e9fe732408f0870c891275caa1bfef0
   order:
   - id
   - claim
@@ -26,32 +26,34 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref and PubMed (PMID 27337287): Consciousness and Cognition 43:197-215, July 2016.'
     status: proven
     external: caveat
     say_en: 'External reference: Saunders et al. 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002.'
-    say_ru: 'Внешняя работа: Saunders и др., 2016, Conscious. Cogn. 43:197.'
+    say_ru: 'Внешняя работа: Saunders и др., 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-saunders-2016-incidence.record@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-d5a2efc135029156ab12751cefe21dc4741a1923d16f61b036d34a4ecb56c14b
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_ru now gives the same DOI as say_en (10.1016/j.concog.2016.06.002); nothing else changed.'
 - id: ref-saunders-2016-incidence.finding
   revision: 312b6c4d95ae0386592388b04d22a32ea5e9d9d1b17081ce44a2a3b5b28c14ea
   order:
@@ -152,4 +154,4 @@ statements:
       publisher: Elsevier BV
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: c847145ab8637890d86f62a00b9c2c159c5334d5014c83138a0efa28cd4cc11e
+checksum: 736f4d968cf77e3cdf274ba4d6d5fca6bebd96f547b0823e331ebbd1a3d2a51a

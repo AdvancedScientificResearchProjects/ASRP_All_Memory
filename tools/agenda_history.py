@@ -38,12 +38,13 @@ REVISIONS = {
     }),
     "a19387bb880fcfa48b602f830d6722223f790cac": ("2026-12-25", {"induction": 284, "inspira": 320, "neuro": 392}),
     "f6551b58763702e62e8019e1766c58c402c19a18": ("2026-12-26", {"plasma": 80}),
+    "a176101fb1e6a4f9b359c86a91adb29fbc8740c3": ("2026-12-26", {"detector": 98, "art": 374, "neuro": 392, "ecp": 410}),
 }
 
 
 # Canonical content at the last revision. Full-history tests compare it to
 # Git. The schema job also needs to detect unrecorded edits in shallow clones.
-LATEST_CARDS_SHA256 = "3a7cdfff765fce0e45fddc1ae6ee47c6d89229b47b6be9938f7f9e1d0011739e"
+LATEST_CARDS_SHA256 = "84d24b85d3476c94ea704d8e3c32ee03f8853ca55b2a29f18600c94dca9b85d8"
 
 
 # Revisions that changed the prediction itself, in words. Every other revision left the prediction as it was;

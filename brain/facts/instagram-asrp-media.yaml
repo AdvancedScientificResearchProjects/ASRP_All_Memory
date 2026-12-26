@@ -19,17 +19,21 @@ facts:
   verified_by: provenance-auditor
   note: self-description
 - id: instagram-asrp-media.current-status
-  claim: 'Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates.'
+  claim: 'Current activity not established: the channel inventory lists the account as active; the public page metadata showed
+    a counter of 22 posts on 2026-12-25, but no post dates.'
   status: open
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:185
   also:
   - https://www.instagram.com/asrp.media/
-  as_of: '2026-12-24'
-  checked: '2026-12-24'
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
   external: caveat
-  say_en: 'Activity not established: the channel inventory lists it as active, but the automated check showed no posts or
-    dates.'
-  say_ru: 'Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей,
-    ни дат.'
-  supersedes: null
+  say_en: 'Whether the Instagram account @asrp.media is currently active is not established: the ASRP channel inventory lists
+    it as active, and the public page showed a counter of 22 posts on 25 December 2026, but no post dates.'
+  say_ru: 'Активен ли сейчас аккаунт @asrp.media в Instagram, не установлено: в перечне каналов ASRP стоит пометка Active,
+    а публичная страница на 25 декабря 2026 года показывала счётчик в 22 публикации, но не их даты.'
+  supersedes: instagram-asrp-media.current-status@2026-12-24
   origin: agent:2026-12-24
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: "Showed no posts" -> a counter of 22 posts without dates (page metadata, plain request on
+    2026-12-25); the account is named and the check is dated.'

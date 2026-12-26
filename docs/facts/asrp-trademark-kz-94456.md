@@ -12,7 +12,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 KZ trademark No. 94456 (RGP National Institute of Intellectual Property, Ministry of Justice of KZ, 2024-09-30) covers the ASRP logo, not a product (verified media-documents/asrpart 2026-07-14).
 
 - **Status:** documented · **source support:** supports in part · **as of** 2024-09-30 · checked 2026-11-20 · external: ok
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L43
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L43
 - **Say (EN):** Kazakhstan trademark 94456 protects the ASRP logo, not a product.
 - **Говорить (RU):** Товарный знак РК № 94456 защищает логотип ASRP, не продукт.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

@@ -1,6 +1,6 @@
 # ASRP memory map
 
-> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 249 neurons, 1255 facts
+> Public memory map of Advanced Scientific Research Projects LLC (ASRP): 245 neurons, 1259 facts
 > with status and source (a file and line, a web address, an owner decision, or the note `closed ASRP materials`),
 > 420 curated links and 220 suggested links. documented means a
 > document says so, not that the claim is true. Machine-readable data: docs/data/memory.json
@@ -56,8 +56,8 @@ Paths are relative to this file; keep the branch, tag or commit you fetched it f
 - [Views in Russian](views/ru/catalog.md): the generated views in Russian
 
 ## Optional
-- [Memory as JSON](docs/data/memory.json): large, read START first: all public neurons, facts, links and suggested links (~3.0 MB)
-- [Memory as JSON-LD](docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims (~2.4 MB)
+- [Memory as JSON](docs/data/memory.json): large, read START first: all public neurons, facts, links and suggested links (~3.3 MB)
+- [Memory as JSON-LD](docs/data/memory.jsonld): large, read START first: schema.org graph: organisation, dataset, neurons, works, claims (~2.5 MB)
 
 ## Topic pages
 - [Directions](pages/directions/README.md): research directions, direction tags, flows
@@ -125,13 +125,13 @@ Paths are relative to this file; keep the branch, tag or commit you fetched it f
   | E4 | independent replication or documented external peer review |
 
   Standard: rules/knowledge-standard.md#5-the-two-axes-adr-0006-d4
-- The 1255 facts counted here are the exported ones. `brain/facts/` also holds 7 repository inventory records (name, push date, contents); they are not exported or counted.
+- The 1259 facts counted here are the exported ones. `brain/facts/` also holds 7 repository inventory records (name, push date, contents); they are not exported or counted.
 - Suggested links are weak links: hints where to look, never evidence.
 - Patent entries are applications, not granted patents; the applicants are individuals; where no stage is given, this memory does not record one in that entry.
 - Works with DOI prefix 10.66082 appear in asrp.science, ASRP's own imprint; the journal is self-published; no peer review is documented.
 - No claim here is clinically validated; nothing is medical advice.
 - License: CC BY 4.0 for texts and data, MIT for code in tools/ and the viewer; see LICENSE, LICENSE-CODE, NOTICE.
-- Last updated: 2026-12-24.
+- Last updated: 2026-12-26.
 
 ## Fact dates
 

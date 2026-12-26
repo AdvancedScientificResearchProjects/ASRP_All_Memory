@@ -12,10 +12,12 @@ sources:
   s-97ac6556827dc247d2fd594d38f717efcf54cece6cb17d80745f18f3073da2ed: sources/engineering-portfolio/metadata.yaml:29
   s-92db9372609c2710efc1d220a363cfa0703c9321cbb48aff76171a2d79126f4b: sources/engineering-portfolio/metadata.yaml:26
   s-e9f63cfad90a33dd0414c004c6f1e6aa49db4865558b7e37f2cfe001fe6e0474: sources/engineering-portfolio/projects/ai-agent-platform/README.md:83
+  s-d97e2a7f14da22616f10aa87394d0ce0b74ce1e9e9923845b3d1cdee4ad9a9e4: sources/engineering-portfolio/projects/ai-agent-platform/README.md:84
   s-3ea3458f657f8d37fb63b90a57b4b488e4a8c61c882def564416ca264635079c: sources/engineering-portfolio/projects/ai-agent-platform/README.md:79
+  s-20f165cfda808dff7573cae733d14baa750c22c57da462390ec77a58852000a1: sources/engineering-portfolio/projects/ai-agent-platform/README.md:80
   s-f2d63a64de7c5d98582e6caa58fa3988ef530ecb917b2be5d43ac261bad8a91e: sources/engineering-portfolio/projects/ai-agent-platform/README.md:76
   s-ea5eb97ded2b9b03330d5adcd738cce943fffcb78c3f74067ce71ae45e551f2b: sources/engineering-portfolio/projects/ai-agent-platform/README.md:81
-  s-c7691e17c1b653ffa4856ef189f39aefbcf24bd34268672dfd2b7556d30d2800: sources/engineering-portfolio/projects/ai-agent-platform/README.md:82
+  s-50cab3def0120f607214bd1c15b373fcf6cb8eb89aa6db42b42f3665cedab348: sources/engineering-portfolio/README.md:9
   s-0aef5b96f275e2fd63b1b38ecba0cb8a0d5cf51afba33b69828a6cf2cd8970c9: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:22
   s-59b5925e2a809ddb743736c7442465e7c3a0d78367ae137b792db7c6cc6ed0f5: sources/engineering-portfolio/metadata.yaml:44
   s-847279e2b77ae39e618501329748ebbcb0eeae58afd917ebb5b70ae9651b0ad0: sources/engineering-portfolio/metadata.yaml:43
@@ -27,7 +29,7 @@ sources:
   s-9a88fe1109238a6e843a866fd0a7e5b08b5fb94245317a3fc2f3a13efb4f073a: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:243
   s-94c9b3a1bb14014e8398617ff35450682f1254163c68524b6a2a34175fef6f62: sources/engineering-portfolio/projects/cloud-telephony-platform/README.md:276
   s-8243c992c43d43f2fef6f3cdc71c8d389558976573d9bb542c81c87259ccfdd9: sources/engineering-portfolio/README.md:7
-  s-50cab3def0120f607214bd1c15b373fcf6cb8eb89aa6db42b42f3665cedab348: sources/engineering-portfolio/README.md:9
+  s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6: https://asrp.tech/en/projects
   s-277d0e378bc54409aba19a48e3818ede7a5e55302e04bae556d29c197e2d596f: sources/engineering-portfolio/projects/ai-agent-platform/README.md:95-97
   s-176179bc28443dab8f9c58304f1a38a882f4ee048767d7ffc4273b3b8ba72236: sources/engineering-portfolio/projects/ai-agent-platform/README.md:24
   s-ba734f8b3cc8edcd01bd021a505fd2bd203d235180d39287aaf3c310c85602dc: sources/engineering-portfolio/projects/ai-agent-platform/README.md:31
@@ -101,7 +103,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
     note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
 - id: engineering-portfolio.ai-agent-platform-functions
-  revision: 39fa863ef6c5690c62bde40af11263f5f355d44ae6056c09a7a5fd744302afd6
+  revision: e7d05656b81d3a186ed387b52519e8e6a76d7a4e72d3fd4f08b124e25e542c5e
   order:
   - id
   - claim
@@ -117,57 +119,70 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent
       in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags
       indexed knowledge by client. No independent audit is cited.
     status: stated
     external: caveat
-    say_en: By the portfolio description, the platform builds an agent configuration from a plain-text brief, runs one agent
-      in three channels (website chat, mail add-in, autonomous email agent), isolates each client's data in storage and tags
-      indexed knowledge by client. No independent audit is cited.
-    say_ru: По описанию портфолио, платформа собирает конфигурацию агента из текстового задания, запускает одного агента в
-      трёх каналах (чат на сайте, надстройка почты, автономный почтовый агент), изолирует данные каждого клиента в хранилище
-      и помечает проиндексированные знания по клиенту. Независимый аудит не указан.
+    say_en: By ASRP's own portfolio description, the AI-agent platform in its anonymized case builds an agent configuration
+      from a plain-text brief, runs one agent in three channels (website chat, mail add-in, autonomous email agent), isolates
+      each client's data in storage and tags indexed knowledge by client. No independent audit is cited.
+    say_ru: По описанию в портфолио самой ASRP, платформа ИИ-агентов из анонимизированного кейса собирает конфигурацию агента
+      из текстового задания, запускает одного агента в трёх каналах (чат на сайте, надстройка почты, автономный почтовый агент),
+      изолирует данные каждого клиента в хранилище и помечает проиндексированные знания по клиенту. Независимый аудит не указан.
   qualifiers:
     as_of: '2026-08-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: engineering-portfolio.ai-agent-platform-functions@2026-08-20
   measurement: {}
   evidence:
     source:
       source_id: s-e9f63cfad90a33dd0414c004c6f1e6aa49db4865558b7e37f2cfe001fe6e0474
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-d97e2a7f14da22616f10aa87394d0ce0b74ce1e9e9923845b3d1cdee4ad9a9e4
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
     - source_id: s-3ea3458f657f8d37fb63b90a57b4b488e4a8c61c882def564416ca264635079c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-20f165cfda808dff7573cae733d14baa750c22c57da462390ec77a58852000a1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-f2d63a64de7c5d98582e6caa58fa3988ef530ecb917b2be5d43ac261bad8a91e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-ea5eb97ded2b9b03330d5adcd738cce943fffcb78c3f74067ce71ae45e551f2b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-    - source_id: s-c7691e17c1b653ffa4856ef189f39aefbcf24bd34268672dfd2b7556d30d2800
+    - source_id: s-50cab3def0120f607214bd1c15b373fcf6cb8eb89aa6db42b42f3665cedab348
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -177,7 +192,10 @@ statements:
       author: ASRP
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-    note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
+    note: 'ASRP''s own account; the client is not named and no public document backs it. Do not guess the client. New version
+      2026-12-25: README.md:82 (no part of the claim) replaced by the lines that carry it (80, 84) and by the portfolio''s
+      statement that its texts are not independently verified; the short lines now say which platform is meant.'
+    verified_by: agent:relready-2026-12-25
 - id: engineering-portfolio.cloud-telephony-period
   revision: bfb9db1b421503dd8204b12dfda10cb456593dc69eaa8a8424b22e6311c959ac
   order:
@@ -376,7 +394,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
     note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
 - id: engineering-portfolio.two-anonymized-cases
-  revision: 88347c5400a853827d2a8df993610f0d23d3f9df75cb37ce8b4d61b8b38f406f
+  revision: 21147c92e31ac9f9301349611c848a3fb78d4cf496fd33ea56bc648766f4ddda
   order:
   - id
   - claim
@@ -392,34 +410,41 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: The public ASRP Engineering Portfolio holds 2 anonymized cases; the texts are ASRP's own account and have not been
-      independently verified. It is not the 18-project list on asrp.tech (neuron portfolio).
+      independently verified. It is not the project list on asrp.tech (neuron portfolio), which shows 19 projects (as of 2026-12-25).
     status: stated
     external: caveat
     say_en: The public engineering portfolio of ASRP holds two anonymized cases, told by ASRP itself.
     say_ru: В публичном инженерном портфолио ASRP два анонимизированных кейса, это собственный рассказ ASRP.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: engineering-portfolio.two-anonymized-cases@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-8243c992c43d43f2fef6f3cdc71c8d389558976573d9bb542c81c87259ccfdd9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-50cab3def0120f607214bd1c15b373fcf6cb8eb89aa6db42b42f3665cedab348
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -429,7 +454,10 @@ statements:
       author: ASRP
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
-    note: knowledge corner `portfolio`, standard 1.2; the corner was not imported
+    note: 'knowledge corner `portfolio`, standard 1.2; the corner was not imported New version 2026-12-25: The asrp.tech list
+      has 19 projects, not 18 (EN and RU pages, and the web.archive.org copy of 2026-08-07); the page was added as a reference,
+      because no cited line spoke of that list.'
+    verified_by: agent:relready-2026-12-25
 - id: engineering-portfolio.ai-agent-platform-scope
   revision: 3c29b7de5819fa7504a4ef5a0342664afd214a1b2496f2f02b4865a448773bd0
   order:
@@ -618,4 +646,4 @@ statements:
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
     note: ASRP's own account; the client is not named and no public document backs it. Do not guess the client.
-checksum: 8638c2fd4d95e56e4bc4cf15a0324ed91bfcadc180600101754c04dff386530b
+checksum: c834accc740c1cd080d3a0464536a3fc3e82e932d79a1165a788e687b884a6bf

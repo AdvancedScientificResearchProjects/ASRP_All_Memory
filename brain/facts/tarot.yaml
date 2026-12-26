@@ -19,24 +19,33 @@ facts:
   basis: site crawl
   note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: tarot.public-catalog-entry-2026-12-21
-  claim: 'ASRP_Courses_Catalog lists the course "Tarot course (semiotics and hermeneutics; full title on the school site)"
-    as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric); per
-    the school page it is a multi-module programme (6 modules, 25 lessons).'
+  claim: 'ASRP_Courses_Catalog lists the course "Tarot: Semiotics and Hermeneutics" (the catalog''s short name; the full title
+    is on the school site) as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice;
+    frame: esoteric); per the school page it is a multi-module programme (6 modules, 25 lessons).'
   status: proven
   source: ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:6
   also:
+  - ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:7
+  - ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:8
   - ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:10
   - ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:50
   - ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:53
   - ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:34
+  - ext/ASRP_Courses_Catalog/data/courses/tarot.yaml:156
   - ext/ASRP_Courses_Catalog/CHANGELOG.md:31
+  - ext/ASRP_Courses_Catalog/metadata.yaml:77
   as_of: '2026-12-21'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
-  say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules); details and purchase on the
-    school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method.
-  say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей); подробности и покупка — на сайте школы. Курс
-    подаётся как практика и авторский подход школы, а не научно подтверждённый метод.
+  say_en: 'As of 21 Dec 2026 the course "Tarot: Semiotics and Hermeneutics" is on sale on the Arcanum12th school website (6
+    modules); details and purchase on the school site. The ASRP course catalog describes it as practice and the school''s
+    author''s approach, not a scientifically confirmed method.'
+  say_ru: 'На 21.12.2026 курс «Таро: семиотика и герменевтика» продаётся на сайте школы Arcanum12th (6 модулей); подробности
+    и покупка — на сайте школы. Каталог курсов ASRP описывает его как практику и авторский подход школы, а не научно подтверждённый
+    метод.'
   origin: agent:2026-12-21
-  supersedes: null
-  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
+  supersedes: tarot.public-catalog-entry-2026-12-21@2026-12-21
+  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: 2026-12-25:
+    say names the course and says that the caveat is the catalog''s; the quoted course name -> the catalog''s short name (tarot.yaml:156);
+    references added for group, frame, short name and frame text; CHANGELOG.md:31 kept, it is right at the pinned commit d08cf18.'
+  verified_by: agent:relready-2026-12-25

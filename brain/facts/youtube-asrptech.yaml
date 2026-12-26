@@ -12,17 +12,17 @@ facts:
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:174
   also:
   - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:215
-  - closed ASRP materials
   as_of: '2026-06-30'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
   say_en: ASRP's main YouTube channel reports 447 subscribers and 22 videos (self-reported, 2026-Q2).
   say_ru: Основной YouTube ASRP заявляет 447 подписчиков и 22 видео (самоотчёт, 2026-Q2).
   supersedes: youtube-asrptech.main-reach@2026-06-30
-  verified_by: agent:fullcheck-2026-12-24
-  note: 'New version 2026-12-24: "lives nowhere else" is not in the source.'
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-24: "lives nowhere else" is not in the source. 2026-12-25: text unchanged; the reference that
+    a reader could not open is removed, because lines 174 and 215 of the public map carry the whole claim.'
 - id: youtube-asrptech.current-status
-  claim: 'The channel publishes: its newest video at the check was dated 2026-06-07.'
+  claim: The YouTube channel @ASRPtech has published videos; at the check on 2026-12-24 the newest one was dated 2026-06-07.
   status: stated
   provenance:
     author: unknown
@@ -30,9 +30,14 @@ facts:
     archive: unknown
   source: https://www.youtube.com/@ASRPtech
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: 'The channel publishes: its newest video at the check was dated 2026-06-07.'
-  say_ru: 'Канал публикует: самое новое видео при проверке датировано 2026-06-07.'
-  supersedes: null
+  say_en: The YouTube channel @ASRPtech has published videos; at the check on 2026-12-24 the newest one was dated 2026-06-07.
+  say_ru: На YouTube-канале @ASRPtech опубликованы видео; при проверке 2026-12-24 самое новое было датировано 2026-06-07.
+  supersedes: youtube-asrptech.current-status@2026-12-24
   origin: agent:2026-12-24
+  also:
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCw0b4VUpT1hUwrPq0iinuug
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The text now names the channel and the date of the check, and "publishes" -> "has published
+    videos", because the newest video was more than six months old at the check; the public feed with the exact date is added.'

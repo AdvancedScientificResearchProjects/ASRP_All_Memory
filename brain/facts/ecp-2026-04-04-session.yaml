@@ -7,11 +7,20 @@ facts:
   status: open
   source: closed ASRP materials
   as_of: '2026-04-04'
-  checked: '2026-11-19'
+  checked: '2026-12-25'
   external: 'no'
   say_en: The ECP-2026-04-04 label is used inconsistently across sources.
-  say_ru: 'Внутреннее: метка ECP-2026-04-04 используется в источниках непоследовательно.'
-  supersedes: null
+  say_ru: Метка ECP-2026-04-04 используется в источниках непоследовательно.
+  supersedes: ecp-2026-04-04-session.session-2026-04-04@2026-04-04
+  also:
+  - sources/research-hub/studies/uap-reverse-engineering/README.md:130
+  - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:20
+  - sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41
+  - sources/research-hub/studies/hyperbolic-blood-plasma/guide/RESULTS.md:30
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The text is unchanged; public references are added for both uses of the label and for the
+    January-February collection dates, which so far rested on a closed reference only. Also: say_ru: the leading mark ''Внутреннее:''
+    removed, because say_en does not have it; the statement is unchanged.'
 - id: ecp-2026-04-04-session.definition
   claim: 'ECP-2026-04-04: label of the ECP session 2026-04-04 on the UAP artefact UAP-FRAG-001; the same label in article
     10.66082/asrp-2026-003 names a plasma dataset collected Jan-Feb 2026 - not reconciled (C28).'
@@ -19,8 +28,15 @@ facts:
   provenance: {"author": "Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-003
   as_of: '2026-11-19'
-  checked: '2026-12-20'
+  checked: '2026-12-25'
   external: 'no'
   say_en: The label is used inconsistently.
   say_ru: 'Внутреннее: метка используется непоследовательно.'
   supersedes: null
+  also:
+  - sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41
+  - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:20
+  - sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/original_research/data/README.md:24
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: References added 2026-12-25: the article DOI alone does not carry the UAP session or the
+    collection period; the text itself is unchanged.'

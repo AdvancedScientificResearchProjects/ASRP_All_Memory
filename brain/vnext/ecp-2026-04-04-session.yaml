@@ -9,10 +9,15 @@ metadata:
   visibility: public
 sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-0ecb8fe571dc1ea5bec841d8739f77898fe0ae30693d5dc94119a072c43baabc: sources/research-hub/studies/uap-reverse-engineering/README.md:130
+  s-122bbb31264a0ddbd477584bca805465903728f890e689dac163ae8e9c2e27b2: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:20
+  s-0906bdbb3237d112adb6b36d984a8396c2ecd02eb796f18de878c7c1df352cac: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:41
+  s-0680fe7d2258059aded45c1f389a7f27bdb157dd8b68ecc8e3985a9c1fc21b46: sources/research-hub/studies/hyperbolic-blood-plasma/guide/RESULTS.md:30
   s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067: https://doi.org/10.66082/asrp-2026-003
+  s-8c26d84cb1cbda2c5a3d777b8689551614b8701040f4a608f52b6ff91b2a7937: sources/research-hub/studies/hyperbolic-blood-plasma/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/original_research/data/README.md:24
 statements:
 - id: ecp-2026-04-04-session.session-2026-04-04
-  revision: d7af47dd81a499995d7c290fd67a8751737993f5b37f6c9c18916d1dbd31dbea
+  revision: a5fb5ccdd4d328626b6d20bc8b588724c62ef635e3f9574a9707508538c450f5
   order:
   - id
   - claim
@@ -24,33 +29,65 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
     claim: 'ECP-2026-04-04: per the UAP repo a completed ECP session on artefact UAP-FRAG-001; publication #11 uses the same
       label for a plasma dataset collected Jan-Feb - discrepancy (claims-ledger C28).'
     status: open
     external: 'no'
     say_en: The ECP-2026-04-04 label is used inconsistently across sources.
-    say_ru: 'Внутреннее: метка ECP-2026-04-04 используется в источниках непоследовательно.'
+    say_ru: Метка ECP-2026-04-04 используется в источниках непоследовательно.
   qualifiers:
     as_of: '2026-04-04'
-    checked: '2026-11-19'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: ecp-2026-04-04-session.session-2026-04-04@2026-04-04
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-0ecb8fe571dc1ea5bec841d8739f77898fe0ae30693d5dc94119a072c43baabc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-122bbb31264a0ddbd477584bca805465903728f890e689dac163ae8e9c2e27b2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0906bdbb3237d112adb6b36d984a8396c2ecd02eb796f18de878c7c1df352cac
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0680fe7d2258059aded45c1f389a7f27bdb157dd8b68ecc8e3985a9c1fc21b46
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The text is unchanged; public references are added for both uses of the label and for the
+      January-February collection dates, which so far rested on a closed reference only. Also: say_ru: the leading mark ''Внутреннее:''
+      removed, because say_en does not have it; the statement is unchanged.'
 - id: ecp-2026-04-04-session.definition
-  revision: 9e8456c2b8e795d1a07f45edd6877e1f429abf1415dec0f50f9f7b83e9b6f683
+  revision: 37bbad90de845e71486e91c12f0413592f1a10e828c3a41c07c626886f162de2
   order:
   - id
   - claim
@@ -63,6 +100,9 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
     claim: 'ECP-2026-04-04: label of the ECP session 2026-04-04 on the UAP artefact UAP-FRAG-001; the same label in article
       10.66082/asrp-2026-003 names a plasma dataset collected Jan-Feb 2026 - not reconciled (C28).'
@@ -72,7 +112,7 @@ statements:
     say_ru: 'Внутреннее: метка используется непоследовательно.'
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-20'
+    checked: '2026-12-25'
   provenance:
     supersedes: null
   measurement: {}
@@ -82,7 +122,26 @@ statements:
       relation: cited
       support: unknown
       availability: unavailable
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-0906bdbb3237d112adb6b36d984a8396c2ecd02eb796f18de878c7c1df352cac
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-122bbb31264a0ddbd477584bca805465903728f890e689dac163ae8e9c2e27b2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-8c26d84cb1cbda2c5a3d777b8689551614b8701040f4a608f52b6ff91b2a7937
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -92,4 +151,7 @@ statements:
       author: Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
       publisher: ASRP.science
       archive: unknown
-checksum: 721e6973d154e9280eb13dbf2a7faf6735d1176f83856277d12ab627face067f
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: References added 2026-12-25: the article DOI alone does not carry the UAP session or the
+      collection period; the text itself is unchanged.'
+checksum: 53740fa7312b9536202172880f921451bfe7fa496b7300a4ecc104f3262ddca8

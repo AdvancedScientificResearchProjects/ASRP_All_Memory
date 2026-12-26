@@ -18,4 +18,4 @@ The account shows 3 videos; the newest is from 2025-12-21 (date derived from the
 - **Source:** https://www.tiktok.com/@asrp.art
 - **Say (EN):** The account shows 3 videos; the newest is from 2025-12-21 (date derived from the video ID), more than a year before the check.
 - **Говорить (RU):** В аккаунте 3 видео; самое новое — от 2025-12-21 (дата получена из ID видео), больше чем за год до проверки.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22

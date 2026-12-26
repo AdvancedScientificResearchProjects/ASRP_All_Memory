@@ -70,7 +70,7 @@ statements:
     basis: site crawl
     note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: body-building.public-catalog-entry-2026-12-21
-  revision: b3d2d6c90d1ce33f2456256260b37d85ad0b0fbe7820a7375b553e23c70bcb5d
+  revision: a216a28d5d4e44bb31a8d49a412485224086df1e4880d66d5773cc50d45af3cd
   order:
   - id
   - claim
@@ -85,19 +85,22 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: 'ASRP_Courses_Catalog lists the course "Bodybuilding for Women: A Comprehensive Approach" as on sale on the Arcanum12th
       school website as of 2026-12-21 (group: body and health practice; frame: health); per the school page it is a multi-module
       programme (6 modules, no lessons listed (0)).'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (6 modules, no lessons listed on the
-      page); details and purchase on the school site. Educational content, not medical advice.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (6 модулей, уроки на странице не перечислены); подробности
-      и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация.
+    say_en: 'As of 21 Dec 2026 the course "Bodybuilding for Women: A Comprehensive Approach" is on sale on the Arcanum12th
+      school website (6 modules, no lessons listed on the page); details and purchase on the school site. Educational content,
+      not medical advice.'
+    say_ru: 'На 21.12.2026 курс «Бодибилдинг для женщин: комплексный подход» продаётся на сайте школы Arcanum12th (6 модулей,
+      уроки на странице не перечислены); подробности и покупка — на сайте школы. Образовательный материал, не медицинская
+      рекомендация.'
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: body-building.public-catalog-entry-2026-12-21@2026-12-21
@@ -106,44 +109,47 @@ statements:
     source:
       source_id: s-c4fb25deb84bba02b2e8adc433b20f4dee2784c2a431067984ed97e33346b9db
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-154ce1ba0f1f0dda4bbca8d9bc4f98dd0f22bf69a6022e0243cd001d085a9650
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e4d9845326cf2019232aa3713b3803c8845661decb75a198bcb403f98a4752cb
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-15f995c0084fd946a988967549205e562fa544434a3e073f65c0d36c3d87d7d0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-6143bd510f89d7c6270cec19b3024c7bb5d1cd54ef1d8c5879941f34d7827c77
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 3d3341b06632cdc5433d6f1f230f8e11d42fc2d60fb4cb0ed93594b81e676734
+    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: The
+      short versions now name the course; the pointer CHANGELOG.md:31 stays, it is right in the version the fact was pinned
+      to on 2026-12-21 (commit c8c4bd8) and moved to line 36 only on 2026-12-24.'
+    verified_by: agent:relready-2026-12-25
+checksum: b2d03d7e9d3b50a709c527559923b9ad21a8f840b67eb91c2118cf5062a92225

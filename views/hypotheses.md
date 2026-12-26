@@ -26,7 +26,7 @@ These rules were not fixed in advance, so a match with the figures already known
 **no outcome recorded yet · open in 0 releases**
 
 - Prediction: False positives ≤5% on the reported negative controls.
-- Already known from the cited record: Reported false positives exceed 95%. The estimates of −37% (clot count) and −42% (clot area) come from the same detector and are unreliable.
+- Already known from the cited record: A later report of the study gives a false positive rate of 95% or more. The estimates of −37% (clot count) and −42% (clot area) come from the same detector and are unreliable.
 - Came true: With a stated denominator that covers all reference-negative cases, FP / (FP + TN), or a published upper bound on it, is 5% or less.
 - Failed: With such a denominator, FP / (FP + TN), or a published lower bound on it, is above 5%.
 - Undetermined: Any other case: no such table or bound, an unclear or incomplete denominator, only a fraction among flagged results, or values that do not place the rate on one side of 5%.
@@ -136,7 +136,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 - Prediction: Balanced accuracy ≥0.60 on unseen works.
 - Tested share: more than 65% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
-- Already known from the cited record: The cited record gives an interview about ASRP.art dated 2024-12-18 as the earliest located use of the term Mental Object. It supplies no accuracy table.
+- Already known from the cited record: The cited record gives the OSF preprint of the GMS/GFS paper, published 2024-10-07, as the earliest located use of the term Mental Object. The interview about ASRP.art dated 2024-12-18 is later. Neither supplies an accuracy table.
 - Came true: With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent blocks, at least 231 are clear wins. A win: mean recall for two preassigned motif classes on unseen works with hidden titles is at least 0.60.
 - Failed: With documented independence, one scoring rule and no selection on results: among the first 318 eligible independent blocks, clear wins plus blocks left open by rounding number no more than 182.
 - Undetermined: Any other case, including 183–230 wins, fewer than 318 eligible blocks, uncertain independence, mixed scoring or selection on results.
@@ -161,7 +161,7 @@ These rules were not fixed in advance, so a match with the figures already known
 
 - Prediction: Exact matches exceed decoys by ≥10 pp.
 - Tested share: more than 60% of blocks are clear wins. The block numbers in the rules come from the [power table](../docs/preregistration/power.tsv).
-- Already known from the cited record: One ECP session (Extended Cognitive Perception, a perception-session protocol) gave 7 exact, 2 partial and 1 miss across 10 attributes. Masking was broken for 2 of 3 percipients, the first had seen the object earlier, and there was no chance baseline.
+- Already known from the cited record: One ECP session (Extended Cognitive Perception, a perception-session protocol) is counted in the report's summary as 7 exact, 2 partial and 1 miss across 10 attributes; the report's own row table shows 6 exact, 2 partial or indirect and 2 with no match. Masking was broken for 2 of 3 percipients, the first had seen the object earlier, and there was no chance baseline.
 - Came true: With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent blocks, at least 226 are clear wins. A win: on a fixed attribute list with masked evaluation, the target exact-match rate exceeds the mean decoy rate by at least 10 pp, partial matches counting as misses.
 - Failed: With documented independence, one scoring rule and no selection on results: among the first 333 eligible independent blocks, clear wins plus blocks left open by rounding number no more than 174.
 - Undetermined: Any other case, including 175–225 wins, fewer than 333 eligible blocks, uncertain independence, mixed scoring or selection on results.

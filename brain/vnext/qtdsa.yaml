@@ -13,26 +13,45 @@ sources:
   s-ac8edea90723f78a407a77097d6ea682bf2fc0e09570b71776db21955705a76e: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:98
   s-007c1bbb4c1d3695ce404100996f15844f9c56968874776341652af53215a319: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:333
   s-92612f497a51439f77f06ce4cd294d4b4e3b2e75c6f22034964736f1ceafab50: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:335
-  s-b2c71d249d31aa91ed849cc7b4d8cba5d322b3de1809ce66da223ee45811105c: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:11
-  s-484db4be9ed00f48e2311f7154be3fa345ca6b255ee40022e7cf2ba09bdfc363: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:126
+  s-05ea6824b557870ce34011b90867b6cb4731fd68c9d54b2474b24c64d14713cf: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:230
+  s-f377cc45c839f0d82fa47ae0a53aab11ac7e9f012925ad0eae9451de76448062: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:62-64
+  s-0e24c4c38cb0d4088ebe0db97dcda77adce4a7cc17cda13edd8adef793651333: sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:18
+  s-89216babe25d25d342f91a368bff9c650079d5ce7219541316c2b2640a92c955: ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/guide/EVIDENCE.md:24
+  s-aa5b70b38aed64246e5d8b79bf1ac37685f19dddecbbf011b09156cd13dc1e28: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:126-127
+  s-f60679fdc03a94011c1c5a1baab5f3e88a53d925028d30ce926a71ae426d2f59: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:134
+  s-2277204ca4c74eeca00f53763f41e8bbba3bbb8d59503c1b7a62af7a94169b4a: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:148
+  s-d49437f3af8478d09db7a34e2578cc374d2d9bff6e64c4494a7487bba35b032a: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:218-223
+  s-235179a2eba6ed392d8139bef72ced69e1e88ad9ce5c2743705578029b146189: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:62-65
+  s-0ef2ea45d9896d7d313b191b4994db8b1f98757292488bd76c39b2263343c948: sources/research-hub/studies/qtdsa/guide/DESIGN.md:64-65
   s-6ee8d6a42bc0dc08bf28ff8ea4cbf42e4b7100034e8e2e0ff38cb0a02e878938: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:1
+  s-b2c71d249d31aa91ed849cc7b4d8cba5d322b3de1809ce66da223ee45811105c: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:11
   s-69063babdb2f13a9701a6e04216bb3aec5b392c249cfea447f9ebcf74d1317a0: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:41
   s-839f117b9ed3877776a43341b6585ba1c3df016197997881e23a0bb0b7876aae: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:44
-  s-e4a3e6a5c75e14afe552ad576801d89fbaf9b7160646d550d76cba56b2332d47: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:218
-  s-c10d4de60a1eed30a738cd55eab18c20198c4e854f8261b6b9e1d4e830dbb579: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:275
+  s-484db4be9ed00f48e2311f7154be3fa345ca6b255ee40022e7cf2ba09bdfc363: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:126
+  s-9838dc5f1996cfc538b02973c8da25a3a3645f232798b471bdecfff33637bc56: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:139-141
+  s-27834dd5e7bfba3b965ef24ce7d0013e194e8770d61bcef8d09c34f421bd2f05: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:218-221
+  s-b4dd5da4858a9f9991ef5da40adee022f6940cdfdb20f61188135a1b70aee11a: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:275-276
   s-0288967bbdb1753054c6430635a22a82d3fe282b1d5e6dbe075eb68dd025157c: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:314
-  s-dc6611ff9305c652a9b22c9ce7417c7f63ea0df02897120eff10f9288e712a54: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:324
+  s-9b6a39c48445ff02cb807892e8309a9178d0e632ad8117d896dc33b62f62e20b: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:322-327
   s-dbd1ac4f06ec3106a317b50ec12b7e7051533f05cbb18186c34a596156446909: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:29
+  s-2a528420c68fdf9ba8e999ea5c98efff3e94ab0dd81c4bf2464bb1de895e0432: sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:57-58
+  s-25b0798ff63516a4061391f3e233916929779aaba19d9612d8f205db9e34b607: sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:59-60
+  s-9b3e43753857ebe53129d1c1b41098708ceb55f0d15223692d893ede55373ddb: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:243
+  s-0d874bf08a3129293e2bbe6d0c603b8fc51a48838f450c26837b9fcbc8078e00: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:258-261
   s-7550535569223b2e36199f15d5addbb3de4bf0c4b3132bd04dae08128f616d19: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:396
+  s-c1cec4ac6e494be580a3f692369465106d1f6a5ff47fa8f50c2f8e8ca34d9a2d: sources/research-hub/studies/qtdsa/README.md:47-57
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-6a63d626b77b6c188a0f3b2fd5355e65f5f31195e95d517400c52b57dc819ebc: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
+  s-3cc30955f7e36ee603fafd833b27bb278552af4ad19886ab9fca01cd625745c8: https://api.github.com/repos/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
+  s-02034f759926e5ca0b675e0dfb541dbc4ec443f03a4f508b9adf9036710fd45f: sources/research-hub/.gitmodules:13-15
   s-d0e0d0b009485792cfe172b2fcbd017711d958d240a1a3cf583ad92400a15af8: sources/research-hub/studies/qtdsa/guide/DESIGN.md:30
   s-cedb7c75bdb4e9b8c65f89d59528e3b73ebb419adc745414e72091ad5348efa3: sources/research-hub/studies/qtdsa/guide/DESIGN.md:52
   s-bd1b49fb55bf898ff9527c2e3a5d157b9e97cd9bd1ba92b0d14a5762d04b7964: sources/research-hub/studies/qtdsa/guide/DESIGN.md:77
   s-b33d2912fbf6178d26de618b0117e24e001623fabe855f952bcfab19cd8b6e49: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:207
   s-f3b5aa93b243ea2df70d4e915b253d58db2b4ec5f602b2b0fd88649beb433a9a: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:71
-  s-9ed6e6720e6d7299ea7d34533e51d2eb57f201805f30dadd13a0a53818a90fe7: ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/guide/EVIDENCE.md:18
-  s-2277204ca4c74eeca00f53763f41e8bbba3bbb8d59503c1b7a62af7a94169b4a: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:148
+  s-cc7d3f322cae931b4ae668a57db08db4f527026b418a47f64498b21ab6c39408: ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/guide/EVIDENCE.md:18-19
+  s-bc5c66fccfc9c75d16408b6d0e2d386478731e6352b28634ceede51f30db7251: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/tree/791127a
+  s-a1a47a92df7e4c761ce8570ae5982c0ed40ebb2e6273e3ff0e621f4602e3e049: ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/guide/DESIGN.md:118
   s-038e3befa1392248820888c004d9c09e914b3f6f7cc73897606fc190b0853d1b: sources/research-hub/studies/qtdsa/archive/README_2026-11-19_pre-showcase.md:153
   s-100b4cda7349c46284410ff99a8a76066ba6c529fd69d3c3c28882d29dcc7128: sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:48
   s-386d6c799615e3743ee178b80243aa1f5159c58a03e28d5d6cd01203a7621fc9: sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:50
@@ -42,12 +61,23 @@ sources:
   s-9b9b34f1d27fcac01a294d1ad4f91ca6a7e688469fdc997161ea65846446c136: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:23-157
   s-9884ff51114cf8a041ec40e8fa3c8ea9a422cc348e362fe753ef976854310456: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:24
   s-e2e838342526fae965394e665d18bf41362a39ee3997d6a0280f1c76e26a1afa: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:48
+  s-d228684c60af29c1b6eff31392eb392bbb1459b6241115678c40a762f413eff6: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:49
+  s-1208ffca5e54d7dd3a1d85e4ef1d9cd0592e285bd5b7fd9e295923c0570db83c: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:51
+  s-dc6806706b703b5bf1d045fed140c6f8bce4dfefc08fea527a9e8331dc676f88: sources/research-hub/studies/qtdsa/README.md:76
+  s-bd2cbd306502d56c79adf69dc6e54f6e0178f2c70a8e22d131f6e354628bb687: sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:28
   s-f4589d3e47a98f799cc2868da3edade47f574aa0b611deb568b6dabe9e8d957a: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:76
+  s-8cf6ead8fa726f6a96b703592d457b9f03df2e4f68fb0e8245469461663e0daa: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:77
+  s-0bbae91a8d2abeb57ce1ba879ebaec5b82af035a168140dce14bcf4b30d879dd: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:79
+  s-939864686a9d13cfb970cc3d98e745672e67bfbd6489bf7cd924ddad87d2a4b5: sources/research-hub/studies/qtdsa/guide/EVIDENCE.md:31
   s-5cb02880e4e012139e9f416d9d5c5979c709206d1d5ef3817ef4ee5b2b6b4f4e: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:100
   s-38bd44196a11acdfff87c258a45b81d93329ee1a022752144a0dfffd04b204e3: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:130
   s-b3a492308905de49df99d408d770553bc457c09bfc8f7a71426e5c878d008438: sources/research-hub/studies/qtdsa/knowledge/sources.yaml:1
   s-f13cae9236251f0da3584cd75222ceeb140d6a3ac3318881d0c8254f7eb1c439: sources/research-hub/studies/qtdsa/knowledge/argument.yaml:19
+  s-b9322df35ce8f679f9139a0003476f59a04e45ed4dcb60c99d49f4ca3e3a5e25: https://arxiv.org/abs/1904.05849
+  s-1d0947358c7d95e87894ebb23b7d5efdce27b8ae4fa8e068f125143900211f5c: https://arxiv.org/abs/2605.24419
+  s-db5aebd1cd858c94aee1d952af726d45eba3589916e00673f3ba2d2d6c992771: sources/research-hub/studies/qtdsa/knowledge/runs/run-qtdsa-0801.yaml:21
   s-8f8e68020ff562f037c6f9eb6f090c267bd60b6db29862b098f26bbae5aca2d6: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134
+  s-58e39fe9f0d07b86fb5665c8d2e82b387311b34c14b325f8d33f2ec2d595a386: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L63
   s-ed8ced6c58dc7fdf256503f8df2dfc6d7c8e9625905ee8807205e759a1ab8fd8: ext/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/README.md:75
   s-0e7ccfeed0ae78c847936dff07bce7e4ad689e72866171d52c572aa64a54cd69: sources/research-hub/docs/studies/qtdsa.md:34
 statements:
@@ -87,22 +117,22 @@ statements:
     source:
       source_id: s-a074c51701df6728b10403f9a5f73b996a77b6f28d811898ec374d470272a5b8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-56d8c047b1e08395f306f57483d39039d3e2a27a4eefea0e60ba90f64947c963
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-ac8edea90723f78a407a77097d6ea682bf2fc0e09570b71776db21955705a76e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -113,7 +143,7 @@ statements:
     note: 'New version 2026-12-21 (round 4 not_supported recheck): say limited to the archived README (the conclusion is about
       that document only); pointer: README lines 5, 56-71, 98.'
 - id: qtdsa.c24-readme-only
-  revision: 7debfa1768cfb5bb5e91768f8b1031211842be93be20c112cd64350406b95f21
+  revision: a98e28ba2886939abbf9252777a90860cc04b59d54297c2177d15f79692fd246
   order:
   - id
   - claim
@@ -128,42 +158,68 @@ statements:
   - ledger
   - supersedes
   - verified_by
+  - note
   assertion:
-    claim: The repo is a single README (409 lines of spec); no hardware, firmware, data, patent, DOI or OSF; it does not tie
-      to any ASRP Kazpatent filing.
+    claim: At tag pre-showcase-2026-11, before the restructuring of 2026-11-19, the QTDSA repository was a single README of
+      409 lines with a specification; it held no hardware, firmware or data files and named no DOI or OSF record. That README
+      says that there is no patent filing yet and that QTDSA does not tie to any existing ASRP Kazpatent filing.
     status: proven
     external: ok
-    say_en: QTDSA exists only as a specification; it is not tied to any ASRP patent filing.
-    say_ru: QTDSA существует только как спецификация и не связан с патентными заявками ASRP.
+    say_en: 'QTDSA is a concept and specification: its README, as archived on 19 November 2026, says that no hardware has
+      been built and that the project does not tie to any existing ASRP filing with Kazpatent, the patent office of Kazakhstan.'
+    say_ru: 'QTDSA — это концепция и спецификация: в README проекта, сохранённом в архиве 19 ноября 2026 года, сказано, что
+      оборудование ещё не построено и что проект не привязан ни к одной из существующих заявок ASRP в Казпатенте, патентном
+      ведомстве Казахстана.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: qtdsa.c24-readme-only@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-007c1bbb4c1d3695ce404100996f15844f9c56968874776341652af53215a319
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
     also:
     - source_id: s-92612f497a51439f77f06ce4cd294d4b4e3b2e75c6f22034964736f1ceafab50
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-05ea6824b557870ce34011b90867b6cb4731fd68c9d54b2474b24c64d14713cf
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f377cc45c839f0d82fa47ae0a53aab11ac7e9f012925ad0eae9451de76448062
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0e24c4c38cb0d4088ebe0db97dcda77adce4a7cc17cda13edd8adef793651333
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: C24
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Present tense "the repo is a single README" dated to the tag pre-showcase-2026-11 (the
+      repository has held more files since 2026-11-19); "any ASRP patent filing" in say_* narrowed to the README''s "existing
+      ASRP Kazpatent filing"; pointers :230, :62-64 and EVIDENCE.md:18 added.'
 - id: qtdsa.s-qtd-1
-  revision: 59246400550e79a13582c313264d18aeaf1f3c6ba139dec0bd78b6de4305c574
+  revision: e80af41eecf3b6ff25d19c0e2db6c1a23dc4d180d83af46d59fd2613230c12cc
   order:
   - id
   - claim
@@ -181,33 +237,48 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: The repo tracks one README.md; no code, data, hardware or firmware; no QTDSA patent application. The document itself
-      says hardware is not built, firmware not written, data not collected.
+    claim: At tag pre-showcase-2026-11 (the state before the restructuring of 2026-11-19) the QTDSA repository tracked one
+      file, README.md; there was no code, data, hardware or firmware file. The README itself says that no hardware has been
+      built, no firmware written and no measurement data collected yet, and that there is no patent filing yet.
     status: stated
     external: caveat
-    say_en: 'QTDSA is a concept document only: no hardware, firmware, data or patent application.'
-    say_ru: 'Репо отслеживает один файл README.md; нет кода/данных/железа/прошивки; патентной заявки QTDSA нет - Документ
-      сам: железо не построено, прошивка не написана, данные не собраны'
+    say_en: 'QTDSA is at the concept and design stage: its README, as archived on 19 November 2026, says that no hardware
+      has been built, no firmware written, no measurement data collected and that there is no patent filing yet.'
+    say_ru: 'QTDSA находится на стадии концепции и проектирования: в README проекта, сохранённом в архиве 19 ноября 2026 года,
+      сказано, что оборудование не построено, прошивка не написана, измерительные данные не собраны, а патентной заявки пока
+      нет.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: qtdsa.s-qtd-1@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-007c1bbb4c1d3695ce404100996f15844f9c56968874776341652af53215a319
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-b2c71d249d31aa91ed849cc7b4d8cba5d322b3de1809ce66da223ee45811105c
+    - source_id: s-f377cc45c839f0d82fa47ae0a53aab11ac7e9f012925ad0eae9451de76448062
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-05ea6824b557870ce34011b90867b6cb4731fd68c9d54b2474b24c64d14713cf
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-89216babe25d25d342f91a368bff9c650079d5ce7219541316c2b2640a92c955
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -218,10 +289,12 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
     ledger: S-QTD-1
-    verified_by: provenance-auditor
-    note: absence in corpus
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Dated to the state before the restructuring of 2026-11-19, because the repository has held
+      more than one file since then. The README itself states that nothing has been built, written or collected and that there
+      is no patent filing yet.'
 - id: qtdsa.s-qtd-2
-  revision: aed65cc43fa18e64e901313459fb2e608b130512d38c669c723078b3cb6aed53
+  revision: dec1057f0a928874c41b4c9d8d726ccdc54eaf6d043a9e26045005b4b6ccd33a
   order:
   - id
   - claim
@@ -236,9 +309,11 @@ statements:
   - ledger
   - supersedes
   - verified_by
+  - also
+  - note
   assertion:
-    claim: 'Claim: minimum 8 channels (target 16-64); resolution 10-50 ps; delay model T_corrected; 4 phases with atomic clocks
-      last. Design targets without hardware or measurements; formula not validated; no phase started.'
+    claim: 'Claim: minimum 8 channels (target 16-64); resolution ≤ 10-50 ps; delay model T_corrected; 4 phases with atomic
+      clocks last. Design targets without hardware or measurements; formula not validated; no phase started.'
     status: stated
     external: caveat
     say_en: QTDSA lists design targets. There is no hardware or measurement data, the formula is unvalidated and no phase
@@ -246,17 +321,48 @@ statements:
     say_ru: В QTDSA заявлены проектные цели. Аппаратуры и измерений нет, формула не проверена, этапы не начаты.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: qtdsa.s-qtd-2@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-484db4be9ed00f48e2311f7154be3fa345ca6b255ee40022e7cf2ba09bdfc363
+      source_id: s-aa5b70b38aed64246e5d8b79bf1ac37685f19dddecbbf011b09156cd13dc1e28
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-f60679fdc03a94011c1c5a1baab5f3e88a53d925028d30ce926a71ae426d2f59
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2277204ca4c74eeca00f53763f41e8bbba3bbb8d59503c1b7a62af7a94169b4a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d49437f3af8478d09db7a34e2578cc374d2d9bff6e64c4494a7487bba35b032a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-235179a2eba6ed392d8139bef72ced69e1e88ad9ce5c2743705578029b146189
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0ef2ea45d9896d7d313b191b4994db8b1f98757292488bd76c39b2263343c948
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -267,7 +373,9 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
     ledger: S-QTD-2
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer 126 -> 126-127 and references added for resolution, delay model, phases, status
+      and the unvalidated formula; the "≤" of the specification restored before 10-50 ps.'
 - id: qtdsa.s-qtd-3
   revision: 8e33c5fb27d089fe58c7c357013a8e4e247ca5162100fc27e393ba483f0d6a09
   order:
@@ -377,7 +485,7 @@ statements:
       now state the claim.'
     verified_by: provenance-auditor
 - id: qtdsa.oq-qtd-1
-  revision: cb71f9ceaf7372a2f652d5dc39bfbe53e1075f3f8920429dca09c2af6a15537a
+  revision: 4e6eccbfcf39f39e6b55b22d115ca7a24da06b0edd08687067c426f2de926039
   order:
   - id
   - claim
@@ -392,18 +500,23 @@ statements:
   - supersedes
   - also
   - verified_by
+  - note
   assertion:
     claim: 'Minimum channels: spec says 8, Phase 1 says 4-8, issue template says at least 8 (which gates Phase 1?); resolution
       ''<=10-50 ps'' vs ''<=50 ps''; Phase 4 atomic clocks vs GPSDO/rubidium/OCXO references.'
     status: open
     external: 'no'
-    say_en: QTDSA documents disagree on minimum channels (8 in the specification, 4-8 in Phase 1), resolution (≤10-50 ps and
-      ≤50 ps) and the Phase 4 time references. Unresolved; cite these data only with this caveat.
-    say_ru: В QTDSA расходятся минимум каналов (8 в ТЗ, 4–8 в Фазе 1), разрешение (≤10–50 пс и ≤50 пс) и эталоны времени Фазы
-      4. Не устранено; эти данные приводить только с оговоркой.
+    say_en: 'The documents of QTDSA (a design for a time-deviation sensor array; no hardware built) disagree. Channels: the
+      specification sets a minimum of 8, Phase 1 plans 4-8. Resolution: ≤10-50 ps in the specification, ≤50 ps in the issue
+      template. Time reference: Phase 4 plans atomic clocks, while the reference system lists GPSDO, a rubidium standard and
+      OCXO. Unresolved; cite these data only with this caveat.'
+    say_ru: 'Документы QTDSA (проект массива датчиков отклонения времени; оборудование не построено) расходятся. Каналы: в
+      спецификации минимум 8, в фазе 1 — 4–8. Разрешение: ≤10–50 пс в спецификации, ≤50 пс в шаблоне задачи. Эталон времени:
+      в фазе 4 — атомные часы, а в составе эталонной системы названы GPSDO, рубидиевый эталон и OCXO. Не устранено; эти данные
+      приводить только с этой оговоркой.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: qtdsa.oq-qtd-1@2026-11-19
   measurement: {}
@@ -411,31 +524,46 @@ statements:
     source:
       source_id: s-484db4be9ed00f48e2311f7154be3fa345ca6b255ee40022e7cf2ba09bdfc363
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-e4a3e6a5c75e14afe552ad576801d89fbaf9b7160646d550d76cba56b2332d47
+    - source_id: s-f60679fdc03a94011c1c5a1baab5f3e88a53d925028d30ce926a71ae426d2f59
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-    - source_id: s-c10d4de60a1eed30a738cd55eab18c20198c4e854f8261b6b9e1d4e830dbb579
+    - source_id: s-9838dc5f1996cfc538b02973c8da25a3a3645f232798b471bdecfff33637bc56
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-27834dd5e7bfba3b965ef24ce7d0013e194e8770d61bcef8d09c34f421bd2f05
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b4dd5da4858a9f9991ef5da40adee022f6940cdfdb20f61188135a1b70aee11a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: QTD-1
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: References were added for the resolution values, the list of reference clocks and Phase
+      4, and the short lines now explain what QTDSA is and where each value stands. The questions are still open, so the caveat
+      stays.'
 - id: qtdsa.oq-qtd-2
-  revision: abd63d3ff2b21eb3edffc1e66654da2132e4fe362b7025c485e9597080f7c9a3
+  revision: d8b7fd66ebb6e34a1ac399972234ad4cc674ebe60fbb79da1b3b8a7e94dd1a6d
   order:
   - id
   - claim
@@ -450,18 +578,21 @@ statements:
   - supersedes
   - also
   - verified_by
+  - note
   assertion:
     claim: Security level for the public repo (four levels defined, none assigned); who fills in the team composition ('TBD')
       and when; investment contact ('pending', no URL).
     status: open
     external: 'no'
-    say_en: In QTDSA no security level is assigned to the public repository, the team composition is 'TBD' and the investment
-      contact is 'pending'. Unresolved; cite these data only with this caveat.
-    say_ru: В QTDSA не присвоен уровень безопасности публичного репозитория, состав команды помечен «TBD», контакт для инвестиций
-      — «pending». Не устранено; эти данные приводить только с оговоркой.
+    say_en: The QTDSA repository defines four security levels but does not say which one applies to itself; its team composition
+      is marked "TBD", and the investment contact reads "pending", with no URL. Unresolved; cite these data only with this
+      caveat.
+    say_ru: В репозитории QTDSA описаны четыре уровня безопасности, но не сказано, какой относится к нему самому; состав команды
+      помечен «TBD», а вместо контакта для инвесторов стоит «pending», без ссылки. Не устранено; эти данные приводить только
+      с этой оговоркой.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: qtdsa.oq-qtd-2@2026-11-19
   measurement: {}
@@ -469,31 +600,39 @@ statements:
     source:
       source_id: s-0288967bbdb1753054c6430635a22a82d3fe282b1d5e6dbe075eb68dd025157c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-dc6611ff9305c652a9b22c9ce7417c7f63ea0df02897120eff10f9288e712a54
+    - source_id: s-9b6a39c48445ff02cb807892e8309a9178d0e632ad8117d896dc33b62f62e20b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-dbd1ac4f06ec3106a317b50ec12b7e7051533f05cbb18186c34a596156446909
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2a528420c68fdf9ba8e999ea5c98efff3e94ab0dd81c4bf2464bb1de895e0432
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: QTD-2
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: References were added for all four security levels and for the statement that none of them
+      is assigned, and the short lines now say this plainly. The questions are still open, so the caveat stays.'
 - id: qtdsa.oq-qtd-3
-  revision: 38440f872a6e4007e830109b07f587d9c7ed7eaff8feca10da15f5eb089245fd
+  revision: 0ea28240d3e0878c22b845a24d12db93b283240afc092e239243e7cbb76179f9
   order:
   - id
   - claim
@@ -507,35 +646,67 @@ statements:
   - ledger
   - supersedes
   - verified_by
+  - also
+  - note
   assertion:
     claim: Planned files (metadata.yaml, three docs/) are not created and no creation date is given; 'Last Updated' July 2026;
       the repo has no OPEN/FIGURES pages (only EVIDENCE).
     status: open
     external: 'no'
-    say_en: The planned QTDSA files (`metadata.yaml` and three in `docs/`) are not created and no date is given; the repository
-      has no OPEN or FIGURES pages. Unresolved; cite these data only with this caveat.
-    say_ru: Планируемые файлы QTDSA (`metadata.yaml` и три в `docs/`) не созданы, срок не указан; страниц OPEN и FIGURES в
-      репозитории нет. Не устранено; эти данные приводить только с оговоркой.
+    say_en: The planned files of the QTDSA repository (`metadata.yaml` and three documents in `docs/`) have not been created,
+      and no creation date is given. The repository also has no separate pages for open questions or figures (OPEN, FIGURES).
+      Unresolved; cite these data only with this caveat.
+    say_ru: Запланированные файлы репозитория QTDSA (`metadata.yaml` и три документа в `docs/`) не созданы, срок их создания
+      не указан. Отдельных страниц об открытых вопросах и о рисунках (OPEN, FIGURES) в репозитории тоже нет. Не устранено;
+      эти данные приводить только с оговоркой.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: qtdsa.oq-qtd-3@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-7550535569223b2e36199f15d5addbb3de4bf0c4b3132bd04dae08128f616d19
+      source_id: s-25b0798ff63516a4061391f3e233916929779aaba19d9612d8f205db9e34b607
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-9b3e43753857ebe53129d1c1b41098708ceb55f0d15223692d893ede55373ddb
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0d874bf08a3129293e2bbe6d0c603b8fc51a48838f450c26837b9fcbc8078e00
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7550535569223b2e36199f15d5addbb3de4bf0c4b3132bd04dae08128f616d19
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c1cec4ac6e494be580a3f692369465106d1f6a5ff47fa8f50c2f8e8ca34d9a2d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: QTD-3
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The main reference was corrected: line 396 of the archived README gives only the "Last
+      Updated" date, while the missing files and the missing creation date are stated in guide/EVIDENCE.md, lines 59-60. The
+      short lines were made clearer; the meaning is unchanged.'
 - id: qtdsa.definition
   revision: 748e7d4723c38b4165a24de9229e04218683e8e121185953f954fc0ba1361e90
   order:
@@ -580,7 +751,7 @@ statements:
       publisher: unknown
       archive: unknown
 - id: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa
-  revision: 44cf67d8c68055ac9998cb8c8566a34b092f4bf9f99da5ac09b44c00ab4aa557
+  revision: 9f81514f151024e104ec6d9671914f1a009d86d894c7c1f67dc0ac95d7807e7e
   order:
   - id
   - claim
@@ -594,39 +765,52 @@ statements:
   - supersedes
   - also
   - verified_by
+  - note
   assertion:
-    claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA (public;
-      role: QTDSA (концепт-ТЗ); last push 2026-07-18) belongs to this entity. Connected to memory at sources/research-hub/studies/qtdsa.'
+    claim: The public GitHub repository AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
+      holds the concept and design-stage specification of QTDSA. On 2026-12-25 GitHub gave 2026-12-24 as the date of its last
+      push. The ASRP Research Hub connects it as the submodule studies/qtdsa.
     status: proven
     external: ok
-    say_en: The ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA repository belongs to this project's codebase.
-    say_ru: Репозиторий ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA относится к кодовой базе проекта.
+    say_en: QTDSA has a public GitHub repository, ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA, which holds its concept
+      and design-stage specification.
+    say_ru: У QTDSA есть публичный репозиторий на GitHub — ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA; в нём лежат
+      концепция и спецификация на стадии проектирования.
   qualifiers:
-    as_of: '2026-11-19'
-    checked: '2026-11-20'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: qtdsa.repo-asrp-quantum-grade-time-deviation-sensor-array-qtdsa@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-6a63d626b77b6c188a0f3b2fd5355e65f5f31195e95d517400c52b57dc819ebc
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-3cc30955f7e36ee603fafd833b27bb278552af4ad19886ab9fca01cd625745c8
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-02034f759926e5ca0b675e0dfb541dbc4ec443f03a4f508b9adf9036710fd45f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Last push 2026-07-18 → 2026-12-24 (GitHub API, read 2026-12-25; 2026-07-18 is the date
+      of the last commit before the restructuring of 2026-11-19); role label replaced by the repository''s own description;
+      the reference that cannot be opened replaced by the GitHub API record and the hub .gitmodules.'
 - id: qtdsa.design-components
   revision: 6f28e0d7a84067fa864d54fb4477f402f136aa3edb050eec4b1f8696dc68461e
   order:
@@ -732,7 +916,7 @@ statements:
   disputes: []
   extensions: {}
 - id: qtdsa.showcase-files-2026-11
-  revision: eedd3af64729f9b4103d99cbfcd3c155d3ca820931c9c293870748ae1bd2250d
+  revision: a610a551615ae4507c59045c5341e98e80b886b1526e368007623e43a7d55605
   order:
   - id
   - claim
@@ -746,35 +930,56 @@ statements:
   - supersedes
   - origin
   - note
+  - also
+  - verified_by
   assertion:
-    claim: Since the showcase restructuring of 2026-11-19 the public QTDSA repository holds 24 tracked files (verifier recount
-      at head 791127a; the writer counted 25) (README in two languages, guide pages DESIGN, ECOSYSTEM, EVIDENCE, STUDY, four
-      diagrams, tools, tests, the archived README) and still no hardware, firmware, software or data; the live head is 791127a
-      (2026-11-20), whose change only rewords 'holds only README.md today' to refer to the pre-showcase tag.
+    claim: 'After the showcase restructuring of 2026-11-19 the public QTDSA repository holds more than the README: at commit
+      791127a (2026-11-20) it had 24 tracked files - the README in two languages, the archived README, the guide pages DESIGN,
+      ECOSYSTEM, EVIDENCE and STUDY, two diagrams and a banner (each in two languages), documentation tools and a test. It
+      held no hardware, firmware, product software or measurement data. The merge 791127a rewords "holds only README.md today"
+      to refer to the pre-showcase tag and also removes some remarks from the ECOSYSTEM pages.'
     status: proven
     external: caveat
-    say_en: The public QTDSA repository contains documentation only.
-    say_ru: Публичный репозиторий QTDSA содержит только документацию.
+    say_en: As of 20 November 2026 the public QTDSA repository held documentation, diagrams, the scripts that build and check
+      them, and a test file; it held no hardware, firmware or measurement data.
+    say_ru: По состоянию на 20 ноября 2026 года в публичном репозитории QTDSA были документация, схемы, скрипты для их сборки
+      и проверки и файл с тестами; оборудования, прошивки и измерительных данных в нём не было.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: qtdsa.showcase-files-2026-11@2026-11-20
   measurement: {}
   evidence:
     source:
-      source_id: s-9ed6e6720e6d7299ea7d34533e51d2eb57f201805f30dadd13a0a53818a90fe7
+      source_id: s-cc7d3f322cae931b4ae668a57db08db4f527026b418a47f64498b21ab6c39408
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-bc5c66fccfc9c75d16408b6d0e2d386478731e6352b28634ceede51f30db7251
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a1a47a92df7e4c761ce8570ae5982c0ed40ebb2e6273e3ff0e621f4602e3e049
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: Updates qtdsa.c24-readme-only / qtdsa.s-qtd-1 ('single README'), which describe the pre-showcase tag.
+    note: 'New version 2026-12-25: The fact is now dated to commit 791127a of 2026-11-20 instead of "live head" (the head
+      has since moved on), and the file list and the description of that commit were made exact; line numbers refer to that
+      commit. It updates qtdsa.c24-readme-only and qtdsa.s-qtd-1 ("single README"), which describe the state before the showcase.'
+    verified_by: agent:relready-2026-12-25
 - id: qtdsa.delay-model-three-terms-four-sources
   revision: 19cef870e3a3bbe2eb7fe227b900318415b5cc8dee72759572c6b8da37c7800a
   order:
@@ -1047,7 +1252,7 @@ statements:
     note: 'Global id qtdsa:p-principle; supports: qtdsa:f-spec-principle-indirect, qtdsa:f-spec-not-a-clock. New version 2026-12-21
       (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
 - id: qtdsa.k-heterogeneous-array
-  revision: e405ccbc3709eeeea76ca2354c1453391efca359b0c09be63e285844e1e8df45
+  revision: 92ab1208c30b88a3e2a31e013a9d9395d546a665baf9254be9ea58220bcb65e6
   order:
   - id
   - claim
@@ -1062,9 +1267,12 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: A heterogeneous array of quartz, TCXO, OCXO and experimental MCU-based oscillators, with at least 8 channels and
-      a 16-64 channel target, gives independent instability data from which time deviation can be inferred.
+    claim: 'QTDSA design premise, not tested (no hardware has been built): a heterogeneous array of quartz, TCXO, OCXO and
+      experimental MCU-based oscillators, with at least 8 channels and a 16-64 channel target, would give independent instability
+      data from which time deviation can be inferred.'
     status: stated
     external: 'no'
     say_en: The QTDSA concept assumes that an array of different oscillator types can yield independent instability readings
@@ -1073,7 +1281,7 @@ statements:
       для оценки отклонения времени. В цитируемой записи нет испытаний прибора, проверяющих эту независимость.
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: corner:qtdsa:p-heterogeneous-array
     supersedes: qtdsa.k-heterogeneous-array@2026-12-07
@@ -1082,9 +1290,34 @@ statements:
     source:
       source_id: s-e2e838342526fae965394e665d18bf41362a39ee3997d6a0280f1c76e26a1afa
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-d228684c60af29c1b6eff31392eb392bbb1459b6241115678c40a762f413eff6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-1208ffca5e54d7dd3a1d85e4ef1d9cd0592e285bd5b7fd9e295923c0570db83c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-dc6806706b703b5bf1d045fed140c6f8bce4dfefc08fea527a9e8331dc676f88
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bd2cbd306502d56c79adf69dc6e54f6e0178f2c70a8e22d131f6e354628bb687
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1095,11 +1328,11 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
     note: 'Global id qtdsa:p-heterogeneous-array; supports: qtdsa:f-spec-heterogeneous-array, qtdsa:f-spec-quartz-range, qtdsa:f-spec-channels-min8-target16-64.
-      New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.
-      New version 2026-12-21 (round 4 narrowing): "pinned record" (internal process wording) replaced by "the cited record"
-      in both languages. Review fixes (PR #89): same-day re-edit: the existing supersedes chain is kept.'
+      On 2026-12-26 the claim was changed to say that this is an untested premise of a design for which no hardware has been
+      built; references for both points were added.'
+    verified_by: agent:relready-2026-12-25
 - id: qtdsa.k-delay-compensation
-  revision: 0206913696a4caaa0b0b127d1e7b1f28e8cd2abfbf3ba12711bd46e29ed0e112
+  revision: fe146e9c016a6de3e17ffff31386a2fcdb3c8c59cf070d0cd3e71e4f4663e0e1
   order:
   - id
   - claim
@@ -1114,9 +1347,11 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: Cable, hardware and communication delays can be subtracted from the measured time so that the residual reflects
-      oscillator instability.
+    claim: 'QTDSA design premise, not validated: cable, hardware and communication delays can be subtracted from the measured
+      time so that the residual reflects oscillator instability.'
     status: stated
     external: 'no'
     say_en: The QTDSA concept assumes that cable, hardware and communication delays can be compensated for so that the remaining
@@ -1127,7 +1362,7 @@ statements:
       это допущение.
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: corner:qtdsa:p-delay-compensation
     supersedes: qtdsa.k-delay-compensation@2026-12-07
@@ -1136,9 +1371,28 @@ statements:
     source:
       source_id: s-f4589d3e47a98f799cc2868da3edade47f574aa0b611deb568b6dabe9e8d957a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-8cf6ead8fa726f6a96b703592d457b9f03df2e4f68fb0e8245469461663e0daa
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0bbae91a8d2abeb57ce1ba879ebaec5b82af035a168140dce14bcf4b30d879dd
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-939864686a9d13cfb970cc3d98e745672e67bfbd6489bf7cd924ddad87d2a4b5
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1148,10 +1402,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
-    note: 'Global id qtdsa:p-delay-compensation; supports: qtdsa:f-spec-delay-model. New version 2026-12-21 (round 3 verify):
-      say_en/say_ru state the verdict instead of the "Critical premise" template. New version 2026-12-21 (round 4 narrowing):
-      "pinned record" (internal process wording) replaced by "the cited record" in both languages. Review fixes (PR #89):
-      same-day re-edit: the existing supersedes chain is kept.'
+    note: 'Global id qtdsa:p-delay-compensation; supports: qtdsa:f-spec-delay-model. On 2026-12-26 the claim was changed to
+      say that this is a premise of the design and is not validated; references for both points were added.'
+    verified_by: agent:relready-2026-12-25
 - id: qtdsa.k-measurement-core
   revision: 11874647594c9a0f41d8ff41a8ba7228cffaae35af133f899a9d081bb38a8e04
   order:
@@ -1307,7 +1560,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
     note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
 - id: qtdsa.k-context
-  revision: d4aa1befb7e2328114aa30d0e1cdf19160fefd148c2f8075a2db91554d060347
+  revision: 83cab7d92eabb7ed8e6e3574fbfc5298f78386ef9ee6fe010c31e8022ff89cd1
   order:
   - id
   - claim
@@ -1322,44 +1575,68 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'No independent literature tests QTDSA itself or its claims, because it is a concept with no hardware. Independent
-      work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators in a set,
-      and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against the thesis
-      is limited to the known weak points of those blocks (no rigorous confidence intervals for the three-cornered hat at
-      long integration times, divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does not
-      refute the concept. The literature was found by a keyword search of arXiv (OpenAlex refused requests because its free
-      daily budget was used up), so it is a sample of preprints, not a systematic review.'
+    claim: 'The search found no independent literature that tests QTDSA itself or its claims; QTDSA is a concept with no hardware.
+      Independent work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators
+      in a set, and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against
+      the thesis is limited to known weak points of those blocks (a lack of reliable confidence intervals for the three-cornered
+      hat at long integration times; divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and
+      does not refute the concept; the preprints that name these weak points also propose methods to overcome them (arXiv:1904.05849,
+      arXiv:2605.24419). The literature was found by a keyword search of arXiv on 2026-12-07 (OpenAlex refused requests because
+      its free daily budget was used up), so it is a sample of preprints, not a systematic review.'
     status: stated
     external: 'no'
-    say_en: 'No independent literature tests QTDSA itself or its claims, because it is a concept with no hardware. Independent
-      work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators in a set,
-      and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against the thesis
-      is limited to the known weak points of those blocks (no rigorous confidence intervals for the three-cornered hat at
-      long integration times, divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does not
-      refute the concept. The literature was found by a keyword search of arXiv (OpenAlex refused requests because its free
-      daily budget was used up), so it is a sample of preprints, not a systematic review.'
-    say_ru: 'Независимой литературы, проверяющей сам QTDSA или его утверждения, нет: это концепция без оборудования. Независимые
-      работы поддерживают отдельные блоки: метод «трёх шапок» для оценки стабильности отдельных генераторов в наборе, а также
-      TDC на FPGA с точностью 3-26 пс и многоканальные конструкции. Независимые работы «против» ограничиваются известными
-      слабыми местами этих блоков (нет строгих доверительных интервалов метода «трёх шапок» на больших временах усреднения,
-      расходимость ковариации обычного фильтра Калмана в ансамблях разнородных часов) и концепцию не опровергают. Литература
-      найдена по ключевым словам в arXiv (OpenAlex отказал: исчерпан бесплатный дневной лимит), поэтому это выборка препринтов,
-      а не систематический обзор.'
+    say_en: 'The search found no independent literature that tests QTDSA itself or its claims; QTDSA is a concept with no
+      hardware. Independent work supports the building blocks: the three-cornered-hat method for the stability of individual
+      oscillators in a set, and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent
+      work against the thesis is limited to known weak points of those blocks (a lack of reliable confidence intervals for
+      the three-cornered hat at long integration times; divergence of the conventional Kalman filter covariance in mixed-clock
+      ensembles) and does not refute the concept; the preprints that name these weak points also propose methods to overcome
+      them (arXiv:1904.05849, arXiv:2605.24419). The literature was found by a keyword search of arXiv on 2026-12-07 (OpenAlex
+      refused requests because its free daily budget was used up), so it is a sample of preprints, not a systematic review.'
+    say_ru: 'Поиск не нашёл независимой литературы, проверяющей сам QTDSA или его утверждения; QTDSA — концепция без оборудования.
+      Независимые работы поддерживают отдельные блоки: метод «трёх шапок» для оценки стабильности отдельных генераторов в
+      наборе, а также TDC на FPGA с точностью 3-26 пс и многоканальные конструкции. Независимые работы «против» ограничиваются
+      известными слабыми местами этих блоков (нехватка надёжных доверительных интервалов для метода «трёх шапок» на больших
+      временах усреднения; расходимость ковариации обычного фильтра Калмана в ансамблях разнородных часов) и концепцию не
+      опровергают; препринты, где названы эти слабые места, предлагают и способы их преодолеть (arXiv:1904.05849, arXiv:2605.24419).
+      Литература найдена по ключевым словам в arXiv 2026-12-07 (OpenAlex отказал: исчерпан бесплатный дневной лимит), поэтому
+      это выборка препринтов, а не систематический обзор.'
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-07'
+    checked: '2026-12-25'
   provenance:
     origin: corner:qtdsa:t-main
-    supersedes: null
+    supersedes: qtdsa.k-context@2026-12-07
   measurement: {}
   evidence:
     source:
       source_id: s-f13cae9236251f0da3584cd75222ceeb140d6a3ac3318881d0c8254f7eb1c439
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-b9322df35ce8f679f9139a0003476f59a04e45ed4dcb60c99d49f4ca3e3a5e25
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-1d0947358c7d95e87894ebb23b7d5efdce27b8ae4fa8e068f125143900211f5c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-db5aebd1cd858c94aee1d952af726d45eba3589916e00673f3ba2d2d6c992771
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1369,9 +1646,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
-    note: 'Independent literature for the thesis: 5 for, 3 against (ADR-0007 D8; a sample, not a full review).'
+    note: 'Independent literature for the thesis: 5 for, 3 against (ADR-0007 D8; a sample, not a full review). New version
+      2026-12-25: "No independent literature tests QTDSA" -> "the search found none" (a keyword sample of arXiv cannot show
+      more); the weak points are no longer given as unsolved, because the cited preprints propose methods for them (arXiv
+      abstracts read 2026-12-25).'
+    verified_by: agent:relready-2026-12-25
 - id: qtdsa.reanalysis-readout
-  revision: bb39f52470d86ccad7fc16c15485bc42ca1f995f272b1a0bcd49ae6f9ec4aaf2
+  revision: 943f4d36cf2b7c51628f468b626ac091b0fdece6ef33a687df2f336933783433
   order:
   - id
   - claim
@@ -1386,6 +1667,9 @@ statements:
   - origin
   - supersedes
   - reproduction
+  - also
+  - verified_by
+  - note
   assertion:
     claim: The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be checked
       against readings.
@@ -1397,7 +1681,7 @@ statements:
       невозможно.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: null
@@ -1406,9 +1690,16 @@ statements:
     source:
       source_id: s-8f8e68020ff562f037c6f9eb6f090c267bd60b6db29862b098f26bbae5aca2d6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-58e39fe9f0d07b86fb5665c8d2e82b387311b34c14b325f8d33f2ec2d595a386
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1423,8 +1714,11 @@ statements:
       code: tools/reproductions/qtdsa/reproduce.py
       result: results.tsv:20
       metric: resolution_observed
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Reference added to line 63 of the same file, which says that no measurement data have been
+      collected; line 134 carries only the proposed resolution.'
 - id: qtdsa.current-status
-  revision: 206b60ab2739483269417c6009284632fb289cb26327e2aa2fe809ef652d674b
+  revision: e2b786765447f52267dcabe31fab6f9c88889c65590390bed970825b9c4e6363
   order:
   - id
   - claim
@@ -1438,36 +1732,44 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: 'Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements.'
     status: proven
     external: caveat
-    say_en: 'Concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements.'
-    say_ru: 'Стадия концепции и проекта: есть спецификация и дорожная карта; оборудования, прошивки и измерений нет.'
+    say_en: 'QTDSA is at the concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements
+      (as of 2026-12-24).'
+    say_ru: 'QTDSA — на стадии концепции и проекта: есть спецификация и дорожная карта; оборудования, прошивки и измерений
+      нет (на 2026-12-24).'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: qtdsa.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-ed8ced6c58dc7fdf256503f8df2dfc6d7c8e9625905ee8807205e759a1ab8fd8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-0e7ccfeed0ae78c847936dff07bce7e4ad689e72866171d52c572aa64a54cd69
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: 6ea63ff902d0fa9477a0be9e98c463b80b0a08b95050a40657e6487a2af3b98f
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotes now name the project and the date, so that they can stand alone; the reference
+      to README line 75 is right at the pinned commit 791127a and is kept (the text is at lines 81-82 only in the current
+      version).'
+checksum: 26dcb344e66b599e65034751f1354fad2c3f9832782f3a6e32662b5c7c9e2688

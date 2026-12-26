@@ -15,4 +15,4 @@ Crossref shows an IEEE conference proceedings paper (2012 International Conferen
 - **Source:** https://doi.org/10.1109/ICSAI.2012.6223314
 - **Say (EN):** External reference: Lai et al. 2012, IEEE ICSAI conference paper.
 - **Говорить (RU):** Внешняя работа: Lai и др., 2012, доклад конференции IEEE ICSAI.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21

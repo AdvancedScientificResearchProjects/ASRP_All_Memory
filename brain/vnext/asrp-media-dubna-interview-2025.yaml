@@ -9,16 +9,28 @@ metadata:
   visibility: public
 sources:
   s-10a72994f53d49353d9e7097ff59b07cf93ad1d5e324ac42c1db9646dd863d3f: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:1-13
-  s-129a028b66ca2855adbeb3d8884f2bf3998393ccf87dba8f64cec3a47cd7a948: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml:11
+  s-f99979b21f50fab78bd6414b8d25e5a61e46d25a48ea80e61d101d6ba51801bc: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml:5-11
   s-fb59b6bfbfdbb0a341164ab014b9e6dadb9a573712a5a9d93b3b240e34cfaf79: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:21-152
-  s-3a1c02b5e6edc0e18f2f5bf35a00f4db8cc33a36fea627d5d5a4d7e2ead1eca0: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:73-115
-  s-099ea944cea7dec6b4993c7582149ff9c849eb9680b49ac8e155fbbf400e9208: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:99-109
-  s-9d7dc62356be8ec6b6afa8f00a78bb24991c387c5192ac272d723688375fc29c: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5-33
+  s-39bcfc153afa286cd91b743bbce68afe6f3e2ab69e6bc2b5be31d8e7199c45ad: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:13
+  s-4bffd65fdeec5ccc934d84a64908fbdeecb714da304ba8b1495c9154a36364d5: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml:33
+  s-6cb052bba7f291eaddb6104bc10866cc8e8c9de5e6e4d5078d18dfbd5747a0fb: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:69-115
+  s-30875f6604868bf5d3457160425705db79a6fd5379f9d63f3480c30f840440ba: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.ru.md:69-115
+  s-129a028b66ca2855adbeb3d8884f2bf3998393ccf87dba8f64cec3a47cd7a948: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml:11
+  s-d1f2a3d9a843726c05172887f441b06231453b7f7dab91a3d5667fcd5023ba2e: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:95-115
+  s-d08c2f2a9a1ac26a2e534093b2be4066140f702c78c43d78b34548506279163b: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml:1
+  s-2855a2e982c10efb27514fbb686fd1e6a804e95d4ff9961aff8d1ac6d9dadeb4: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:9
+  s-d4caf56d1eed17f1f5c086499bde0bcda0f9360ce0d665698619e7219c2f424c: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:5
+  s-e7365ad3067088f5e33e813803ad47e5467d0ab1d7487988cc5baf80d27a13d3: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:33
+  s-b2e61e3b3f2e05dead24b78d80708e963486feedc3a89aa1f3ce524911e0dc11: https://doi.org/10.1103/PhysRevC.69.021601
+  s-5525d06c7fe07996aa3e681c90fd590987e448c99a4ab52e2733c04f0661a29c: https://www.osti.gov/biblio/1050949
+  s-1638fb752d104adac33b11f5e2f92990c8b3a4b9a68ebd1fa3c3917f7467b2af: https://doi.org/10.1103/PhysRevLett.104.142502
   s-d0e4c92191fe0c8304fb2b69a11a1328cb7b6ff4ddc4ce6a1e2aa26b549800bd: ext/ASRP_UAP_Reverse_Engineering_Study/dubna-element-115-analysis/analysis/superheavy-factory-2020.md:37
-  s-20b6099f9c85aceaad59e93b0bc0210b262bbd9b231e5436187823104018fa39: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/oganessian2022a.md:14
+  s-f67668278b180447518f9130adb2b35bb3b9a689b53a07a987100cf3171d2c50: ext/ASRP_UAP_Reverse_Engineering_Study/dubna-element-115-analysis/transcripts/asrp_media_interview_EN.md:52
+  s-315139251b115597b6ff8e36144ef62b01fd6e8a23be42bac30a4c8c3cd708ee: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/oganessian2022a.md:5-14
+  s-26ccab192aaeb7f861630b37e3bbd90066d8e06621387960909f939209f92ffc: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/oganessian2022a.md:26
 statements:
 - id: asrp-media-dubna-interview-2025.what
-  revision: 746d2f2f7a97b7e5416d19cc3abd03322170eda149a50f8521fc0e6e4797e08f
+  revision: 525aeb8dbb9d7c09f14415132f47a3bda063871067f5ef62305e29a1e551bab8
   order:
   - id
   - claim
@@ -33,45 +45,48 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Article with publication_date 2025-12-09, topic "UAP and Cosmology": an interview with an unnamed "representative
       of the Joint Institute for Nuclear Research" which the editorial note says was recorded on 2021-09-28 and held back
       for years; names are concealed. No byline in the English text.'
     status: proven
     external: caveat
-    say_en: In December 2025 ASRP.media published a 2021 interview with an unnamed JINR Dubna representative about superheavy
-      elements.
-    say_ru: В декабре 2025 года ASRP.media опубликовало интервью 2021 года с неназванным представителем ОИЯИ (Дубна) о сверхтяжёлых
-      элементах.
+    say_en: In December 2025 ASRP.media published an interview about superheavy elements with an unnamed representative of
+      the Joint Institute for Nuclear Research in Dubna; according to the editors, it was recorded on 28 September 2021.
+    say_ru: В декабре 2025 года ASRP.media опубликовало интервью о сверхтяжёлых элементах с неназванным представителем Объединённого
+      института ядерных исследований в Дубне; по словам редакции, оно записано 28 сентября 2021 года.
   qualifiers:
     as_of: '2025-12-09'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-dubna-interview-2025.what@2025-12-09
   measurement: {}
   evidence:
     source:
       source_id: s-10a72994f53d49353d9e7097ff59b07cf93ad1d5e324ac42c1db9646dd863d3f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-129a028b66ca2855adbeb3d8884f2bf3998393ccf87dba8f64cec3a47cd7a948
+    - source_id: s-f99979b21f50fab78bd6414b8d25e5a61e46d25a48ea80e61d101d6ba51801bc
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The recording date is attributed to the editors in the quotable text, as in the claim;
+      pointer metadata.yaml:11 → 5-11, so that it also carries the topic.'
 - id: asrp-media-dubna-interview-2025.physics-content
-  revision: c49724617709fce5d7f8aa98866ce48ce895070dafe7c8bddf04666557587f32
+  revision: 956413a860cb6463321b2cf1d5b12b43bff17894e5e668c38992b0e0223bca34
   order:
   - id
   - claim
@@ -86,32 +101,50 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'The interviewee''s statements: elements 114 to 118 were discovered at JINR in experiments from the late 1990s;
       atoms are obtained one at a time; the Superheavy Element Factory ran its first experiment in November 2020 on moscovium,
       "in 40 days, with interruptions, about 70 atoms", then flerovium, "About 100 atoms"; the longest-lived known isotopes
-      exist "for about a second"; JINR has members from 18 countries; side technologies include radiation testing of electronics,
-      medical radioisotopes and track membranes.'
+      exist "for about a second, even a little less"; representatives from 18 countries work at JINR; side technologies include
+      radiation testing of electronics, medical radioisotopes and track membranes. The publication''s own summary gives 65
+      moscovium atoms, not about 70.'
     status: stated
     external: caveat
-    say_en: A JINR representative told ASRP.media in 2021 that the Superheavy Element Factory produced about 70 moscovium
-      atoms in 40 days in its first run (his figure).
-    say_ru: Представитель ОИЯИ сказал ASRP.media в 2021 году, что Фабрика сверхтяжёлых элементов в первом сеансе получила
-      около 70 атомов московия за 40 дней (его цифра).
+    say_en: An unnamed JINR representative told ASRP.media, in an interview the editors date to 28 September 2021, that the
+      first experiment at the Superheavy Element Factory produced about 70 moscovium atoms in 40 days, with interruptions.
+      This is the interviewee's figure; the publication's own summary says 65.
+    say_ru: Неназванный представитель ОИЯИ сказал ASRP.media в интервью, которое редакция датирует 28 сентября 2021 года,
+      что в первом эксперименте на Фабрике сверхтяжёлых элементов за 40 дней с перерывами получено около 70 атомов московия.
+      Это цифра собеседника; в аннотации самой публикации указано 65.
   qualifiers:
     as_of: '2021-09-28'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-dubna-interview-2025.physics-content@2021-09-28
   measurement: {}
   evidence:
     source:
       source_id: s-fb59b6bfbfdbb0a341164ab014b9e6dadb9a573712a5a9d93b3b240e34cfaf79
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-39bcfc153afa286cd91b743bbce68afe6f3e2ab69e6bc2b5be31d8e7199c45ad
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4bffd65fdeec5ccc934d84a64908fbdeecb714da304ba8b1495c9154a36364d5
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -121,9 +154,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "JINR has members from 18 countries" → "representatives from 18 countries work at JINR";
+      the half-life quote completed with "even a little less"; the differing figure in the publication''s own summary (65
+      atoms) added; "his figure" → "the interviewee''s figure", since the source conceals the speaker.'
 - id: asrp-media-dubna-interview-2025.no-practical-use
-  revision: 29b6dbc42dca695fdb55c1daa9ab5fa678613050e04675f76b844a09979a7569
+  revision: bc4ea05294d890f208a4e60b7d8989c77a72b39f1aa5884256d07f0f47dc31f8
   order:
   - id
   - claim
@@ -138,31 +174,57 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: 'Asked about practical use and about the claim that element 115 could be spacecraft fuel, the interviewee answers
-      that there will be no practical application of the superheavy elements themselves: "We obtain single atoms that live
-      for fractions of a second" and "One gram of the substance contains about 10^23 atoms. We only obtain units ... practical
-      application is not yet possible."'
+    claim: 'In an interview recorded on 28 September 2021 and published by ASRP.media in December 2025, an unnamed representative
+      of the Joint Institute for Nuclear Research (JINR) in Dubna, asked about practical use, answers that there will be no
+      practical application for the superheavy elements themselves: "We obtain single atoms that live for fractions of a second."
+      Asked about the claim that element 115 could be spacecraft fuel, the representative says that a gram of substance contains
+      about 10^23 atoms, that "We only obtain units" and that "practical application is not yet possible".'
     status: stated
     external: caveat
-    say_en: 'The physicist interviewed by ASRP.media said element 115 has no practical use: only single atoms are made and
-      they live for fractions of a second.'
-    say_ru: 'Физик в интервью ASRP.media сказал, что у 115-го элемента нет практического применения: получают единичные атомы,
-      живущие доли секунды.'
+    say_en: 'In an interview recorded in September 2021 and published by ASRP.media in December 2025, an unnamed representative
+      of the Joint Institute for Nuclear Research in Dubna said there will be no practical application for the superheavy
+      elements themselves: "We obtain single atoms that live for fractions of a second." Asked about element 115 as spacecraft
+      fuel, the representative said practical application "is not yet possible".'
+    say_ru: 'В интервью, записанном в сентябре 2021 года и опубликованном ASRP.media в декабре 2025 года, неназванный представитель
+      Объединённого института ядерных исследований в Дубне сказал, что практического применения у самих сверхтяжёлых элементов
+      не будет: «Мы получаем единичные атомы, живущие доли секунды». На вопрос о 115-м элементе как топливе для космических
+      кораблей он ответил, что о практическом применении «пока что речи быть не может».'
   qualifiers:
     as_of: '2021-09-28'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-dubna-interview-2025.no-practical-use@2021-09-28
   measurement: {}
   evidence:
     source:
-      source_id: s-3a1c02b5e6edc0e18f2f5bf35a00f4db8cc33a36fea627d5d5a4d7e2ead1eca0
+      source_id: s-6cb052bba7f291eaddb6104bc10866cc8e8c9de5e6e4d5078d18dfbd5747a0fb
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-10a72994f53d49353d9e7097ff59b07cf93ad1d5e324ac42c1db9646dd863d3f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-30875f6604868bf5d3457160425705db79a6fd5379f9d63f3480c30f840440ba
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-129a028b66ca2855adbeb3d8884f2bf3998393ccf87dba8f64cec3a47cd7a948
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -172,9 +234,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The speaker is now "an unnamed JINR representative", not "physicist" (the source gives
+      no profession); the recording date and the two separate answers are given, with "not yet possible" for element 115;
+      source lines 73-115 → 69-115, and lines 1-13, the Russian text and metadata.yaml:11 added.'
 - id: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note
-  revision: 12552e45e6fbf5129f01b4b43052d7fcb32b02f0980afb7075f661e846c639ca
+  revision: 3009f46cb7b7d0eb5f6fc3109d0f237057e534fc10580aa546bb8155e869b96b
   order:
   - id
   - claim
@@ -189,31 +254,44 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: Between the question about element 115 as fuel and the answer, the editors insert a note that a "psychological-linguistic
       examination of the audio recording" found a "speech shift" and interpret it as "non-verbal confirmation of the presence
-      of professional or research involvement ... into the topic of reverse engineering of unknown materials"; the interviewee's
-      actual answer is a plain denial of practical application. The title links JINR to "the global project on reverse engineering".
+      of professional or research involvement" in "the topic of reverse engineering of unknown materials"; the note adds that
+      this "suggests the presence of current research or classified directions". The interviewee's answer after the note is
+      that "practical application is not yet possible". The article title names Dubna "as one of the elements of the global
+      project on UAP reverse engineering".
     status: stated
     external: 'no'
-    say_en: 'Do not reuse: the editorial note reads a pause as confirmation of secret work and contradicts the interviewee''s
-      own answer. It is an insinuation about a named institute.'
-    say_ru: 'Не использовать: редакционная вставка трактует паузу как подтверждение секретных работ и противоречит ответу
-      собеседника. Это намёк в адрес названного института.'
+    say_en: 'Do not reuse: the editorial note reads changes in the interviewee''s speech as confirmation of involvement in
+      reverse engineering and suggests classified work. The interviewee did not say this; the answer was only that practical
+      application is not yet possible. It is an insinuation about a named institute.'
+    say_ru: 'Не использовать: редакционная вставка трактует изменения в речи собеседника как подтверждение вовлечённости в
+      реверс-инженерию и предполагает закрытые работы. Сам собеседник этого не говорил; ответ был лишь о том, что о практическом
+      применении пока речи быть не может. Это намёк в адрес названного института.'
   qualifiers:
     as_of: '2025-12-09'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-dubna-interview-2025.editorial-psycholinguistic-note@2025-12-09
   measurement: {}
   evidence:
     source:
-      source_id: s-099ea944cea7dec6b4993c7582149ff9c849eb9680b49ac8e155fbbf400e9208
+      source_id: s-d1f2a3d9a843726c05172887f441b06231453b7f7dab91a3d5667fcd5023ba2e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-d08c2f2a9a1ac26a2e534093b2be4066140f702c78c43d78b34548506279163b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -223,9 +301,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Title quoted exactly ("the global project on UAP reverse engineering", and it names Dubna);
+      "a pause … confirmation of secret work" and "contradicts the interviewee''s own answer" brought to what the note and
+      the answer say; pointer content.en.md:99-109 → 95-115, metadata.yaml:1 added for the title.'
 - id: asrp-media-dubna-interview-2025.intro-errors
-  revision: 1257dbd16be71b05763942c4e2aabb3eb0c490c41160106cf3f3c15690631eb9
+  revision: 4b21f817447de455c7cee1b645d23bf549f662960c181dafb42adf545c20d68b
   order:
   - id
   - claim
@@ -240,6 +321,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'Errors in the editorial introduction and text: it says element 115 was synthesised at Dubna "in 2010" (the first
       synthesis was reported in 2003-2004; 2010 is the year of element 117), calls it "Unaptanium", says Lazar "shocked the
@@ -252,18 +335,49 @@ statements:
       — опечатка.'
   qualifiers:
     as_of: '2025-12-09'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-dubna-interview-2025.intro-errors@2025-12-09
   measurement: {}
   evidence:
     source:
-      source_id: s-9d7dc62356be8ec6b6afa8f00a78bb24991c387c5192ac272d723688375fc29c
+      source_id: s-2855a2e982c10efb27514fbb686fd1e6a804e95d4ff9961aff8d1ac6d9dadeb4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-d4caf56d1eed17f1f5c086499bde0bcda0f9360ce0d665698619e7219c2f424c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e7365ad3067088f5e33e813803ad47e5467d0ab1d7487988cc5baf80d27a13d3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b2e61e3b3f2e05dead24b78d80708e963486feedc3a89aa1f3ce524911e0dc11
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-5525d06c7fe07996aa3e681c90fd590987e448c99a4ab52e2733c04f0661a29c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-1638fb752d104adac33b11f5e2f92990c8b3a4b9a68ebd1fa3c3917f7467b2af
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -273,9 +387,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Text unchanged. The range content.en.md:5-33 is replaced by the exact lines 9, 5 and 33,
+      and references are added for the correct dates, which the article does not carry: the 2004 paper on element 115, a 2012
+      paper on a new series of experiments that refers to the measurements of 2003, and the 2010 paper on element 117.'
 - id: asrp-media-dubna-interview-2025.seventy-atoms-figure
-  revision: b2836001fc7589c2e58c40bc57f9bff08f43937ee8dc7031b0d3666db9597748
+  revision: 733656b7d89d798181f753a3589c1d0e7328f613e91b1c8d6fd5606c54f9e68a
   order:
   - id
   - claim
@@ -291,35 +408,54 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The study repeats the interviewee's figure "approximately 70 atoms in 40 days" for the first Superheavy Element
-      Factory run. The published paper (Phys. Rev. C 106, L031301, 2022) reports 55 decay chains of 288Mc and 6 assigned to
-      289Mc; the 40 days could not be checked from the abstract.
+    claim: The study repeats the JINR (Dubna) interviewee's 2021 figure "approximately 70 atoms in 40 days" of moscovium (element
+      115) for the first Superheavy Element Factory experiment. The published paper (Phys. Rev. C 106, L031301, 2022) reports
+      55 decay chains of 288Mc and 6 assigned to 289Mc; the 40 days could not be checked from the abstract.
     status: stated
     external: caveat
-    say_en: Give the interview figure as the interviewee's, or use the published 55 plus 6 decay chains.
-    say_ru: Приводить цифру из интервью как слова собеседника либо опубликованные 55 + 6 цепочек распада.
+    say_en: In an interview recorded in 2021, a JINR (Dubna) interviewee said the first experiment of the Superheavy Element
+      Factory gave about 70 atoms of moscovium (element 115) in 40 days, with interruptions. The published paper (Phys. Rev.
+      C 106, L031301, 2022) reports 55 decay chains of 288Mc and 6 assigned to 289Mc; its abstract does not give the length
+      of the run.
+    say_ru: В интервью, записанном в 2021 году, собеседник из ОИЯИ (Дубна) сказал, что первый эксперимент на Фабрике сверхтяжёлых
+      элементов дал около 70 атомов московия (115-й элемент) за 40 дней, с перерывами. В опубликованной статье (Phys. Rev.
+      C 106, L031301, 2022) указаны 55 цепочек распада 288Mc и 6, отнесённых к 289Mc; длительность сеанса в аннотации не указана.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: asrp-media-dubna-interview-2025.seventy-atoms-figure@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-d0e4c92191fe0c8304fb2b69a11a1328cb7b6ff4ddc4ce6a1e2aa26b549800bd
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-20b6099f9c85aceaad59e93b0bc0210b262bbd9b231e5436187823104018fa39
+    - source_id: s-f67668278b180447518f9130adb2b35bb3b9a689b53a07a987100cf3171d2c50
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-315139251b115597b6ff8e36144ef62b01fd6e8a23be42bac30a4c8c3cd708ee
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-26ccab192aaeb7f861630b37e3bbd90066d8e06621387960909f939209f92ffc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -330,4 +466,8 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
     basis: testimony (2021 interview) compared with an abstract
-checksum: 37abc7617221df8e6399b57a3d5c6897242a63dd6113e9674d1be871ed2b42ff
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_* now name the figure, the element, the isotopes and the paper (before, ''55 plus 6''
+      stood without them); added the interview line and widened the note reference (:14 → :5-14 and :26) for the paper details
+      and the unchecked 40 days.'
+checksum: 9533e6aee6bc830ebaaee37e32d8caa1344d5e49c6491901c4d6bfa88f7f8705

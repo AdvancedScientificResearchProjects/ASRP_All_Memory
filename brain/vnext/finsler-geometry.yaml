@@ -18,7 +18,7 @@ sources:
   s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394: ext/ASRP_Courses_Catalog/CHANGELOG.md:31
 statements:
 - id: finsler-geometry.catalogue-card-2026-07-09
-  revision: 9a1a93bfb077c7e355ea5a248b3ee228eca0e68b1c55aa4e4d3d2d5f556a95a4
+  revision: 0668bce5f4e410fa2af2897bae9f57af81c96f721011815df0a28175111d3de1
   order:
   - id
   - claim
@@ -34,43 +34,46 @@ statements:
   - origin
   - basis
   - note
+  - verified_by
   assertion:
-    claim: The public catalogue of arcanum12th.education showed a card "Основы финслеровой геометрии и ее приложения в физике
-      (RU card only)" for this course on 2026-07-09 with 0 lessons and 0 students visible through the public API.
+    claim: The public catalogue of arcanum12th.education showed a card "Основы финслеровой геометрии и ее приложения в физике"
+      (card text in Russian only) for this course on 2026-07-09 with 0 lessons and 0 students visible through the public API.
     status: proven
     external: 'no'
     say_en: The course has a card in the school catalogue.
     say_ru: У курса есть карточка в каталоге школы.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: finsler-geometry.catalogue-card-2026-07-09@2026-07-09
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-5ced8bfc1d2c66841d5bc6fbd959aff4ca1df149d99dfa261d0bd7b0e50d198c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     basis: site crawl
-    note: Student counters are platform-reported and unverified, so the student number is not traction.
+    note: 'Student counters are platform-reported and unverified, so the student number is not traction. New version 2026-12-25:
+      The remark "(RU card only)" is moved out of the quoted title: it is not part of the card''s name.'
+    verified_by: agent:relready-2026-12-25
 - id: finsler-geometry.public-catalog-entry-2026-12-21
-  revision: edaf35921d915a3c0e2037d39bdcf771f00a86cb663efe0a6fd3a3d74f92ac97
+  revision: ee8ba257b0454872bc34fe87e244a9a8233ac292fd542aec30acaa5750a86120
   order:
   - id
   - claim
@@ -85,19 +88,20 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: 'ASRP_Courses_Catalog lists the course "Foundations of Finsler Geometry and Its Applications in Physics" as on
       sale on the Arcanum12th school website as of 2026-12-21 (group: mathematics and physics; frame: technical); per the
       school page it is a multi-module programme (3 modules, no lessons listed (0)).'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (3 modules, no lessons listed on the
-      page); details and purchase on the school site.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (3 модуля, уроки на странице не перечислены); подробности
-      и покупка — на сайте школы.
+    say_en: As of 21 Dec 2026 the course "Foundations of Finsler Geometry and Its Applications in Physics" is on sale on the
+      Arcanum12th school website (3 modules, no lessons listed on the page); details and purchase on the school site.
+    say_ru: На 21.12.2026 курс «Основы финслеровой геометрии и ее приложения в физике» продаётся на сайте школы Arcanum12th
+      (3 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: finsler-geometry.public-catalog-entry-2026-12-21@2026-12-21
@@ -106,44 +110,47 @@ statements:
     source:
       source_id: s-9558301903ba55df9b7f14020e8e862d127e1054b4d261257df077cf1b29784d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-bf8f1bcd86e48d3a918ba2a00a127fc39ae72d545dd57aaa8c88db0995d25a81
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-078b386913d19bbac7b1b4a0255dbe6278ddaaf4889560a61faee0a0b6b2f9ff
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-895e9640141bcff0556123effb4346b182ea93290e5234cb4e515a9fdedfef27
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-0b9bf44cc6e6ed0d48e9f9018fd711ccb30c4b29324f51cfa97afee265a09ee3
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: 1c2397db53d31f122ae3185e22fbb4af8ae67efc6496a8d6094f844e4dfee45e
+    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: Say_*
+      now name the course, so that the line can be quoted alone. CHANGELOG.md:31 is kept: it is right at the pinned commit
+      d08cf18.'
+    verified_by: agent:relready-2026-12-25
+checksum: 16e4da3e8e51dfc52bf5a839c7e1d42269a82281ba956db1a0add4c894defdff

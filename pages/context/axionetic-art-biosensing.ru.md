@@ -16,7 +16,7 @@ visibility: public
 # Биосигналы и реакции на искусство: контекст опубликованных исследований
 
 ## Что заявляет ASRP
-- ASRP заявляет, что «SPR» (Sensing Platform of Reactions) — название метода ASRP.art на сайте; название заявки раскрывается как «Axionetic Sensing Reactions Platform in Art». [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
+- ASRP заявляет, что «SPR» (Sensing Platform of Reactions) — название измеримого слоя ASRP.art в карте экосистемы; название заявки раскрывается как «Axionetic Sensing Reactions Platform in Art». [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
 - Статья об искусстве и осознанных снах, в аннотации которой назван ASRP, вышла в журнале «Русская галерея XXI» № 6, 2024 (с. 66-69). [f:asrp-art.printed-mention-2024](../../docs/facts/asrp-art.md#asrp-art.printed-mention-2024)
 - ASRP не публиковала измерений того, что регистрируется или измеряется в реакциях на искусство, в изученных источниках.
 

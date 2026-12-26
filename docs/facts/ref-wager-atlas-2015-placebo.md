@@ -9,26 +9,28 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `ref-wager-atlas-2015-placebo.reading`
 
-The review shows that expectancy alters autonomic and brain measures, so studies that use such outcomes must measure and control expectation.
+The review reports that placebo effects, which are mediated by learning, expectations and social cognition among other processes, are associated with changes in autonomic and brain measures. Our reading, not a statement of the review: studies that use such outcomes should measure and control expectation.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
 - **Author:** Tor D. Wager; Lauren Y. Atlas
 - **Publisher:** Springer Science and Business Media LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1038/nrn3976
-- **Say (EN):** Expectation changes autonomic and brain measures (Wager and Atlas, 2015); studies must control for it.
-- **Говорить (RU):** Ожидания меняют вегетативные и мозговые показатели (Wager, Atlas, 2015); исследования должны это контролировать.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
+- **Say (EN):** Placebo effects, in which expectation is one of several processes, are associated with changes in autonomic and brain measures (Wager and Atlas, 2015). Our own reading is that studies using such measures should control for expectation.
+- **Говорить (RU):** Эффекты плацебо, в которых ожидания — один из нескольких механизмов, связаны с изменениями вегетативных и мозговых показателей (Wager, Atlas, 2015). Наш собственный вывод: исследования с такими показателями должны контролировать ожидания.
+- **Replaces:** `ref-wager-atlas-2015-placebo.reading@2026-12-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-wager-atlas-2015-placebo.record"></a>
 <a id="ref-wager-atlas-2015-placebo.record"></a>
 
 ### `ref-wager-atlas-2015-placebo.record`
 
-Crossref: Nature Reviews Neuroscience 16(7):403-418, 19 June 2015; 821 citing works in Crossref on 2026-11-20. A narrative review, outside ASRP.
+Crossref: Nature Reviews Neuroscience 16(7):403-418, published online 19 June 2015; 821 citing works in Crossref on 2026-11-20. A review article (the abstract calls it "an empirical review"), outside ASRP.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1038/nrn3976
 - **Say (EN):** External reference: Wager & Atlas 2015, Nat. Rev. Neurosci. 16:403.
-- **Говорить (RU):** Внешняя работа: Wager & Atlas, 2015, Nat. Rev. Neurosci.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Говорить (RU):** Внешняя работа: Wager & Atlas, 2015, Nat. Rev. Neurosci. 16:403.
+- **Replaces:** `ref-wager-atlas-2015-placebo.record@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

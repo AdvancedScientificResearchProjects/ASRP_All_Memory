@@ -9,9 +9,12 @@ metadata:
   visibility: public
 sources:
   s-34eb01e4c42a0ff20bdd753710de445047c947daf4bee6fc3173a3828dcd605c: https://doi.org/10.58372/2835-6276.1206
+  s-e05ca6b7b6576afaa2b9e2b2130fbff994fdb496458d63bb9eedce02e89533c9: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1
+  s-a6aceb6dc9e3b8032049451e9b29b6f03baa9e51d18582d9b19ed9d1686e6e95: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p8
+  s-ee6302f4a9e8efdd5b0961e98cd2e867e03304ef40cfd65730010b2f379f1eba: sources/ecosystem-map/archive/whitepaper_README_2026-11-17.md:54
 statements:
 - id: grivtsova-method.definition
-  revision: 1ab7a01a4de38dddfb5858b4fdfa0458aac5872d6725345cb6a4df025b25c784
+  revision: 8f2c4142db4136d6a0660192cd4f40b9f9cce471630f769c042a2d6cf9f5bb20
   order:
   - id
   - claim
@@ -24,26 +27,50 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'Grivtsova stress diagnostics: stress diagnosis and management method (publication #4, 10.58372/2835-6276.1206;
-      centre ''Strategy'').'
+    claim: 'Grivtsova stress diagnostics: stress diagnosis and management method (publication #4 in ASRP''s archived publication
+      list, 10.58372/2835-6276.1206; centre ''Strategy'').'
     status: stated
     external: caveat
-    say_en: 'A stress diagnosis and management method by I. Grivtsova (publication #4).'
-    say_ru: 'Методика диагностики и управления стрессом И. Гривцовой (публикация #4).'
+    say_en: The methodology for diagnosing and managing stress developed by I. Grivtsova is the subject of a 2024 article
+      in the American Journal of Medical and Clinical Research & Reviews.
+    say_ru: Методике диагностики и управления стрессом, разработанной И. Гривцовой, посвящена статья 2024 года в American
+      Journal of Medical and Clinical Research & Reviews.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: grivtsova-method.definition@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-34eb01e4c42a0ff20bdd753710de445047c947daf4bee6fc3173a3828dcd605c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-e05ca6b7b6576afaa2b9e2b2130fbff994fdb496458d63bb9eedce02e89533c9
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a6aceb6dc9e3b8032049451e9b29b6f03baa9e51d18582d9b19ed9d1686e6e95
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ee6302f4a9e8efdd5b0961e98cd2e867e03304ef40cfd65730010b2f379f1eba
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -53,4 +80,8 @@ statements:
       author: Denis Yurievich Banchenko
       publisher: American Journal of Medical and Clinical Research & Reviews
       archive: unknown
-checksum: 827706585b01396af8de2efa9d9de30fd8658e8dbe4ed27c5c7fccdaaa316adf
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Publication #4" is a row number in an archived ASRP list, not something the DOI carries:
+      now said so and referenced; the say lines name the article instead of the number; the centre ''Strategy'' is referenced
+      to p. 8 of the article.'
+checksum: 120fac6077b41a97eedbbad83c12063d2400769bb3d96cc2e583c23edbacccbf

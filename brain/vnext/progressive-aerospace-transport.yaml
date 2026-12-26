@@ -11,11 +11,16 @@ sources:
   s-bed8a3bb16ec27f8f50d953b874251d19707ab58e066ea130d56e508bb0f0def: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:3
   s-02a692b0143e86e70134aa727c2f60786c6ce23683981c0c9cf2918ed84b0f62: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
   s-03eb0b976e51f0a6f506996820082e0182f1407a24179f8602a16c1308f863c2: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
+  s-c1377dbd3e81b4fce74f48a39ee7e84569143ad570f73b33b8efed69aabd9489: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.ru.md:21
+  s-6bee2cefdc1a16b542646ce6a547248631441d27ec1ebb2bd6b07e8408ddf56c: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:37
+  s-daec6cfb6d3d36423684c08153b5ba43905233523a996da6b41b7c485411a085: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/metadata.yaml:8
+  s-68ad5a552bed3b9ea2297af48426233f88ae8c87c2f0f52bcd713f085cd67b9e: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:64
   s-cbb51c47bf09c4349115fc470d3430371c6867abda38770e740360bb7efd368c: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:60
+  s-87a7a6d108e5e3ba379ada1e5727821d272d3d6cb328a28926592ef1f775ccae: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/metadata.yaml:8
   s-45d13dadfddb20f2917e9ba6f40ae8baffdfd01f2c424f6dfa470f357b5c38c1: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:23
 statements:
 - id: progressive-aerospace-transport.term-usage
-  revision: f01e72655d89e147c3543fff79406f7591c2793ac8a02b8c18300547e67e78cb
+  revision: dde8f17dfebc50ed0ea42eb76a46d07d569cdf5314c3afe81ce457c7013e77cf
   order:
   - id
   - claim
@@ -30,19 +35,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The author uses 'progressive aerospace transport' (PAT, ПАТ) for craft of unknown origin, including reported UFOs/UAP
-      and ancient 'vimanas'.
+    claim: In a 2021 article series the author uses 'progressive aerospace transport' (PAT, ПАТ) for reported UFOs/UAP and
+      for the 'vimanas' of ancient times, which he calls 'precisely the same' as PAT.
     status: stated
     external: caveat
-    say_en: He uses PAT for craft of unknown origin and ancient vimanas.
-    say_ru: Он использует ПАТ для аппаратов неизвестного происхождения и древних вимана.
+    say_en: In a 2021 article series Denis Banchenko uses the term 'progressive aerospace transport' (PAT) for reported UFOs/UAP
+      and for the vimanas of ancient times, which he calls the same thing.
+    say_ru: В серии статей 2021 года Денис Банченко называет «прогрессивным аэрокосмическим транспортом» (ПАТ) НЛО/НВЯ, о
+      которых сообщают очевидцы, и древние виманы, которые, по его словам, и есть ПАТ.
   qualifiers:
     as_of: '2021-06-23'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: progressive-aerospace-transport.term-usage@2021-06-23
   measurement: {}
   evidence:
     source:
@@ -50,20 +59,44 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-02a692b0143e86e70134aa727c2f60786c6ce23683981c0c9cf2918ed84b0f62
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-03eb0b976e51f0a6f506996820082e0182f1407a24179f8602a16c1308f863c2
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c1377dbd3e81b4fce74f48a39ee7e84569143ad570f73b33b8efed69aabd9489
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-6bee2cefdc1a16b542646ce6a547248631441d27ec1ebb2bd6b07e8408ddf56c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-daec6cfb6d3d36423684c08153b5ba43905233523a996da6b41b7c485411a085
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-68ad5a552bed3b9ea2297af48426233f88ae8c87c2f0f52bcd713f085cd67b9e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -73,6 +106,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Craft of unknown origin" removed: none of the cited lines defines PAT that way. The line
+      that equates UFO, PAT and UAP (part eight, content.ru.md:21) is now cited; the quotes expand the abbreviation and name
+      the author.'
 - id: progressive-aerospace-transport.dod-terms-claim
   revision: 330540beaee006dda9c27e8090db0976789f050d419a741e800ae6ec448b90b9
   order:
@@ -127,7 +164,7 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - id: progressive-aerospace-transport.terminology-matters
-  revision: b4ad428cc94507be701cc0bd74d04e9160ac24b2e7584766fb398c58322af267
+  revision: 2bb4fc29ffcf35d60d8e5f0e5473551f21a7fe72c69b6f58f6da43961d7d903f
   order:
   - id
   - claim
@@ -141,19 +178,24 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: The author argues that the change of official names is important because searching with old terms will not find
-      current objective information.
+    claim: In part four of a 2021 article series the author argues that the change of the official names for UFOs is important
+      because searching with the old terms will not find current objective information.
     status: stated
     external: caveat
-    say_en: He says new terms matter for finding current information.
-    say_ru: Он считает смену терминов важной для поиска актуальной информации.
+    say_en: In a June 2021 article Denis Banchenko argued that the change of the official names for UFOs matters, because
+      in his view searching with the old terms will not find current, objective information.
+    say_ru: 'В статье от июня 2021 года Денис Банченко утверждал, что смена официальных названий НЛО важна: по его мнению,
+      по старым терминам в поисковых системах не найти актуальной и объективной информации.'
   qualifiers:
     as_of: '2021-06-10'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:bio-2026-11-20
-    supersedes: null
+    supersedes: progressive-aerospace-transport.terminology-matters@2021-06-10
   measurement: {}
   evidence:
     source:
@@ -161,7 +203,20 @@ statements:
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-87a7a6d108e5e3ba379ada1e5727821d272d3d6cb328a28926592ef1f775ccae
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-68ad5a552bed3b9ea2297af48426233f88ae8c87c2f0f52bcd713f085cd67b9e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -171,6 +226,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotes left out who speaks and which terms are meant; both are now named from the source
+      (part four, line 66; author named in part nine of the same series).'
 - id: progressive-aerospace-transport.vimana-archaeological
   revision: 7185bd179b0586636791708e76c6b1e2e8a199137949571dcb10816a40642aa9
   order:
@@ -205,16 +263,16 @@ statements:
     source:
       source_id: s-bed8a3bb16ec27f8f50d953b874251d19707ab58e066ea130d56e508bb0f0def
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-45d13dadfddb20f2917e9ba6f40ae8baffdfd01f2c424f6dfa470f357b5c38c1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -224,4 +282,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-checksum: ef42e167414533ba2f0e37ac1efa2c73a88e8f99144b8c9d763001b0aabf5156
+checksum: 6c6cd01317bc7305f140f89f036aebafddb23603802e67cda2887c38412aa7d8

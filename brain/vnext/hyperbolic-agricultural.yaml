@@ -16,64 +16,121 @@ sources:
   s-3fbd030e91638025ec14626e84488b06d9dadd0afd4a4d220f9ca6c8f18cd962: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:60
   s-e5819e87597cec8253d30ef801a3c694272e9d5cf8346d0149f1beeb382b8b6e: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:362
   s-83396b176aa740c6b9054cad9d8c23cc92088dd44a16b2edcd1ea0a64745f099: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:241
+  s-3a35cc8f7b6d70cb63b0483ac31f26171766b181eed99f9670d0970316bfcba5: sources/research-hub/studies/hyperbolic-agricultural/guide/OPEN.md:17
   s-7b53a8dba5678b743af78c61a5a9f5389e3a62f2c4c96b85ec8e7b29c10dcd8b: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:8
   s-716d32782c13eeecd40f439eaff2f3ab4a7f4d359e464b20b082ccd8db3c0918: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:82
   s-bb11202b93ec5eaf0429a6624daf6ea3374147ae03beb803954f4820458d227a: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:91
-  s-80950a171026c11924d4ba99fd6a968d1dad4ffb0eb68fdd74b6240956d5d1d7: sources/research-hub/studies/hyperbolic-agricultural/README.md
+  s-b390ae878a2c1608969229edf82696ee1feadfcaeac982aa2a9dbd0e90e05003: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:68
+  s-0a07544b0ac950878783f86cf23ab521df3502d0ac49fc74606d2f106e633bb2: sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:117
+  s-187ae6a4f08de1f6848bd3c2f6f03919b77572df3c08adf835f5c41ad34586bf: sources/research-hub/studies/hyperbolic-agricultural/guide/DESIGN.md:17
+  s-49c8cfe97e6e82566d4a872355b737e60e93778b0d1383fd7bc450a3fc3d83ee: sources/research-hub/studies/hyperbolic-agricultural/README.md:72
+  s-366e028339c3265f4a4159ce7500179a2c095e1934b9321eca0c8cea41f94f60: sources/research-hub/studies/hyperbolic-agricultural/README.md:106-107
+  s-9a6dcbb45bfbf3288a305379eb93b0f599437b0114b74a15c3722e3c020877af: sources/research-hub/studies/hyperbolic-agricultural/README.md:146-150
   s-cdf5704c4cd1f9a5897b7a306ffbc7261488c68a1af96eb358ba22348120d4ea: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md
-  s-2825b8f225cb8d6546dcb8bb24319dff15aa271e5cc9df3d55860f2867ffee78: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md
+  s-4465830c0822934c57f783743012bcf45eb58d39fa6eebfd317041cdecdb5783: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:42
+  s-f39c301d5fa9503b46c63c3eae2a325dd3b395b78dc89b3990643cf8ee94f157: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:24
+  s-c18557f70e9a29cffd81a91150853d2fc4d8f7b9797aa07656c14d864916c5b2: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:49
+  s-7b970b4b43f2a7590218ce62b96c0026a37f251c8c6a7e33a3fd4c4204ec3802: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:67-68
+  s-9d1d5586ed53e8678cd5f7086789d01b5247ab7c0f86c4b29ebda063221211e9: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:71
+  s-c27c973d66cb45c8aeeb5c61c19b4920d614452fa0bacf50b10a32dc702babc0: sources/research-hub/studies/hyperbolic-agricultural/README.md:127
+  s-27ff5cd7591dfe4a01dd4468ebf3d044924630d72460457318d7c13497a90e54: sources/research-hub/studies/hyperbolic-agricultural/guide/EVIDENCE.md:41-42
+  s-81f1fdd78329f1e20d57eeb7e213ec8adf97e8c44c827ef52521892e22b5bca0: sources/research-hub/studies/hyperbolic-agricultural/README.md:109
+  s-19020db5a3e26730fa315658744e19aced0ff760ff8bc4c2a8fb80c18b9b72ea: sources/research-hub/studies/hyperbolic-agricultural/guide/DESIGN.md:29
   s-e5371eee9820efc60665e528fd608493e4830c88c028bd4be75ecd01fc904b3c: sources/research-hub/studies/hyperbolic-agricultural/guide/EVIDENCE.md:43-45
+  s-b4379217377a7f15284d144d74895e57c2e043845563cc82f43a3d80aefa2e75: sources/research-hub/studies/hyperbolic-agricultural/studies/2026-11-28-channel17/README.md:5
+  s-62cdefe2ad080e0fefc7d328f1a65c6b002ecb1796e56253fd69e141500e48b0: sources/research-hub/studies/hyperbolic-agricultural/studies/2026-11-28-channel17/README.md:13
+  s-8247296e9e09a67e6c66e27a7a5dc5d14dd56c9b65007694e4a2817654ad8fac: sources/research-hub/studies/hyperbolic-agricultural/studies/README.md:9
   s-1cd00a3668e80c4a45e04a43a7532d1a89df438301b9062b6e730ef8c7fb506b: sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:17
   s-bece2b3832ffc62d2fa4259ae36ce0764cd3c23326306903ec32b8bd9f85be2a: sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:4-5
   s-2138e0ee1c59f2d97f3475ae72da7beb3724cfd20e6274a3c0a3a2af0f18e80b: sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:27
   s-bcff5f5dc644f77063645d27decf040962204545bfde988592bc3b605fc18706: sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:47-49
-  s-c8bb89dc4ad5abb4f6900e7b1b28b3ad21a18e397f2057bc2805457d70b7e397: sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md
-  s-bcf9e5abe22c84222d8b7acf1e94494433a1d3a1f5b89a598c2f784551f642b4: sources/research-hub/studies/hyperbolic-agricultural/README.md:285
+  s-961344ffbd31beac6dc42e8843565b2615eae804422c83272ec4a531f6826506: sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:3-4
+  s-1a4eeb07e7cd14ea861717d4fccbfe6752f9e55bcd37ec9d975e886d3e5952c2: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:33
+  s-e99194e556bfc4c3c8ec4417eda9e83ffd70a4251ddd109582394df8cc57fb65: sources/research-hub/studies/hyperbolic-agricultural/guide/EVIDENCE.md:50-51
+  s-53312e3ab5f7c718fa9027f47f8a9b10a29ba37e94ee27eee5aa6b9c470dad97: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:100
+  s-ce313265f4b6558141063012c79c42045345d1013ee3a4609962843dbdedc146: sources/research-hub/studies/hyperbolic-agricultural/archive/README_2026-11-19_pre-showcase.md:279-283
+  s-0624423cf2d2d4093dd12f8d7f5954c8e577c44443bd21432a9c08dadd3855a2: sources/research-hub/studies/hyperbolic-agricultural/guide/OPEN.md:15
+  s-96b15b0db9d89cc68e2f18afa039b4654e666400a584f8c0f5e224f385fa2260: sources/research-hub/studies/hyperbolic-agricultural/guide/OPEN.md:21
+  s-355e33f23b15a5dc7c0012d1b35050e0edcce7bd10ec0614ec5d4c5bd2cbf22f: sources/research-hub/studies/hyperbolic-agricultural/guide/OPEN.md:24
   s-46d66bef1498402d807e72afcf93a5b7ef3e28e6da53c44c16980d960b498f60: sources/research-hub/studies/hyperbolic-agricultural/README.md:240
+  s-2fed512f74d65a98c5087e31907b0718f4a1719c04b0c731420fb3c4b04ec97e: sources/research-hub/studies/hyperbolic-agricultural/README.md:255
+  s-bcf9e5abe22c84222d8b7acf1e94494433a1d3a1f5b89a598c2f784551f642b4: sources/research-hub/studies/hyperbolic-agricultural/README.md:285
+  s-52444509f174b73d6e8a03efbd3b700b87ec4b2eb0bae6b0946da493c16e23c2: sources/research-hub/studies/hyperbolic-agricultural/guide/OPEN.md:16
   s-b547f88680b6fe87e9ffdf6d3900c6c6a2449e317e734a52b4d60964311407c7: sources/research-hub/studies/hyperbolic-agricultural/guide/OPEN.md:23-25
   s-3f208cec4b2528836177a026b866b216c607ceb0265690c8e0dec9f827a2f17d: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/blind_key.tsv
+  s-f9e4d5ad329693405ec8bd1ca3228cc16ec329c47b3ac585964bbbcd550c0cd2: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:57
+  s-10db02edddeedd79dbe78ce72ad71e15e9367bd5b89d7d6d69c4fa29a19c4453: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-02_microscopy-cell-structure/report_en.md:64
+  s-b9f3e9d04cb7a6a2d845f562445565c1df44f176ff90dbee794424771ca64517: sources/research-hub/studies/hyperbolic-agricultural/guide/OPEN.md:17-20
+  s-6726b08757a43428c9f7bd7a8981bf69a80abcce27771e1c26be42a02307a452: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-29_exp29-setup-observation/report_ru.md:25
+  s-c0338e4fe50bdce710314a4236d56fd7aef6ec072032a81186b70199b145a140: sources/research-hub/studies/hyperbolic-agricultural/data/incoming/2026-07-08_earlier-samples/MANIFEST.md:37-41
   s-1cada7a9a44a1ac8cbd10a749e6d68fbf116aab660df0cc036a25e16b3b798aa: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:95
-  s-4465830c0822934c57f783743012bcf45eb58d39fa6eebfd317041cdecdb5783: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:42
   s-1533ced5f7fc59ad18616047365ee57877d7e6aa6484a69af57a2003694f4e01: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:85
   s-7b1d200488c2a819613b2fb404cff6a758add62508e5eb8688454c544b86feb6: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-be93cd362be72a688e5f7c4875583d29d72c4e45974a501bffcaf51c6b1d2adc: sources/research-hub/studies/hyperbolic-agricultural/data/README.md:47
   s-e8ad8d8cad82b85cd4f88f1b23d3243053a689f45bdabd00dcc607cb53e20211: sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:1
   s-0ba4a6e0d221014eb888a1e5cb427ce77f64e1358dac36345927315f4cfeb4e3: sources/research-hub/studies/hyperbolic-agricultural/data/incoming/2026-07-08_earlier-samples/MANIFEST.md:3
-  s-7af4346510b82a2e3ba48426c8ca123980aef2bb83d35596a01fd03c0456cbac: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:23
-  s-00a919928a62faac19bbf29779515fb785b52e77fde8bd855b9045d7e4361091: sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:12
-  s-a075881d3b1d25b5091082eb89bc09777bc7cf4a748c0d78b3a0415bb55d397a: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:35
-  s-187ae6a4f08de1f6848bd3c2f6f03919b77572df3c08adf835f5c41ad34586bf: sources/research-hub/studies/hyperbolic-agricultural/guide/DESIGN.md:17
+  s-b5c06b59285bbf361cbbf6cc3bda8909a120fdc20f255cad325866ebfc473323: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:23-27
+  s-c362bd37aeeddd9124b0c28d6114efb5afd2a8a138aadf4bb6bc00d229e6b049: sources/research-hub/studies/hyperbolic-agricultural/data/photos/README.md:13-19
+  s-68304c8d0ec073ea56d3feea43d9e273b9c3fc17203e68219bcfbe8c23d88466: sources/research-hub/studies/hyperbolic-agricultural/data/photos/README.md:67-68
+  s-87206022b323de343117d12f6f3be57d44d04499d9eac5890f5b815536c05517: sources/research-hub/studies/hyperbolic-agricultural/data/photos/README.md:79-80
+  s-9b6097c872084b58565f2d332c263a2bc5222ef7f3026c27fd8ff3f756508048: sources/research-hub/studies/hyperbolic-agricultural/protocols/2026-06-29_exp29-irradiated-germination.md:10-26
+  s-6bdf7a3eb16af7b20902399997a9054fbb23342fd3cc44d26f7cbc381d6541ad: sources/research-hub/studies/hyperbolic-agricultural/README.md:221
+  s-da45fb5a3d3afffdd4413391f3621bb9804b7db7e7cab9661d52156e264f9e59: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-29_exp29-setup-observation/report_ru.md:10-27
+  s-ca33e2a8ab2d2c0d4930149c7757b6661ec3e69e57dd5f934963c72d45adc5f8: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:29-46
+  s-ff685cc88f0ca1ab73178407f025711f753776b2b2d6f9ca3dbdde7a63594d75: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:62
+  s-4d3c5475aff0c3904d1f10bb6efc7932f86f4e5f38c820b1fc2c01a0b0b522eb: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:74-84
+  s-eee6b39ce9a75639ba1c83cd5cb64e9e5dbf0330108a3232c536956d1e774a1c: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:104
+  s-4bdaceaaa7fefb293df934e012786fd5dd55bf7637789bbd1d6cf0128d203160: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:37
+  s-8f252649c05f7180c0a0396a24dfa95f484137f6b4030577a14126dfcb31c715: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:125
   s-5aeda2d70bc818a33eacdf4ccf6f24be0399e8515be44e8ea9999f0fb81fcc87: sources/research-hub/studies/hyperbolic-agricultural/guide/DESIGN.md:35-42
-  s-84995906683a94eee55789f27cf7005d1285d6a1fc34e3fd18fa568aad9cd8d2: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:55
+  s-fb5591a2404b4ab00b278701ed2ca03b6fdc3538a009cc10d2370ec2276dd8e2: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:19
+  s-e813c5479f53540bdea5eb554293abe382fc13fafbd068366893072bf4c795fc: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:42-55
+  s-54f6ed58936084c0b9d3839bf5d97b8cf9872ec6f6cf705433865f3c5772f6ec: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:6-8
+  s-5cda07fcf082fe0afab8350719f485152bcb5d49a22be3a639bd53889e55f2a9: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:65
+  s-d5bf74981bbbc10b9ce4520a468c9dd997d6c8b3be1218c227836a364597a816: sources/research-hub/studies/hyperbolic-agricultural/data/incoming/2026-07-08_earlier-samples/MANIFEST.md:26-35
   s-dc613541007906754a8a08b3bb23048a39ed61da290d20c994addd7f1f92ef6d: sources/research-hub/studies/hyperbolic-agricultural/data/incoming/2026-07-08_earlier-samples/MANIFEST.md:28
-  s-94dcae05007d4d5e3d3bcf499527f0ae1af36e3f1fc12f7c2006fb9f1632e3f6: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:21
+  s-7af4346510b82a2e3ba48426c8ca123980aef2bb83d35596a01fd03c0456cbac: sources/research-hub/studies/hyperbolic-agricultural/guide/PILOT.md:23
+  s-70091ac751204f6f7e55b17f32cbdcb604983a2ea2c0d0ebbc38a8a45b5c3649: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:6
+  s-c95d51c110bb080879fca3eb5a11b418b29b994085727dc2132b60e9b6c691c3: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-06-16_llm-blind-photo/report_en.md:19
+  s-f46ed43665d9e92a6fc014a41c0584a6e6f61b487bce4e868e1ca72238c191e1: sources/research-hub/studies/hyperbolic-agricultural/guide/STUDY.md:59
   s-3dc132dc81391b3af5c93ff4addbb15fe981a66e08c9781d0f5f523205672dbc: ext/ASRP_Hyperbolic_Field_Agricultural_Study/guide/STUDY.md:15
+  s-37555bf9b3040a71e1822ba030e4d8dc8be3bd94917a772f83a88ad8271d200c: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/compare/895b26d...12be42c
+  s-960dcb62f908a14f53685bc32de016c6d6eabf073964cdf3834389dcd58e4b01: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/pull/32
+  s-cad386ff6b40fff3767307d710182d80e5a087d17463715381b1c72544ab7b47: ext/ASRP_Hyperbolic_Field_Agricultural_Study/guide/ETHICS.md:32
   s-06cbb805ef72e7a4a7e956d9c53687bd6455d531932343d592921a8604533e57: sources/research-hub/studies/hyperbolic-agricultural/knowledge/findings.yaml:1438
   s-e199ceaf127d66ba5b1b87a6e750479a7546c9bd4c27dc6dfba24258e12251d4: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:308
   s-fabfe617e922d933cdf5b6586fff6b7702f6cf47d91c8174f5fae2c161aa3159: sources/research-hub/studies/hyperbolic-agricultural/knowledge/sources.yaml:328
   s-7037de1f2655065491a7866b838ebeafb0ea5f7cb3708cef31a7d1d256db6d74: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:94
-  s-b390ae878a2c1608969229edf82696ee1feadfcaeac982aa2a9dbd0e90e05003: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:68
   s-fce40ad81483a726d64d3cc1c029d543d2f3ecdf6e7accfdf4883e886743c7b9: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:101
   s-c01eb3884f0a251ff5f59526faa6f73134e5f9472e54347620ea7d76f4cca12a: sources/research-hub/studies/hyperbolic-agricultural/reports/2026-07-03_pattern-embedding-analysis/report_en.md:102
   s-8adbe8e0a943ff8ef1e0ee742200ca46fdd1afdde5a7e6d123d268c67aee5505: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:4
   s-9c1c5d3318b43720f8c2047c400c1aaaacb3cfa3acc325cc91c492c035036c43: sources/research-hub/studies/hyperbolic-agricultural/knowledge/findings.yaml:3
   s-75b3f1d602718bba5da432c2e66f03236945e6667043a2b822e32fc92895d46d: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:106
   s-631278b7b31a3ce41cf12c4881137b8a1b6c09d2e54b62139032590c55b8b56a: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:107
+  s-9831c893435502c5d9067cdd7933bf2c109897aa19ad4ebbaddadc9f76c89649: sources/research-hub/studies/hyperbolic-agricultural/guide/STUDY.md:58-59
+  s-dcbc214d985fcf6bee9953e629011c0f0ab58a1f3d486db8cb0e912d573ab907: sources/research-hub/studies/hyperbolic-agricultural/guide/DESIGN.md:57
   s-d825234c1caaca94ee35bb61d3a957663e3bcd74c230a0f77aaf17f7b919750c: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:142
   s-308c28a349e610e0dbaa68f0848519ef26c1392687d560c2efe4d6813e2f3c12: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:179
-  s-5a35bb360528614c1efdcaa228fa3b5434dc3346eadf91ec3ba3ceaef302d0e3: sources/research-hub/studies/hyperbolic-agricultural/knowledge/sources.yaml:1
+  s-d9674150508aedd5c6a42eeb2781b5473918aafa7531edb89629fb8cf72aee7d: sources/research-hub/studies/hyperbolic-agricultural/knowledge/sources.yaml:494-1267
+  s-f943f42522a8bbd515d7785358ad7f169df69a3ebff1da86f75965e350ca228a: sources/research-hub/studies/hyperbolic-agricultural/knowledge/runs/run-hyperbolic-agricultural-0801.yaml:55-67
   s-8b55bd16c60f2f4249edd2d82509d837bebb425565266841a32149e30ddf403e: sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:88
   s-ff99fa17535a04e694d9dd16d3e8250a73d0c6eb7c2ec373e14f0b1a1595814c: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L57
   s-bfb86b30a427faa9bd5c0799d2623091d8da94cf6faed3ea11e890bed395c6fe: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L55
+  s-b47a5b8fdda1b6a2186cf7b093d8e2c4568f869972e17fbe8f2dd1c94b4edc30: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L65
+  s-dd0f1c565b213371457558e91f307c20642eefd0ff13fce01a38a6b13da020f1: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/data/per_frame_metrics.json#L3-L318
+  s-363f5fb9d3de41e04f93c2cac6b958e48c371e70eafa8584a6abc0c4e210caf3: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/scripts/nuclei_test.py#L51
   s-252dcf27dc1812ed90900495ffe11b876c1b554573d3bb81a12bde8ab6648192: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L56
   s-8ce9477f96ada6cf1f93c2d4a75d0aeb01dc2facf3afe04f19fb8bb3e08937d9: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L82
+  s-c3343a569677f7f661ecf3bdd7c0898184215d90e51656530ee6faa5997bce0a: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L31
+  s-658745d8d42e14895d0fbc09fd6c26a4f8cedff6b4129edaaa1f5ca3a2a74464: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L41-L46
+  s-b7798733ae1ff5dd9b098a5678109c30b404d77ef7f7b693af16ccb96a54b0d4: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/results/llm_blind/runs.json#L32
   s-9e3116f93006f6d6a4f40eacc62b779f2a8640796c37b445078c1398c46d3492: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42
   s-a3c8d6b0d557a0c4e609ef58623c5fb84f04648cc916cc5ceb44a388aea111ee: sources/research-hub/docs/studies/hyperbolic-agricultural.md:34
   s-1d789543b79f9664b01fc1ff8ab7174cd318c4288049e0ae79abcf8c95ced393: sources/research-hub/docs/studies/hyperbolic-agricultural.md:26
 statements:
 - id: hyperbolic-agricultural.c21-claim
-  revision: 521c7c0d1a6cb03d8e8c7e4074735cee307de6f7dc30d64ea61b59cb435cf9f8
+  revision: af671716b971ad3e24378ca3aca12c7514712b936a5ec068d4ae812b7d67ad4e
   order:
   - id
   - claim
@@ -90,64 +147,62 @@ statements:
   - supersedes
   - note
   assertion:
-    claim: 'Claim: live field trials, Day-4+ measurements, double-blind; the agricultural study is the commercial basis of
-      HFAS.'
+    claim: 'Claim: live field trials, Day-4+ measurements, double-blind (agricultural study).'
     status: refuted
     external: 'no'
     say_en: There are no field-trial results; the agricultural study is a protocol with preliminary photo reports.
     say_ru: Результатов полевых испытаний нет; агро-исследование - протокол с предварительными фото-отчётами.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
-    supersedes: hyperbolic-agricultural.c21-claim@2026-11-19
+    supersedes: hyperbolic-agricultural.c21-claim@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-a0a19242a7d60f0a49e7d079991ef440a314c99badac649a6f95eb10e841f4f1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-c58fa4345b18d906c43733c9fb8009ec0766eec34f0b51b38bec088dc7313fab
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-ade85c14c421692710c313e40ecfa85c5edebcd24c0b962860532d32e7149029
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-269f5c62c9950832e6a20691ec7e938f09b9ab75ca843570893fd082b5d0c586
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-10fdec0c47ce01d61062f664c927a9b11b4d1e0ed8a915f9aaba0f14fda63fca
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     ledger: C21
-    note: 'Sources 2026-12-24: the claim itself stood in ASRP''s ecosystem map (field trials, Day-4+, double-blind: `also`);
-      the study''s README, lines 60-76 at 739c269, contradicts it: protocol v8.3, no quantitative results, preliminary photo
-      set, no double-blind run shown. For the HFAS part no public document was found; it comes from an earlier ledger of this
-      memory (C21). Later on 2026-12-24 the map corrected these lines ("no quantitative results yet"); the old wording is
-      cited at the commit where it stands.'
+    note: 'New version 2026-12-25: The claim stood in ASRP''s ecosystem map (field trials, Day-4+, double-blind; cited at
+      the commit where the old wording stands). The study''s README, lines 60-76, contradicts it: protocol v8.3, no quantitative
+      results, a preliminary photo set, no double-blind run shown. The map corrected its lines on 2026-12-24. Changed 2026-12-25:
+      the former clause about HFAS was removed, because no public source for it was found.'
 - id: hyperbolic-agricultural.c21-no-results
-  revision: 9267c54bad43bd9e8864ba7b6f6ff4ea9a90e529a61fcaf8bafb358b5ebd9e14
+  revision: 14721c5fd6b9ebcdbccb07ab690e56242e0308d6c922588bcc6d911b7859521e
   order:
   - id
   - claim
@@ -162,49 +217,63 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - note
   assertion:
-    claim: 'Repo: ''no quantitative results exist yet''; status ''Protocol Complete, Equipment Setup Pending''; the terms
-      ''field trial'', ''Day 4'', ''double-blind'' do not occur; HFAS is not mentioned and the study ''asserts no separate
-      IP claim''.'
+    claim: The study README (version archived on 2026-11-19) says 'no quantitative results exist yet' and gives the status
+      'Protocol Complete, Equipment Setup Pending'; the terms 'field trial', 'Day 4', 'double-blind' do not occur in it; HFAS
+      is not mentioned and the study 'asserts no separate IP claim of its own'. Three pilot reports in the same repository
+      do give numbers; they are pilot proxies, not RCT results.
     status: proven
     external: ok
-    say_en: The agricultural study has no quantitative results and makes no separate IP claim.
-    say_ru: В агро-исследовании нет количественных результатов, отдельных IP-притязаний оно не заявляет.
+    say_en: The README of ASRP's Hyperbolic Field Agricultural Study (version archived on 19 November 2026) says that no quantitative
+      results exist yet and that the study asserts no separate IP claim of its own. Pilot reports in the same repository give
+      numbers, but these are not results of the planned trial.
+    say_ru: В README аграрного исследования ASRP (Hyperbolic Field Agricultural Study, версия, сохранённая 19 ноября 2026
+      года) сказано, что количественных результатов пока нет и что отдельных IP-притязаний само исследование не заявляет.
+      В пилотных отчётах того же репозитория числа есть, но это не результаты запланированного испытания.
   qualifiers:
     as_of: 2026-11-19
-    checked: 2026-11-20
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-agricultural.c21-no-results@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-3fbd030e91638025ec14626e84488b06d9dadd0afd4a4d220f9ca6c8f18cd962
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-e5819e87597cec8253d30ef801a3c694272e9d5cf8346d0149f1beeb382b8b6e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-83396b176aa740c6b9054cad9d8c23cc92088dd44a16b2edcd1ea0a64745f099
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3a35cc8f7b6d70cb63b0483ac31f26171766b181eed99f9670d0970316bfcba5
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     ledger: C21
+    note: 'New version 2026-12-25: The undated "no quantitative results" is now attributed to the README archived on 2026-11-19
+      and set beside the three pilot reports that do give numbers (guide/OPEN.md:17 added).'
 - id: hyperbolic-agricultural.c21-pilot
-  revision: ea2282a1126d72865c61b8a985bf4893be0e10b94d824b965067c9eb61ca4ec6
+  revision: e5e0272707e519d9701d1c3c4d116f6db0adb5570efd2a7c99c579c232a18d25
   order:
   - id
   - claim
@@ -221,20 +290,22 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - note
   assertion:
     claim: 'Pilot reports are proxies, not an RCT: the 03.07 report is a ''Preliminary signal - non-confirmatory'' (:8) in
       which control/treated frames are distinguishable at frame level (:91) and the plausibility argument is ''not proof''
-      (:82); blind LLM panel 51 %; RCT v8.3 is a design (all 13 cells empty in article #11); the v8.3 protocol text is not
-      in the repo; 15,600 seeds is a computed design number.'
+      (:82); its blind LLM panel scored 51 %, which is chance (:68); RCT v8.3 is a design (all 13 cells are empty, as the
+      ASRP.science report 10.66082/asrp-2026-003, Issue No. 3, says); the v8.3 protocol text is not in the repo; 15,600 seeds
+      is a computed design number.'
     status: proven
     external: ok
     say_en: Agricultural pilot reports are not proof of a treatment effect.
     say_ru: Пилотные отчёты по агро не доказывают эффекта обработки.
   qualifiers:
     as_of: 2026-11-19
-    checked: 2026-11-20
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-agricultural.c21-pilot@2026-11-19
     derived_from:
     - series:plants
     independent_sources: 1
@@ -243,31 +314,58 @@ statements:
     source:
       source_id: s-7b53a8dba5678b743af78c61a5a9f5389e3a62f2c4c96b85ec8e7b29c10dcd8b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-716d32782c13eeecd40f439eaff2f3ab4a7f4d359e464b20b082ccd8db3c0918
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-bb11202b93ec5eaf0429a6624daf6ea3374147ae03beb803954f4820458d227a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b390ae878a2c1608969229edf82696ee1feadfcaeac982aa2a9dbd0e90e05003
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0a07544b0ac950878783f86cf23ab521df3502d0ac49fc74606d2f106e633bb2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-187ae6a4f08de1f6848bd3c2f6f03919b77572df3c08adf835f5c41ad34586bf
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3a35cc8f7b6d70cb63b0483ac31f26171766b181eed99f9670d0970316bfcba5
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     ledger: C21
+    note: 'New version 2026-12-25: "Article #11" → the ASRP.science report 10.66082/asrp-2026-003 (Issue No. 3), the text
+      that says all 13 cells are empty; references added for the 51 % panel, the empty cells, the absent protocol text, the
+      seed number and "pilot proxies, not RCT".'
 - id: hyperbolic-agricultural.s-agr-1
-  revision: faf0365dcdd730227c1f2ad15cfe85e811d6db905b3e690ec521b7f22d6c3240
+  revision: bae5f52055b5b1a694c8a92d2433c60b447fa663a879741a14fc464d7b3dbec8
   order:
   - id
   - claim
@@ -282,27 +380,51 @@ statements:
   - ledger
   - supersedes
   - note
+  - also
+  - verified_by
   assertion:
-    claim: No quantitative RCT results exist; target ranges (T50 -20-40 %, germination +10-20 %) are plans not data; no photo
-      is assigned to any of the 13 RCT bins; CH19 and CH21 have 0 photos.
+    claim: No quantitative RCT results exist (as of 2026-11-19); target ranges (T50 -20-40 %, germination +10-20 %) are plans
+      not data; no photo is assigned to any of the 13 RCT bins; in the set of 23 tray photographs none is attributed to CH19
+      or CH21.
     status: stated
     external: caveat
-    say_en: The agricultural study has no quantitative RCT results; the stated target ranges are plans.
-    say_ru: Количественных результатов RCT нет; целевые диапазоны (T50 −20–40 %, всхожесть +10–20 %) — планы, не данные -
-      Прямо в README; ни одно фото не отнесено ни к одному из 13 RCT-бинов; CH19 и CH21 — 0 фото
+    say_en: As of 19 November 2026 ASRP's Hyperbolic Field Agricultural Study had no quantitative results of its planned randomised
+      controlled trial (RCT); the target ranges stated in its README are plans, not data.
+    say_ru: На 19 ноября 2026 года в аграрном исследовании ASRP (Hyperbolic Field Agricultural Study) не было количественных
+      результатов запланированного рандомизированного контролируемого испытания (РКИ); целевые диапазоны, указанные в его
+      README, — это планы, а не данные.
   qualifiers:
     as_of: 2026-11-19
-    checked: 2026-11-19
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-agricultural.s-agr-1@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-80950a171026c11924d4ba99fd6a968d1dad4ffb0eb68fdd74b6240956d5d1d7
+      source_id: s-49c8cfe97e6e82566d4a872355b737e60e93778b0d1383fd7bc450a3fc3d83ee
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-366e028339c3265f4a4159ce7500179a2c095e1934b9321eca0c8cea41f94f60
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9a6dcbb45bfbf3288a305379eb93b0f599437b0114b74a15c3722e3c020877af
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3fbd030e91638025ec14626e84488b06d9dadd0afd4a4d220f9ca6c8f18cd962
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -313,7 +435,10 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
     ledger: S-AGR-1
-    note: absence in corpus
+    note: 'New version 2026-12-25: The study''s README states directly that no quantitative results of the planned trial exist
+      yet; this is the study''s own statement, not an inference from a search that found nothing. The zero for CH19 and CH21
+      refers to the set of 23 tray photographs.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-agricultural.s-agr-2
   revision: dfacde1f67fff309531435981d14192b0ba53f7b2f1ec3a551a5e989f02b6415
   order:
@@ -357,7 +482,7 @@ statements:
   extensions:
     ledger: S-AGR-2
 - id: hyperbolic-agricultural.s-agr-3
-  revision: 1ed3ff0eeb278008e42b51477fdc92dff3b765965d2b4c03d2374b6fe206d108
+  revision: b1326f4c0b7610b95bb248946a0625f117e487838b6590c29105e6cb6b84ee65
   order:
   - id
   - claim
@@ -370,39 +495,80 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
     claim: 'Pattern analysis of 52 frames (34 control / 18 treated): balanced accuracy 0.921, permutation p=0.001; blind LLM
-      panel 51 % (chance). Frame-level with leakage (admitted); report verdict ''distinguishable but not proof of effect''
-      (pseudoreplication); greenness on 02.07 not reproduced.'
+      panel on 16 balanced frames (8/8) 51 % (chance). Frame-level with leakage (admitted); the report concludes the sets
+      are distinguishable at the frame level, which is not proof of a treatment effect (pseudoreplication); the greenness
+      difference of the 2026-07-02 set was not reproduced.'
     status: proven
     external: ok
     say_en: On 52 broccoli-leaf microscopy frames of the agricultural study, a treated/control classifier reached balanced
-      accuracy 0.921 with data leakage. The blind AI-model panel scored 51% (chance). Pseudoreplication prevents inferring
-      a treatment effect. The greenness difference seen in the 2 July set was not reproduced.
+      accuracy 0.921, a figure inflated by data leakage between frames. A blind AI-model panel, shown 16 frames, scored 51%
+      (chance). Pseudoreplication prevents inferring a treatment effect. The greenness difference seen in the 2 July set was
+      not reproduced.
     say_ru: На 52 кадрах микроскопии листьев брокколи (аграрное исследование) классификатор «обработка или контроль» дал сбалансированную
-      точность 0,921 при утечке данных; слепая панель ИИ-моделей дала 51% (уровень случайности). Псевдорепликация мешает судить
-      об эффекте. Разница по зелёному цвету из набора от 02.07 не воспроизвелась.
+      точность 0,921; это число завышено из-за утечки данных между кадрами. Слепая панель ИИ-моделей, которой показали 16
+      кадров, дала 51% (уровень случайности). Псевдорепликация не позволяет судить об эффекте обработки. Разница по зелёному
+      цвету из набора от 2 июля не воспроизвелась.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
-    supersedes: hyperbolic-agricultural.s-agr-3@2026-11-19
+    supersedes: hyperbolic-agricultural.s-agr-3@2026-12-24
   measurement: {}
   evidence:
     source:
-      source_id: s-2825b8f225cb8d6546dcb8bb24319dff15aa271e5cc9df3d55860f2867ffee78
+      source_id: s-4465830c0822934c57f783743012bcf45eb58d39fa6eebfd317041cdecdb5783
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-f39c301d5fa9503b46c63c3eae2a325dd3b395b78dc89b3990643cf8ee94f157
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c18557f70e9a29cffd81a91150853d2fc4d8f7b9797aa07656c14d864916c5b2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7b970b4b43f2a7590218ce62b96c0026a37f251c8c6a7e33a3fd4c4204ec3802
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9d1d5586ed53e8678cd5f7086789d01b5247ab7c0f86c4b29ebda063221211e9
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bb11202b93ec5eaf0429a6624daf6ea3374147ae03beb803954f4820458d227a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: S-AGR-3
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The 51 % now carries its own sample (16 frames, 8/8) instead of reading as a result on
+      all 52; the report''s verdict is no longer in quotation marks, as it was a paraphrase; pointer without a line -> report_en.md:42
+      and the lines for each part.'
 - id: hyperbolic-agricultural.s-agr-4
-  revision: 108809187cc1d177f21c8891cb396b43f185555f8252893abf740822e23a022a
+  revision: 103d881358e3ad48644e13efc1de9a1556e7e72a7f59692d987621f732c7bbd5
   order:
   - id
   - claim
@@ -416,26 +582,45 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
     claim: 'Claim: RCT on 6 crops and 8 substrates (protocol v8.3); 15,600 seeds (13 groups x 200 x 6). The v8.3 protocol
-      text is not in the repo; 15,600 is a design number, not an executed experiment.'
+      text is not in the study repository (copy of 2026-12-19); 15,600 is a design number, not an executed trial, and no RCT
+      results exist there.'
     status: stated
     external: caveat
-    say_en: The 15,600-seed RCT is a design; no protocol v8.3 text or executed experiment is in the repo.
-    say_ru: Текста протокола v8.3 в репо нет; 15 600 — расчётное число дизайна, не исполненный эксперимент
+    say_en: 'The randomized trial of hyperbolic-field exposure on 15,600 seeds is a plan: the study repository (copy of 19
+      December 2026) holds neither the text of protocol v8.3 nor any results of that trial.'
+    say_ru: 'Рандомизированное испытание воздействия гиперболического поля на 15 600 семенах — это план: в репозитории исследования
+      (копия от 19 декабря 2026 года) нет ни текста протокола v8.3, ни результатов этого испытания.'
   qualifiers:
-    as_of: 2026-11-19
-    checked: 2026-11-19
+    as_of: '2026-12-19'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-agricultural.s-agr-4@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-80950a171026c11924d4ba99fd6a968d1dad4ffb0eb68fdd74b6240956d5d1d7
+      source_id: s-c27c973d66cb45c8aeeb5c61c19b4920d614452fa0bacf50b10a32dc702babc0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-49c8cfe97e6e82566d4a872355b737e60e93778b0d1383fd7bc450a3fc3d83ee
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-27ff5cd7591dfe4a01dd4468ebf3d044924630d72460457318d7c13497a90e54
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -446,8 +631,12 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
     ledger: S-AGR-4
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "no executed experiment" was narrowed to "no results of the planned randomized trial",
+      because the repository also records a separate germination experiment that was laid down and has no result yet. Checked
+      on the copy of the study repository dated 2026-12-19.'
 - id: hyperbolic-agricultural.s-agr-5
-  revision: 2d92588503875292e1696c131c66a5c75085347c2f304d5b766fc7ccab907c4e
+  revision: 77370550cc08ca65ff5235e88114a0711f187c36857a0c4f85b60cd66377f34e
   order:
   - id
   - claim
@@ -462,35 +651,74 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - verified_by
+  - note
   assertion:
-    claim: 'Plan only: channel 14 (new cultivars), a target of >80 % survival in Mars/Moon regolith simulants, a crystal-mediated
-      arm. No data at all; which crystal is not stated.'
+    claim: 'Plan only: channel 14 (new cultivars), a target of >80 % survival in Mars/Moon regolith simulants, a crystal arm
+      of the planned trial. As of 2026-12-25 the study repository holds no data on channel 14 or regolith and the trial''s
+      crystal groups are empty; which crystal is not stated. Separately, a video and two photographs added on 2026-11-28 are
+      described by their provider as an experiment with channel 17 crystals and coils; the groups are not confirmed and no
+      effect is established.'
     status: stated
     external: caveat
-    say_en: Channel 14 (new plant varieties), over 80% survival in regolith simulants and a crystal arm are plans and targets.
-      There is no data on them, and the crystal is not named.
-    say_ru: Канал 14 (новые сорта), выживаемость свыше 80% в имитаторах реголита и группа с кристаллом — это планы и цели.
-      Данных по ним нет, кристалл не назван.
+    say_en: In the agricultural study, channel 14 (new plant varieties), over 80% survival in regolith simulants and a crystal
+      arm are plans and targets. As of 25 December 2026 its repository has no data on channel 14 or regolith, and the crystal
+      groups of the planned trial are empty. A video and two photos added in November 2026 are described as an experiment
+      with crystals and coils; they establish no effect.
+    say_ru: В аграрном исследовании канал 14 (новые сорта), выживаемость свыше 80% в имитаторах реголита и группа с кристаллом
+      — это планы и цели. На 25 декабря 2026 года в его репозитории нет данных по каналу 14 и реголиту, а группы с кристаллом
+      в запланированном испытании пусты. Видео и два фото, добавленные в ноябре 2026 года, описаны как опыт с кристаллами
+      и катушками; эффекта они не устанавливают.
   qualifiers:
-    as_of: 2026-11-19
-    checked: '2026-12-24'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-agricultural.s-agr-5@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-80950a171026c11924d4ba99fd6a968d1dad4ffb0eb68fdd74b6240956d5d1d7
+      source_id: s-81f1fdd78329f1e20d57eeb7e213ec8adf97e8c44c827ef52521892e22b5bca0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-19020db5a3e26730fa315658744e19aced0ff760ff8bc4c2a8fb80c18b9b72ea
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
     - source_id: s-e5371eee9820efc60665e528fd608493e4830c88c028bd4be75ecd01fc904b3c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-49c8cfe97e6e82566d4a872355b737e60e93778b0d1383fd7bc450a3fc3d83ee
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b4379217377a7f15284d144d74895e57c2e043845563cc82f43a3d80aefa2e75
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-62cdefe2ad080e0fefc7d328f1a65c6b002ecb1796e56253fd69e141500e48b0
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-8247296e9e09a67e6c66e27a7a5dc5d14dd56c9b65007694e4a2817654ad8fac
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -501,6 +729,10 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
     ledger: S-AGR-5
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''No data at all'' -> a dated statement of what the repository lacks, because since 2026-11-28
+      it holds a video and two photographs described as a crystal and coil experiment; pointer without a line -> README.md:109
+      and the lines for each part.'
 - id: hyperbolic-agricultural.s-agr-6
   revision: 65d34d22cc39d566748638ebd4f09c15ade242f43c0f6f74998349923ea438d1
   order:
@@ -573,7 +805,7 @@ statements:
     note: 'Corrected 2026-12-24: the previous version applied ''not blind, zero evidential value'' to the plant session; the
       source says it of the fractal sessions.'
 - id: hyperbolic-agricultural.s-agr-7
-  revision: f0a95f743f15edcad118df8bc7ad9a9b9654a8cd9a759ee5d4e85d291eb7a01f
+  revision: c767e6c83c022c106f23bf1df720b22a4fe20753d9536f9c1f9912d969ffe135
   order:
   - id
   - claim
@@ -587,25 +819,54 @@ statements:
   - ledger
   - supersedes
   - note
+  - also
+  - verified_by
   assertion:
     claim: 'Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet.'
     status: open
     external: caveat
-    say_en: 'Exp29 has no result yet; issues #4-#8 are open.'
-    say_ru: У Exp29 пока нет результата; задачи (issues) №4-№8 открыты.
+    say_en: 'As of 19 November 2026 the repository of ASRP''s Hyperbolic Field Agricultural Study held no growth-stage result
+      of experiment 29 (a seed germination test set up on 29 June 2026), and its issues #4-#8 were open.'
+    say_ru: На 19 ноября 2026 года в репозитории аграрного исследования ASRP (Hyperbolic Field Agricultural Study) не было
+      результата опыта 29 на стадии роста (проращивание семян, заложен 29 июня 2026 года), а задачи (issues) №4-№8 были открыты.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-agricultural.s-agr-7@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-c8bb89dc4ad5abb4f6900e7b1b28b3ad21a18e397f2057bc2805457d70b7e397
+      source_id: s-961344ffbd31beac6dc42e8843565b2615eae804422c83272ec4a531f6826506
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-1a4eeb07e7cd14ea861717d4fccbfe6752f9e55bcd37ec9d975e886d3e5952c2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e99194e556bfc4c3c8ec4417eda9e83ffd70a4251ddd109582394df8cc57fb65
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-53312e3ab5f7c718fa9027f47f8a9b10a29ba37e94ee27eee5aa6b9c470dad97
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ce313265f4b6558141063012c79c42045345d1013ee3a4609962843dbdedc146
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -613,9 +874,12 @@ statements:
   extensions:
     ledger: S-AGR-7
     note: 'New version 2026-12-21 (round 4 narrowing): say_en and say_ru now state the same; "the schedule is open" dropped
-      (the claim speaks of a roughly seven-month schedule, not an open item).'
+      (the claim speaks of a roughly seven-month schedule, not an open item). New version 2026-12-25: Say lines now explain
+      Exp29, name the repository, the stage and the date; source narrowed to lines 3-4 and references added for the missing
+      result, the ~7-month schedule and issues #4-#8 (all five still open on GitHub on 2026-12-25).'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-agricultural.oq-agr-1
-  revision: 5905b604eb7949b3b2bb5a538506a453f576e130bda1945fc15ea280119f1b1e
+  revision: 46f13849fce81d066fbee3b2a04688e8ab669f51e8da215731a908e41eeab602
   order:
   - id
   - claim
@@ -628,6 +892,9 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
     claim: The protocol v8.3 text is absent from the repo; the 15,600-seed goals and design cannot be traced to it; which
       crystal is in arm G7 (DAAT or other) and further folder security-level placements are unresolved.
@@ -639,25 +906,53 @@ statements:
       в группе G7, не установлено. Не устранено; эти данные приводить только с оговоркой.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-agricultural.oq-agr-1@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-80950a171026c11924d4ba99fd6a968d1dad4ffb0eb68fdd74b6240956d5d1d7
+      source_id: s-0624423cf2d2d4093dd12f8d7f5954c8e577c44443bd21432a9c08dadd3855a2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-96b15b0db9d89cc68e2f18afa039b4654e666400a584f8c0f5e224f385fa2260
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-355e33f23b15a5dc7c0012d1b35050e0edcce7bd10ec0614ec5d4c5bd2cbf22f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-46d66bef1498402d807e72afcf93a5b7ef3e28e6da53c44c16980d960b498f60
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2fed512f74d65a98c5087e31907b0718f4a1719c04b0c731420fb3c4b04ec97e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: AGR-1
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer given lines: README.md (no line) -> guide/OPEN.md:15, :21, :24 with README.md:240,
+      :255; the text is unchanged.'
 - id: hyperbolic-agricultural.oq-agr-2
-  revision: e8a3c2c05b0223267bcfe33b53200dd09a516590ef02534eff5bb3d1993f6107
+  revision: 187b527d0db6c0a3074ab6d90058f27b942bb0b9e401422f2dd29755e48cf374
   order:
   - id
   - claim
@@ -671,21 +966,24 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - verified_by
+  - note
   assertion:
-    claim: 'README status header lags the work: July 2026 README says ''Protocol Complete, Equipment Setup Pending'' though
-      exp29, microscopy and the radish panel are in the repo; plan schedule (issues #4-#8, June 2026 start) vs recorded absence
-      of the main experiment; hot-linked diagrams from the old repo name.'
+    claim: 'README status header lags the work: the previous README''s July 2026 status ''Protocol Complete, Equipment Setup
+      Pending'' is kept in the current one though exp29, microscopy and the radish panel are in the repo; the plan schedule
+      (issues #4-#8, main experiment from June 2026) is not matched by any main experiment recorded in the repo. The previous
+      README also loaded its three diagrams from the old repo name; the current one points to the committed files.'
     status: open
     external: 'no'
     say_en: The agricultural README still carries the previous version's July 2026 status 'Protocol Complete, Equipment Setup
-      Pending' though experiment 29, microscopy and the radish panel are already in the repository; the main experiment is
-      recorded as absent. Unresolved; cite these data only with this caveat.
+      Pending' though experiment 29, microscopy and the radish panel are already in the repository; the repository records
+      no main experiment. Unresolved; cite these data only with this caveat.
     say_ru: README аграрного исследования сохраняет статус прежней версии (июль 2026) «Protocol Complete, Equipment Setup
       Pending», хотя опыт 29, микроскопия и панель по редису уже в репозитории; основного эксперимента в записях нет. Не устранено;
       эти данные приводить только с оговоркой.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-agricultural.oq-agr-2@2026-11-19
   measurement: {}
@@ -693,30 +991,40 @@ statements:
     source:
       source_id: s-bcf9e5abe22c84222d8b7acf1e94494433a1d3a1f5b89a598c2f784551f642b4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-46d66bef1498402d807e72afcf93a5b7ef3e28e6da53c44c16980d960b498f60
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-52444509f174b73d6e8a03efbd3b700b87ec4b2eb0bae6b0946da493c16e23c2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-b547f88680b6fe87e9ffdf6d3900c6c6a2449e317e734a52b4d60964311407c7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: AGR-2
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The hot-linked diagrams are now described as a defect of the previous README, already fixed;
+      ''recorded as absent'' -> ''the repository records no main experiment'' (as in the source and in say_ru); guide/OPEN.md:16
+      added for the status header. First reading was absent in the input (r1 null).'
 - id: hyperbolic-agricultural.oq-agr-3
-  revision: 3ac354055c30874a3c5c65704d39012dab70578f4a43b2539c34050e186b9d46
+  revision: 85bb572829e5a5a2a0d86f16fe9c736a6fadeae4fd60eb3a35047739f22526ae
   order:
   - id
   - claim
@@ -729,21 +1037,29 @@ statements:
   - say_ru
   - ledger
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'README ''no quantitative results'' vs three reports with numbers (pilot proxies, not RCT); microscopy frames 07-02:
-      report says 8 (3/5), blind_key.tsv has 9 rows (3/6); a radish frame is not in the 23-photo manifest; exp29 mixes in
-      an ''experiment 17'' without protocol and three group-code systems.'
+    claim: 'README ''no quantitative results'' (version archived 2026-11-19; now ''no quantitative RCT results'') vs three
+      reports with numbers (pilot proxies, not RCT); a radish frame is not in the 23-photo manifest; the exp29 photo set also
+      holds photos of an ''experiment 17'' without protocol, and the macro photos carry three group-code systems. The microscopy
+      frame count of 07-02 is explained: blind_key.tsv has 9 rows (3/6) and the report counts 8 unique frames (3/5), because
+      246352 and 246354 are the same image.'
     status: open
     external: 'no'
-    say_en: The agricultural README is recorded as saying 'no quantitative results' (it now says 'no quantitative RCT results'),
-      while three reports have numbers (pilot, not RCT); microscopy frames are 8 in the report and 9 in the key; experiment
-      29 mixes in an 'experiment 17' without protocol. Unresolved; cite these data only with this caveat.
-    say_ru: В README аграрного исследования отмечена фраза «no quantitative results» (сейчас там «no quantitative RCT results»),
-      а в трёх отчётах числа есть (пилотные, не RCT); кадров микроскопии 8 в отчёте и 9 в ключе; в опыт 29 примешан «experiment
-      17» без протокола. Не устранено; эти данные приводить только с оговоркой.
+    say_en: 'The agricultural README is recorded as saying ''no quantitative results'' (it now says ''no quantitative RCT
+      results''), while three reports have numbers (pilot, not RCT); a radish frame is missing from the photo manifest; the
+      photo set of experiment 29 also holds photos of an ''experiment 17'' without protocol. These points are unresolved;
+      do not use these data without this caveat. The microscopy count is explained: 9 rows in the key, one of them a duplicate
+      image, so 8 unique frames.'
+    say_ru: 'В README аграрного исследования отмечена фраза «no quantitative results» (сейчас там «no quantitative RCT results»),
+      а в трёх отчётах числа есть (пилотные, не RCT); кадра редиса нет в манифесте фотографий; в наборе фото опыта 29 есть
+      и снимки «experiment 17» без протокола. Эти пункты не устранены; без этой оговорки данные не использовать. Число кадров
+      микроскопии объяснено: в ключе 9 строк, один снимок повторён, то есть уникальных кадров 8.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     supersedes: hyperbolic-agricultural.oq-agr-3@2026-11-19
   measurement: {}
@@ -751,15 +1067,62 @@ statements:
     source:
       source_id: s-3f208cec4b2528836177a026b866b216c607ceb0265690c8e0dec9f827a2f17d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-f9e4d5ad329693405ec8bd1ca3228cc16ec329c47b3ac585964bbbcd550c0cd2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-10db02edddeedd79dbe78ce72ad71e15e9367bd5b89d7d6d69c4fa29a19c4453
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b9f3e9d04cb7a6a2d845f562445565c1df44f176ff90dbee794424771ca64517
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3fbd030e91638025ec14626e84488b06d9dadd0afd4a4d220f9ca6c8f18cd962
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-49c8cfe97e6e82566d4a872355b737e60e93778b0d1383fd7bc450a3fc3d83ee
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-6726b08757a43428c9f7bd7a8981bf69a80abcce27771e1c26be42a02307a452
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c0338e4fe50bdce710314a4236d56fd7aef6ec072032a81186b70199b145a140
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: AGR-3
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The 8 versus 9 microscopy frames are no longer listed as unresolved: the report itself
+      names the duplicate (246352 = 246354, identical files); ''experiment 17'' is mixed into the photo set of exp29, not
+      into the experiment; references added for every part.'
 - id: hyperbolic-agricultural.llm-blind-panel-2026-06-16
   revision: cc5c97d84e7021c78a923ffae3934b34cedf109d2df69f7820fadf7fbfcfa7af
   order:
@@ -860,7 +1223,7 @@ statements:
   extensions:
     verified_by: provenance-auditor
 - id: hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study
-  revision: 013552d4d333e75b4e27632c8935e27caa0f211c3a66885c7a56fc7749168be3
+  revision: 7e4d56fcbdef1d3c33ff329f5c5b251dc153fffda68bc261a16add1f3bbd1ac5
   order:
   - id
   - claim
@@ -873,38 +1236,44 @@ statements:
   - say_ru
   - supersedes
   - also
+  - verified_by
+  - note
   assertion:
-    claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study (public; role: исследование;
-      language Python; last push 2026-07-18) belongs to this entity.'
+    claim: 'GitHub repository AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study (role: research)
+      belongs to this entity. As read on GitHub on 2026-12-25, it is public, its main language is Python and its last push
+      is of 2026-12-24.'
     status: proven
     external: ok
     say_en: The ASRP_Hyperbolic_Field_Agricultural_Study repository belongs to this project's codebase.
     say_ru: Репозиторий ASRP_Hyperbolic_Field_Agricultural_Study относится к кодовой базе проекта.
   qualifiers:
-    as_of: '2026-11-19'
-    checked: '2026-11-19'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-7b1d200488c2a819613b2fb404cff6a758add62508e5eb8688454c544b86feb6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Last push 2026-07-18 → 2026-12-24 (GitHub, read 2026-12-25); the old date was already out
+      of date on 2026-11-19, the former as_of; the Russian word in the English claim is translated.'
 - id: hyperbolic-agricultural.photo-window-2026
   revision: 169994a53d7b89e6e8de006f54f32f9e0486a60933dec8a3bf37ec1bf9c9e837
   order:
@@ -960,7 +1329,7 @@ statements:
   disputes: []
   extensions: {}
 - id: hyperbolic-agricultural.photo-set-labelled-pair
-  revision: 886d3ce29385aff42857bbcd4703e8f5ca48d968596d91e838e611b60b1f5735
+  revision: cb1afb0d9d8605fd58a11a6efc341e235ebe0934072e2b9cde1285d9e29e3875
   order:
   - id
   - claim
@@ -973,35 +1342,68 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: The tray photo set is 23 photos (18 JPEG + 5 HEIC) of pea, chickpea and microgreen trays with no measurements;
-      only one in-frame labelled irradiated-versus-control pair exists (2026-06-04, single replicate, channel unspecified),
-      and in its control frame the tray shows heavy white mould, an uncontrolled confound. CH19 and CH21 have zero photographs.
+    claim: The tray photo set is 23 photos (18 JPEG + 5 HEIC, 2026-05-02 to 2026-06-10) of plant, pea, chickpea and microgreen
+      trays with no measurements; the set holds only one in-frame labelled irradiated-versus-control pair (2026-06-04, single
+      replicate, channel unspecified), and the study's inventory records heavy white mould, an uncontrolled confound, on one
+      of the three trays in its control frame, the microgreen tray, and says that no comparison should be drawn from that
+      frame. The set has zero photographs of CH19 and CH21.
     status: proven
     external: caveat
-    say_en: Only one labelled treated-versus-control photo pair exists, and its control tray is mouldy.
-    say_ru: Есть только одна подписанная пара фото «облучённые/контроль», и контрольный лоток в ней покрыт плесенью.
+    say_en: In the study's set of 23 plant tray photos (May to June 2026) only one pair carries irradiated and non-irradiated
+      labels in the frame, and the study's inventory records heavy white mould on one of the three trays in the control photo,
+      the microgreen tray, and says that no comparison should be drawn from that frame.
+    say_ru: В наборе исследования из 23 фотографий лотков с растениями (май — июнь 2026 года) только одна пара подписана в
+      кадре как «облучённые» и «не облучённые», а в описи снимков на одном из трёх лотков контрольного кадра, с микрозеленью,
+      отмечена обильная белая плесень и сказано, что сравнения по этому кадру делать нельзя.
   qualifiers:
     as_of: '2026-06-10'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: hyperbolic-agricultural.photo-set-labelled-pair@2026-06-10
   measurement: {}
   evidence:
     source:
-      source_id: s-7af4346510b82a2e3ba48426c8ca123980aef2bb83d35596a01fd03c0456cbac
+      source_id: s-b5c06b59285bbf361cbbf6cc3bda8909a120fdc20f255cad325866ebfc473323
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-c362bd37aeeddd9124b0c28d6114efb5afd2a8a138aadf4bb6bc00d229e6b049
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-68304c8d0ec073ea56d3feea43d9e273b9c3fc17203e68219bcfbe8c23d88466
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-87206022b323de343117d12f6f3be57d44d04499d9eac5890f5b815536c05517
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The statement that the control tray is mouldy was corrected: the inventory records mould
+      on one of the three trays in the control photo, the microgreen tray. "Only one pair" is now limited to labels visible
+      in the frame within the set of 23 photos, and the inventory''s warning against drawing a comparison from that photo
+      was added.'
 - id: hyperbolic-agricultural.exp29-design
-  revision: 174cfd98f97d5dc68341e7d54bee8ae89d9c1c7483515e9e56cfbd751fce1899
+  revision: 7892dc8f9210cc29befd0627f03b24d124056c624a602baf2b5c54f6098327e8
   order:
   - id
   - claim
@@ -1014,36 +1416,65 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'Experiment 29 is a 2 x 2 germination design: seeds (irradiated dry / ordinary) x watering water (irradiated /
-      ordinary, frozen in all groups), groups 29.1-29.4, 12-hour soak, coconut substrate mixed with ordinary water for all
-      groups; seed irradiation is described as a 12-hour process. The repository holds 17 set-up files and a handwritten protocol
-      photo; no outcome.'
+    claim: 'Experiment 29 is a 2 x 2 germination design: seeds (irradiated dry / ordinary dry) x watering water (irradiated
+      / ordinary, frozen in all groups), groups 29.1-29.4, 12-hour soak, coconut substrate mixed with ordinary water for all
+      groups; seed irradiation is described as a 12-hour process. The repository''s set-up folder holds 17 files: a photo
+      of the handwritten protocol and 16 set-up photos, some of which show other sowings. A set-up report covers the soaking
+      stage only; as of the repository version of 2026-12-19 there is no growth-stage result.'
     status: proven
     external: caveat
-    say_en: The agricultural study repository describes a 2×2 design for experiment 29 and contains no outcome.
-    say_ru: Для опыта 29 в репозитории аграрного исследования описана схема 2×2, результата там нет.
+    say_en: The ASRP agricultural study repository describes a 2×2 design for experiment 29 (irradiated or ordinary seeds,
+      irradiated or ordinary water); as of 19 December 2026 it held no growth-stage result.
+    say_ru: В репозитории аграрного исследования ASRP описана схема 2×2 для опыта 29 (облучённые или обычные семена, облучённая
+      или обычная вода); на 19 декабря 2026 года результата по росту там не было.
   qualifiers:
-    as_of: '2026-06-29'
-    checked: '2026-12-24'
+    as_of: '2026-12-19'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: hyperbolic-agricultural.exp29-design@2026-06-29
   measurement: {}
   evidence:
     source:
-      source_id: s-00a919928a62faac19bbf29779515fb785b52e77fde8bd855b9045d7e4361091
+      source_id: s-9b6097c872084b58565f2d332c263a2bc5222ef7f3026c27fd8ff3f756508048
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-1a4eeb07e7cd14ea861717d4fccbfe6752f9e55bcd37ec9d975e886d3e5952c2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-6bdf7a3eb16af7b20902399997a9054fbb23342fd3cc44d26f7cbc381d6541ad
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-da45fb5a3d3afffdd4413391f3621bb9804b7db7e7cab9661d52156e264f9e59
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The handwritten protocol photo is one of the 17 files, not an addition to them (17 files
+      and a photo → 17 files including the photo); the missing outcome is now named as the growth-stage result and dated;
+      references for the file count and the missing result added.'
 - id: hyperbolic-agricultural.radish-frame-design
-  revision: 1d3a92622a3a17390fbda4ecffca1dfab6d99c4523784c5babe9d4255c8db3cf
+  revision: e342c95af30d837d5e14ca93271f91f22ed3f88ba8e421f5d8c4fd940831e778
   order:
   - id
   - claim
@@ -1056,38 +1487,85 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
     claim: The radish blind panel used one top-down tray frame captured 2026-05-11 with treated (CH17) trays on the right
       and control on the left in the same photograph; one model family (Claude Opus 4.8) was run 5 times on the original and
-      5 times on the mirrored frame, mean confidence 67 of 100. The report says harvested biomass is 'tracked separately'
-      and not used; no biomass file is in the repository.
+      5 times on the mirrored frame, mean confidence 67 of 100. The report says that the runs are not independent and that
+      harvested biomass is 'tracked separately' and not used; no biomass file is in the repository. The report's conclusion
+      says that the model placed the more vigorous-looking growth on the treated side in 10 of 10 runs and that preliminary
+      pixel metrics did not confirm this signal.
     status: proven
     external: caveat
-    say_en: One photo holds treated and control radish trays side by side; a vision model picked the treated side in all ten
-      blind runs, but pixel measurements found no difference.
-    say_ru: На одном фото рядом стоят облучённые и контрольные лотки редиса; модель в десяти слепых прогонах выбрала облучённую
-      сторону, но измерения по пикселям разницы не нашли.
+    say_en: In a pilot of the ASRP agricultural study, one AI vision model was shown a single photo of radish trays, treated
+      and control side by side, ten times without being told which were treated (five times mirrored); it placed the more
+      vigorous-looking growth on the treated side in all ten runs. The report calls this a preliminary signal that its preliminary
+      pixel metrics did not confirm, and says that the runs are not independent.
+    say_ru: В пилоте аграрного исследования ASRP одной модели ИИ десять раз показали одно и то же фото лотков редиса, где
+      облучённые и контрольные стоят рядом, не сообщая, какие из них облучены (пять раз в зеркальном виде); во всех десяти
+      прогонах она отнесла более сильный на вид рост к облучённой стороне. Отчёт называет это предварительным сигналом, который
+      предварительные пиксельные метрики не подтвердили, и говорит, что прогоны не независимы.
   qualifiers:
     as_of: '2026-06-16'
-    checked: '2026-11-20'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: hyperbolic-agricultural.radish-frame-design@2026-06-16
   measurement: {}
   evidence:
     source:
-      source_id: s-a075881d3b1d25b5091082eb89bc09777bc7cf4a748c0d78b3a0415bb55d397a
+      source_id: s-ca33e2a8ab2d2c0d4930149c7757b6661ec3e69e57dd5f934963c72d45adc5f8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-ff685cc88f0ca1ab73178407f025711f753776b2b2d6f9ca3dbdde7a63594d75
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4d3c5475aff0c3904d1f10bb6efc7932f86f4e5f38c820b1fc2c01a0b0b522eb
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-eee6b39ce9a75639ba1c83cd5cb64e9e5dbf0330108a3232c536956d1e774a1c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4bdaceaaa7fefb293df934e012786fd5dd55bf7637789bbd1d6cf0128d203160
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-8f252649c05f7180c0a0396a24dfa95f484137f6b4030577a14126dfcb31c715
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_en and say_ru gave an outcome that the claim does not carry (ten of ten, ''pixel measurements
+      found no difference''), and wider than the report, where a preliminary canopy check found no difference and a leaf metric
+      ''did not favour'' the treated side; they now describe the design only. The limit ''runs are not independent'' is added
+      to the claim; pointer :35 → :29-46 with references for the model, the confidence, the limit and the capture date. New
+      version 2026-12-26: The outcome is back, now in the claim as well and in the words of the report''s conclusion (report_en.md:125):
+      10 of 10 runs, a preliminary signal that preliminary pixel metrics did not confirm.'
 - id: hyperbolic-agricultural.substrate-matrix
-  revision: 823a841b615706d2acc3f05e7b9b888a8049530b1bd2040567843fccbe59e754
+  revision: 9e2d3f916b044a221f72b5ccbbf74f6adf71f4186e9f1cba230370c331811d7c
   order:
   - id
   - claim
@@ -1102,43 +1580,55 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: 'The planned design lists 8 substrates S0-S7: germination base, nutrient gauze, poor, medium, rich and stony soil,
-      Mars regolith simulant (JSC Mars-1) and Moon regolith simulant (LMS-1), with 200 seeds per group and crop. None has
-      been run.'
+      Mars regolith simulant (JSC Mars-1) and Moon regolith simulant (LMS-1), with 200 seeds per group and crop. As of 2026-11-19
+      the study repository holds no data from this planned trial.'
     status: proven
     external: caveat
-    say_en: The plan includes Mars and Moon soil simulants among eight substrates; none has been tested yet.
-    say_ru: В плане восемь субстратов, включая имитаторы марсианского и лунного грунта; ни один пока не испытан.
+    say_en: The plan of the agricultural study lists eight substrates, including Mars and Moon soil simulants. As of 19 November
+      2026 the study repository holds no data from the planned trial.
+    say_ru: В плане аграрного исследования восемь субстратов, включая имитаторы марсианского и лунного грунта. На 19 ноября
+      2026 года в репозитории исследования нет данных запланированного испытания.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: hyperbolic-agricultural.substrate-matrix@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-187ae6a4f08de1f6848bd3c2f6f03919b77572df3c08adf835f5c41ad34586bf
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-5aeda2d70bc818a33eacdf4ccf6f24be0399e8515be44e8ea9999f0fb81fcc87
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-fb5591a2404b4ab00b278701ed2ca03b6fdc3538a009cc10d2370ec2276dd8e2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'pointer fixed 2026-12-21 (round 3 verify): DESIGN.md:41 -> DESIGN.md:17'
+    note: 'pointer fixed 2026-12-21 (round 3 verify): DESIGN.md:41 -> DESIGN.md:17 New version 2026-12-25: ''None has been
+      run / tested yet'' -> ''as of 2026-11-19 the repository holds no data from the planned trial'': the source speaks of
+      the trial''s empty data folders, not of whether a substrate was ever tried; guide/PILOT.md:19 added.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-agricultural.microscopy-07-03-details
-  revision: b1dfff0646ee5d10338f8014b5a9ec28d1916605312054e927b617e324504d73
+  revision: f84d3b3fc06ad73bd7216323ae70a6eac6f161412a3815d7490aa0106269d6a4
   order:
   - id
   - claim
@@ -1153,39 +1643,71 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: In the 2026-07-03 broccoli-microgreen analysis the treated set (18 frames) had median nuclear area fraction 0.146
-      against 0.094 for control (34 frames), and a negative-control classifier on brightness, zoom and colour alone scored
-      0.418 (p=0.79). The treated set is labelled 'channels 17+19 + transferred fractal'; the incoming-batch manifest records
-      the researcher's correction that the frames captioned 17+19+fractal were channel 17 only.
+    claim: In the 2026-07-03 broccoli-microgreen analysis a classifier on image embeddings told the treated set (18 frames)
+      from control (34 frames) at frame level (balanced accuracy 0.921, permutation p=0.001); the report calls this preliminary
+      and says it may reflect differences between samples or sessions rather than a treatment effect. Median nuclear area
+      fraction was 0.146 for treated against 0.094 for control (p=0.028, which does not hold under Bonferroni correction),
+      and a negative-control classifier on brightness, zoom and colour alone scored 0.418 (p=0.79). The treated set is labelled
+      'channels 17+19 + transferred fractal'; the manifest of another batch (2026-07-08) records the researcher's correction
+      that frames captioned 17+19+fractal were channel 17 only.
     status: proven
     external: caveat
-    say_en: Microscope frames of treated and control broccoli leaves can be told apart by a classifier, but the report says
-      this may be a difference between samples, not a treatment effect.
-    say_ru: Кадры обработанных и контрольных листьев брокколи классификатор различает, но отчёт говорит, что это может быть
-      разница между образцами, а не эффект воздействия.
+    say_en: In a pilot analysis of the ASRP agricultural study, a classifier told 18 microscope frames of treated broccoli
+      microgreens from 34 control frames, but the report calls this preliminary and says it may be a difference between samples
+      or imaging sessions rather than a treatment effect.
+    say_ru: В пилотном анализе аграрного исследования ASRP классификатор отличил 18 кадров микроскопии обработанной микрозелени
+      брокколи от 34 контрольных, но отчёт называет это предварительным результатом и говорит, что дело может быть в разнице
+      между образцами или сеансами съёмки, а не в воздействии.
   qualifiers:
     as_of: '2026-07-03'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: hyperbolic-agricultural.microscopy-07-03-details@2026-07-03
     derived_from:
     - series:plants
     independent_sources: 1
   measurement: {}
   evidence:
     source:
-      source_id: s-84995906683a94eee55789f27cf7005d1285d6a1fc34e3fd18fa568aad9cd8d2
+      source_id: s-e813c5479f53540bdea5eb554293abe382fc13fafbd068366893072bf4c795fc
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-54f6ed58936084c0b9d3839bf5d97b8cf9872ec6f6cf705433865f3c5772f6ec
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-5cda07fcf082fe0afab8350719f485152bcb5d49a22be3a639bd53889e55f2a9
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d5bf74981bbbc10b9ce4520a468c9dd997d6c8b3be1218c227836a364597a816
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The claim named only the negative-control classifier, while say_en and say_ru spoke of
+      the classifier that does separate the sets; the claim now carries that result with the report''s own caveats and the
+      caveat on the nuclear area fraction; frame counts added to the quotes; references for each part added, including the
+      manifest with the channel correction.'
 - id: hyperbolic-agricultural.incoming-batch-2026-07-08
   revision: af782c9fe5396789d3ba9b28451aa779399a3970bfddc583e029994f20ac1173
   order:
@@ -1229,7 +1751,7 @@ statements:
   disputes: []
   extensions: {}
 - id: hyperbolic-agricultural.no-backer-object
-  revision: 79ae0433dfcd69d9149d21edfc046e2f284348c14bbdb75c89e96cdb03c85808
+  revision: d64d4f361c54f25fe4c5f9783b88c2110bb8c4cb3f659113278d82ec0a530098
   order:
   - id
   - claim
@@ -1245,28 +1767,55 @@ statements:
   - supersedes
   - origin
   - note
+  - also
   assertion:
-    claim: As of the 2026-11-19 snapshot the repository describes no seed kit, home protocol, consumer product or harvest;
-      the crops photographed are pea, chickpea, radish and broccoli microgreens grown in trays, and no seed variety, supplier
-      or batch is recorded.
+    claim: As of the 2026-11-19 snapshot the repository describes no seed kit, home protocol or consumer product; a harvest
+      appears only as a planned outcome (seed yield) and as biomass 'tracked separately', without data. The crops named in
+      its images include pea, chickpea and radish in trays and broccoli microgreens under a microscope, and no seed variety,
+      supplier or batch is recorded.
     status: stated
     external: 'no'
     say_en: Nothing in the plant study is packaged for people outside the lab yet.
     say_ru: В исследовании растений пока нет ничего, оформленного для людей вне лаборатории.
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: hyperbolic-agricultural.no-backer-object@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-94dcae05007d4d5e3d3bcf499527f0ae1af36e3f1fc12f7c2006fb9f1632e3f6
+      source_id: s-7af4346510b82a2e3ba48426c8ca123980aef2bb83d35596a01fd03c0456cbac
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-4bdaceaaa7fefb293df934e012786fd5dd55bf7637789bbd1d6cf0128d203160
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-70091ac751204f6f7e55b17f32cbdcb604983a2ea2c0d0ebbc38a8a45b5c3649
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c95d51c110bb080879fca3eb5a11b418b29b994085727dc2132b60e9b6c691c3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f46ed43665d9e92a6fc014a41c0584a6e6f61b487bce4e868e1ca72238c191e1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1276,10 +1825,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
-    verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: "shop" is not in the source.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-24: "shop" is not in the source. New version 2026-12-25: ''No harvest'' was wrong: a report
+      in the repository says harvested biomass is tracked separately, and the plan lists seed yield; only the data are absent.
+      The broccoli images are microscope frames, not trays. Pointer guide/PILOT.md:21 (a heading) → :23, references added.
+      The absences rest on a word search of the Markdown and JSON files at snapshot commit 895b26d.'
 - id: hyperbolic-agricultural.live-repo-2026-11-20
-  revision: f41957aa5200619bcaad1a455609aa23e694465d6fafe3103d85a07b50b3cea2
+  revision: d39baa66241b6b689f78444b25b9529f4ca466d6a2857ebe14c7a43598635718
   order:
   - id
   - claim
@@ -1294,28 +1846,50 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'On 2026-11-20 the live GitHub repository is public and its main branch is 3 commits ahead of the memory snapshot
-      (895b26d): pull request 32 changed wording on the README and two guide pages (protocol v8.3 ''complete as the previous
-      README states; its text is not in this repository'') and build tools; no data or report changed.'
+      (895b26d): pull request 32 changed wording on the README and two guide pages, in English and Russian (protocol v8.3
+      is ''complete (as the previous README states; its text is not in this repository)''), and two files in tools/; no data
+      or report changed.'
     status: stated
     external: caveat
     say_en: The agricultural study repository is public on GitHub.
     say_ru: Репозиторий сельскохозяйственного исследования открыт на GitHub.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: hyperbolic-agricultural.live-repo-2026-11-20@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-3dc132dc81391b3af5c93ff4addbb15fe981a66e08c9781d0f5f523205672dbc
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-37555bf9b3040a71e1822ba030e4d8dc8be3bd94917a772f83a88ad8271d200c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-960dcb62f908a14f53685bc32de016c6d6eabf073964cdf3834389dcd58e4b01
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-cad386ff6b40fff3767307d710182d80e5a087d17463715381b1c72544ab7b47
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1325,7 +1899,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: References added for the 3 commits, the 8 changed files, the merge of 2026-11-20 and the
+      public status (only STUDY.md:15 was cited); the quote on v8.3 is now literal, and "build tools" → "two files in tools/".'
 - id: hyperbolic-agricultural.own-article-read-as-not-circular
   revision: d50fcd24d743440e410c189038cff1f021e2f57e7bebce5f9540f34314715f1d
   order:
@@ -1386,7 +1962,7 @@ statements:
     note: Count of 20 by the writer over findings.yaml (evidence source study-channel17-article-review) at research-hub 6a51575.
       Deep study 2026-12-12, chains group, verified.
 - id: hyperbolic-agricultural.report-own-limits-and-fix
-  revision: b0781d93505c5103affb931d455dafc9d75e17dfb1f56fc8d8b92526ba437d81
+  revision: 3dd999fcae4f083b4320435f4856a675f6065aafe7c1f9f78062f17c8c754c99
   order:
   - id
   - claim
@@ -1401,11 +1977,12 @@ statements:
   - note
   - supersedes
   - origin
+  - verified_by
   assertion:
     claim: 'The 2026-07-03 pattern-embedding report prints the blind model panel''s forced classification at 51 % (chance)
       beside its classifier, names pseudoreplication (frame instead of leaf or plant as the unit) as the "First-order limitation",
       and lists the fix: label frames by leaf or plant for leave-one-leaf-out testing, and standardise capture of control
-      and treated in one session.'
+      and treated, ideally in one session.'
     status: proven
     external: 'no'
     say_en: The agricultural study's report of 3 July 2026 identifies counting frames instead of plants or leaves as the main
@@ -1414,7 +1991,7 @@ statements:
       и предлагает изменить проверку.
   qualifiers:
     as_of: '2026-07-03'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-13
     supersedes: hyperbolic-agricultural.report-own-limits-and-fix@2026-07-03
@@ -1423,35 +2000,37 @@ statements:
     source:
       source_id: s-7037de1f2655065491a7866b838ebeafb0ea5f7cb3708cef31a7d1d256db6d74
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-b390ae878a2c1608969229edf82696ee1feadfcaeac982aa2a9dbd0e90e05003
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-fce40ad81483a726d64d3cc1c029d543d2f3ecdf6e7accfdf4883e886743c7b9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-c01eb3884f0a251ff5f59526faa6f73134e5f9472e54347620ea7d76f4cca12a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     note: 'Lines read at research-hub 6a51575. Deep study 2026-12-12, defence round 2026-12-13: strength upheld by the judge
-      (study-hyperbolic-agricultural s2, s9).'
+      (study-hyperbolic-agricultural s2, s9). New version 2026-12-25: ''in one session'' -> ''ideally in one session'', as
+      the report puts it.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-agricultural.k-thesis
   revision: b3b21185dc515efbf908e22188ac39d0c59c6ec93d0ed9f09079d861388c4629
   order:
@@ -1565,7 +2144,7 @@ statements:
       [also sources/research-hub/studies/hyperbolic-agricultural/knowledge/argument.yaml:106]. Recount 2026-12-21 matches;
       argument.yaml:106 is the premises list.'
 - id: hyperbolic-agricultural.k-design
-  revision: 8cb44b3dca2493bfb60d0b50b35ed7c250dba168ee60bbabad8e9d6b92e36fe7
+  revision: 87a4906ea38afaff4b6f2ea5661bd2434bd04e2f4f2a30c2f300f71f11923112
   order:
   - id
   - claim
@@ -1580,10 +2159,12 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
-    claim: 'The trial is fully specified on paper: 13 groups (1 control plus channels 17, 19 and 21 in four exposure modes),
-      6 crops, 8 substrates, named primary and secondary measures; but the protocol v8.3 text, the emitter description and
-      the identity of the crystal are not in the repository.'
+    claim: 'The design of the planned trial is described in outline: 13 groups (1 control plus channels 17, 19 and 21 in four
+      exposure modes), 6 crops, 8 substrates, named primary and secondary measures; but the protocol v8.3 text, the emitter
+      description and the identity of the crystal are not in the repository.'
     status: stated
     external: 'no'
     say_en: The agricultural study record outlines the planned trial groups and outcomes. The same record lists the full protocol
@@ -1592,7 +2173,7 @@ statements:
       что полного протокола и сопроводительной технической документации в репозитории нет.
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: corner:hyperbolic-agricultural:p-design
     supersedes: hyperbolic-agricultural.k-design@2026-12-07
@@ -1601,9 +2182,34 @@ statements:
     source:
       source_id: s-631278b7b31a3ce41cf12c4881137b8a1b6c09d2e54b62139032590c55b8b56a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-c27c973d66cb45c8aeeb5c61c19b4920d614452fa0bacf50b10a32dc702babc0
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9831c893435502c5d9067cdd7933bf2c109897aa19ad4ebbaddadc9f76c89649
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-dcbc214d985fcf6bee9953e629011c0f0ab58a1f3d486db8cb0e912d573ab907
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-46d66bef1498402d807e72afcf93a5b7ef3e28e6da53c44c16980d960b498f60
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1615,7 +2221,10 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
     note: 'Global id hyperbolic-agricultural:p-design; supports: hyperbolic-agricultural:f-readme-plan-evidence-groups-13,
       hyperbolic-agricultural:f-readme-plan-evidence-measures-primary, hyperbolic-agricultural:f-microscopy-exp29-data-layout-13-bins.
-      New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
+      On 2026-12-26 "fully specified on paper" was narrowed to "described in outline", because the protocol text, the emitter
+      description and the identity of the crystal are not in the repository; references to the study README and guide were
+      added.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-agricultural.k-no-rct-data
   revision: fa16f4eb4ba30b3bad62d741f50dfbbc06a3ae883f502f4a7bd66ebfb5bb6ebb
   order:
@@ -1722,7 +2331,7 @@ statements:
       hyperbolic-agricultural:f-pattern-embedding-coherence-density-survive-bonferroni, hyperbolic-agricultural:f-radish-blind-llm-ten-of-ten.
       New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.'
 - id: hyperbolic-agricultural.k-sources
-  revision: bd3f830390b128d4a3a63c3fd2a5a04d8198adc73baf517911b9755e5621098d
+  revision: 664a0d2a72830c7e3b211d5dc549517af84125ed78d43bb48870c6f77c340fce
   order:
   - id
   - claim
@@ -1737,6 +2346,8 @@ statements:
   - note
   - supersedes
   - origin
+  - also
+  - verified_by
   assertion:
     claim: 'Core of hyperbolic-agricultural rests on 15 sources, 15 of them ASRP''s own; appraised 15 (read: full-text 15;
       source level: E0 1, E1 13, E2 1; citation fidelity: matches 14, not-checked 1); follow-up: none.'
@@ -1748,18 +2359,25 @@ statements:
       15; уровень источников: E0 1, E1 13, E2 1; верность цитирования: matches 14, not-checked 1); судьба источников: none.'
   qualifiers:
     as_of: '2026-12-07'
-    checked: '2026-12-07'
+    checked: '2026-12-25'
   provenance:
     origin: corner:hyperbolic-agricultural
-    supersedes: null
+    supersedes: hyperbolic-agricultural.k-sources@2026-12-07
   measurement: {}
   evidence:
     source:
-      source_id: s-5a35bb360528614c1efdcaa228fa3b5434dc3346eadf91ec3ba3ceaef302d0e3
+      source_id: s-d9674150508aedd5c6a42eeb2781b5473918aafa7531edb89629fb8cf72aee7d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-f943f42522a8bbd515d7785358ad7f169df69a3ebff1da86f75965e350ca228a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1769,7 +2387,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
-    note: ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet.
+    note: 'ADR-0007 D7–D8; agent appraisals with a default-reject check, no human review yet. New version 2026-12-25: Text
+      unchanged, all numbers recounted and right; pointer knowledge/sources.yaml:1 (the format header) → :494-1267, the range
+      that holds the 15 appraisals, and the run record that states the core sources and the zero follow-ups is added.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-agricultural.k-context
   revision: 0292ca8af3215f217a6d8751bbe186808395c45e52e2ac9e217d9e072a28eff1
   order:
@@ -1887,7 +2508,7 @@ statements:
       result: results.tsv:38
       metric: coherence.p
 - id: hyperbolic-agricultural.reanalysis-area
-  revision: 0c02299127bb5da3eb0b8e39b7b7b4ef751474cb28570ae74f191e1f51498bb3
+  revision: 80c99b5d77ea57324c8740a07ff456f23eeed4fd09272e1ed1f4de163b3b98d5
   order:
   - id
   - claim
@@ -1903,20 +2524,24 @@ statements:
   - supersedes
   - reproduction
   - note
+  - also
+  - verified_by
   assertion:
-    claim: The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and 0.027639
-      under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
+    claim: The contrast in nuclear area fraction between control and treated microscopy frames depends on the adjustment across
+      three metrics. Recalculated from the published per-frame data (34 control and 18 treated frames), adjusted p is 0.082916
+      under Bonferroni and 0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks.
     status: stated
     external: caveat
-    say_en: The area contrast depends on the adjustment across three metrics. Adjusted p is 0.082916 under Bonferroni and
-      0.027639 under Holm. Omitting one frame moves the unadjusted result above 0.05 in 4 of 52 checks. This comparison of
-      frames does not establish a plant-level effect.
-    say_ru: Для доли площади вывод зависит от поправки на три показателя. По Бонферрони p = 0,082916, по Холму 0,027639. Без
-      поправки исключение одного кадра даёт p выше 0,05 в 4 из 52 проверок. Сравнение кадров не доказывает эффект на уровне
-      растений.
+    say_en: For nuclear area fraction in microscopy frames, the result depends on the adjustment across three metrics. Recalculated
+      from the published per-frame data, adjusted p is 0.082916 under Bonferroni and 0.027639 under Holm. Omitting one frame
+      moves the unadjusted result above 0.05 in 4 of 52 checks. This comparison of frames does not establish a plant-level
+      effect.
+    say_ru: Для доли площади ядер на кадрах микроскопии вывод зависит от поправки на три показателя. По пересчёту опубликованных
+      покадровых данных p = 0,082916 с поправкой Бонферрони и 0,027639 с поправкой Холма. Без поправки исключение одного кадра
+      даёт p выше 0,05 в 4 из 52 проверок. Сравнение кадров не доказывает эффект на уровне растений.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: hyperbolic-agricultural.reanalysis-area@2026-12-21
@@ -1925,9 +2550,28 @@ statements:
     source:
       source_id: s-bfb86b30a427faa9bd5c0799d2623091d8da94cf6faed3ea11e890bed395c6fe
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-b47a5b8fdda1b6a2186cf7b093d8e2c4568f869972e17fbe8f2dd1c94b4edc30
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-dd0f1c565b213371457558e91f307c20642eefd0ff13fce01a38a6b13da020f1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-363f5fb9d3de41e04f93c2cac6b958e48c371e70eafa8584a6abc0c4e210caf3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1943,7 +2587,11 @@ statements:
       result: sensitivity.tsv:2
       metric: area
     note: 'New version 2026-12-24 (medical safety review of the list of changes): both wordings say, as for the density, that
-      a comparison of frames does not establish a plant-level effect.'
+      a comparison of frames does not establish a plant-level effect. New version 2026-12-25: The metric is named (nuclear
+      area fraction in microscopy frames, not leaf area), and the text says that the adjusted values and the omission checks
+      are a recalculation from the published per-frame data; the report itself gives only p = 0.028 and the Bonferroni remark.
+      References added: report line 65, the per-frame data and the test script.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-agricultural.reanalysis-density
   revision: ce88a2792609290a7d2bca18b6fbb1f829e70485d5b1080773b9cb50b82b7a5a
   order:
@@ -1998,7 +2646,7 @@ statements:
       result: sensitivity.tsv:3
       metric: density
 - id: hyperbolic-agricultural.reanalysis-panel
-  revision: 4535cfd964326c8285ebc264e04b047761225590809efd50a65b0d005a678f1d
+  revision: 92239de72f722f08ad9f0d527588e7e56a45876f6744a7a08f22c2b79218980e
   order:
   - id
   - claim
@@ -2013,28 +2661,51 @@ statements:
   - origin
   - supersedes
   - reproduction
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent
-      pairs.
+    claim: The 10/10 tally reproduces for ten repeated judgements by one model of one photograph, shown in its original and
+      mirrored orientation. It does not represent ten independent photographs.
     status: stated
     external: caveat
-    say_en: The 10/10 tally reproduces for repeated model judgements on one image pair. It does not represent ten independent
-      pairs.
-    say_ru: Сумма 10 из 10 воспроизводится для повторных оценок одной пары изображений моделью. Независимых пар здесь не десять.
+    say_en: The 10/10 tally reproduces for ten repeated judgements by one model of one photograph, shown in its original and
+      mirrored orientation. It does not represent ten independent photographs.
+    say_ru: Сумма 10 из 10 воспроизводится для десяти повторных оценок одной фотографии одной моделью; снимок показывали в
+      исходном и зеркальном виде. Десяти независимых фотографий здесь нет.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: null
+    supersedes: hyperbolic-agricultural.reanalysis-panel@2026-12-21
   measurement: {}
   evidence:
     source:
       source_id: s-8ce9477f96ada6cf1f93c2d4a75d0aeb01dc2facf3afe04f19fb8bb3e08937d9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-c3343a569677f7f661ecf3bdd7c0898184215d90e51656530ee6faa5997bce0a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-658745d8d42e14895d0fbc09fd6c26a4f8cedff6b4129edaaa1f5ca3a2a74464
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b7798733ae1ff5dd9b098a5678109c30b404d77ef7f7b693af16ccb96a54b0d4
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2049,6 +2720,9 @@ statements:
       code: tools/reproductions/agro/reproduce.py
       result: results.tsv:4
       metric: radish.total
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "One image pair" → "one photograph, shown in its original and mirrored orientation": the
+      report has a single frame; references to the frame count, the design and the run file added.'
 - id: hyperbolic-agricultural.reanalysis-classifier
   revision: 8f34f9d3d33c488a204dbdc34572737287e29e14c3b87a4fd941a8a0715002d4
   order:
@@ -2102,7 +2776,7 @@ statements:
       result: results.tsv:41
       metric: logreg.BA
 - id: hyperbolic-agricultural.current-status
-  revision: f00c483ccfa3d1de95bd64c6818a8fbd35148a1b403e52637a8db0353d71bcb4
+  revision: 9845f0965e4a03cb07c896445582e4c2eddb6220fca25c8cc10034335a789248
   order:
   - id
   - claim
@@ -2116,45 +2790,60 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The randomised trial is planned and has no results. Pilot data exist, photographs and image analyses, and are preliminary;
-      one germination experiment has no result yet.
+    claim: 'ASRP study Hyperbolic Field — Agricultural: the randomised trial is planned and has no results. Pilot data exist,
+      among them photographs and image analyses, and are preliminary; the study itself says no effect is established. One
+      germination experiment has no result yet.'
     status: proven
     external: caveat
-    say_en: The randomised trial is planned and has no results. Pilot data exist, photographs and image analyses, and are
-      preliminary; one germination experiment has no result yet.
-    say_ru: Рандомизированное испытание запланировано, результатов нет. Пилотные данные есть — фотографии и анализ снимков,
-      они предварительные; у одного опыта по всхожести результата пока нет.
+    say_en: 'ASRP''s study Hyperbolic Field — Agricultural (as of 24 December 2026): the randomised trial is planned and has
+      no results. Pilot data exist, among them photographs and image analyses; they are preliminary, and the study itself
+      says no effect is established. One germination experiment has no result yet.'
+    say_ru: 'Исследование ASRP Hyperbolic Field — Agricultural, сельскохозяйственное (на 24 декабря 2026 года): рандомизированное
+      испытание запланировано, результатов нет. Пилотные данные есть, среди них фотографии и анализ снимков; они предварительные,
+      и само исследование указывает, что эффект не установлен. У одного опыта по всхожести результата пока нет.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: hyperbolic-agricultural.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-a3c8d6b0d557a0c4e609ef58623c5fb84f04648cc916cc5ceb44a388aea111ee
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-1d789543b79f9664b01fc1ff8ab7174cd318c4288049e0ae79abcf8c95ced393
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-fb5591a2404b4ab00b278701ed2ca03b6fdc3538a009cc10d2370ec2276dd8e2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-7b53a8dba5678b743af78c61a5a9f5389e3a62f2c4c96b85ec8e7b29c10dcd8b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: 0ea2b6b6355c360fc5264d4c6d1d5445740b5815192803661b3b8bb198eae9c1
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The name of the study and the date were added to the quotable lines, together with the
+      study''s own statement that no effect is established. The pilot data are now described as including photographs and
+      image analyses, because they have other parts as well.'
+checksum: b83ba498976c14ff8bc49d205a58fdbedfb9d16ebe4deed86ecd3c836d237b8d

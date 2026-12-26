@@ -13,7 +13,7 @@ sources:
   s-3a689edae54a6bf4fbef336a2296593df6fc825aaadfd8437367e8003a4484f2: https://pubmed.ncbi.nlm.nih.gov/21203519/
 statements:
 - id: ref-kaptchuk-2010-open-label-placebo.record
-  revision: 1eb74c5381c3c0181450617f3a2200bb12d9d1d0c6e14b8f572c2565e6912cf0
+  revision: 134b8a338067b8554cedd75304c2ece83150b5cc86d973afbf66bffc91254956
   order:
   - id
   - claim
@@ -28,40 +28,49 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref and PubMed (PMID 21203519): PLoS ONE 5(12):e15591, 22 Dec 2010; registered trial NCT01010191; 720 citing
       works in Crossref on 2026-11-20.'
     status: proven
     external: caveat
     say_en: 'External reference: Kaptchuk et al. 2010, PLoS ONE 5(12):e15591.'
-    say_ru: 'Внешняя работа: Kaptchuk и др., 2010, PLoS ONE.'
+    say_ru: 'Внешняя работа: Kaptchuk и др., 2010, PLoS ONE 5(12):e15591.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-kaptchuk-2010-open-label-placebo.record@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-76bba1398046bfe153c6a6521f897333c208a857243e8dca10e00ba9365b3a93
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unavailable
       inferred: null
+      level: LEVEL_U
+    - source_id: s-3a689edae54a6bf4fbef336a2296593df6fc825aaadfd8437367e8003a4484f2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The Russian line now gives the volume, issue and article number (5(12):e15591), as the
+      English line does. The PubMed record named in the claim was added to the references.'
 - id: ref-kaptchuk-2010-open-label-placebo.finding
   revision: 819f7410cd18cc84fd3948491a2648deae92adf5b94931a8c26f7098183a3649
   order:
@@ -116,7 +125,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: ref-kaptchuk-2010-open-label-placebo.reading
-  revision: 2799b101f3cf0250a6dd4d5d52a8ad526a20a9573b18d1e5d03a0a5e2382b59c
+  revision: 90461b1a032f2ed4993fb5562165b8ce7aa6c8d71fc51ed9023c0dac5384f5e5
   order:
   - id
   - claim
@@ -131,29 +140,32 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: The trial was run at one centre with 80 patients with irritable bowel syndrome over three weeks, on self-reported
-      symptoms. It shows that expectation can change symptoms; it is no basis for a health promise about any object.
+      symptoms. Patients openly given placebo pills with a persuasive rationale improved more than patients given no treatment
+      with the same contact with practitioners; the trial did not test expectation separately. It is no basis for a health
+      promise about any object.
     status: stated
     external: caveat
-    say_en: Open-label placebo changed self-reported IBS symptoms in one small trial (Kaptchuk et al., 2010); it is not a
-      basis for health promises.
-    say_ru: Открытое плацебо изменило самооценку симптомов СРК в одном малом исследовании (Kaptchuk и др., 2010); это не основание
-      для обещаний здоровья.
+    say_en: In one small trial, open-label placebo improved self-reported IBS symptoms more than no treatment did (Kaptchuk
+      et al., 2010); it is not a basis for health promises.
+    say_ru: В одном малом исследовании открытое плацебо улучшило самооценку симптомов СРК больше, чем отсутствие лечения (Kaptchuk
+      и др., 2010); это не основание для обещаний здоровья.
   qualifiers:
     as_of: '2026-12-20'
-    checked: '2026-12-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-20
-    supersedes: null
+    supersedes: ref-kaptchuk-2010-open-label-placebo.reading@2026-12-20
   measurement: {}
   evidence:
     source:
       source_id: s-76bba1398046bfe153c6a6521f897333c208a857243e8dca10e00ba9365b3a93
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -164,5 +176,8 @@ statements:
         Kowalczykowski; Franklin G. Miller; Irving Kirsch; Anthony J. Lembo
       publisher: Public Library of Science (PLoS)
       archive: unknown
-    note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 2a10ce1d441a49769125d43e7c2d79ceefcc75d168e1ea18177f57475b5e4af2
+    note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
+      "It shows that expectation can change symptoms" replaced by the comparison the trial made (open-label placebo against
+      no treatment); expectation was not tested separately.'
+    verified_by: agent:relready-2026-12-25
+checksum: 3748bbd598dd4ab928372b7bb45e93be0863a865acbbccae1a75e6c707a65efb

@@ -9,13 +9,14 @@ Around these facts: [story page](../../pages/projects/hyperbolic-daat-crystal.md
 
 ### `hyperbolic-daat-crystal.current-status`
 
-No documented state: the site labels the study Active, while the Research Hub records only its title and family, an unpublished repository and no results claimed.
+Two public pages do not show the stage of the Hyperbolic Field DAAT Crystal Study: the ASRP site's research list labels it Active, while its Research Hub page gives the status "Not yet published", says the hub records only its title and place in the family because the repository is not published, and claims no results.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** open · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-daat-crystal.md#L34
-- **Say (EN):** No documented state: the site labels the study Active, while the Research Hub records only its title and family, an unpublished repository and no results claimed.
-- **Говорить (RU):** Состояние не задокументировано: сайт ставит исследованию метку Active, а Research Hub записывает только название и семейство, неопубликованный репозиторий и отсутствие заявленных результатов.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Say (EN):** As of 24 December 2026 the ASRP site labels the Hyperbolic Field DAAT Crystal Study Active, while the ASRP Research Hub lists it as not yet published, records only its title and family and claims no results. These two pages do not show what stage the study has reached.
+- **Говорить (RU):** По состоянию на 24 декабря 2026 года сайт ASRP ставит исследованию кристалла DAAT (Hyperbolic Field DAAT Crystal Study) метку Active, а Research Hub ASRP указывает, что оно ещё не опубликовано, записывает только название и семейство и не заявляет результатов. На какой стадии исследование, эти две страницы не показывают.
+- **Replaces:** `hyperbolic-daat-crystal.current-status@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
 
 <a id="f-hyperbolic-daat-crystal.first-appearance-crystal-chakras"></a>
 <a id="hyperbolic-daat-crystal.first-appearance-crystal-chakras"></a>
@@ -24,12 +25,12 @@ No documented state: the site labels the study Active, while the Research Hub re
 
 The crystal-and-centres line has dated texts: the Artifacts-course article on crystals and chakras published 2025-09-29, the two-part crystal-biology hypothesis text on 2026-01-11; the DAAT study lists them as its ASRP articles; the name DAAT is older (2020-10-09).
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2025-09-29 · checked 2026-12-24 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text.
-- **Говорить (RU):** Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года.
+- **Say (EN):** The DAAT crystal study lists among its ASRP articles a course article on crystals and chakras (29 September 2025) and a two-part hypothesis text (11 January 2026); the ASRP text catalogue describes both as hypothesis essays without data.
+- **Говорить (RU):** Исследование кристалла DAAT указывает среди своих статей ASRP статью курса о кристаллах и чакрах (29 сентября 2025 года) и текст-гипотезу в двух частях (11 января 2026 года); каталог текстов ASRP относит их к эссе с гипотезами, без данных.
 - **Replaces:** `hyperbolic-daat-crystal.first-appearance-crystal-chakras@2025-09-29`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-daat-crystal.osf-m9h6g"></a>
 <a id="hyperbolic-daat-crystal.osf-m9h6g"></a>
@@ -43,4 +44,4 @@ Original claim refuted. Correction — osf.io/m9h6g is an OSF user account, not 
 - **Say (EN):** Original claim refuted. Correction — osf.io/m9h6g is an OSF user account, not a DAAT Crystal protocol; the identifier does not confirm a registration, version or date of the protocol.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — osf.io/m9h6g — учётная запись пользователя OSF, а не протокол DAAT Crystal; идентификатор не подтверждает регистрацию, версию или дату протокола.
 - **Replaces:** `hyperbolic-daat-crystal.osf-m9h6g@2026-12-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

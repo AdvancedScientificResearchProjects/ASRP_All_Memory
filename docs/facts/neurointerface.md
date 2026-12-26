@@ -9,13 +9,14 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `neurointerface.definition`
 
-Neurointerface (deliberately NOT 'BCI'): transfer of states of consciousness between biological subjects.
+In the 2025 GMS/GFS paper (J Invest Bank Finance, vol. 3, issue 1) the ASRP authors deliberately use the term 'neurointerface', not 'brain-computer interface', as the closest to the goal of their research: seeking technological solutions for transferring states from one biologically conditioned subject to another. Section 6 of the same paper uses the word in its ordinary sense, for devices that allow interaction between the brain and external devices.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
-- **Source:** source held in a closed ASRP repository
-- **Say (EN):** In ASRP usage, 'neurointerface' means transfer of states of consciousness between subjects; it is a concept, not a product.
-- **Говорить (RU):** В терминологии ASRP «нейроинтерфейс» — перенос состояний сознания между субъектами; это концепция, не продукт.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf
+- **Say (EN):** In their 2025 GMS/GFS paper, ASRP's authors chose the word 'neurointerface' as the closest to their research goal: seeking technology to transfer states of consciousness from one subject to another. That is an aim of research, not a working technology; elsewhere in the same paper the word has its ordinary meaning, a device linking the brain with external devices.
+- **Говорить (RU):** В статье 2025 года о GMS/GFS авторы из ASRP выбрали слово «нейроинтерфейс» как самое близкое к цели своего исследования: поиску технологий переноса состояний сознания от одного субъекта к другому. Это цель исследования, а не работающая технология; в другом месте той же статьи слово употреблено в обычном смысле: устройство, связывающее мозг с внешними устройствами.
+- **Replaces:** `neurointerface.definition@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

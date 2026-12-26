@@ -2,14 +2,24 @@ entity: grivtsova-method
 visibility: public
 facts:
 - id: grivtsova-method.definition
-  claim: 'Grivtsova stress diagnostics: stress diagnosis and management method (publication #4, 10.58372/2835-6276.1206; centre
-    ''Strategy'').'
+  claim: 'Grivtsova stress diagnostics: stress diagnosis and management method (publication #4 in ASRP''s archived publication
+    list, 10.58372/2835-6276.1206; centre ''Strategy'').'
   status: stated
   provenance: {"author": "Denis Yurievich Banchenko", "publisher": "American Journal of Medical and Clinical Research & Reviews", "archive": "unknown"}
   source: https://doi.org/10.58372/2835-6276.1206
   as_of: '2026-11-19'
-  checked: '2026-12-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: 'A stress diagnosis and management method by I. Grivtsova (publication #4).'
-  say_ru: 'Методика диагностики и управления стрессом И. Гривцовой (публикация #4).'
-  supersedes: null
+  say_en: The methodology for diagnosing and managing stress developed by I. Grivtsova is the subject of a 2024 article in
+    the American Journal of Medical and Clinical Research & Reviews.
+  say_ru: Методике диагностики и управления стрессом, разработанной И. Гривцовой, посвящена статья 2024 года в American Journal
+    of Medical and Clinical Research & Reviews.
+  supersedes: grivtsova-method.definition@2026-11-19
+  also:
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p8
+  - sources/ecosystem-map/archive/whitepaper_README_2026-11-17.md:54
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: "Publication #4" is a row number in an archived ASRP list, not something the DOI carries:
+    now said so and referenced; the say lines name the article instead of the number; the centre ''Strategy'' is referenced
+    to p. 8 of the article.'

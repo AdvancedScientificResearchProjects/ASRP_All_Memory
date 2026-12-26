@@ -12,7 +12,7 @@ sources:
   s-875eabf9209e81a885d50abbc6ced92e11fc7426f2e4bc7adb1585c66423ba93: sources/ecosystem-map/README.md:312
 statements:
 - id: asrp-shop.current-status
-  revision: 2af9c74e737119b2386419823e314091de2761f4a2aec1259e5678d1603bfcab
+  revision: 9654ba77c7f1794505bfc26cbc2d77e2c9d8f86597abcd6e95e1454bce855107
   order:
   - id
   - claim
@@ -27,33 +27,37 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The ecosystem map lists the shop as planned, technical launch pending.
+    claim: As of 24 December 2026, the ASRP ecosystem map lists the ASRPshop store as planned, with its technical launch pending.
     status: stated
     external: caveat
-    say_en: The ecosystem map lists the shop as planned, technical launch pending.
-    say_ru: Карта экосистемы числит магазин запланированным, технический запуск впереди.
+    say_en: As of 24 December 2026, the ASRP ecosystem map lists the ASRPshop store as planned, with its technical launch
+      pending.
+    say_ru: По состоянию на 24 декабря 2026 года карта экосистемы ASRP числит магазин ASRPshop запланированным, технический
+      запуск впереди.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: asrp-shop.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-5338ebdfb128e64901b1b709aa79d23262accb1dc23ecb7ea66199b962911684
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-875eabf9209e81a885d50abbc6ced92e11fc7426f2e4bc7adb1585c66423ba93
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -63,4 +67,7 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-checksum: b817e50723d16488e3e069371ffad92ac425a4177e1a199f0f6ef1b205c847b2
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''the shop'' → ''the ASRPshop store'', ''the ecosystem map'' → ''the ASRP ecosystem map'',
+      and the date of the state added, so that the line can be quoted without its card; the content is unchanged.'
+checksum: c18f34b80f16724e85e08a8614a16b13d200d6ebe3da2488f559267d7b1e6709

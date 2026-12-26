@@ -24,16 +24,22 @@ facts:
   status: proven
   source: ext/ASRP_Courses_Catalog/data/courses/security-ssh-debugging.yaml:6
   also:
+  - ext/ASRP_Courses_Catalog/data/courses/security-ssh-debugging.yaml:6-12
   - ext/ASRP_Courses_Catalog/data/courses/security-ssh-debugging.yaml:10
   - ext/ASRP_Courses_Catalog/data/courses/security-ssh-debugging.yaml:50
   - ext/ASRP_Courses_Catalog/data/courses/security-ssh-debugging.yaml:53
   - ext/ASRP_Courses_Catalog/data/courses/security-ssh-debugging.yaml:34
   - ext/ASRP_Courses_Catalog/CHANGELOG.md:31
   as_of: '2026-12-21'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the page); details and purchase on the school site."
-  say_ru: "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы."
+  say_en: As of 21 Dec 2026 the course "Security, SSH and Debugging" is on sale on the Arcanum12th school website (4 modules,
+    no lessons listed on the page); details and purchase on the school site.
+  say_ru: На 21.12.2026 курс «Безопасность, SSH и отладка» продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице
+    не перечислены); подробности и покупка — на сайте школы.
   origin: agent:2026-12-21
   supersedes: security-ssh-debugging.public-catalog-entry-2026-12-21@2026-12-21
-  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
+  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: Say_en/say_ru
+    now name the course, because "the course" is unclear when quoted alone; source widened :6 -> :6-12 to carry group, frame
+    and title; CHANGELOG.md:31 is right at the pinned commit d08cf18 and stays.'
+  verified_by: agent:relready-2026-12-25

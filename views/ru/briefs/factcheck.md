@@ -13,7 +13,7 @@
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
-- Исходное утверждение опровергнуто. Поправка — Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения. (с оговоркой) <sub>[bob-lazar.stable-115-claim](../../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+- Исходное утверждение опровергнуто. Поправка — Утверждение Боба Лазара, что топливом служил стабильный 115-й элемент, опирается на устные свидетельства, и ему противоречат все измерения на сегодня: каждый измеренный изотоп 115-го элемента распадается менее чем примерно за секунду, стабильного не наблюдали. (с оговоркой) <sub>[bob-lazar.stable-115-claim](../../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
 
 </details>
 
@@ -23,15 +23,15 @@
 
 </details>
 
-<details><summary><b>Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)</b> (1)</summary>
+<details><summary><b>Hyperbolic Field Fish Caviar Study — икра рыбы</b> (1)</summary>
 
-- Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования икры не задокументирован. (с оговоркой) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
+- Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — не предрегистрация исследования рыбьей икры ASRP: на 25 декабря 2026 г. это проект OSF, а не регистрация, и его название и описание относятся только к брожению дрожжей. Идентификатор регистрации для исследования икры не задокументирован: в Research Hub ASRP сказано только, что подать её планировали 22 апреля 2026 г., а сделано ли это, не записано. (с оговоркой) <sub>[hyperbolic-fish-caviar.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-fish-caviar.md#hyperbolic-fish-caviar.osf-prereg-jgt3h)</sub>
 
 </details>
 
-<details><summary><b>Hyperbolic Field Plants Study — растения (OSF)</b> (1)</summary>
+<details><summary><b>Hyperbolic Field Plants Study — растения</b> (1)</summary>
 
-- Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей; идентификатор регистрации для исследования растений не задокументирован. (с оговоркой) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
+- Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей. Идентификатор регистрации для исследования растений не задокументирован: на 25 декабря 2026 года к проекту не приложено ни одной, в открытых списках OSF шести указанных в нём участников исследование растений не названо, а карта экосистемы ASRP упоминает её для растений только как запланированную на 22 апреля 2026 года. (с оговоркой) <sub>[hyperbolic-plants.osf-prereg-jgt3h](../../../docs/facts/hyperbolic-plants.md#hyperbolic-plants.osf-prereg-jgt3h)</sub>
 
 </details>
 
@@ -43,7 +43,7 @@
 
 <details><summary><b>Inspira-X — клиническая валидация (статья)</b> (1)</summary>
 
-- Исходное утверждение опровергнуто. Поправка — В указанной статье описан пилот до и после; группа сравнения не описана. Публикация не устанавливает регуляторную валидацию устройства. (с оговоркой) <sub>[pub-inspira-x-validation.c18-validated](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated)</sub>
+- Исходное утверждение опровергнуто. Поправка — В статье ASRP Science об Inspira-X описан пилот до и после; группа сравнения не описана. Публикация не устанавливает регуляторную валидацию устройства. (с оговоркой) <sub>[pub-inspira-x-validation.c18-validated](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated)</sub>
 
 </details>
 
@@ -53,7 +53,7 @@
 
 </details>
 
-<details><summary><b>Архитектурная статья GMS / GFS</b> (1)</summary>
+<details><summary><b>Technological Transformations — архитектурная статья GMS / GFS</b> (1)</summary>
 
 - Исходное утверждение опровергнуто. Поправка — 10.17605/OSF.IO/P9KHU — DOI регистрации OSF (записи OSF и DataCite, проверено 2026-12-21); это не публикация в журнале. У журнальной статьи свой DOI — 10.33140/JIBF.03.01.03 (запись Crossref). (с оговоркой) <sub>[pub-gms-gfs-whitepaper.p9khu-not-article-doi](../../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.p9khu-not-article-doi)</sub>
 
@@ -61,16 +61,16 @@
 
 <details><summary><b>Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026)</b> (3)</summary>
 
-- Исходное утверждение опровергнуто. Поправка — Предел периода полураспада около 1 с верен для известных изотопов элемента 115, но не для всего диапазона 113–118: для ²⁸⁹Fl указано около 2,1 с. (с оговоркой) <sub>[uap-literature-base.half-life-range-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
+- Исходное утверждение опровергнуто. Поправка — Фраза исследования о том, что ни один изотоп элементов 113–118 не живёт дольше примерно одной секунды, неверна: в таблице NUBASE2020 период полураспада ²⁸⁶Nh (элемент 113) — около 12 с, ²⁸⁹Fl (элемент 114) — около 2,1 с. У самого элемента 115 период полураспада всех измеренных изотопов в этой таблице меньше примерно одной секунды. (с оговоркой) <sub>[uap-literature-base.half-life-range-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.half-life-range-sentence)</sub>
 - Исходное утверждение опровергнуто. Поправка — ИЮПАК признал 115-й элемент 30 декабря 2015 года и отдал приоритет ОИЯИ, LLNL и Окриджской национальной лаборатории. (с оговоркой) <sub>[uap-literature-base.iupac-credit-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.iupac-credit-sentence)</sub>
-- Исходное утверждение опровергнуто. Поправка — Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута измерениями. (с оговоркой) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
+- Исходное утверждение опровергнуто. Поправка — Текст исследования ASRP называет заявление Боба Лазара 1989 года о том, что 115-й элемент реален, «нетривиальным предсказанием 1989 года». Новизны здесь нет: долгоживущие сверхтяжёлые ядра в районе 114-го элемента предсказывали в печати с 1966 года. Новая часть заявления, стабильный изотоп в весовых количествах, измерениями не подтверждается: стабильный изотоп не наблюдался, периоды полураспада известных изотопов — от миллисекунд до примерно секунды, а получены только единичные атомы. (с оговоркой) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
 
 </details>
 
-<details><summary><b>Поток: публичные заявления ASRP (реестр)</b> (2)</summary>
+<details><summary><b>Поток: публичные заявления ASRP для внешней аудитории (реестр)</b> (2)</summary>
 
-- Исходное утверждение опровергнуто. Поправка — Заголовок статьи сам по себе не устанавливает клиническую или регуляторную валидацию; в статье описан пилот до и после, группа сравнения не описана. (с оговоркой) <sub>[public-claims.inspira-x-clinical-validation-2026](../../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
-- Исходное утверждение опровергнуто. Поправка — В таблице 1 указано снижение на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не доказательство лечебной эффективности. (с оговоркой) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
+- Исходное утверждение опровергнуто. Поправка — Заголовок статьи ASRP «Clinical Validation of the Inspira-X System» (в русской версии «Клиническая апробация системы Inspira-X») сам по себе не устанавливает клиническую или регуляторную валидацию; в статье описан пилот до и после, группа сравнения не описана. (с оговоркой) <sub>[public-claims.inspira-x-clinical-validation-2026](../../../docs/facts/public-claims.md#public-claims.inspira-x-clinical-validation-2026)</sub>
+- Исходное утверждение опровергнуто. Поправка — В таблице 1 статьи ASRP Science об Inspira-X указано снижение частоты дыхания на 24,70 %, а не более чем на 25 %. Это сообщаемый результат до и после, а не доказательство лечебной эффективности. (с оговоркой) <sub>[public-claims.inspira-x-rr-25-percent-2026](../../../docs/facts/public-claims.md#public-claims.inspira-x-rr-25-percent-2026)</sub>
 
 </details>
 
@@ -79,7 +79,7 @@
 
 <details><summary><b>ASRP - Advanced Scientific Research Projects (компания целиком)</b> (1)</summary>
 
-- Утверждение (англ.): ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder. Should the owner request a change to the ROR record? - Открыто: В ROR указан Байконур, Казахстан. В CITATION.cff названа компания, которая в LICENSE указана как правообладатель из Флориды. Решение о запросе на изменение ROR принимает владелец. (с оговоркой) <sub>[asrp.ror-location-review](../../../docs/facts/asrp.md#asrp.ror-location-review)</sub>
+- Утверждение (англ.): ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE as the Florida rights holder. Should the owner request a change to the ROR record? - Открыто: Реестр исследовательских организаций ROR указывает для Advanced Scientific Research Projects место: Байконур, Казахстан. В файле CITATION.cff репозитория памяти ASRP названа компания Advanced Scientific Research Projects LLC, а в файле LICENSE она указана как правообладатель из Флориды, США. Просить ли ROR изменить запись, решает владелец. (с оговоркой) <sub>[asrp.ror-location-review](../../../docs/facts/asrp.md#asrp.ror-location-review)</sub>
 
 </details>
 
@@ -91,53 +91,53 @@
 
 <details><summary><b>Escolà-Gascón et al., "Placebo effects in alternative medical treatments for anxiety: false hope or healing potential?", CNS Spectrums 30(1):e70, 2025</b> (1)</summary>
 
-- Утверждение (англ.): Single study, published August 2025; no independent replication found (Crossref lists 1 citing work on 2026-11-20). The outcome was anxiety with rose quartz, not physiology and not a copper-sulfate crystal: it does not test the DAAT question directly. - Открыто: Это исследование проверяло розовый кварц и тревогу, а не наш кристалл и не наши измерения. (с оговоркой) <sub>[ref-escola-gascon-2025-crystal-placebo.status](../../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.status)</sub>
+- Утверждение (англ.): Single study, published August 2025; no independent replication found (Crossref lists 1 citing work on 2026-11-20). The outcome was anxiety with rose quartz, not physiology and not a copper-sulfate crystal: it does not test the DAAT question directly. - Открыто: Рандомизированное исследование Escolà-Gascón и соавторов (2025) проверяло розовый кварц и шкалы тревоги, а не кристалл DAAT из медного купороса и не физиологические показатели, поэтому DAAT напрямую оно не проверяет. На 20 ноября 2026 года независимых повторов не найдено; в Crossref значилась одна цитирующая работа. (с оговоркой) <sub>[ref-escola-gascon-2025-crystal-placebo.status](../../../docs/facts/ref-escola-gascon-2025-crystal-placebo.md#ref-escola-gascon-2025-crystal-placebo.status)</sub>
 
 </details>
 
 <details><summary><b>Facebook /asrp.tech/</b> (1)</summary>
 
-- Утверждение (англ.): Activity not established: the channel inventory lists it as active, but the page returned an error to the automated check. - Открыто: Активность не установлена: в перечне каналов стоит пометка Active, но страница вернула автоматической проверке ошибку. (с оговоркой) <sub>[facebook-asrp-tech.current-status](../../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
+- Утверждение (англ.): Activity not established: the channel inventory lists the page as active, and it opened to an automated check on 2026-12-25, but the check found no dated posts in what it received, so it does not show whether the page is being updated. - Открыто: Активность не установлена: в перечне каналов страница отмечена как Active, и 2026-12-25 она открылась при автоматической проверке, но публикаций с датами в полученном ответе не нашлось, поэтому обновляется ли страница, эта проверка не показывает. (с оговоркой) <sub>[facebook-asrp-tech.current-status](../../../docs/facts/facebook-asrp-tech.md#facebook-asrp-tech.current-status)</sub>
 
 </details>
 
-<details><summary><b>Hyperbolic Field Agricultural Study — агро-полевые испытания (Day 4+)</b> (1)</summary>
+<details><summary><b>Hyperbolic Field Agricultural Study — агро-исследование: план рандомизированного опыта и предварительные пилотные данные</b> (1)</summary>
 
-- Утверждение (англ.): Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet. - Открыто: У Exp29 пока нет результата; задачи (issues) №4-№8 открыты. (с оговоркой) <sub>[hyperbolic-agricultural.s-agr-7](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
+- Утверждение (англ.): Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issues #4-#8 open. No result yet. - Открыто: На 19 ноября 2026 года в репозитории аграрного исследования ASRP (Hyperbolic Field Agricultural Study) не было результата опыта 29 на стадии роста (проращивание семян, заложен 29 июня 2026 года), а задачи (issues) №4-№8 были открыты. (с оговоркой) <sub>[hyperbolic-agricultural.s-agr-7](../../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-7)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field BloodPlasma Study — исследование плазмы крови (гиперб. поле)</b> (1)</summary>
 
-- Утверждение (англ.): Not done: clotting-time measurement (the predeclared primary outcome), biochemical panel, randomized blinding labels, manuscript, 30 donors; no data for these items, fixed A/B/C order, plans only. - Открыто: Не сделаны измерение времени свёртывания, биохимическая панель и рандомизированное ослепление; данных по ним нет, порядок A/B/C зафиксирован. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-8](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
+- Утверждение (англ.): Not yet done according to the study repository (copy of 2026-12-19): clotting-time measurement (the predeclared primary outcomes), biochemical panel, randomized blinding labels, manuscript, 30 donors; the repository holds no data for these items, the A/B/C order is fixed, the manuscript and the 30 donors are plans only. - Открыто: По состоянию на 19 декабря 2026 года в репозитории исследования плазмы крови нет измерений времени свёртывания и данных биохимической панели, а метки для слепого анализа не рандомизированы: A, B и C всегда означают контроль, канал 19 и канал 21. (с оговоркой) <sub>[hyperbolic-blood-plasma.s-blp-8](../../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8)</sub>
 
 </details>
 
 <details><summary><b>Hyperbolic Field DAAT Crystal Study — исследование кристалла</b> (1)</summary>
 
-- Утверждение (англ.): No documented state: the site labels the study Active, while the Research Hub records only its title and family, an unpublished repository and no results claimed. - Открыто: Состояние не задокументировано: сайт ставит исследованию метку Active, а Research Hub записывает только название и семейство, неопубликованный репозиторий и отсутствие заявленных результатов. (с оговоркой) <sub>[hyperbolic-daat-crystal.current-status](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.current-status)</sub>
+- Утверждение (англ.): Two public pages do not show the stage of the Hyperbolic Field DAAT Crystal Study: the ASRP site's research list labels it Active, while its Research Hub page gives the status "Not yet published", says the hub records only its title and place in the family because the repository is not published, and claims no results. - Открыто: По состоянию на 24 декабря 2026 года сайт ASRP ставит исследованию кристалла DAAT (Hyperbolic Field DAAT Crystal Study) метку Active, а Research Hub ASRP указывает, что оно ещё не опубликовано, записывает только название и семейство и не заявляет результатов. На какой стадии исследование, эти две страницы не показывают. (с оговоркой) <sub>[hyperbolic-daat-crystal.current-status](../../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.current-status)</sub>
 
 </details>
 
 <details><summary><b>Instagram @asrp.media</b> (1)</summary>
 
-- Утверждение (англ.): Activity not established: the channel inventory lists it as active, but the automated check showed no posts or dates. - Открыто: Активность не установлена: в перечне каналов стоит пометка Active, но автоматическая проверка не показала ни записей, ни дат. (с оговоркой) <sub>[instagram-asrp-media.current-status](../../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
+- Утверждение (англ.): Current activity not established: the channel inventory lists the account as active; the public page metadata showed a counter of 22 posts on 2026-12-25, but no post dates. - Открыто: Активен ли сейчас аккаунт @asrp.media в Instagram, не установлено: в перечне каналов ASRP стоит пометка Active, а публичная страница на 25 декабря 2026 года показывала счётчик в 22 публикации, но не их даты. (с оговоркой) <sub>[instagram-asrp-media.current-status](../../../docs/facts/instagram-asrp-media.md#instagram-asrp-media.current-status)</sub>
 
 </details>
 
 <details><summary><b>LinkedIn — ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC</b> (1)</summary>
 
-- Утверждение (англ.): Activity not established: the channel inventory names the company page but gives no address, and no post date is recorded. - Открыто: Активность не установлена: перечень каналов называет страницу компании, но адреса не даёт, даты записей нигде не записаны. (с оговоркой) <sub>[linkedin-asrp-llc.current-status](../../../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.current-status)</sub>
+- Утверждение (англ.): Current activity of ASRP's LinkedIn company page is not established: the channel inventory names the page but gives no address. The ASRP press archive records one post of the page, dated about 14 September 2025; whether anything newer was posted was not checked. - Открыто: Текущая активность страницы компании ASRP в LinkedIn не установлена: перечень каналов называет страницу, но адреса не даёт. В архиве прессы ASRP записана одна публикация этой страницы, примерно от 14 сентября 2025 года; есть ли записи новее, не проверялось. (с оговоркой) <sub>[linkedin-asrp-llc.current-status](../../../docs/facts/linkedin-asrp-llc.md#linkedin-asrp-llc.current-status)</sub>
 
 </details>
 
-<details><summary><b>Medium (CTO engineering blog)</b> (1)</summary>
+<details><summary><b>Medium — инженерный блог технического директора</b> (1)</summary>
 
-- Утверждение (англ.): Activity not established: the public memory records no address for this blog. - Открыто: Активность не установлена: адрес этого блога в публичной памяти не записан. (с оговоркой) <sub>[medium-cto-blog.current-status](../../../docs/facts/medium-cto-blog.md#medium-cto-blog.current-status)</sub>
+- Утверждение (англ.): Activity not established: the public memory records no address for this blog. - Открыто: Активность инженерного блога CTO ASRP на Medium не установлена: по состоянию на 24 декабря 2026 года его адрес в публичной памяти ASRP не записан. (с оговоркой) <sub>[medium-cto-blog.current-status](../../../docs/facts/medium-cto-blog.md#medium-cto-blog.current-status)</sub>
 
 </details>
 
-<details><summary><b>QTDSA — массив датчиков отклонения времени</b> (1)</summary>
+<details><summary><b>QTDSA (Quantum-Grade Time Deviation Sensor Array) — массив датчиков отклонения времени</b> (1)</summary>
 
 - Утверждение (англ.): Not done: status 'concept and design stage'; planned structure (hardware/firmware/software/docs) not created; team composition not published (the README's own status lines). - Открыто: QTDSA находится на стадии концепции и проекта; запланированная структура репозитория не создана, состав команды не опубликован. (с оговоркой) <sub>[qtdsa.s-qtd-4](../../../docs/facts/qtdsa.md#qtdsa.s-qtd-4)</sub>
 
@@ -145,7 +145,7 @@
 
 <details><summary><b>ResearchGate Lab</b> (1)</summary>
 
-- Утверждение (англ.): Activity not established: the lab page refuses automated requests (403), so its content was not checked. - Открыто: Активность не установлена: страница лаборатории отклоняет автоматические запросы (403), содержание не проверено. (с оговоркой) <sub>[researchgate-lab.current-status](../../../docs/facts/researchgate-lab.md#researchgate-lab.current-status)</sub>
+- Утверждение (англ.): Whether the ASRP lab page on ResearchGate is currently active is not established: the live page refused automated requests (HTTP 403) on 17 November and 25 December 2026. - Открыто: Активна ли сейчас страница лаборатории ASRP на ResearchGate, не установлено: сама страница отклонила автоматические запросы (HTTP 403) 17 ноября и 25 декабря 2026 года. В архивной копии от 4 мая 2026 года видны описание лаборатории и раздел «Featured research (15)» («Избранные исследования»), из которого в копии перечислены пять работ. (с оговоркой) <sub>[researchgate-lab.current-status](../../../docs/facts/researchgate-lab.md#researchgate-lab.current-status)</sub>
 
 </details>
 
@@ -155,21 +155,15 @@
 
 </details>
 
-<details><summary><b>Three-Dimensional Time framework</b> (1)</summary>
-
-- Утверждение (англ.): A web search on 2026-11-20 found press releases and popular coverage (university news, EurekAlert, ScienceAlert, SciTechDaily, Futurism) and no published rebuttal, replication or independent confirmation of the framework's particle-mass claims; popular coverage describes the work as outside mainstream physics. The theory is a single-author proposal, untested. It is unrelated in origin to the Pavlov-school "three-dimensional time" of 2004 (Berwald-Moor chronometry), which shares only the name. - Открыто: Поиск 20.11.2026 не выявил опубликованной репликации или независимого подтверждения расчётов масс частиц в модели «трёхмерного времени» одного автора. (с оговоркой) <sub>[three-dimensional-time.kletetschka-reception](../../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)</sub>
-
-</details>
-
 <details><summary><b>UAP Reverse Engineering Study — публичное исследование с реверс-инжинирингом</b> (1)</summary>
 
-- Утверждение (англ.): Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status 'To be determined'); patent application. One ECP session, 3 percipients, 1 object. - Открыто: Не сделаны: повторная слепая сессия, лабораторный анализ, оценка случайного уровня, регистрация в OSF и патентная заявка; была одна сессия ECP, 3 перципиента и 1 объект. (с оговоркой) <sub>[uap-reverse-engineering.s-uap-7](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
+- Утверждение (англ.): Not done: repeat session with individual blinding; lab analysis (SEM-EDS, XRF, gamma); chance baseline; OSF (status 'To be determined'); patent application. One ECP session, 3 percipients, 1 object. - Открыто: По состоянию на 19 ноября 2026 года в репозитории исследования UAP не записаны ни повторная сессия с индивидуальным ослеплением, ни лабораторный анализ, ни оценка случайного уровня, ни регистрация в OSF (статус «уточняется»), ни патентная заявка; записана одна сессия ECP (расширенного когнитивного восприятия): 3 перципиента и 1 объект. (с оговоркой) <sub>[uap-reverse-engineering.s-uap-7](../../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-7)</sub>
 
 </details>
 
-<details><summary><b>Udemy instructor profile denis-banchenko</b> (1)</summary>
+<details><summary><b>Udemy — профиль преподавателя denis-banchenko</b> (1)</summary>
 
-- Утверждение (англ.): Not established: the profile page refused the automated request (403). When last read, on 2026-11-19, it listed two courses. - Открыто: Не установлено: страница профиля отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19, в ней было два курса. (с оговоркой) <sub>[udemy-denis-banchenko.current-status](../../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
+- Утверждение (англ.): The current state of the Udemy profile of Denis Banchenko is not established: on 2026-12-24 the page refused an automated request (403). When last read, on 2026-11-19, it listed two courses. - Открыто: Текущее состояние профиля Дениса Банченко на Udemy не установлено: 2026-12-24 страница отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19, в нём было два курса. (с оговоркой) <sub>[udemy-denis-banchenko.current-status](../../../docs/facts/udemy-denis-banchenko.md#udemy-denis-banchenko.current-status)</sub>
 
 </details>
 
@@ -181,56 +175,61 @@
 
 <details><summary><b>Гиперболическое поле (направление исследований)</b> (1)</summary>
 
-- Утверждение (англ.): Wording differs: yeast README says it depends on the plasma study for the meaning of channels 19 and 21; plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Открыто: README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README плазмы - что исследования «сёстры» и ни код, ни данные не импортируются; оба текста могут быть верны: это зависимость по концепции, а не импорт кода. (с оговоркой) <sub>[hyperbolic-field.plasma-yeast-dependency](../../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+- Утверждение (англ.): Wording differs: the yeast README says the yeast study depends on the plasma study for the meaning of channels 19 and 21 (channels of the hyperbolic-field emitter); the plasma README says the studies are siblings and no code or data is imported. Both can hold (concept dependency, not code import). - Открыто: В README исследования дрожжей ASRP сказано, что оно зависит от исследования плазмы крови в том, что означают каналы 19 и 21 излучателя гиперболического поля. В README исследования плазмы сказано, что эти исследования родственные и ни код, ни данные одного не импортируются в другое. Оба утверждения могут быть верны: первое — о значении каналов, второе — о коде и данных. (с оговоркой) <sub>[hyperbolic-field.plasma-yeast-dependency](../../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
 
 </details>
 
 <details><summary><b>Как я нашёл дорогу домой</b> (1)</summary>
 
-- Утверждение (англ.): No passage explaining what 'my way home' means was found in parts 1-11 of the series (searched 2026-11-20); the title is not elaborated. - Открыто: В тексте не объясняется, что именно значит «дорога домой» в названии. (с оговоркой) <sub>[way-home-series.title-meaning-open](../../../docs/facts/way-home-series.md#way-home-series.title-meaning-open)</sub>
+- Утверждение (англ.): No passage explaining what 'my way home' means was found in the eleven texts of the series (parts one to ten, part ten in two texts; searched 2026-11-20); the title is not elaborated. - Открыто: В одиннадцати текстах серии «Как я нашёл дорогу домой» при поиске 20 ноября 2026 года не найдено места, где объясняется, что значит «дорога домой». (с оговоркой) <sub>[way-home-series.title-meaning-open](../../../docs/facts/way-home-series.md#way-home-series.title-meaning-open)</sub>
 
 </details>
 
 <details><summary><b>Методы инициации осознанных сновидений (алгоритм Банченко)</b> (2)</summary>
 
-- Утверждение (англ.): For DOI 10.15761/JBN.1000134, the publisher gives 2023-03-24 as the publication date. Crossref lists 2022 for both issued and published-online. The records disagree on the year. - Открыто: Издатель указывает дату публикации 2023-03-24, а Crossref указывает 2022 год. Расхождение не устранено. (с оговоркой) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
-- Утверждение (англ.): Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134, date 2023-03 in the hub registry and published 2023-03-24 in the report metadata; the Crossref API (read 2026-12-21) gives issued/published-online 2022 and a record created 2023-05-19. - Открыто: Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба, 2022 по Crossref. (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
+- Утверждение (англ.): For DOI 10.15761/JBN.1000134, the publisher gives 2023-03-24 as the publication date. Crossref lists 2022 for both issued and published-online. The records disagree on the year. - Открыто: Для статьи «Research on methods of inducing lucid dreaming in the framework of "Banchenko Algorithm"» (журнал Brain and Nerves, DOI 10.15761/JBN.1000134) издатель указывает дату публикации 24 марта 2023 года, а запись Crossref — 2022 год. На 25 декабря 2026 года записи по-прежнему расходятся. (с оговоркой) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
+- Утверждение (англ.): Publication #8 'Lucid dreaming induction (Banchenko Algorithm)', DOI 10.15761/JBN.1000134: the publisher's page, the PDF and the report metadata give received 2023-03-10, accepted 2023-03-21, published 2023-03-24; the hub registry gives 2023-03. - Открыто: Статья об индукции осознанных снов по алгоритму Банченко вышла в журнале Brain and Nerves (DOI 10.15761/JBN.1000134). На странице издателя дата публикации — 24 марта 2023 года; в записи Crossref указан 2022 год (проверено 25 декабря 2026 года). (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>
 
-<details><summary><b>Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»)</b> (1)</summary>
+<details><summary><b>Модель трёхмерного времени Kletetschka</b> (1)</summary>
 
-- Утверждение (англ.): Web search 2026-11-21 lists two Astana Hub blog posts by ASRP: "Технологический обзор систем BCI и нейроинтерфейсов от ASRP" (points to a ResearchGate report by "Advanced Scientific Research Projects (ASRP) in collaboration with the Association Sleep Research Projects (ASRP)") and "От пет-проекта до научного исследования: путь к настоящей инновации" (title identical to the 2023-09-05 tproger guest article). Both pages answered HTTP 403 to automated fetch; dates, authors and full text NOT FOUND. - Открыто: 21.11.2026 поиск показал два поста Astana Hub, связанных с ASRP. Обе страницы вернули 403, авторы, даты и тексты не проверены. (с оговоркой) <sub>[astanahub-asrp-blog-posts.what](../../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what)</sub>
-
-</details>
-
-<details><summary><b>Поток: публичные заявления ASRP (реестр)</b> (1)</summary>
-
-- Утверждение (англ.): Public claim (tproger.ru, 2023-06-16): the dream model is "trained on an extensive dream database". - Открыто: НЕ НАЙДЕНО: в статье tproger 2023 года база снов названа «обширной», но её размер нигде не указан. (с оговоркой) <sub>[public-claims.dream-matching-database-2023](../../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
+- Утверждение (англ.): A web search on 2026-11-20 found press releases and popular coverage (university news, EurekAlert, ScienceAlert, SciTechDaily, Futurism) and no published rebuttal, replication or independent confirmation of the framework's particle-mass claims; popular coverage describes the work as outside mainstream physics. The theory is a single-author proposal, untested. It is unrelated in origin to the Pavlov-school "three-dimensional time" of 2004 (Berwald-Moor chronometry), which shares only the name. - Открыто: Поиск 20.11.2026 не выявил опубликованной репликации или независимого подтверждения расчётов масс частиц в модели «трёхмерного времени» одного автора. (с оговоркой) <sub>[three-dimensional-time.kletetschka-reception](../../../docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception)</sub>
 
 </details>
 
+<details><summary><b>Посты ASRP в блоге Astana Hub (обзор BCI; «От пет-проекта до научного исследования»; ИИ и осознанные сновидения; хакатон в Берлине)</b> (1)</summary>
 
-## Факты, где упомянуто расхождение (16)
+- Утверждение (англ.): Web search 2026-11-21 lists two Astana Hub blog posts by ASRP: "Технологический обзор систем BCI и нейроинтерфейсов от ASRP" (points to a ResearchGate report by "Advanced Scientific Research Projects (ASRP) in collaboration with the Association Sleep Research Projects (ASRP)") and "От пет-проекта до научного исследования: путь к настоящей инновации" (title identical to the 2023-10-05 tproger guest article). Both pages answered HTTP 403 to automated fetch. An archived copy of the second post (17 November 2025) shows the date 27 October 2025, the author Mykhailo Kapustin and the text; for the BCI post, date, author and full text NOT FOUND by automated fetch as of 2026-12-25. - Открыто: Поиск 21 ноября 2026 года показал в блоге Astana Hub два поста ASRP: обзор нейроинтерфейсов (BCI) и «От пет-проекта до научного исследования». Обе страницы вернули 403 автоматической проверке. Архивная копия второго поста датирована 27 октября 2025 года, автор — Михаил Капустин; автор, дата и текст поста о BCI не проверены. (с оговоркой) <sub>[astanahub-asrp-blog-posts.what](../../../docs/facts/astanahub-asrp-blog-posts.md#astanahub-asrp-blog-posts.what)</sub>
+
+</details>
+
+<details><summary><b>Поток: публичные заявления ASRP для внешней аудитории (реестр)</b> (1)</summary>
+
+- Утверждение (англ.): Public claim (tproger.ru, article by ASRP's CTO, 2023-06-16): the dream model is "trained on an extensive database of dreams". The article does not state the size of the database. - Открыто: В статье технического директора ASRP на tproger.ru (июнь 2023 года) база снов проекта названа «обширной», но её размер не указан. (с оговоркой) <sub>[public-claims.dream-matching-database-2023](../../../docs/facts/public-claims.md#public-claims.dream-matching-database-2023)</sub>
+
+</details>
+
+
+## Факты, где упомянуто расхождение (20)
 
 Отобраны по формулировке, поэтому часть строк — не противоречия источников. Проверенный список с обеими сторонами и решением — в [реестре расхождений](../conflicts.md); публичные заявления и то, что показывают документы, — в [Заявлениях и документах](../claims.md).
 
 <details><summary><b>Banchenko Dream Research Study — исследование сновидений</b> (1)</summary>
 
-- Трек 1 — малая группа с самоотчётом: начали 18, выбыли 11, завершили 7; для долей 90 %/10 % в статье не указан знаменатель. <sub>[banchenko-dream-research.s-drm-2](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
+- В статье 2023 года об индукции осознанных сновидений по «алгоритму Банченко» описана малая группа с самоотчётом: начали 18 человек, выбыли 11, завершили 7, хотя в одной фразе статьи говорится об «оставшихся 11 участниках». От какого числа людей посчитаны доли по изменениям сна (90 %) и тревожности (10 %), в статье не указано. <sub>[banchenko-dream-research.s-drm-2](../../../docs/facts/banchenko-dream-research.md#banchenko-dream-research.s-drm-2)</sub>
 
 </details>
 
 <details><summary><b>Bob Lazar</b> (1)</summary>
 
-- Исходное утверждение опровергнуто. Поправка — Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения. (с оговоркой) <sub>[bob-lazar.stable-115-claim](../../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
+- Исходное утверждение опровергнуто. Поправка — Утверждение Боба Лазара, что топливом служил стабильный 115-й элемент, опирается на устные свидетельства, и ему противоречат все измерения на сегодня: каждый измеренный изотоп 115-го элемента распадается менее чем примерно за секунду, стабильного не наблюдали. (с оговоркой) <sub>[bob-lazar.stable-115-claim](../../../docs/facts/bob-lazar.md#bob-lazar.stable-115-claim)</sub>
 
 </details>
 
-<details><summary><b>Course "The Art of Dreaming - The First Gates" (2020-06-27 .. 2020-08-08) and its lecture…</b> (2)</summary>
+<details><summary><b>Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras): An Attempt at Scientific Justification and Perspectives</b> (1)</summary>
 
-- В картине школы 2020 года мир - неравномерно распределённая информация, а живое отличается от предмета подвижной точкой восприятия. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.cocoon-thesis](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis)</sub>
-- Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; по нумерации лекций циклов было четыре. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
+- Стороннее исследование 2020 года (Роволд и Хьюсон) измерило высокочастотные сигналы с поверхности кожи в семи точках тела у 20 практиков биополя и группы студентов; авторы пишут, что ни одна из выборок не представляла население в целом, а связь со здоровьем оставляют вопросом для будущих исследований. (с оговоркой) <sub>[crystals-chakras-article-2025.pmc8981232-identified](../../../docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.pmc8981232-identified)</sub>
 
 </details>
 
@@ -246,53 +245,68 @@
 
 </details>
 
-<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи</b> (2)</summary>
+<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study — дрожжи</b> (4)</summary>
 
-- Один из трёх циклов по дрожжам противоречит результату. <sub>[hyperbolic-saccharomyces.c20-flip](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
+- Один из трёх циклов по дрожжам противоречит заявленному порядку плотности (канал 17 выше всех, канал 21 ниже всех): в цикле 1 самым плотным по доле снимка, занятой клетками, был канал 21. Этот цикл снимали по другому протоколу, поэтому сравнение ограничено. <sub>[hyperbolic-saccharomyces.c20-flip](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
+- В опыте с дрожжами при 100× среднее число клеток на поле для канала 17 и контроля составило 226 и 95 во втором цикле, 191 и 128 в третьем. Этот счёт есть только для двух циклов. Для первого цикла счёта при 100× нет, а по другой мере (доля снимка, занятая клетками) самым плотным в нём оказался канал 21, а не 17, что противоречит порядку каналов во втором и третьем циклах. Отчёт называет сигнал предварительным. (с оговоркой) <sub>[hyperbolic-saccharomyces.counts-per-cycle](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.counts-per-cycle)</sub>
+- В цикле 1 исследования дрожжей средняя текстурная заполненность была наибольшей у CH21 (0,246 по 48 снимкам против 0,141 по 24 контрольным); в отчёте есть только эти два средних, остальные числа пересчитал агент ASRP по таблице данных исследования. По этому пересчёту в нейтральной среде CH17 немного опережал CH21 (0,196 против 0,187). Это противоречит двум другим циклам, где наибольший показатель был у CH17, а наименьший у CH21; цикл 1 снимали по другому протоколу, поэтому сравнение ограничено. (с оговоркой) <sub>[hyperbolic-saccharomyces.cycle1-occupancy-recomputed](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.cycle1-occupancy-recomputed)</sub>
 - В опыте с дрожжами первый цикл дал обратный порядок: заполненность 0,246 для CH21 против 0,141 в контроле. Это противоречит циклам 2–3, поэтому эффект у дрожжей не установлен. Нужно минимум пять циклов с единым протоколом съёмки. <sub>[hyperbolic-saccharomyces.s-sac-2](../../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
 
 </details>
 
 <details><summary><b>Inspira-X — клиническая валидация (статья)</b> (1)</summary>
 
-- Часть процентов в статье об Inspira-X не сходится с её собственными таблицами. (с оговоркой) <sub>[pub-inspira-x-validation.c18-percent](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent)</sub>
+- В статье об Inspira-X 5 из 12 проверенных процентов в таблицах не сходятся при пересчёте от значения «до»: четыре из них соответствуют другой базе (середине между «до» и «после»), один не подходит ни к той, ни к другой, а сама статья базу расчёта не называет. (с оговоркой) <sub>[pub-inspira-x-validation.c18-percent](../../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-percent)</sub>
+
+</details>
+
+<details><summary><b>Radin, Hayssen, Emoto & Kizu, "Double-Blind Test of the Effects of Distant Intention on Water Crystal Formation", Explore 2(5):408-411, 2006</b> (1)</summary>
+
+- Авторы пилотного исследования Radin и др. (2006) с кристаллами воды сообщают о поддержке своей гипотезы; по оценке ASRP, одного пилота с субъективными эстетическими оценками недостаточно, чтобы доказать утверждения о воде или кристаллах. (с оговоркой) <sub>[ref-radin-2006-water-crystals.reading](../../../docs/facts/ref-radin-2006-water-crystals.md#ref-radin-2006-water-crystals.reading)</sub>
 
 </details>
 
 <details><summary><b>Tegmark, "Importance of quantum decoherence in brain processes", Phys. Rev. E 61(4):4194-4206, 2000</b> (1)</summary>
 
-- По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с. Вывод статьи: это расходится с предположениями, что мозг работает как квантовый компьютер. Хаган, Хамерофф и Тушинский оспорили эти оценки в ответе 2002 года. (с оговоркой) <sub>[ref-tegmark-2000-decoherence.finding](../../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)</sub>
+- По расчёту Тегмарка, времена декогеренции в мозге порядка 10⁻¹³–10⁻²⁰ с, а динамические времена 10⁻³–10⁻¹ с. Вывод статьи: это расходится с предположениями, что мозг работает как квантовый компьютер. Хаган, Хамерофф и Тушинский в статье 2002 года оспорили оценку для микротрубочек и получили 10⁻⁵–10⁻⁴ с для модели Пенроуза — Хамероффа. (с оговоркой) <sub>[ref-tegmark-2000-decoherence.finding](../../../docs/facts/ref-tegmark-2000-decoherence.md#ref-tegmark-2000-decoherence.finding)</sub>
 
 </details>
 
 <details><summary><b>Гиперболическое поле (направление исследований)</b> (1)</summary>
 
-- README дрожжей говорит, что исследование дрожжей зависит от исследования плазмы в значении каналов 19 и 21, а README плазмы - что исследования «сёстры» и ни код, ни данные не импортируются; оба текста могут быть верны: это зависимость по концепции, а не импорт кода. (с оговоркой) <sub>[hyperbolic-field.plasma-yeast-dependency](../../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+- В README исследования дрожжей ASRP сказано, что оно зависит от исследования плазмы крови в том, что означают каналы 19 и 21 излучателя гиперболического поля. В README исследования плазмы сказано, что эти исследования родственные и ни код, ни данные одного не импортируются в другое. Оба утверждения могут быть верны: первое — о значении каналов, второе — о коде и данных. (с оговоркой) <sub>[hyperbolic-field.plasma-yeast-dependency](../../../docs/facts/hyperbolic-field.md#hyperbolic-field.plasma-yeast-dependency)</sub>
+
+</details>
+
+<details><summary><b>Курс «Искусство сновиденья — Первые врата» (2020-06-27 — 2020-08-08) и фрагменты его лекций</b> (2)</summary>
+
+- Лекция «Что такое Кокон» (текст от 15.03.2021, из курса школы по сновидениям) учит, что мир состоит из неравномерно распределённой информации, а живое отличается от неживого подвижным «коконом» с «точкой сборки». (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.cocoon-thesis](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.cocoon-thesis)</sub>
+- Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; статья школы от 9 октября 2020 года насчитывает шесть циклов, по одному на выходные. (с оговоркой) <sub>[art-of-dreaming-first-gates-2020.course-shape](../../../docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.course-shape)</sub>
 
 </details>
 
 <details><summary><b>Литературная база исследования UAP и слой ссылок графа (references/, 20 ноября 2026)</b> (1)</summary>
 
-- Исходное утверждение опровергнуто. Поправка — Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута измерениями. (с оговоркой) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
+- Исходное утверждение опровергнуто. Поправка — Текст исследования ASRP называет заявление Боба Лазара 1989 года о том, что 115-й элемент реален, «нетривиальным предсказанием 1989 года». Новизны здесь нет: долгоживущие сверхтяжёлые ядра в районе 114-го элемента предсказывали в печати с 1966 года. Новая часть заявления, стабильный изотоп в весовых количествах, измерениями не подтверждается: стабильный изотоп не наблюдался, периоды полураспада известных изотопов — от миллисекунд до примерно секунды, а получены только единичные атомы. (с оговоркой) <sub>[uap-literature-base.non-trivial-prediction-sentence](../../../docs/facts/uap-literature-base.md#uap-literature-base.non-trivial-prediction-sentence)</sub>
 
 </details>
 
 <details><summary><b>Методы инициации осознанных сновидений (алгоритм Банченко)</b> (2)</summary>
 
-- Издатель указывает дату публикации 2023-03-24, а Crossref указывает 2022 год. Расхождение не устранено. (с оговоркой) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
-- Статья вышла в Brain and Nerves (DOI 10.15761/JBN.1000134); год публикации не установлен: 2023 по реестру хаба, 2022 по Crossref. (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
+- Для статьи «Research on methods of inducing lucid dreaming in the framework of "Banchenko Algorithm"» (журнал Brain and Nerves, DOI 10.15761/JBN.1000134) издатель указывает дату публикации 24 марта 2023 года, а запись Crossref — 2022 год. На 25 декабря 2026 года записи по-прежнему расходятся. (с оговоркой) <sub>[pub-lucid-dreaming-induction.date-2023-vs-2022](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022)</sub>
+- Статья об индукции осознанных снов по алгоритму Банченко вышла в журнале Brain and Nerves (DOI 10.15761/JBN.1000134). На странице издателя дата публикации — 24 марта 2023 года; в записи Crossref указан 2022 год (проверено 25 декабря 2026 года). (с оговоркой) <sub>[pub-lucid-dreaming-induction.published-2023](../../../docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.published-2023)</sub>
 
 </details>
 
-<details><summary><b>Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр…</b> (1)</summary>
+<details><summary><b>Общий инструментарий исследований (провайдеры, набор рисунков, слепой протокол, реестр агентов)</b> (1)</summary>
 
 - Из слепых тестов по фото растений и дрожжей только в растительном есть зеркальное отражение кадра для контроля позиционного смещения. <sub>[study-toolchain.blind-photo-protocol](../../../docs/facts/study-toolchain.md#study-toolchain.blind-photo-protocol)</sub>
 
 </details>
 
-<details><summary><b>Портфолио проектов ASRP (18 проектов на asrp.tech/projects)</b> (1)</summary>
+<details><summary><b>Поток: публичные заявления ASRP для внешней аудитории (реестр)</b> (1)</summary>
 
-- Описание GFS на сайте отличается от того, что документируют репозитории. (с оговоркой) <sub>[portfolio.site-gfs-described-as-energy-flows](../../../docs/facts/portfolio.md#portfolio.site-gfs-described-as-energy-flows)</sub>
+- Исследование алгоритма Банченко — метода вызова осознанных снов — опубликовано в журнале Brain and Nerves (DOI 10.15761/JBN.1000134). Год в источниках расходится: в записи Crossref указан 2022 год, а в PDF статьи — 24 марта 2023 года. (с оговоркой) <sub>[public-claims.induction-paper-doi](../../../docs/facts/public-claims.md#public-claims.induction-paper-doi)</sub>
 
 </details>
 

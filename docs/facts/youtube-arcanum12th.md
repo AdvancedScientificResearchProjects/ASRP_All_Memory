@@ -18,4 +18,4 @@ The channel exists and shows no content: nothing is published there. The channel
 - **Source:** https://www.youtube.com/@Arcanum12th
 - **Say (EN):** The channel exists and shows no content: nothing is published there. The channel inventory calls it active.
 - **Говорить (RU):** Канал существует, но пуст: в нём ничего не опубликовано. Перечень каналов называет его активным.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22

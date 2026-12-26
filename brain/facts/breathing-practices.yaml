@@ -3,20 +3,25 @@ visibility: public
 facts:
 - id: breathing-practices.catalogue-card-2026-07-09
   claim: The public catalogue of arcanum12th.education showed a card "Breathing Practices" for this course on 2026-07-09 with
-    1 lessons and 127 students visible through the public API.
+    1 lesson and a student counter of 127 visible through the public API. Read on 2026-12-26, the API gives 127 in the field
+    initStudentsCount and 0 in the field realStudentsCount.
   status: proven
   source: closed ASRP materials
   also:
-  - closed ASRP materials
+  - https://arcanum12th.education/api/public/courses
   as_of: '2026-07-09'
-  checked: '2026-11-21'
+  checked: '2026-12-25'
   external: 'no'
   say_en: The course has a card in the school catalogue.
   say_ru: У курса есть карточка в каталоге школы.
-  supersedes: null
+  supersedes: breathing-practices.catalogue-card-2026-07-09@2026-07-09
   origin: agent:2026-11-21
   basis: site crawl
-  note: Student counters are platform-reported and unverified, so the student number is not traction.
+  note: 'Student counters are platform-reported and unverified, so the student number is not traction. New version 2026-12-25:
+    "127 students" → "a student counter of 127": the public API carries this number in the field initStudentsCount, next to
+    realStudentsCount 0 (read 2026-12-26), so it is not evidence of 127 enrolled students; "1 lessons" → "1 lesson". Student
+    counters are platform-reported and unverified, so the number is not traction.'
+  verified_by: agent:relready-2026-12-25
 - id: breathing-practices.public-catalog-entry-2026-12-21
   claim: 'ASRP_Courses_Catalog lists the course "Breathing Practices" as on sale on the Arcanum12th school website as of 2026-12-21
     (group: body and health practice; frame: health); per the school page it is an introductory lesson (1 module, 1 lesson).
@@ -25,18 +30,29 @@ facts:
   status: proven
   source: ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:7
   also:
+  - ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:8
+  - ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:9
+  - ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:13
   - ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:11
   - ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:32
   - ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:35
   - ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:26
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:24
   - ext/ASRP_Courses_Catalog/CHANGELOG.md:31
   - ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:149
   - ext/ASRP_Courses_Catalog/data/courses/breathing-practices.yaml:4
   as_of: '2026-12-21'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (an introductory lesson: 1 module, 1 lesson; programme in development); details and purchase on the school site. Educational content, not medical advice."
-  say_ru: "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация."
+  say_en: 'As of 21 Dec 2026 the course “Breathing Practices” is on sale on the Arcanum12th school website (an introductory
+    lesson: 1 module, 1 lesson; programme in development); details and purchase on the school site. Educational content, not
+    medical advice.'
+  say_ru: 'На 21.12.2026 курс «Дыхательные практики» продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок;
+    программа в разработке); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация.'
   origin: agent:2026-12-21
   supersedes: breathing-practices.public-catalog-entry-2026-12-21@2026-12-21
-  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
+  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: The short
+    lines now name the course; references for group, frame, title and the programme note in the changelog (CHANGELOG.md:24)
+    added. CHANGELOG.md:31 and breathing-practices.yaml:149 stay: they are right at the pinned commit d08cf18; the readers
+    had opened the newer working copy.'
+  verified_by: agent:relready-2026-12-25

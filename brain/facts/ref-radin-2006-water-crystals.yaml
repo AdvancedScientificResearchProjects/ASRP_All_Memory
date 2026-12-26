@@ -7,14 +7,17 @@ facts:
   source: https://doi.org/10.1016/j.explore.2006.06.004
   also:
   - closed ASRP materials
+  - https://pubmed.ncbi.nlm.nih.gov/16979104/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: Radin et al. 2006, Explore 2:408.'
-  say_ru: 'Внешняя работа: Radin и др., 2006, Explore.'
-  supersedes: null
+  say_ru: 'Внешняя работа: Radin и др., 2006, Explore 2:408.'
+  supersedes: ref-radin-2006-water-crystals.record@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The Russian line now gives the volume and first page (2:408), as the English line does. The
+    PubMed record named in the claim was added to the references.'
 - id: ref-radin-2006-water-crystals.finding
   claim: 'The abstract calls it a pilot test: about 2 000 people in Tokyo directed intention at water samples in California;
     ice-crystal photographs were rated for aesthetic appeal by 100 judges; treated samples scored higher (P = .001, one-tailed).'
@@ -29,16 +32,25 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: ref-radin-2006-water-crystals.reading
-  claim: The study is a single pilot with subjective aesthetic ratings, run by a group that includes M. Emoto; it does not
-    support water or crystal claims.
+  claim: 'Radin et al. 2006 (M. Emoto is a co-author) is a pilot test under double-blind conditions: 100 independent judges
+    rated images of ice crystals for aesthetic appeal, and the abstract reports higher scores for the "treated" water (P =
+    .001, one-tailed), "lending support to the hypothesis". ASRP''s critical reading differs from the authors'' conclusion:
+    one pilot with subjective aesthetic ratings is not sufficient evidence for water or crystal claims.'
   status: stated
   provenance: {"author": "Dean Radin; Gail Hayssen; Masaru Emoto; Takashige Kizu", "publisher": "Elsevier BV", "archive": "unknown"}
   source: https://doi.org/10.1016/j.explore.2006.06.004
   as_of: '2026-12-20'
-  checked: '2026-12-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The Radin 2006 water-crystal pilot is not evidence for water or crystal claims.
-  say_ru: Пилот Radin 2006 с кристаллами воды не является доказательством для утверждений о воде или кристаллах.
-  supersedes: null
+  say_en: The authors of the Radin et al. 2006 water-crystal pilot report support for their hypothesis; in ASRP's reading,
+    one pilot with subjective aesthetic ratings is not sufficient evidence for water or crystal claims.
+  say_ru: Авторы пилотного исследования Radin и др. (2006) с кристаллами воды сообщают о поддержке своей гипотезы; по оценке
+    ASRP, одного пилота с субъективными эстетическими оценками недостаточно, чтобы доказать утверждения о воде или кристаллах.
+  supersedes: ref-radin-2006-water-crystals.reading@2026-12-20
   origin: agent:2026-12-20
-  note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
+  note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
+    The negative assessment is now marked as ASRP''s reading, and the positive result that the authors report is stated next
+    to it; the PubMed abstract was added to also.'
+  also:
+  - https://pubmed.ncbi.nlm.nih.gov/16979104/
+  verified_by: agent:relready-2026-12-25

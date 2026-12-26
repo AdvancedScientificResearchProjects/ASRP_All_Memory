@@ -16,7 +16,7 @@ visibility: public
 # SPR (Sensing Platform of Reactions) и поверхностный плазмонный резонанс: контекст опубликованных исследований
 
 ## Что заявляет ASRP
-- ASRP заявляет, что «SPR» означает «Sensing Platform of Reactions» — формулировку сайта и карты экосистемы для метода ASRP.art; название заявки раскрывается как «Axionetic Sensing Reactions Platform in Art». [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
+- ASRP заявляет, что «SPR» означает «Sensing Platform of Reactions» — название измеримого слоя ASRP.art в карте экосистемы; название заявки раскрывается как «Axionetic Sensing Reactions Platform in Art». [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition)
 - Аббревиатура «SPR» также используется в физике и биохимии для поверхностного плазмонного резонанса — это другая тема; в определении ASRP принцип измерения не назван. Дизайн исследования ASRP.art, объявленный в декабре 2024 года: записать сон художника, затем активность мозга (ЭЭГ) во время работы, затем ЭЭГ зрителей перед холстом [f:asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan).
 - ASRP не публиковала измерений для этой платформы в изученных источниках.
 
@@ -39,7 +39,7 @@ visibility: public
 ## Сопоставление
 | Опубликованные исследования | Что заявляет ASRP | Что закрыло бы разрыв |
 |---|---|---|
-| SPR в прочитанной литературе — измерение показателя преломления при молекулярном связывании | «SPR» — название метода ASRP.art на сайте [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition); по объявленному дизайну исследования предполагается записать ЭЭГ художника и зрителей [f:asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan) | заявленный принцип измерения, анализируемое вещество или сигнал, предел обнаружения, калибровка, n |
+| SPR в прочитанной литературе — измерение показателя преломления при молекулярном связывании | «SPR» — название измеримого слоя ASRP.art в карте экосистемы [f:spr-sensing-platform.definition](../../docs/facts/spr-sensing-platform.md#spr-sensing-platform.definition); по объявленному дизайну исследования предполагается записать ЭЭГ художника и зрителей [f:asrp-media.asrpart-method-plan](../../docs/facts/asrp-media.md#asrp-media.asrpart-method-plan) | заявленный принцип измерения, анализируемое вещество или сигнал, предел обнаружения, калибровка, n |
 | В работах о биосенсорах приводят предел обнаружения, селективность и время отклика | ASRP не публиковала измерений по этому вопросу | измеренные характеристики |
 
 ## Одной фразой

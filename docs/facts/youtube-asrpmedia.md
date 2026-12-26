@@ -18,4 +18,4 @@ The channel is open; its newest video at the check was dated 2025-03-11, more th
 - **Source:** https://www.youtube.com/@ASRPmedia
 - **Say (EN):** The channel is open; its newest video at the check was dated 2025-03-11, more than a year earlier.
 - **Говорить (RU):** Канал открыт; самое новое видео при проверке датировано 2025-03-11, больше года назад.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22

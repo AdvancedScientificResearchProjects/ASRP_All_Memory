@@ -17,51 +17,86 @@ sources:
   s-9fe2e8458f701025e32f6fe8ef5caf649560df31ce95d645582f1a85a72aea00: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/meta.yaml:19
   s-38391af0ddeb2a23d68df8c0070a8f7089150f6e09d111b28c8812ec9681a8fa: sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/meta.yaml:19
   s-86d9ebe42af220238e95d56d6577e62b27040750297d3ece84a5f0a7035bc144: sources/press/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml:11
-  s-030b9d3d032e5b7b8e3238a4c988d0645498cefa2b1d09cc7f9efd6991a345c0: sources/press/press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused/meta.yaml:11
-  s-af981c8a93c387cdb995d4e297dbf818dbe8a8da0ef155f344aaeea40f044f0b: sources/press/press-mentions/havana-syndrome-or-the-dark-side-of-technology/meta.yaml:11
+  s-276f024df0eba3b0a102a21ec4d01a5109991c4a70e8f12cc7c7a75bfb2bb688: sources/press/press-mentions/alimentation-based-on-genetic-code/article.ru.md:41
+  s-4e5a850ca16fbe5ae81657d14e1a37ed7b2ec9f964c0456ce0b2e92462f221d8: sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:76
+  s-7fcbc9d29c1c4c8129456d60d06b082aed4f2a220e2845a36f82cc3ce55bb7ae: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.ru.md:41
+  s-08f572c76296f3834065cfff5078dfd45883f4497dcf18c5ef585c5dae639a63: https://postnews.ru/a/28162
+  s-a526a41ece774eba00440c6c51bcf7e72087c3460e9519e406f35149001b066b: sources/press/guide/ORIGINS.md:15
+  s-15c33126e77075c4c37567e2075e47b870b4cd6a5d4af558a3af090ceb93c73a: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:126
+  s-908e4a067b2c5c021d1368c05b6497abff302c795cf73bb9ebf4012b8f937402: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:128
+  s-649a8d4bc2d405ce1d303bef8ad944d75766ea8185f0dfc74aad615b701c90fd: sources/press/press-mentions/how-does-sleep-quality-affect-health/meta.yaml:11
+  s-309f41f7ef4c2119beb0d397d60b2eac22f33bbf1e28cddf4bdc9fbd023457db: sources/press/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/meta.yaml:10
+  s-e2776079b63f1bb1c01ec2a517641c6c6cb1ef839d91e0520586560af7abd419: sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/meta.yaml:10
+  s-676547521296cc0fdd08ff2b7a6ea98e5d63ea87352da67b6296c9cbc98ab5eb: sources/press/press-mentions/how-to-learn-lucid-dreaming/meta.yaml:10
+  s-2a4ac8f1d46ea6b153d417f04589c4dfb4aea3fef5176007dfb9623bc12522fd: sources/press/press-mentions/how-to-learn-lucid-dreaming/article.ru.md:17
+  s-99f5f482057183f65ee50744b174f657295a931abf79ad786510d819d13db0d0: https://samara.aif.ru/society/vozvrashchenie_vts_u_nft_i_kriptovalyut_v_rossii_otkroetsya_vtoroe_dyhanie
+  s-0a361c7cdf918621885d530f07fc6355e6d8e4cf9515d6b813f188953a34bfc3: https://phasetoday.com/ru/sinhronizaciya-bioritmov-mozga-pozvolit-popast-v-obshchij-son/
+  s-92303b5eb11a68bdc57338955be8a9ea802369e442826d76413d97cce3f1696d: sources/press/press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused/meta.yaml:3-11
+  s-b5d573e33f674b2c20a2784c132e17b1b8e90358ea0ccd9a3607426e02a7cf84: sources/press/press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused/README.md:10
+  s-72deb378c5e57bfe47b90bd29e101a4db7d8d96c0f62ba8107f593a0495cd4de: sources/press/press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused/meta.yaml:21
+  s-b121fe575d50994fa9f635b8209ed53f184eb0031a497a7c20bba1cb11e69783: sources/press/press-mentions/havana-syndrome-or-the-dark-side-of-technology/meta.yaml:3-11
+  s-e73429768ab60458f5216389f4d586c797011ecd5009951e7b962657bb834ede: sources/press/press-mentions/havana-syndrome-or-the-dark-side-of-technology/README.md:10
+  s-d2ea1b752a2cfe8c58a4e55b8111c17f5d011b1b13ede8b1a705554e99b88b20: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml:3-5
+  s-21e30adaa4cea0a22bae2571dc83800c5e258609ddbb11b9b12d8c3c8a9c0a2e: https://digital-report.ru/author/banchenko/
   s-c3cdffc163764f1773594b5c79b3f345633f0a5b1085982c49244d750b9f5160: sources/press/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/meta.yaml:3-12
   s-3d503345da2e636baf179d7a401e7e82db670ceff9f7906078f7904db915f511: sources/press/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md:23
   s-348024f2232840cd5719abf5379cf31a52eae3ccb1cbcb3b6566e4a6fc615074: sources/press/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/meta.yaml:3-7
-  s-c563723402f667dc758c6790d00ae08eec4e6cc17606a82f49ee757c8dcab2f9: sources/press/press-mentions/how-to-learn-lucid-dreaming/article.en.md:15-44
-  s-dd0ebf923e26a0141f13b2ebb1aa321eb857478a92169d57088e8aebc760a9b0: sources/press/press-mentions/how-to-learn-lucid-dreaming/meta.yaml:11
-  s-97694805ac73cb4142705fa36a0649e4e1aa57de7ea8fbbb727f3a9468567f22: sources/press/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml:11
-  s-a150333e80c8c5e43d9e539b8fa55fd1d737fce5bc6de6d8dde1bafd6480dc9f: sources/press/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.en.md:3-43
-  s-44d2b2e3ef9e22941f36c7de7eb9d96664e879da946345bb16f76befb0fb3105: sources/press/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/meta.yaml:11
-  s-10b97b4957726cf15d77c126f681f29e476aa90f53c097728ddf0988cfbf56f6: sources/press/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml:11
-  s-7c42edb0eae23cb8180c39b2e942fdd1b38451d1ecb92f322b7d841bc0ab4b17: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:3-7
+  s-2f5f40adb3d727ad726f53bd5a10e93ea3bd88928d5221a036ea2b80bf8f1e59: sources/press/press-mentions/how-to-learn-lucid-dreaming/article.en.md:19-48
+  s-2547e2937f1cccdb4ce145c2032451e3e71ad650fa252cc81ae7d43d9ddc595a: https://www.pravda.ru/mysterious/1677430-sni/
+  s-59315bd1289d038e7a84793428c8c435df530534125722a28be9b40b601e13d8: sources/press/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml:3-11
+  s-cce70b0f445624d22ff0a6533a5e5a3f6b6b5268fe8cef13a54dbf714e79d9a8: sources/press/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/README.md:10
+  s-a6bac2d3549c26a31ab93fc9ce166838d2f833c8ff03b78c3ef6d1f11af7ba9d: sources/press/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.en.md:1-49
+  s-bb38f6a460d041b3f4b557039e346f5b6fce6868e01a3c738700926d849573c7: sources/press/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml:3-11
+  s-a3b2bec4e881a860be805006cbb50269311c793926d92f2b86bef54238d1e503: sources/press/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/README.md:10
+  s-f3e1dd826b1d7d9bd5bbb3d111813f2db905fb472a0a1c2a35c91005f70e1ea5: https://samara.aif.ru/society/slovo_bozhe_v_smartfone_it_pomozhet_veruyushchim_byt_blizhe_k_cerkvi
+  s-be17657623c7cb05bb7645696b2739b66cc352a40bb8b0470bbbf588e596a1f8: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md:3-11
   s-1c4fc6e68f7630657351ca1a83b51b6908ac7f84fe3f02ce589c7135bc1332f1: sources/press/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/meta.yaml:11
-  s-1d31590bfa65686d00aab10e5a12f0ffb8d1898813c3543049000f666fa51e0a: sources/press/press-mentions/why-does-the-intelligence-iq-level-decrease/article.en.md:21-27
-  s-f5adc24ff5d3c3c4af25cc5dfaba12f769afa775f7e40529f67708b231599dea: sources/press/press-mentions/why-does-the-intelligence-iq-level-decrease/meta.yaml:11
-  s-5781588c5ee161a7135d9bc1e127e2edfed881af53e77a2cabac1fc455645bf1: sources/press/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.en.md:67-99
-  s-33f44d3824838f26a4f0ac7be21e4b3479bdf44857b43ca504992ff523aab20b: sources/press/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/meta.yaml:11
-  s-c66af6a0ffd0ef9059488395a5fb61acbff29442010220eb21535a210d816963: sources/press/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.en.md:97-183
+  s-05f431747388c061170a2f2d031bbdbfa76b9e1033c3362cef1d1df749ca2b85: https://m.severpost.ru/read/152876/
+  s-c38940bedcfd90627e39ef6ec359cba3b8b319738c4fef9cd01ad66d8c109562: sources/press/press-mentions/why-does-the-intelligence-iq-level-decrease/article.en.md:25-31
+  s-9927e9d38295bf066b854bbb0118d07c6f9e6b224cbb8446fb00557f84d3df4f: sources/press/press-mentions/why-does-the-intelligence-iq-level-decrease/meta.yaml:3-11
+  s-3a186963d7863fda20ea8bac7dfa27b6fd47e2d9310e7330b34af1f802a921c7: sources/press/press-mentions/why-does-the-intelligence-iq-level-decrease/article.en.md:13-37
+  s-fb2c84533d5435c146d012ac24752437f4e751e413ad88c96268d06d56d209d2: sources/press/press-mentions/why-does-the-intelligence-iq-level-decrease/article.en.md:41
+  s-c99288ea1311a30c32c59d44605c2dc2e36dd1b5809ac6b2d50a41ed58aa6a48: sources/press/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.en.md:71-106
+  s-52afe1fc48b379dacd7c01810fb60d5f68b1183263cfebd1ce0038cd1d4b6b5a: sources/press/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.en.md:11-37
+  s-c57acc0f8df65a8d502b50dd34cd673a285368a7f1225184ea2f6041c174325a: sources/press/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.en.md:95
+  s-440fc0784ba61180962cc3da6f49eeeaac02b7d729db38f5b47b9c01b3b21b18: sources/press/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/meta.yaml:5-11
+  s-dde7b8f9716baebb9ecb13bcaa5eaa18fc7cfce6706ae43187bcb3de4e1960a0: https://1prime.ru/articles/20230718/841076462.html
+  s-890572da35f34ab947c8d8ddddfaa9d058b6dd0278794eb383120cdff9ae4482: sources/press/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.en.md:101-187
+  s-927b7ed5508bd0876ec80008369cd1bb604acfebae32bb139470d73a78066b3e: sources/press/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/meta.yaml:3-7
   s-d3bc2b38b93f0dd86fe83ad0b5b7676efbeb1bd05cc24fa33079626da7bc251b: sources/press/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/meta.yaml:11
   s-8e141d49489e6d0db56841dc578ccb678c64b7d4debce9caf0f8b72e0fc4c6bd: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md:9-13
+  s-9eecaa3552913d9125603f45b50cecd4dc08e1f2a97a0257bfbc71221d3f50cf: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md:7
   s-d352888f50cbee4839cd0d491635fb68eca8748c592c6cdc38012332c0be4b1e: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md:19
   s-dc1a1036b2e7172a44ff2a0634ea0fefdb25523f3691f701b0a6c9b5220a22ce: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md:21
   s-63785eeaeae06d7c0f88d26e23af38cd6a88a98bb1672585b87ab93fa538ff7f: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/meta.yaml:5-6
-  s-f65441b12fb51dd4c7faee28f5d7ef21a2d7b7060e7b24445d6c082d92ad5702: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/meta.yaml:11
+  s-f2de713deaec1c96302fad51a3d375cef0d65e6621b3d0e674314bb5cf957432: https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/
+  s-95a2b1e9cb70ccc1c10c560c774aafce8fe1565a960c9a9d53ef7590e23e9a39: https://web.archive.org/web/20231213154554/https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/
   s-18a0a50e0e806aa573f297a216f30d5371cb921701dcadc4c33bd3339e4b0217: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md:19
   s-205419959b0a42ef7ef3d973d051e25ef82f15478142986d9249ca6d06c9b656: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/meta.yaml:11
   s-9b4fd22c2eab02c4f4653cb5359340c9078fb67e09e90f33c00db98141d29289: https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov
-  s-b16da25ecb1da0ac70f1f4569f679bb5f89c4f35ad2015e0b1e37c4285847698: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:5-29
+  s-30c05a0e94f66bd316ee512a40389827bf1f35b5b86c6d146b9bd22f4ec90c8e: https://www.oatext.com/pdf/JBN-8-134.pdf
+  s-a22dc9d89021052ad0531dcd766e96025fbc2a81b8523d6f76667a5dfabc069b: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:9-33
   s-1a2a4f1887cf3966bca0ba3dc3c786bc619b316a0bb9bc29b1acc45d5b8e10cd: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml:11
+  s-f2c03e0eb3c1ccf35907287b5a77df2d9a1ff9c16b62c3f1ff424a3a5f8e7d14: https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij
   s-904d174369de79bd1701a9011988d3bda8f24b3117fbe5d40ce8c7bf269ef8f4: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md:1-41
-  s-74e6ae16c28917c6cb0649af8ae3dfdcb9140224f88b01515d27732627bf2141: sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:19
-  s-b03daa6419202f6d4de719e84096bdf57407f98d1b353573fef50ff9ce78737a: sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:28
-  s-4f46d5d2995d9c7c05ca897dae8980aed45f8d8f35446ffd66417c2a2e355560: sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:30
-  s-2d7bb13023edd12400dd4b4792cf5760edb56358ec0d2e51f6de5be8fbe1fadd: sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:38
+  s-2e20340a5237b9096322568f96bfa0ecb925cba1477bbe1954d4c0d2792ca2b1: https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii
+  s-53d2a3755e84fc75b71b6197a18e4c88c757c56fec1c05533a7f8dc5a8b49a0d: https://api.osf.io/v2/registrations/bkfhx/
+  s-a24c07f8d2577c23537fced6d6f89c0da8b3ddd26d6490b9ec3389fe953abdca: sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md:11-13
+  s-fcb2968bac1dde676307029777a00689db879b15e83b66734ef8df18ee97c945: sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:28-38
+  s-997e1e2b4a299727816f632a609cb386a7d9bebd00aff317cd0b4b040168a029: sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md:42
   s-ec728afdcd2c62d93b958abdfeb45a3d8aa478ad610dfb0baa349f1277fe6ae3: sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/meta.yaml:11
-  s-c2d60a7e739d022916edbe77235224d500836066a379c28b5b48561ead2c1bb5: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:11-13
-  s-649a8d4bc2d405ce1d303bef8ad944d75766ea8185f0dfc74aad615b701c90fd: sources/press/press-mentions/how-does-sleep-quality-affect-health/meta.yaml:11
-  s-828dd24620fb31e88d9e61ce18f2e61451e904d7fd31f1c646eb3cf59310ab82: sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md:3-13
-  s-3c20f67d84e5ed138116138f68d9494f5369457bc48b3d949bd60b85b8c628a0: sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/meta.yaml:11
+  s-d21874c54755d02f108a35f82099bd3ba44c483f02baf6d9161b725f19f2fdc9: https://web.archive.org/web/20260717044019/https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij
+  s-bc05a9225cfa400c2ada699781d188c055d08d18ccbcce621bcc932b22d6ede6: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.en.md:3-17
+  s-6efb2076fbaac27fcccd976ce28164fa7a20db6b857afcc024b0238e5c3e77ee: https://pubmed.ncbi.nlm.nih.gov/19139325/
+  s-7f364238b8d96e2862296b81e3599f728dbfac8e2587d8c8e9c3d7558aefb9d2: sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md:1-17
   s-c6d5213f64e9ebfedd4d64b60f807b5b346c054c2df2db480b222df9d443e02f: sources/press/archive/README_pre-showcase_52b5a7a.md:87
+  s-4f7da401f406104143f8374d92f0923648a7c418be0e642a080c81a109abfb3a: sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:111
+  s-120895dbfb13fd2b2c536f580914839b706055db374d42e65e30a2ce8b622ee7: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:17
   s-b94d75dd36b95eac919e645750718601385f356fd46097eaba41df3b1a3a5cfc: sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml:6
   s-b750fc6db7f6ca6d9c0884a2a4eeb679e6cab8ee10f85e914620a51b72811c84: sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml:11
 statements:
 - id: press-mentions-archive-2021-2024.typology
-  revision: 7cd337827f1a4c5c378bc8542280229a066ea7d759b1a177dafa635986b7de65
+  revision: faa1f4bd124fdccfc01d6b7739a18f0a6e547c760b23f66b417905121b8bae8d
   order:
   - id
   - claim
@@ -78,25 +113,34 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: 'Reading all 28 opened items of the press archive (the 29th was not opened): eight are texts authored or co-authored
-      by ASRP people in outside outlets (tproger.ru x4, digital-report.ru x2, get-investor.ru, AiF Samara 2022-02-22); most
-      of the rest (about 18) are interviews, expert comments or announcements in which a journalist quotes Denis Banchenko,
-      alone or among other experts; two are third-party digests of ASRP papers (one of them critical); five of the 28 have
-      no outside original found. Independent reporting about ASRP''s research by a journalist who was not given the text is
-      not present; the closest items are the 2021 AiF article with two independent expert comments and the two digests.'
+    claim: 'By the item records and saved texts of the 29 items the press archive held on 2026-07-10 (six of them have no
+      saved text), read on 2026-12-25: eight are texts authored or co-authored by ASRP people in outside outlets (tproger.ru
+      x4, digital-report.ru x2, get-investor.ru, AiF Samara 2022-02-22); two more are signed by Denis Banchenko as author
+      but have no outside original found (nutrition by genetic code, 2021-10-07; insomnia, 2023-02-28); 17 are interviews,
+      expert comments or announcements that quote Denis Banchenko, alone or among other experts (two of them have his author
+      line in the saved copy: mospravda.ru, 2022-12-21, where the same text names another person as the interviewer, and postnews.ru,
+      2024-01-10, where the page that the item record links only as a probable match is a different text on the subject: other
+      title, dated 2024-03-18, signed by another author, quoting Banchenko as an expert; checked 2026-12-26); two are digests
+      of ASRP papers (one of them critical). The archive marks five of the 29, including the two signed texts, as having no
+      outside original found; the originals of two of these five opened on 2026-12-26: the article on BTC and NFT (samara.aif.ru,
+      2022-09-23) and the digest on shared dreams (phasetoday.com, 2024-01-18). The saved text of a third, the interview on
+      learning lucid dreaming (2022-01-24), names Pravda.Ru as the outlet; its page was not opened in this check. No independent
+      reporting about ASRP''s research by a journalist who was not given the text was found among them; the closest items
+      are the 2021 AiF article with two independent expert comments and the two digests.'
     status: proven
     external: caveat
-    say_en: Of the 29 items ASRP's press archive held on 10 July 2026, 28 were read. ASRP contributors wrote or co-wrote eight;
-      interviews, comments and announcements predominate among the rest. Say "published in" or "quoted by", not "covered by".
-    say_ru: Из 29 материалов, которые были в пресс-архиве ASRP на 10.07.2026, прочитали 28; в восьми авторы или соавторы связаны
-      с ASRP, в остальных преобладают интервью, комментарии и объявления. Говорить «опубликовано в» или «процитирован», а
-      не «о нас писали».
+    say_en: 'Of the 29 items ASRP''s press archive held on 10 July 2026, ASRP contributors wrote or co-wrote at least ten:
+      eight in outside outlets and two with no outside original found. Interviews, comments and announcements predominate
+      among the rest. Say "published in" or "quoted by", not "covered by".'
+    say_ru: 'Из 29 материалов, которые были в пресс-архиве ASRP на 10.07.2026, не менее десяти написаны авторами ASRP или
+      при их участии: восемь вышли в сторонних изданиях, у двух внешний оригинал не найден. В остальных преобладают интервью,
+      комментарии и объявления. Говорить «опубликовано в» или «процитирован», а не «о нас писали».'
   qualifiers:
-    as_of: '2026-07-10'
-    checked: '2026-12-24'
+    as_of: '2026-12-26'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
-    supersedes: press-mentions-archive-2021-2024.typology@2026-07-10
+    supersedes: press-mentions-archive-2021-2024.typology@2026-12-25
   measurement: {}
   evidence:
     source:
@@ -104,69 +148,155 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-2e7f75a7571ddaac173611c92925ccf1801d424b8870694d167ff9324b7dd862
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-ccce057488fad85916b24a5924e101ec58672ebbdb205ab53b146beda5241e33
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-6223c1a334c0a9bb8f5c981a32f76458dd0bdd83c8fa62f732c690f72a845780
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-02409998abf8162bc4cfd81d0bb2412d67dc80534285bd6f73f5a2d5f6336936
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-d03970681c7a18539537791f5e53a9dc207131072f3984d0e3e9917fc996399e
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-9fe2e8458f701025e32f6fe8ef5caf649560df31ce95d645582f1a85a72aea00
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-38391af0ddeb2a23d68df8c0070a8f7089150f6e09d111b28c8812ec9681a8fa
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-86d9ebe42af220238e95d56d6577e62b27040750297d3ece84a5f0a7035bc144
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-276f024df0eba3b0a102a21ec4d01a5109991c4a70e8f12cc7c7a75bfb2bb688
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4e5a850ca16fbe5ae81657d14e1a37ed7b2ec9f964c0456ce0b2e92462f221d8
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7fcbc9d29c1c4c8129456d60d06b082aed4f2a220e2845a36f82cc3ce55bb7ae
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-08f572c76296f3834065cfff5078dfd45883f4497dcf18c5ef585c5dae639a63
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a526a41ece774eba00440c6c51bcf7e72087c3460e9519e406f35149001b066b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-15c33126e77075c4c37567e2075e47b870b4cd6a5d4af558a3af090ceb93c73a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-908e4a067b2c5c021d1368c05b6497abff302c795cf73bb9ebf4012b8f937402
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-649a8d4bc2d405ce1d303bef8ad944d75766ea8185f0dfc74aad615b701c90fd
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-309f41f7ef4c2119beb0d397d60b2eac22f33bbf1e28cddf4bdc9fbd023457db
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e2776079b63f1bb1c01ec2a517641c6c6cb1ef839d91e0520586560af7abd419
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-676547521296cc0fdd08ff2b7a6ea98e5d63ea87352da67b6296c9cbc98ab5eb
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2a4ac8f1d46ea6b153d417f04589c4dfb4aea3fef5176007dfb9623bc12522fd
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-99f5f482057183f65ee50744b174f657295a931abf79ad786510d819d13db0d0
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0a361c7cdf918621885d530f07fc6355e6d8e4cf9515d6b813f188953a34bfc3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
-    note: 'Verifier 2026-11-21: "about half are authored texts" was wrong: the eight listed authored items are 8 of 28; group
-      sizes recounted from the media-press digest inventory (items 1-29). 2026-12-22: the index lines (42-70) list items,
-      dates and outlets, not authorship; the eight authored items are located in `also`: seven item records carry `attribution:
-      asrp-publication` with an `author` line, the eighth (AiF Samara 2022-02-22) is marked third-party in its record and
-      counted as co-bylined per fact press-2022-02-22-future-belongs-to-dreams.what.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Recounted on 2026-12-25 over all 29 items; the earlier count covered 28 of them. Groups:
+      8 authored or co-authored texts in outside outlets, 2 signed texts for which the archive has no outside original, 17
+      interviews, comments or announcements, 2 digests. The index lines (42-70) list items, dates and outlets, not authorship;
+      the evidence for the eight authored items is in `also`: seven item records name an ASRP author and are marked as ASRP
+      publications, and the record of the eighth (AiF Samara, 2022-02-22) is marked third-party but says that Denis Banchenko
+      shares the byline. On 2026-12-26 the originals of two items that the archive marks as having none were opened; the counts
+      by kind did not change.'
 - id: press-mentions-archive-2021-2024.2021-09-21-aif-yenisei
-  revision: c7d9dd75b17e0a713f8ceec1df352258e2292d584602cc894821c4e0e1448a39
+  revision: b647900f64dda0bcc3ae1d36c4d6d7a88d26d358dd1d9eb81d2d6d14e60f0803
   order:
   - id
   - claim
@@ -180,35 +310,53 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'AiF Samara, 2021-09-21, "Is the Moon Not Ours? Yenisei Rocket Development Paused at Progress": Denis Banchenko
       quoted as a former aerospace engineer on the lunar programme and alternative propulsion; metadata only, live 2026-07-10.'
     status: proven
     external: caveat
-    say_en: Quoted as an expert by AiF Samara on the lunar programme (September 2021).
-    say_ru: Процитирован как эксперт «АиФ-Самара» о лунной программе (сентябрь 2021).
+    say_en: Denis Banchenko was one of the experts quoted by AiF Samara on the Russian lunar programme (September 2021).
+    say_ru: Денис Банченко — один из экспертов, которых «АиФ-Самара» процитировала о российской лунной программе (сентябрь
+      2021).
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-mentions-archive-2021-2024.2021-09-21-aif-yenisei@2026-07-10
   measurement: {}
   evidence:
     source:
-      source_id: s-030b9d3d032e5b7b8e3238a4c988d0645498cefa2b1d09cc7f9efd6991a345c0
+      source_id: s-92303b5eb11a68bdc57338955be8a9ea802369e442826d76413d97cce3f1696d
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-b5d573e33f674b2c20a2784c132e17b1b8e90358ea0ccd9a3607426e02a7cf84
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-72deb378c5e57bfe47b90bd29e101a4db7d8d96c0f62ba8107f593a0495cd4de
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotes now name the person quoted, one of several experts in the article; pointer meta.yaml:11
+      → meta.yaml:3-11 (title, date, outlet), README.md:10 added for "metadata only" and meta.yaml:21 for "one of the experts".'
 - id: press-mentions-archive-2021-2024.2021-10-02-digital-report-havana
-  revision: 3dbc167d0d8f0b15f1f5f9efc7b65843ef5484256fa893815688506fe4152360
+  revision: 75b047cc45b5a74e8db9d054cd46c8e4d2e0a9502f0d8537a49042fb588bc72f
   order:
   - id
   - claim
@@ -222,33 +370,60 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: digital-report.ru, 2021-10-02, "'Havana Syndrome' or the Dark Side of Technology", byline Denis Banchenko; metadata
-      only, live 2026-07-10; the outlet's author page lists only this piece and the 2022-01-25 essay.
+    claim: digital-report.ru, 2021-10-02, "'Havana Syndrome' or the Dark Side of Technology", byline Denis Banchenko; an opinion
+      column retelling published reports, not an account of ASRP research; metadata only, live 2026-07-10; the outlet's author
+      page lists only this piece and the 2022-01-25 essay.
     status: proven
     external: caveat
-    say_en: Authored a piece on "Havana syndrome" for digital-report.ru (October 2021).
-    say_ru: Автор материала о «гаванском синдроме» на digital-report.ru (октябрь 2021).
+    say_en: Denis Banchenko wrote an opinion column on "Havana syndrome" for digital-report.ru (October 2021); it retells
+      published reports and is not ASRP research.
+    say_ru: Денис Банченко написал авторскую колонку о «гаванском синдроме» для digital-report.ru (октябрь 2021); это пересказ
+      опубликованных сообщений, а не исследование ASRP.
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-mentions-archive-2021-2024.2021-10-02-digital-report-havana@2026-07-10
   measurement: {}
   evidence:
     source:
-      source_id: s-af981c8a93c387cdb995d4e297dbf818dbe8a8da0ef155f344aaeea40f044f0b
+      source_id: s-b121fe575d50994fa9f635b8209ed53f184eb0031a497a7c20bba1cb11e69783
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-e73429768ab60458f5216389f4d586c797011ecd5009951e7b962657bb834ede
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d2ea1b752a2cfe8c58a4e55b8111c17f5d011b1b13ede8b1a705554e99b88b20
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-21e30adaa4cea0a22bae2571dc83800c5e258609ddbb11b9b12d8c3c8a9c0a2e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotes now name the author and say that the piece is an opinion column, as the archive
+      card does; pointer meta.yaml:11 → meta.yaml:3-11; references added for "metadata only", for the 2022-01-25 essay and
+      for the author page.'
 - id: press-mentions-archive-2021-2024.2021-10-14-kp-ritual
   revision: b776b1346ba3e949659e80110fe564f7a87a361d91a53736d4c1e89c21038c4b
   order:
@@ -343,435 +518,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld
-  revision: e37511817d3cf2b2ea9ec8eaf65873383f55bb2fd21592ee024455c7d13ad3ec
-  order:
-  - id
-  - claim
-  - status
-  - provenance
-  - source
-  - also
-  - as_of
-  - checked
-  - verified_by
-  - external
-  - say_en
-  - say_ru
-  - supersedes
-  - origin
-  assertion:
-    claim: 'Item "How to Learn Lucid Dreaming", dated 2022-01-24, self-hosted only (no outside original found; the text says
-      the interview was given to Pravda.Ru): a joint interview of a specialist of the RAS sleep laboratory and Denis Banchenko
-      "who are now working together on a fundamental scientific research of consciousness". The specialist''s advice: keep
-      a dream journal, do daytime reality checks, plan the dream, wake after about 4.5 hours only on days when you can sleep
-      in, "you should not practice such sleep interruptions frequently". Banchenko adds that past a certain threshold the
-      field "becomes dangerous".'
-    status: stated
-    external: caveat
-    say_en: 'A 2022 interview text (original not found online) gives standard beginner advice from a RAS-laboratory specialist:
-      dream journal, reality checks, a dream plan, and sleep interruption only rarely.'
-    say_ru: 'Текст интервью 2022 года (оригинал в сети не найден) даёт стандартные советы специалиста лаборатории РАН: дневник
-      снов, проверки реальности, план сна, прерывание сна — лишь изредка.'
-  qualifiers:
-    as_of: '2022-01-24'
-    checked: '2026-11-21'
-  provenance:
-    origin: agent:2026-11-20
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-c563723402f667dc758c6790d00ae08eec4e6cc17606a82f49ee757c8dcab2f9
-      relation: cited
-      support: supports
-      availability: available
-      inferred: null
-      level: LEVEL_U
-    also:
-    - source_id: s-dd0ebf923e26a0141f13b2ebb1aa321eb857478a92169d57088e8aebc760a9b0
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    provenance:
-      author: unknown
-      publisher: unknown
-      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
-- id: press-mentions-archive-2021-2024.2022-03-22-rzd-partner-facepay
-  revision: 9e6367a137740765ae8053eccae6516a98f423fd4e263feefe48607825e3d6a2
-  order:
-  - id
-  - claim
-  - status
-  - source
-  - as_of
-  - checked
-  - verified_by
-  - external
-  - say_en
-  - say_ru
-  - supersedes
-  - origin
-  assertion:
-    claim: 'RZD-Partner (rzd-partner.ru), 2022-03-22, "Chipping Postponed: Moscow Metro Switches to FacePay": Denis Banchenko
-      quoted as "high-tech expert" on NXP Mifare chips and FacePay privacy; metadata only, live 2026-07-10.'
-    status: proven
-    external: caveat
-    say_en: Quoted as a technology expert by RZD-Partner on biometric payment (March 2022).
-    say_ru: Процитирован как технологический эксперт «РЖД-Партнёр» о биометрической оплате (март 2022).
-  qualifiers:
-    as_of: '2026-07-10'
-    checked: '2026-11-21'
-  provenance:
-    origin: agent:2026-11-20
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-97694805ac73cb4142705fa36a0649e4e1aa57de7ea8fbbb727f3a9468567f22
-      relation: cited
-      support: supports
-      availability: available
-      inferred: null
-      level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    verified_by: agent:memory-verify-2026-11-21
-- id: press-mentions-archive-2021-2024.2022-09-23-btc-nft
-  revision: a32e7a78d1fd36d47e5c6ebe4ef874c4ae8a7b1910978d6e9f1b2d0d2b4baaf7
-  order:
-  - id
-  - claim
-  - status
-  - provenance
-  - source
-  - also
-  - as_of
-  - checked
-  - verified_by
-  - external
-  - say_en
-  - say_ru
-  - supersedes
-  - origin
-  assertion:
-    claim: 'Item "Return of BTC. Will NFTs and Cryptocurrency Get a ''Second'' Wind in Russia?", dated 2022-09-23, no outside
-      original found (the text carries an "AiF Reference" box): Denis Banchenko as "inventor and software engineer" explains
-      NFTs; he says "I would not recommend beginners to enter this market at the present time" and that crypto payments are
-      "beneficial because such transactions are difficult to record by tax authorities".'
-    status: stated
-    external: 'no'
-    say_en: 'Not for citing: crypto commentary, including a remark on tax visibility.'
-    say_ru: 'Не для цитирования: комментарий о криптовалютах, включая реплику о налоговой видимости.'
-  qualifiers:
-    as_of: '2022-09-23'
-    checked: '2026-11-21'
-  provenance:
-    origin: agent:2026-11-20
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-a150333e80c8c5e43d9e539b8fa55fd1d737fce5bc6de6d8dde1bafd6480dc9f
-      relation: cited
-      support: supports
-      availability: available
-      inferred: null
-      level: LEVEL_U
-    also:
-    - source_id: s-44d2b2e3ef9e22941f36c7de7eb9d96664e879da946345bb16f76befb0fb3105
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    provenance:
-      author: unknown
-      publisher: unknown
-      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
-- id: press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god
-  revision: c059ae057f42db6372a8a624b00bbd9a33799954e9e440c36bd05866d60e761c
-  order:
-  - id
-  - claim
-  - status
-  - source
-  - as_of
-  - checked
-  - verified_by
-  - external
-  - say_en
-  - say_ru
-  - supersedes
-  - origin
-  assertion:
-    claim: 'AiF Samara, 2023-02-08, "The Word of God on a Smartphone": Denis Banchenko quoted as an AI researcher testing
-      ChatGPT, on AI in religion; metadata only, live 2026-07-10.'
-    status: proven
-    external: caveat
-    say_en: Quoted by AiF Samara as an AI researcher (February 2023).
-    say_ru: Процитирован «АиФ-Самара» как исследователь ИИ (февраль 2023).
-  qualifiers:
-    as_of: '2026-07-10'
-    checked: '2026-11-21'
-  provenance:
-    origin: agent:2026-11-20
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-10b97b4957726cf15d77c126f681f29e476aa90f53c097728ddf0988cfbf56f6
-      relation: cited
-      support: supports
-      availability: available
-      inferred: null
-      level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    verified_by: agent:memory-verify-2026-11-21
-- id: press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day
-  revision: c3ef49adc87a9addbd185de19e8e31794f748bd8213aab2917ba73ff12ee92eb
-  order:
-  - id
-  - claim
-  - status
-  - provenance
-  - source
-  - also
-  - as_of
-  - checked
-  - verified_by
-  - external
-  - say_en
-  - say_ru
-  - supersedes
-  - origin
-  assertion:
-    claim: 'SeverPost (severpost.ru), 2023-04-27, "Expert Reveals What Helps to Fall Asleep on a Polar Day": short news item
-      quoting Denis Banchenko as "independent researcher, psychokinetician, head of an international research group" recommending
-      red lamps to imitate sunset; live 2026-07-10 (found manually).'
-    status: stated
-    external: caveat
-    say_en: SeverPost quoted him in April 2023 on sleeping during the polar day (red evening light).
-    say_ru: «СеверПост» процитировал его в апреле 2023 года о сне в полярный день (красный вечерний свет).
-  qualifiers:
-    as_of: '2023-04-27'
-    checked: '2026-11-21'
-  provenance:
-    origin: agent:2026-11-20
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-7c42edb0eae23cb8180c39b2e942fdd1b38451d1ecb92f322b7d841bc0ab4b17
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
-    also:
-    - source_id: s-1c4fc6e68f7630657351ca1a83b51b6908ac7f84fe3f02ce589c7135bc1332f1
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    provenance:
-      author: unknown
-      publisher: unknown
-      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
-- id: press-mentions-archive-2021-2024.2023-05-17-mospravda-iq
-  revision: cdf748650707d96c0b478e25f750af940c1b6231506af473cc02c23f20b105f7
-  order:
-  - id
-  - claim
-  - status
-  - provenance
-  - source
-  - also
-  - as_of
-  - checked
-  - verified_by
-  - external
-  - say_en
-  - say_ru
-  - supersedes
-  - origin
-  assertion:
-    claim: 'Moskovskaya Pravda, 2023-05-17, "Why is the IQ Level Decreasing?": Denis Banchenko quoted as "writer, inventor,
-      and entrepreneur" among five experts; he cites a claim that two weeks of idle holiday reduce IQ "by 20 points" and that
-      average IQ will drop below 84 by 2110. The article itself notes each expert is "right in their own way".'
-    status: stated
-    external: 'no'
-    say_en: 'Not for citing: popular IQ-decline figures without sources.'
-    say_ru: 'Не для цитирования: популярные цифры о падении IQ без источников.'
-  qualifiers:
-    as_of: '2023-05-17'
-    checked: '2026-11-21'
-  provenance:
-    origin: agent:2026-11-20
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-1d31590bfa65686d00aab10e5a12f0ffb8d1898813c3543049000f666fa51e0a
-      relation: cited
-      support: supports
-      availability: available
-      inferred: null
-      level: LEVEL_U
-    also:
-    - source_id: s-f5adc24ff5d3c3c4af25cc5dfaba12f769afa775f7e40529f67708b231599dea
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    provenance:
-      author: unknown
-      publisher: unknown
-      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
-- id: press-mentions-archive-2021-2024.2023-07-18-prime-exchange
-  revision: b5ae60e284e9ca3194bd2e2c790ff388ff89d9e73fd2d75379249fc03913f2c0
-  order:
-  - id
-  - claim
-  - status
-  - provenance
-  - source
-  - also
-  - as_of
-  - checked
-  - verified_by
-  - external
-  - say_en
-  - say_ru
-  - supersedes
-  - origin
-  assertion:
-    claim: 'PRIME / RIA Novosti (1prime.ru), 2023-07-18 (archive date 2023-08-18), explainer "Exchange: What Is It...": Denis
-      Banchenko, "head of the international research group ASRP", is one of seven quoted experts and lists trading instruments,
-      indices and risks ("risk of capital loss").'
-    status: stated
-    external: caveat
-    say_en: Quoted by the PRIME business agency in July 2023 as head of the ASRP research group in a general explainer on
-      exchanges.
-    say_ru: Процитирован агентством «Прайм» в июле 2023 года как руководитель исследовательской группы ASRP в общем материале
-      о биржах.
-  qualifiers:
-    as_of: '2023-07-18'
-    checked: '2026-11-21'
-  provenance:
-    origin: agent:2026-11-20
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-5781588c5ee161a7135d9bc1e127e2edfed881af53e77a2cabac1fc455645bf1
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
-    also:
-    - source_id: s-33f44d3824838f26a4f0ac7be21e4b3479bdf44857b43ca504992ff523aab20b
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    provenance:
-      author: unknown
-      publisher: unknown
-      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
-- id: press-mentions-archive-2021-2024.2023-07-31-prime-investor
-  revision: 9911491ef92d8f3b70e63a875705547213c04d9b5f6dd2868d7f071ac1493bf7
-  order:
-  - id
-  - claim
-  - status
-  - provenance
-  - source
-  - also
-  - as_of
-  - checked
-  - verified_by
-  - external
-  - say_en
-  - say_ru
-  - supersedes
-  - origin
-  assertion:
-    claim: 'PRIME / RIA Novosti (1prime.ru), 2023-07-31 (archive date 2023-10-01), explainer "Investor: What is the Nature
-      of the Activity...": Denis Banchenko quoted as "investor, head of the international research group Advanced Scientific
-      Research Projects"; his advice includes "investing is always associated with risks and there is no guarantee of profit".'
-    status: stated
-    external: caveat
-    say_en: Quoted by the PRIME business agency in July 2023 in a general explainer on investing ("no guarantee of profit").
-    say_ru: Процитирован агентством «Прайм» в июле 2023 года в общем материале об инвестициях («гарантии прибыли нет»).
-  qualifiers:
-    as_of: '2023-07-31'
-    checked: '2026-11-21'
-  provenance:
-    origin: agent:2026-11-20
-    supersedes: null
-  measurement: {}
-  evidence:
-    source:
-      source_id: s-c66af6a0ffd0ef9059488395a5fb61acbff29442010220eb21535a210d816963
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
-    also:
-    - source_id: s-d3bc2b38b93f0dd86fe83ad0b5b7676efbeb1bd05cc24fa33079626da7bc251b
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
-  rank: null
-  repetitions: []
-  disputes: []
-  extensions:
-    provenance:
-      author: unknown
-      publisher: unknown
-      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
-- id: press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market
-  revision: b65f44537870659f66cd3909220a4c4479c193f745a1e1858b01450b11bca4a9
+  revision: 17574dca7193366abc9def3847fdb90e860e53f202c0b1e46c3cea6e0cd990b2
   order:
   - id
   - claim
@@ -789,56 +536,39 @@ statements:
   - origin
   - note
   assertion:
-    claim: 'Digest "Goods and Services on the Lucid Dream Market" (archive date 2023-09-22; live mirror at phasetoday.com,
-      the qje.su original returns 404): a third-party summary of the group''s market overview published in August 2023 in
-      Moscow Economic Journal; it lists drugs, herbs, cocoa, essential oils and diet items said to help lucidity and ends
-      with the disclaimer "The use of drugs or plant substances may have side effects and should be agreed upon with a doctor.
-      This article does not encourage independent experiments."'
+    claim: 'Interview "How to Learn Lucid Dreaming", published by Pravda.Ru on 2022-01-24 under the headline "Осознанные сновидения:
+      учёные рассказали о своём опасном открытии" (the archive title is the subtitle there; live 2026-12-25): a joint interview
+      of a specialist of the RAS sleep laboratory and Denis Banchenko "who are now working together on a fundamental scientific
+      research of consciousness". The specialist''s advice: keep a dream journal, do daytime reality checks, plan the dream,
+      wake after about 4.5 hours only on days when you can sleep in, "you should not practice such sleep interruptions frequently".
+      Banchenko adds that past a certain threshold the field "becomes dangerous".'
     status: stated
-    external: 'no'
-    say_en: The market-overview digest lists drugs, herbs, essential oils and diet items said to help lucidity and carries
-      its own medical disclaimer; never present them as advice.
-    say_ru: Дайджест обзора рынка перечисляет лекарства, травы, эфирные масла и продукты питания, которые якобы помогают осознанности,
-      и сам содержит медицинскую оговорку; не подавать как совет.
+    external: caveat
+    say_en: 'In a Pravda.Ru interview of 24 January 2022 a specialist of a Russian Academy of Sciences sleep laboratory gives
+      beginners advice on lucid dreaming: a dream journal, reality checks, a dream plan, and sleep interruption only rarely.'
+    say_ru: 'В интервью Pravda.Ru от 24 января 2022 года специалист лаборатории сна РАН даёт новичкам советы по осознанным
+      сновидениям: дневник снов, проверки реальности, план сна, прерывание сна — лишь изредка.'
   qualifiers:
-    as_of: '2023-09-22'
-    checked: '2026-12-21'
+    as_of: '2022-01-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market@2026-11-21
+    supersedes: press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld@2022-01-24
   measurement: {}
   evidence:
     source:
-      source_id: s-8e141d49489e6d0db56841dc578ccb678c64b7d4debce9caf0f8b72e0fc4c6bd
+      source_id: s-2f5f40adb3d727ad726f53bd5a10e93ea3bd88928d5221a036ea2b80bf8f1e59
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-d352888f50cbee4839cd0d491635fb68eca8748c592c6cdc38012332c0be4b1e
+    - source_id: s-2547e2937f1cccdb4ce145c2032451e3e71ad650fa252cc81ae7d43d9ddc595a
       relation: cited
-      support: partial
+      support: supports
       availability: available
-      inferred: null
-      level: LEVEL_U
-    - source_id: s-dc1a1036b2e7172a44ff2a0634ea0fefdb25523f3691f701b0a6c9b5220a22ce
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
-    - source_id: s-63785eeaeae06d7c0f88d26e23af38cd6a88a98bb1672585b87ab93fa538ff7f
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
-      level: LEVEL_U
-    - source_id: s-f65441b12fb51dd4c7faee28f5d7ef21a2d7b7060e7b24445d6c082d92ad5702
-      relation: cited
-      support: partial
-      availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -848,11 +578,578 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
-    note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:3-17 -> article.en.md:9-13 New version 2026-12-21 (round
-      4 narrowing): "only as market items" removed: the digest presents the items as said to help lucidity.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The outside original was found and is live (https://www.pravda.ru/mysterious/1677430-sni/),
+      so "self-hosted only, no original found" is removed; pointer article.en.md:15-44 -> 19-48; the card line meta.yaml:11,
+      which says nothing was found, is replaced by the publisher page.'
+- id: press-mentions-archive-2021-2024.2022-03-22-rzd-partner-facepay
+  revision: 05920afc6696f26da9ed6dbd496eb617281a57dffe993dd9e20f3ae700625289
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - as_of
+  - checked
+  - verified_by
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - also
+  - note
+  assertion:
+    claim: 'RZD-Partner (rzd-partner.ru), 2022-03-22, "Chipping Postponed: Moscow Metro Switches to FacePay": Denis Banchenko
+      quoted as "high-tech expert" on NXP Mifare chips and FacePay privacy; metadata only, live 2026-07-10.'
+    status: proven
+    external: caveat
+    say_en: RZD-Partner quoted Denis Banchenko as a high-tech expert on Moscow metro card chips and the FacePay face-recognition
+      payment system (March 2022).
+    say_ru: '«РЖД-Партнёр» процитировал Дениса Банченко как эксперта в области высоких технологий: о чипах для карт московского
+      метро и системе оплаты по лицу FacePay (март 2022).'
+  qualifiers:
+    as_of: '2026-07-10'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:2026-11-20
+    supersedes: press-mentions-archive-2021-2024.2022-03-22-rzd-partner-facepay@2026-07-10
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-59315bd1289d038e7a84793428c8c435df530534125722a28be9b40b601e13d8
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-cce70b0f445624d22ff0a6533a5e5a3f6b6b5268fe8cef13a54dbf714e79d9a8
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotes now name the person quoted and use the outlet''s own description ("high-tech
+      expert"); pointer meta.yaml:11 → meta.yaml:3-11 (title, date, outlet), README.md:10 added for "metadata only".'
+- id: press-mentions-archive-2021-2024.2022-09-23-btc-nft
+  revision: e397764630d9165e99a01a986d710753f6ded4c3861dc848651a550a90abd70a
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - verified_by
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: 'Item "Return of BTC. Will NFTs and Cryptocurrency Get a ''Second'' Wind in Russia?", published on 2022-09-23 by
+      AiF Samara (samara.aif.ru; original found and opened on 2026-12-25; quotations here follow the ASRP machine translation):
+      Denis Banchenko as "inventor and software engineer" explains NFTs; he says "I would not recommend beginners to enter
+      this market at the present time" (in the Russian original: beginning investors) and that crypto payments are "beneficial
+      because such transactions are difficult to record by tax authorities". The text ends with an "AiF Reference" box.'
+    status: stated
+    external: 'no'
+    say_en: 'Not for citing: crypto commentary, including a remark on tax visibility.'
+    say_ru: 'Не для цитирования: комментарий о криптовалютах, включая реплику о налоговой видимости.'
+  qualifiers:
+    as_of: '2022-09-23'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:2026-11-20
+    supersedes: press-mentions-archive-2021-2024.2022-09-23-btc-nft@2022-09-23
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-a6bac2d3549c26a31ab93fc9ce166838d2f833c8ff03b78c3ef6d1f11af7ba9d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-99f5f482057183f65ee50744b174f657295a931abf79ad786510d819d13db0d0
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "no outside original found" was replaced, because the original was found on the AiF Samara
+      site (published 23 September 2022, last modified 26 September 2022); the archived Russian text matches it except for
+      small wording in one heading and one sentence of the reference box. The source reference now covers the whole text (lines
+      1-49), and the reference to the archive record that says "not found" was removed as out of date.'
+- id: press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god
+  revision: 54adfd081b2104da2222acd0742056fbfa16831c286991bca6f1175319adfce8
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - as_of
+  - checked
+  - verified_by
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - also
+  - note
+  assertion:
+    claim: 'AiF Samara, 2023-02-08, "The Word of God on a Smartphone. Will IT Help Believers Get Closer to the Church?": Denis
+      Banchenko quoted as a "researcher" testing ChatGPT, on AI in religion; metadata only, live 2026-07-10.'
+    status: proven
+    external: caveat
+    say_en: AiF Samara quoted Denis Banchenko as a researcher testing ChatGPT, in an article on technology and religion (February
+      2023).
+    say_ru: «АиФ-Самара» процитировала Дениса Банченко как исследователя, тестирующего ChatGPT, в статье о технологиях и религии
+      (февраль 2023).
+  qualifiers:
+    as_of: '2026-07-10'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:2026-11-20
+    supersedes: press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god@2026-07-10
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-bb38f6a460d041b3f4b557039e346f5b6fce6868e01a3c738700926d849573c7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-a3b2bec4e881a860be805006cbb50269311c793926d92f2b86bef54238d1e503
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f3e1dd826b1d7d9bd5bbb3d111813f2db905fb472a0a1c2a35c91005f70e1ea5
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The newspaper calls him "исследователь" (researcher) who tests ChatGPT; "AI researcher"
+      was the archive card''s wording, not the outlet''s. The quotes now name the person; title given in full; pointer meta.yaml:11
+      → meta.yaml:3-11, original article and README.md:10 added.'
+- id: press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day
+  revision: 355f5f61f4a5eaa9545fffd9bb5effea9e554dcba39d8cd4e487ddd7fedb896e
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - verified_by
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: 'SeverPost (severpost.ru), 2023-04-27, "Expert Reveals What Helps to Fall Asleep on a Polar Day": short news item
+      quoting Denis Banchenko as "independent researcher, psychokinetician, head of an international research group" recommending
+      red lamps to imitate sunset; live 2026-07-10.'
+    status: stated
+    external: caveat
+    say_en: 'In April 2023 SeverPost quoted Denis Banchenko, head of the research group Advanced Scientific Research Projects,
+      on sleeping during the polar day: he recommended red lamps to imitate sunset. The item cites no study for this.'
+    say_ru: 'В апреле 2023 года «СеверПост» процитировал Дениса Банченко, руководителя научно-исследовательской группы Advanced
+      Scientific Research Projects, о сне в полярный день: он советовал красные лампы, чтобы имитировать закат. На исследования
+      заметка при этом не ссылается.'
+  qualifiers:
+    as_of: '2023-04-27'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:2026-11-20
+    supersedes: press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day@2023-04-27
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-be17657623c7cb05bb7645696b2739b66cc352a40bb8b0470bbbf588e596a1f8
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-1c4fc6e68f7630657351ca1a83b51b6908ac7f84fe3f02ce589c7135bc1332f1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-05f431747388c061170a2f2d031bbdbfa76b9e1033c3362cef1d1df749ca2b85
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer article.en.md:3-7 -> 3-11 (the red-lamp quote is at line 11); "(found manually)"
+      removed, the card does not say it; both quotes now name the speaker and mark the advice as his; publisher page added.'
+- id: press-mentions-archive-2021-2024.2023-05-17-mospravda-iq
+  revision: adc54bf4d4310e01498276169cb6d261d07959c1d99692e98532cdc02f9614e4
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - verified_by
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: 'Moskovskaya Pravda, 2023-05-17, "Why is the IQ Level Decreasing?": Denis Banchenko quoted as "writer, inventor,
+      and entrepreneur" among five experts; he attributes to University of Erlangen researchers a claim that two weeks of
+      idle holiday reduce IQ "by 20 points" and, after citing psychologist Richard Lynn on a fall of almost 3 points from
+      1950 to 2014, says that if the process continues at the current rate the IQ of humanity will drop below 84 by 2110.
+      The article names no publication for these figures. It notes that each expert seems "right in their own way".'
+    status: stated
+    external: 'no'
+    say_en: 'Not for citing: popular IQ-decline figures that the article attributes to scientists without naming a publication.'
+    say_ru: 'Не для цитирования: популярные цифры о падении IQ, которые статья приписывает учёным, не называя публикаций.'
+  qualifiers:
+    as_of: '2023-05-17'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:2026-11-20
+    supersedes: press-mentions-archive-2021-2024.2023-05-17-mospravda-iq@2023-05-17
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-c38940bedcfd90627e39ef6ec359cba3b8b319738c4fef9cd01ad66d8c109562
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-9927e9d38295bf066b854bbb0118d07c6f9e6b224cbb8446fb00557f84d3df4f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3a186963d7863fda20ea8bac7dfa27b6fd47e2d9310e7330b34af1f802a921c7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-fb2c84533d5435c146d012ac24752437f4e751e413ad88c96268d06d56d209d2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The 2110 figure is conditional ("if the process continues at the current rate") and both
+      figures are attributed (Richard Lynn; University of Erlangen) but without a publication, so "without sources" was inexact;
+      pointer article.en.md:21-27 → 25-31, lines 13-37 (five experts) and 41 (closing remark) added, meta.yaml:11 → 3-11.'
+- id: press-mentions-archive-2021-2024.2023-07-18-prime-exchange
+  revision: d8552982bde06343a0802d916a0c3cac094c2064a07d0af36701a28659f0aa72
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - verified_by
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: 'PRIME / RIA Novosti (1prime.ru), 2023-07-18 (archive date 2023-08-18), explainer "Exchange: What Is It...": Denis
+      Banchenko, "head of the international research group ASRP", is one of seven quoted experts and lists trading instruments,
+      indices and risks ("risk of capital loss").'
+    status: stated
+    external: caveat
+    say_en: Denis Banchenko was quoted by the PRIME business agency in July 2023 as head of the ASRP research group in a general
+      explainer on exchanges.
+    say_ru: Денис Банченко процитирован агентством «Прайм» в июле 2023 года как руководитель исследовательской группы ASRP
+      в общем материале о биржах.
+  qualifiers:
+    as_of: '2023-07-18'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:2026-11-20
+    supersedes: press-mentions-archive-2021-2024.2023-07-18-prime-exchange@2023-07-18
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-c99288ea1311a30c32c59d44605c2dc2e36dd1b5809ac6b2d50a41ed58aa6a48
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-52afe1fc48b379dacd7c01810fb60d5f68b1183263cfebd1ce0038cd1d4b6b5a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c57acc0f8df65a8d502b50dd34cd673a285368a7f1225184ea2f6041c174325a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-440fc0784ba61180962cc3da6f49eeeaac02b7d729db38f5b47b9c01b3b21b18
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-dde7b8f9716baebb9ecb13bcaa5eaa18fc7cfce6706ae43187bcb3de4e1960a0
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer article.en.md:67-99 -> 71-106 (the risks are at lines 101-106); lines with the
+      other six experts, the archive date and the publisher page added; both quotes now name the person quoted.'
+- id: press-mentions-archive-2021-2024.2023-07-31-prime-investor
+  revision: aba43c45157277ef67dfb9a35b4f146d9e5f6396205f56df311fc3f1450d5c3c
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - verified_by
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: 'PRIME / RIA Novosti (1prime.ru), 2023-07-31 (archive date 2023-10-01), explainer "Investor: What is the Nature
+      of the Activity...": Denis Banchenko quoted as "investor, head of the international research group Advanced Scientific
+      Research Projects"; his advice includes "investing is always associated with risks and there is no guarantee of profit".'
+    status: stated
+    external: caveat
+    say_en: 'In July 2023 the PRIME business agency quoted Denis Banchenko in a general explainer on investing: "there is
+      no guarantee of profit" (translated from Russian).'
+    say_ru: 'В июле 2023 года агентство «Прайм» процитировало Дениса Банченко в общем материале об инвестициях: «нет гарантии
+      получения прибыли».'
+  qualifiers:
+    as_of: '2023-07-31'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:2026-11-20
+    supersedes: press-mentions-archive-2021-2024.2023-07-31-prime-investor@2023-07-31
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-890572da35f34ab947c8d8ddddfaa9d058b6dd0278794eb383120cdff9ae4482
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-927b7ed5508bd0876ec80008369cd1bb604acfebae32bb139470d73a78066b3e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d3bc2b38b93f0dd86fe83ad0b5b7676efbeb1bd05cc24fa33079626da7bc251b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say lines now name who is quoted, and the Russian quotation is the literal wording of the
+      original («гарантии прибыли нет» → «нет гарантии получения прибыли»); pointer article.en.md:97-183 → :101-187; meta.yaml:3-7
+      added for the title, archive date and outlet.'
+- id: press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market
+  revision: a8bdf14157e2c2bdc26246d8b5903435b5fda22c2afb84c26a9e26e1b848d106
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - verified_by
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: 'Digest "Goods and Services on the Lucid Dream Market", published on 2023-09-22 by Phase Today (phasetoday.com;
+      original page opened on 2026-12-25): a third-party summary of the group''s market overview published in August 2023
+      in Moscow Economic Journal (the qje.su link in the digest leads to that journal paper, not to the digest; on 2026-12-25
+      it returned 404, and an archived copy of 2023-12-13 opens). The digest lists drugs, herbs, cocoa (as a hypothesis),
+      essential oils and diet items said to help lucidity, dream recall or sleep, and ends with the disclaimer "The use of
+      drugs or plant substances may have side effects and should be agreed upon with a doctor. This article does not encourage
+      independent experiments."'
+    status: stated
+    external: 'no'
+    say_en: The market-overview digest lists drugs, herbs, essential oils and diet items said to help lucidity, dream recall
+      or sleep and carries its own medical disclaimer; never present them as advice.
+    say_ru: Дайджест обзора рынка перечисляет лекарства, травы, эфирные масла и продукты питания, которые якобы помогают осознанности,
+      запоминанию снов или сну, и сам содержит медицинскую оговорку; не подавать как совет.
+  qualifiers:
+    as_of: '2023-09-22'
+    checked: '2026-12-25'
+  provenance:
+    origin: agent:2026-11-20
+    supersedes: press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market@2023-09-22
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-8e141d49489e6d0db56841dc578ccb678c64b7d4debce9caf0f8b72e0fc4c6bd
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-9eecaa3552913d9125603f45b50cecd4dc08e1f2a97a0257bfbc71221d3f50cf
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d352888f50cbee4839cd0d491635fb68eca8748c592c6cdc38012332c0be4b1e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-dc1a1036b2e7172a44ff2a0634ea0fefdb25523f3691f701b0a6c9b5220a22ce
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-63785eeaeae06d7c0f88d26e23af38cd6a88a98bb1672585b87ab93fa538ff7f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f2de713deaec1c96302fad51a3d375cef0d65e6621b3d0e674314bb5cf957432
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-95a2b1e9cb70ccc1c10c560c774aafce8fe1565a960c9a9d53ef7590e23e9a39
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: unknown
+      publisher: unknown
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Phasetoday.com is the page of the digest itself, not a mirror, and the qje.su address belongs
+      to the journal paper that the digest summarises (doi 10.55186/2413046X_2023_8_8_414), so the archive record that says
+      otherwise is no longer cited. "Said to help lucidity" became "said to help lucidity, dream recall or sleep", and cocoa
+      is marked as a hypothesis, because the digest says so.'
 - id: press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code
-  revision: 63b9767279cbbd1b4caa129f86183af73ac0bee815a0d677529c0d65521f4e64
+  revision: 2ab6c7ed5f8ca3b45a6aac13c042278ede6f7f8ce81cf557467ae82fb9094105
   order:
   - id
   - claim
@@ -872,19 +1169,20 @@ statements:
   assertion:
     claim: 'tproger.ru, 2023-10-02, "Dream and Code: How Vivid Dreams Inspire Programmers", by ASRP''s CTO: says that in the
       "Banchenko''s Algorithm" study programmers "were among the leaders", entering lucid dreams more often than other professions
-      with more vivid and longer dreams. This occupational result needs checking against the paper before reuse.'
+      with more vivid and longer dreams. No result by profession was found in the text of the paper (checked 2026-12-25);
+      it says only that the 18 volunteers were of different professions.'
     status: stated
     external: 'no'
-    say_en: A 2023 guest article says programmers led the lucid-dream induction study by profession; unverified against the
-      paper.
-    say_ru: Гостевая статья 2023 года говорит, что программисты лидировали в исследовании индукции осознанных снов; по статье
-      не проверено.
+    say_en: A 2023 guest article says programmers were among the leaders by profession in the lucid-dream induction study;
+      no result by profession was found in the paper's text (checked 2026-12-25).
+    say_ru: Гостевая статья 2023 года говорит, что программисты оказались среди лидеров по профессиям в исследовании индукции
+      осознанных снов; в тексте самой научной статьи результатов по профессиям не найдено (проверено 25.12.2026).
   qualifiers:
     as_of: '2023-10-02'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code@2023-09-02
+    supersedes: press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code@2023-10-02
   measurement: {}
   evidence:
     source:
@@ -892,20 +1190,26 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-205419959b0a42ef7ef3d973d051e25ef82f15478142986d9249ca6d06c9b656
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-9b4fd22c2eab02c4f4653cb5359340c9078fb67e09e90f33c00db98141d29289
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-30c05a0e94f66bd316ee512a40389827bf1f35b5b86c6d146b9bd22f4ec90c8e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -915,11 +1219,12 @@ statements:
       author: Капустин Михаил
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Date corrected 2026-12-24: the page itself gives datePublished 2023-10-02; the press archive had 2023-09-02. The
-      id keeps the old date.'
+      id keeps the old date. New version 2026-12-25: "led" / «лидировали» -> "among the leaders" / «среди лидеров», as in
+      the article; the paper was checked and its text has no result by profession; the paper added as a reference.'
 - id: press-mentions-archive-2021-2024.2023-09-03-tproger-4-technologies
-  revision: 5dae87036bf963453622f969d6ce58935b8bb4439a0ad0744fbb2aaaa5fc3197
+  revision: f7f2b19b2cca10ca301403d1f03c05cb92a52313a4c9aaa1e529eedb817b8860
   order:
   - id
   - claim
@@ -935,37 +1240,53 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: tproger.ru, 2023-09-03, "4 Future Technologies That Will Change the World", by ASRP's CTO (AI, quantum computing,
+    claim: tproger.ru, 2023-10-03, "4 Future Technologies That Will Change the World", by ASRP's CTO (AI, quantum computing,
       quantum communications, neurointerfaces); it quotes a neurologist calling "an article from a British journal describing
       the Banchenko algorithm" proof of lifelong neuroplasticity, and says eavesdropping on quantum-protected messages "is
       impossible".
     status: stated
     external: 'no'
-    say_en: 'Not for citing: the induction paper is not proof of neuroplasticity, and "a British journal" overstates the venue.'
-    say_ru: 'Не для цитирования: статья об индукции — не доказательство нейропластичности, а «британский журнал» преувеличивает
-      статус площадки.'
+    say_en: 'Not for citing: a neurologist quoted in the article calls the induction paper proof of lifelong neuroplasticity,
+      but the paper reports no test of neuroplasticity: the word is not in its text, and new connections in the brain appear
+      there only as a hypothesis about walking backwards (checked 2026-12-25).'
+    say_ru: 'Не для цитирования: невролог, которого цитирует статья, называет работу об индукции доказательством нейропластичности
+      на протяжении всей жизни, но проверки нейропластичности в самой работе нет: этого слова в её тексте нет, а новые связи
+      в мозге упомянуты только как гипотеза о ходьбе спиной вперёд (проверено 25.12.2026).'
   qualifiers:
-    as_of: '2023-09-03'
-    checked: '2026-11-21'
+    as_of: '2023-10-03'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-mentions-archive-2021-2024.2023-09-03-tproger-4-technologies@2023-09-03
   measurement: {}
   evidence:
     source:
-      source_id: s-b16da25ecb1da0ac70f1f4569f679bb5f89c4f35ad2015e0b1e37c4285847698
+      source_id: s-a22dc9d89021052ad0531dcd766e96025fbc2a81b8523d6f76667a5dfabc069b
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-1a2a4f1887cf3966bca0ba3dc3c786bc619b316a0bb9bc29b1acc45d5b8e10cd
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f2c03e0eb3c1ccf35907287b5a77df2d9a1ff9c16b62c3f1ff424a3a5f8e7d14
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-30c05a0e94f66bd316ee512a40389827bf1f35b5b86c6d146b9bd22f4ec90c8e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -975,9 +1296,12 @@ statements:
       author: Капустин Михаил
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Date 2023-09-03 -> 2023-10-03 by the publisher page (the archive card has the month wrong;
+      the id keeps the old date); pointer article.en.md:5-29 -> 9-33; the remark that "a British journal" overstates the venue
+      is removed: the publisher gives a London address and registration in England & Wales.'
 - id: press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project
-  revision: 4aaa6285f669f2482bf81c1a39c98a08640baf5e06e7d54c621cb862f63497db
+  revision: a1f4ee578361d291b712c661ae3e7c48a94c62013353c35684e4bb7098b5bd84
   order:
   - id
   - claim
@@ -992,11 +1316,14 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: 'tproger.ru, 2023-09-05, "From Pet Project to Scientific Research", by ASRP''s CTO: tells the dream-synchronisation
-      study as a pet project that became research; states "The first non-directional hypothesis was confirmed - dreams were
-      indeed synchronized between participants, including cases of lucid dreams" and that the AI model "demonstrated a statistically
-      significant increase in accuracy"; links the preprint at osf.io/bkfhx.'
+    claim: 'tproger.ru, 2023-10-05 (date on the publisher''s page; the press archive card says 2023-09-05), "From Pet Project
+      to Scientific Research", by ASRP''s CTO: tells the dream-synchronisation study as a pet project that became research;
+      states "The first non-directional hypothesis was confirmed – dreams were indeed synchronized between participants, including
+      cases of lucid dreams" and that the AI model "demonstrated a statistically significant increase in accuracy"; links
+      the OSF registration osf.io/bkfhx (registered 2023-09-01).'
     status: stated
     external: 'no'
     say_en: The 2023 guest article states the synchronisation hypotheses as confirmed; a later digest notes lucid dreams did
@@ -1004,19 +1331,38 @@ statements:
     say_ru: Гостевая статья 2023 года подаёт гипотезы синхронизации как подтверждённые; более поздний дайджест отмечает, что
       осознанных снов больше не стало и рецензирования не было. Использовать осторожную формулировку.
   qualifiers:
-    as_of: '2023-09-05'
-    checked: '2026-11-21'
+    as_of: '2023-10-05'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project@2023-09-05
   measurement: {}
   evidence:
     source:
       source_id: s-904d174369de79bd1701a9011988d3bda8f24b3117fbe5d40ce8c7bf269ef8f4
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-2e20340a5237b9096322568f96bfa0ecb925cba1477bbe1954d4c0d2792ca2b1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-53d2a3755e84fc75b71b6197a18e4c88c757c56fec1c05533a7f8dc5a8b49a0d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a24c07f8d2577c23537fced6d6f89c0da8b3ddd26d6490b9ec3389fe953abdca
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1026,9 +1372,11 @@ statements:
       author: Капустин Михаил
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Publication date 2023-09-05 -> 2023-10-05 by the publisher''s page; osf.io/bkfhx is an
+      OSF registration, not a preprint; references added for the page, the registration and the later digest named in say_*.'
 - id: press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases
-  revision: f78385a9abe8a9bfe7b1eb06175f638e67742184c204cc93fb2fb7293f1a312f
+  revision: 553f091a38c5ac0928f5e00fc479617b5b44d0db51a1a268362cfb134cab96a5
   order:
   - id
   - claim
@@ -1046,54 +1394,49 @@ statements:
   - origin
   - note
   assertion:
-    claim: 'get-investor.ru, 2023-09-15, "Two Real Cases of Unsuccessful Investment Searches", co-authored by Denis Banchenko:
-      a first-person account of two failed attempts to fund the Body Food System nutrition concept (word of mouth; then a
-      Finnish startup studio), with a registered "vision document".'
+    claim: get-investor.ru, 2023-09-15, "Two Real Cases of Unsuccessful Investment Searches", co-authored by Denis Banchenko.
+      The first case is a first-person account of two failed attempts to fund the Body Food System nutrition concept (word
+      of mouth; then a Finnish startup studio), with a registered "vision document"; the second case is about another, unnamed
+      startup.
     status: stated
     external: 'no'
-    say_en: A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party
-      statements stay internal.
+    say_en: A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and statements
+      about third parties stay internal.
     say_ru: Гостевая статья 2023 года открыто рассказывает о двух неудачных попытках найти инвестиции для проекта питания;
       деньги и слова о третьих лицах — внутреннее.
   qualifiers:
     as_of: '2023-09-15'
-    checked: '2026-12-21'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases@2023-09-15
   measurement: {}
   evidence:
     source:
-      source_id: s-74e6ae16c28917c6cb0649af8ae3dfdcb9140224f88b01515d27732627bf2141
+      source_id: s-fcb2968bac1dde676307029777a00689db879b15e83b66734ef8df18ee97c945
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-b03daa6419202f6d4de719e84096bdf57407f98d1b353573fef50ff9ce78737a
+    - source_id: s-997e1e2b4a299727816f632a609cb386a7d9bebd00aff317cd0b4b040168a029
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
-      level: LEVEL_U
-    - source_id: s-4f46d5d2995d9c7c05ca897dae8980aed45f8d8f35446ffd66417c2a2e355560
-      relation: cited
-      support: supports
-      availability: available
-      inferred: null
-      level: LEVEL_U
-    - source_id: s-2d7bb13023edd12400dd4b4792cf5760edb56358ec0d2e51f6de5be8fbe1fadd
-      relation: cited
-      support: supports
-      availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-ec728afdcd2c62d93b958abdfeb45a3d8aa478ad610dfb0baa349f1277fe6ae3
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d21874c54755d02f108a35f82099bd3ba44c483f02baf6d9161b725f19f2fdc9
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1103,10 +1446,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
-    note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:20-34 -> article.en.md:19'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Both Body Food System attempts are only the first of the article''s two cases, the second
+      is about another startup; the source pointer is now article.en.md:28-38 (line 19, given on 2026-12-21, is only a heading),
+      with line 42 for the second case; archived copy of the publisher page added. New version 2026-12-26: Say_en brought
+      in line with say_ru: statements about third parties.'
 - id: press-mentions-archive-2021-2024.2024-01-10-postnews-sleep
-  revision: 21221aa14c1c8ba1f6881027a7ec389a244fd773e8d8482241ea06728c1031b0
+  revision: 795b99b66d0d2086dbf986214ea82b9b0a1dadd0ec6c625ca4ebfc31b3de6bb9
   order:
   - id
   - claim
@@ -1122,37 +1468,48 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'postnews.ru, "How Sleep Quality Affects Health" (archive date 2024-01-10; PROBABLE match, no date on the page):
-      Denis Banchenko quoted as head of the research group; cites a cold-virus study of 153 volunteers (those sleeping under
-      7 hours had 2.9 times the risk of a cold versus 8 hours or more) and a "less than 5 hours raises hypertension risk by
-      60%" figure, and attributes sleep-deprivation findings to "a study conducted recently by our team".'
+    claim: 'Archived text "How Sleep Quality Affects Health" (archive date 2024-01-10; the archive attributes it to postnews.ru,
+      but the linked page https://postnews.ru/a/28162 is a different article published 2024-03-18, and no outside original
+      of this text was found as of 2026-12-25): Denis Banchenko is quoted as head of the research group. The text cites, as
+      other research, a cold-virus study of 153 volunteers (those sleeping under 7 hours had 2.9 times the risk of a cold
+      versus more than 8 hours; the description matches Cohen et al. 2009) and a "less than 5 hours raises hypertension risk
+      by 60%" figure, and quotes Banchenko attributing sleep-deprivation findings to "a study conducted recently by our team",
+      which it does not identify.'
     status: stated
     external: 'no'
-    say_en: The 153-volunteer cold study is Cohen et al. 2009 (third party), not an ASRP study; the article blurs this.
-    say_ru: Исследование 153 добровольцев о простуде — это Cohen et al. 2009 (стороннее), а не исследование ASRP; статья это
-      смешивает.
+    say_en: The 153-volunteer cold study is Cohen et al. 2009 (third party), not an ASRP study; the article cites it as other
+      research.
+    say_ru: Исследование 153 добровольцев о простуде — это Cohen et al. 2009 (стороннее), а не исследование ASRP; статья приводит
+      его как другое исследование.
   qualifiers:
     as_of: '2024-01-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-mentions-archive-2021-2024.2024-01-10-postnews-sleep@2024-01-10
   measurement: {}
   evidence:
     source:
-      source_id: s-c2d60a7e739d022916edbe77235224d500836066a379c28b5b48561ead2c1bb5
+      source_id: s-bc05a9225cfa400c2ada699781d188c055d08d18ccbcce621bcc932b22d6ede6
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-649a8d4bc2d405ce1d303bef8ad944d75766ea8185f0dfc74aad615b701c90fd
+    - source_id: s-08f572c76296f3834065cfff5078dfd45883f4497dcf18c5ef585c5dae639a63
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-6efb2076fbaac27fcccd976ce28164fa7a20db6b857afcc024b0238e5c3e77ee
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1162,9 +1519,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The linked postnews.ru page is another article (published 2024-03-18), not a probable match
+      without a date; "8 hours or more" -> "more than 8 hours", as the text has it; "the article blurs this" removed, the
+      text presents the study as other research; pointer article.en.md:11-13 -> 3-17 (line 3 has the archive date and the
+      link); Cohen et al. 2009 added as a reference. The card line meta.yaml:11 ("probable match") removed from the references.'
 - id: press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest
-  revision: db99a1d6f60e52f10cde4fa1ba17cd268e210b3c082e692dfd72d90400fffe50
+  revision: dd8921bec02928da9cd0f422dec9b45f1b05c83337feab2d1f5275ecbd5f7c16
   order:
   - id
   - claim
@@ -1180,40 +1541,46 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'Digest "Will synchronizing brain biorhythms allow for entering a shared dream?" (archive date 2024-01-18, no outside
-      original found): a third-party-voiced summary of the OSF preprint osf.io/preprints/osf/mgpxn. It reports: group of at
-      least seven; topics discussed during the day appeared in dreams; "the number of dreams involving group members increased
-      by 2.5 times. However, the number of lucid dreams did not increase"; and it adds: "neither previous research on this
-      topic, nor this article (even not formatted according to scientific community rules) underwent peer review in scientific
-      journals. The author named a method by his own name, which currently has no confirmation."'
+    claim: 'Digest "Will synchronizing brain biorhythms allow for entering a shared dream?", published on 2024-01-18 by Phase
+      Today (phasetoday.com, a news site about lucid dreams; original found and opened on 2026-12-25; quotations here follow
+      the ASRP machine translation): a third-party-voiced summary of the OSF preprint osf.io/preprints/osf/mgpxn. It reports:
+      the authors proceeded from the idea that a group should consist of at least seven people; topics discussed during the
+      day appeared in dreams; "the number of dreams involving group members increased by 2.5 times. However, the number of
+      lucid dreams did not increase"; and it adds: "neither previous research on this topic, nor this article (even not formatted
+      according to scientific community rules) underwent peer review in scientific journals. The author named a method by
+      his own name, which currently has no confirmation."'
     status: stated
     external: caveat
-    say_en: 'An outside digest of the shared-dream preprint: daytime topics showed up in dreams and dreams featuring group
-      members rose 2.5 times; lucid dreams did not increase; not peer reviewed.'
-    say_ru: 'Сторонний дайджест препринта о совместных снах: дневные темы появлялись во снах, снов с участниками группы стало
-      в 2,5 раза больше; осознанных снов больше не стало; рецензирования не было.'
+    say_en: 'A digest published on 18 January 2024 by Phase Today (phasetoday.com), a news site about lucid dreams, retells
+      a preprint on shared dreams: according to the authors, daytime topics showed up in dreams and the number of dreams involving
+      group members rose 2.5 times, while the number of lucid dreams did not increase. The digest says that the article had
+      not been peer reviewed.'
+    say_ru: 'Дайджест новостного сайта об осознанных снах Phase Today (phasetoday.com) от 18 января 2024 года пересказывает
+      препринт о совместных снах: по словам авторов, дневные темы появлялись во снах, а снов с участием членов группы стало
+      в 2,5 раза больше; число осознанных снов не увеличилось. В дайджесте сказано, что статья не проходила рецензирования.'
   qualifiers:
     as_of: '2024-01-18'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest@2024-01-18
   measurement: {}
   evidence:
     source:
-      source_id: s-828dd24620fb31e88d9e61ce18f2e61451e904d7fd31f1c646eb3cf59310ab82
+      source_id: s-7f364238b8d96e2862296b81e3599f728dbfac8e2587d8c8e9c3d7558aefb9d2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-3c20f67d84e5ed138116138f68d9494f5369457bc48b3d949bd60b85b8c628a0
+    - source_id: s-0a361c7cdf918621885d530f07fc6355e6d8e4cf9515d6b813f188953a34bfc3
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1223,9 +1590,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The original was found at Phase Today (18 January 2024), so "no outside original found"
+      was removed and the outlet is named; the results are attributed to the authors, "at least seven" is given as their starting
+      idea about group size, and the lack of peer review is given as the digest''s own statement (a journal version, doi 10.33140/iimj.02.01.06,
+      is dated 29 January 2024, after the digest). The source reference now covers the whole text (lines 1-17).'
 - id: press-mentions-archive-2021-2024.live-count-by-reading
-  revision: af36f20e5298fb3d9986a6e2ed741b2cfda687545650a7b67c9f71efbdc6abf6
+  revision: d41c9a6264c59e8cc363ff7bea48bdbe92237a16f3a5decd343616a8e604b3f6
   order:
   - id
   - claim
@@ -1241,19 +1612,24 @@ statements:
   - supersedes
   - origin
   - note
+  - also
   assertion:
-    claim: 'Of the 28 opened items: 23 have an outside URL marked live on 2026-07-10 (two of them only as PROBABLE matches:
-      postnews.ru and the 2022-01-18 announcement), and 5 have no outside original (insomnia explainer 2023-02-28; "How to
-      Learn Lucid Dreaming" 2022-01-24; BTC/NFT 2022-09-23; shared-dream digest 2024-01-18; the Moscow Economic Journal page
-      itself, replaced by a phasetoday.com mirror). Liveness was not re-checked on 2026-11-20.'
+    claim: 'Of the 29 items of the original press archive (2021–2024), 24 are marked live as of 2026-07-10 and 5 as not found
+      by web search. Two of the 24 are only probable matches, not confirmed by text (postnews.ru and the 2022-01-18 announcement),
+      and one, a digest of a Moscow Economic Journal paper, is live at phasetoday.com, not at the journal''s address. Not
+      found: "Nutrition Based on Genetic Code" (2021-10-07), "How to Learn Lucid Dreaming" (2022-01-24), the BTC/NFT article
+      (2022-09-23), the insomnia explainer (2023-02-28) and the shared-dream article (2024-01-18). Two of the five were found
+      later, on 2026-12-25: the BTC/NFT article on samara.aif.ru and the shared-dream article on phasetoday.com (see the facts
+      on these two items).'
     status: stated
     external: caveat
-    say_en: About two dozen press items had a live outside URL in July 2026; re-check each link before citing it on a page.
-    say_ru: Около двух десятков материалов прессы имели живую внешнюю ссылку в июле 2026 года; перед цитированием каждую ссылку
-      проверить заново.
+    say_en: Of the 29 items of the original press archive, 24 were marked as having a live outside URL in July 2026; re-check
+      each link before citing it on a page.
+    say_ru: Из 29 материалов исходного архива прессы 24 были отмечены как имеющие живую внешнюю ссылку в июле 2026 года; перед
+      цитированием каждую ссылку проверить заново.
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-12-24'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
     supersedes: press-mentions-archive-2021-2024.live-count-by-reading@2026-07-10
@@ -1264,6 +1640,49 @@ statements:
       relation: cited
       support: partial
       availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-80c7318e1c3c7a5425e93b7f1b70d279168f560b50a27074cba1c2c53e9703c3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4f7da401f406104143f8374d92f0923648a7c418be0e642a080c81a109abfb3a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-63785eeaeae06d7c0f88d26e23af38cd6a88a98bb1672585b87ab93fa538ff7f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-120895dbfb13fd2b2c536f580914839b706055db374d42e65e30a2ce8b622ee7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-f2de713deaec1c96302fad51a3d375cef0d65e6621b3d0e674314bb5cf957432
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-99f5f482057183f65ee50744b174f657295a931abf79ad786510d819d13db0d0
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-0a361c7cdf918621885d530f07fc6355e6d8e4cf9515d6b813f188953a34bfc3
+      relation: cited
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -1274,9 +1693,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:fullcheck-2026-12-24
-    note: 'New version 2026-12-24: pointer moved: the old line is a navigation bar. The archive counts 24 of 29 live, this
-      fact 23 of the 28 opened.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The count now follows the archive, 24 live and 5 not found of 29. The earlier 23 of 28
+      was this memory''s own reading: it left out the item on nutrition and genetic code and counted the digest of the Moscow
+      Economic Journal paper as having no live original, although phasetoday.com is the page of the digest itself. Two of
+      the five items not found in July 2026 were found on 2026-12-25. New version 2026-12-26: Say_en and say_ru give the count
+      of the claim, 24 of 29, in place of "about two dozen".'
 - id: press-mentions-archive-2021-2024.2023-02-28-insomnia-not-found
   revision: 9c2c228dd7859545408ca36be086d1841ffad998c6169737ea2a3ec0ed550561
   order:
@@ -1325,4 +1747,4 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 1256635682081421d2c65dab8a4433def2c983bbde55e161158626ebf34918a1
+checksum: 9f7d52e00c13bd8e4dda3ce70b9e630cb50ddee4778ecaee32e3599676ad5001

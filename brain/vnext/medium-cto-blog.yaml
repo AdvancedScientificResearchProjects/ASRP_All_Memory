@@ -11,7 +11,7 @@ sources:
   s-5b9c73bfed5828915f87b2180db9762f636b84378af195154fe4b4a5de071e1e: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/57982c1c28008206514e5e29b854a32ed0cbf636/brain/entities.yaml#L1364-L1371
 statements:
 - id: medium-cto-blog.current-status
-  revision: 4c937c1adf087427878729322490c800f6b852c752d0cfd22c2bff9596133963
+  revision: 501496258caaf970d46051fc6265deda58038fe89c33781a58bdd7a39ae9ad3b
   order:
   - id
   - claim
@@ -24,18 +24,22 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: 'Activity not established: the public memory records no address for this blog.'
     status: open
     external: caveat
-    say_en: 'Activity not established: the public memory records no address for this blog.'
-    say_ru: 'Активность не установлена: адрес этого блога в публичной памяти не записан.'
+    say_en: 'Activity of the ASRP CTO''s engineering blog on Medium is not established: as of 24 December 2026, the public
+      ASRP memory records no address for it.'
+    say_ru: 'Активность инженерного блога CTO ASRP на Medium не установлена: по состоянию на 24 декабря 2026 года его адрес
+      в публичной памяти ASRP не записан.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: medium-cto-blog.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -43,10 +47,13 @@ statements:
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: b62083f0a7db437de5615c4106c519b9606e16d2fd98c1999965ed00529b7fc8
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The say lines now name the blog and the date of the check (before: "this blog", no date);
+      the claim is unchanged.'
+checksum: 0c65e1143bb7ff2b8053a229b555cce3aedc7e5f17b986c91884e89f293ef0e5

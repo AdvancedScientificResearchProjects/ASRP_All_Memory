@@ -12,51 +12,92 @@ sources:
   s-d19a7bc493f9a8f1e2d514e72d1589e0e0b73067342855bd741a502ef1642d5e: sources/press/press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/meta.yaml:15
   s-cfb4f500f707d48dd226a9313008994bf39e011f43d5f3ba9ef3ab77af737aa8: sources/press/press-mentions/asrpmedia-lucid-dreaming-induction-video/meta.yaml:5
   s-60505db7036a22e8ba1e4cff1a370fea05b11f797263f930e1afa2a57e6c2ee0: sources/press/press-mentions/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets/meta.yaml:14
+  s-59bee304ada7ba8d0dd1cdb4c314d80ea42b8836f2990fe42c619faf9cc61930: sources/knowledge/media-documents/documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/meta.yaml:17
+  s-7c009f1964dd53030ba0c486a7f63b970c0cb941a7b8c3ec4dc85590d443628b: sources/knowledge/media-documents/documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/meta.yaml:24-28
+  s-2f2e39a894cc1087b6234a39fa63de5b9da2499d7fd2186047d168bd9ca7695a: sources/knowledge/media-documents/documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/meta.yaml:38
   s-813fe9ca486b323097b7375580d134cc30bd987df2cb21e3c3d89eb97c65271e: sources/knowledge/media-documents/documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/meta.yaml:9
   s-55f099b5ca0adc7b1b96284c246b86721414da1998c6b1a3adcf5e80606d35be: sources/knowledge/media-documents/documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/meta.yaml:15
   s-9e095e44cabe0efb5919af8e7739b1c9a3a3247c28a5f3d1898485b1d0e3faa5: sources/knowledge/media-documents/documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/meta.yaml:18
+  s-ae23ee26745ffa5a2e136dd302a7793ce6dc13d0e842d650de51d936083f973f: sources/knowledge/media-documents/documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/meta.yaml:23
   s-186192a402d5b4baa7fea71d753173daedad298e5bef0cd1d5b055ecf24cbe91: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:27
   s-1f25cabcd9e061923af9f1516e3fe92734941b3b068ab20985f5307991ddde90: sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
   s-62f8d19567cd71459c215525f886a9d1668c358ce61e21aa7a0e7557a71bd90a: sources/knowledge/media-documents/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml:11
   s-3b6a96bea46960a6795be2549f518a5916f248d1dd6bd23ea7245d3656af8f28: sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
   s-86df65f96bf672a8ca51b939b9463144be64812aedae52e32c613eed3e91ed2d: sources/knowledge/media-documents/documents/you-have-match/content.en.md:7
   s-f7d012e948f4453dd9ef3eeb8b488459407e463071ace1cf5a538a84bbcb6bc9: sources/legal/patents-hub/docs/applications/kz-2025-1096-1.md:33
+  s-9954cb1fe62ae45fe7d77b925a24691990242af9c3eaebd605238e2b1891f6fe: sources/legal/patents-hub/docs/applications/kz-2025-1096-1.md:23
   s-696642390dfa980cfde2378c7d3553e7530be415e426d6a4fe7f51ecc63f0569: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml:11
-  s-727db50df43e6f168ba7bba87139d708d810b7ff9183323a9109f759898b32eb: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:19
+  s-13027ef687a5b3da3f5bc3aa4efcdbf23317517046e76b8508e9bfbdb8a4bc6e: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:63
   s-17d0cd66917d5d7f9904ce66635d14dbb75ff9e2c8046f0286aaec8317e89135: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:53
   s-4d59045d1e516fb24879538fc2754be35748b071e031033029451472671642cc: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/metadata.yaml:11
-  s-d3a65d03a528d94acac5f525424cd9311de2ddb5453291cfc27fa6f7e4fdf013: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:11
+  s-65fc182e7faaf4a3b11e6e7a60feef87ad89702b2206796d914d395b321577d9: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/metadata.yaml:1
+  s-de4b4fb2507d24991cc761d0f3bb8d3fc7be240791dcbf2033c0fbb902e821ba: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:9-31
+  s-882730e794b1ee33612fb356a88ab082a71b4198a4ce5fd1822c8459cd3335a0: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:5-11
+  s-c4b6ada2ea53189ef55beb98b47be33ed5c7c53f02b42a06865f679864642f32: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/metadata.yaml:5-11
+  s-92dcb072af7efa967678eeff43e7b5becc2384682013eabc306d191ed502a2f9: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:240
+  s-0f5db50ea334acc39f912e3c5ee452c21a90cf4f12d4a1256624f58f0d086a6b: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:67
+  s-f99979b21f50fab78bd6414b8d25e5a61e46d25a48ea80e61d101d6ba51801bc: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml:5-11
   s-e5d887b20d6d3ee8c5c3ad91afc813d27d7ca2bab608ef16008c619735265b75: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/metadata.yaml:11
+  s-387c8999d1dee7741ee06c2c3daeb43cebea932735c590b374751e4b7a2cf913: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/metadata.yaml:11
+  s-bb8e96cdef23090f55cb8bdde948cafbc253668afaf3c80bb6996d03373d624f: sources/knowledge/media-documents/topics/blockjam-2025.md:5-6
+  s-783d2e9dd10ca83bc5cf44f0b238d18a1a8cfbc9e671b9926853a598010cc5ab: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:3
   s-129a028b66ca2855adbeb3d8884f2bf3998393ccf87dba8f64cec3a47cd7a948: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml:11
+  s-d08c2f2a9a1ac26a2e534093b2be4066140f702c78c43d78b34548506279163b: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml:1
+  s-b855d585e695d7ad67b0076c27af35689c6a4b3e7b4849bcb9c8f653c9f85583: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/metadata.yaml:5
+  s-a1824c325f69baf21c0b31f879df93cd36a7a3b89f74027bae3948e1351aae55: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:1
+  s-d3a65d03a528d94acac5f525424cd9311de2ddb5453291cfc27fa6f7e4fdf013: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml:11
+  s-efff4216f779b58aedb84b9411d747b274959021b7e88cd02978256b7055ac13: sources/knowledge/media-documents/documents/path-of-knowledge-from-the-biophysics-of-neurons-to-the-mysteries-of-dna-and-dreams/metadata.yaml:11
   s-f7998338cb9a172623ba56311ad400896c13c65419c29330c7cff31b06f6fdf4: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:3
   s-df057db08b6239e559f82e73b429dda03bab4219a095d545e1e78de356d5484b: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:7
+  s-dbe8cd030e10a728862e17a6730aab0b7cda808b5d97b627204c0bd268425946: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:35
+  s-dd3bbd4df821c286cfb88f43c0d87d5a78988326fde21bf4a3b5537fac3f529c: sources/science-documents/guide/JOURNAL.md:9
   s-8ed5ba584abcc6ea1cc56320c8b82274066c17107455d4f9de270b9a29847325: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:3-7
   s-df07fba996fe296aa3a826323b2d901d24488e42bda1311f0e1701ec6db2abef: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:84
   s-8d5dc95870c9bf63560c84373819fbf4c9824e256f237fe4366aec007dbe18f4: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:145
-  s-d8b1c2dce3cd7c85e171bb802194a78bffa49ecd746b967b1e07596b51a56abb: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:258-264
+  s-90c5a1effc21951db7f03e239a479108640483c13743b721d96c3f98840046fa: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:23
+  s-9a81dacdd2b736836b06777f329bb3a975235e656c3f900519a7d3157c2b2e2d: sources/science-documents/README.md:9
+  s-1fc0984637868f236229d3b00183812ba7f520b9bed14d13569906ff4f9e6263: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:256-264
   s-411cc2ddb5c9839b430f6db5920c698b4aaf443629fd420fc6b35a82635e9271: sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/metadata.yaml:11
   s-8fc030bab67aeee58f5fb17da04c18a7defa917fa6693601f9a528565a2cdb50: sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/metadata.yaml:11
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
+  s-a851f7a53a866b48b54460bd011adb024d82a28363d344c2faaa046bf02c1309: sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/metadata.yaml:11
+  s-1e5b0d7e1a36f9b78a187e35e2dd6385e48324f1a58bd45a80fa065b9975b889: https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/view
+  s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c: https://doi.org/10.55186/2413046X_2023_8_8_414
+  s-69d5d57f2b1397f1b5a3bcf3bad2b95558ee33e1645104c21736dc439e876803: https://web.archive.org/web/20260722010914/https://arcanum12th.education/en
+  s-d81ee47722bf9a7038443120fa407daa4b889e3b4972ca1c584918b0030eba8f: https://web.archive.org/web/20260718141901/https://asrp.media/en
   s-e75e7208199613822cf7815f898a9b020464b77bd6f9467404cdeda078a28e68: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/README.md#L7-L35
   s-a80dd223ff13a266fd99077b7af09de5a1520ad77320e93554402983e2cce45f: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
   s-063f8f605c8f906ece555e959f16e5eb48674f7aac2ba75863144623f86972d2: sources/press/archive/README_pre-showcase_52b5a7a.md:80-88
   s-d9fa5a99c3df9cd3eadf11fa2f7df939bafbd182b985d4c6dfd6bf860883ea4e: sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:8-12
   s-80c7318e1c3c7a5425e93b7f1b70d279168f560b50a27074cba1c2c53e9703c3: sources/press/archive/press-mentions_README_hand-kept_6c19bd2.md:42-70
-  s-d11a0d97576c6862b02b4e6f045b58e8ae9aa9addb24e8acc3b871889f65bfb4: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:15-25
+  s-340202dd02260ec9f68e0ff9b9fe4fbd0114bac09ba43b3aae263222b22bcad3: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:11-31
   s-3321a42ef60dd447f6b77e047306854d7499fcc22b5a789fae1c64d184677593: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:77
   s-eae9290510a852594c38ebdaea8670ec502d4af5360a11eb5a1c86ddffea7431: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:87-93
   s-c0232bd0d459feb3b0d4a610d12210d92508291fee1ce3c6c447db6460e2b6ba: sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:98
   s-65334a3db743d5009e830cbf42741eafda7f37de272e2380da86ae75b0216f53: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:223
+  s-77f6875c60d717d95a290036d0fb5cb0eb35fded9cf31e008d240815698e8c07: https://web.archive.org/web/20260712081857/https://asrp.tech/en/about
+  s-38391af0ddeb2a23d68df8c0070a8f7089150f6e09d111b28c8812ec9681a8fa: sources/press/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/meta.yaml:19
+  s-9fe2e8458f701025e32f6fe8ef5caf649560df31ce95d645582f1a85a72aea00: sources/press/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/meta.yaml:19
+  s-d03970681c7a18539537791f5e53a9dc207131072f3984d0e3e9917fc996399e: sources/press/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml:19
+  s-02409998abf8162bc4cfd81d0bb2412d67dc80534285bd6f73f5a2d5f6336936: sources/press/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/meta.yaml:18
   s-33296e1af7e112be631e9d22bd8200e93dc87db73bca8c69b1b6bdacae86923a: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:7-15
   s-bdb5053856d73e4e4983cc4b6cafc27a87e1188fb0883d24f978bc928c5adc7f: sources/press/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/README.md:8
+  s-6e7b02fb5212e771ae25d08883545170fd7a157119433b399295ca2d7d29721c: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:61
+  s-893e3fec81ef8a8b23b412769b1dc83405969c887561afa14bca67c5bce578ec: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:153
+  s-6cbda62173dc7f6086b0461261b2c11a8cc83f4ea2d89efed33f7dda5268e87b: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:157
+  s-223a10f75e00194ca385d6591c4a6af982b78177525d7cbd78ed384228a6a645: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml:5
   s-70d324bf64a4894cd3cdaa3a70c05861cc8dc97e442068983a2e6895de511364: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:65-111
   s-c3548807a79af09e62a2f520e8b2205b1281bfa51711dbf2f7983300861a4972: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:53-59
+  s-bb33d91d9d1b13f8546cad2a29b1161a9e26d6ede2c73daaa78059a6e335a236: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35
   s-84a55600febe4c51be89f25b03ce76a0d0f4282de6629309f32f738528f7c22f: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17-123
   s-da17182974f255c7a12ee31645198d080d7295c807c0fedf33747d845bad4e12: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:17-31
   s-a90448c87d652a9c44bb74cf5b67b1fcf003255b0f8a1a8f9d0ac7e5be43b204: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35-41
-  s-203f31da9dce1da42c888560a4ed15d89b463858a919e5979fbc20b6d62932fb: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:133
+  s-b8d2d3a529afe0d0bc67c430de018da326ec043bf38385e9a838209049d01804: https://asrp.media/storage/documents/5f246a98-8329-4172-b5cf-fe268aa207c6/wO_QDAr19UB-preygQnr_.webp
+  s-fa69954b8c4dc41ee9c5a643642ae377855aa474f03f666b95629f2577cd8ed4: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:129-133
+  s-5e48abc2b8cf6613f5fd630b4a4a8759e7f16fa8c71a44e12f286c23fdfd8002: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.ru.md:129-133
   s-87d08c20b1e701f8bceffd577876ce3cedac4b0d53e2ed0acb97103322f21238: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:3-9
+  s-a3a108c23fdf9318d4754d7befff54006402967a5ad5ff089da2c1656b675a51: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:11-185
   s-7fda6c7598d561dce4bed5e0e79b6ace1783bc38873ca9cf27f827fbf0c6f4be: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:31-139
   s-0bfa46c9ffad6f42c4a6167e202ac713cb542c9a566f17c936f412226b8ebef1: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:37-53
   s-bae887c853ab991ec6ef7dde9c996cc45617aaef15f3e5fa4734c39ad12564b5: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:29-67
@@ -67,18 +108,63 @@ sources:
   s-a23d0187bf9b8acdc0a00ab645a37c6244469ce5d23001162ec97716f614c0d6: sources/knowledge/media-documents/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md:43
   s-eed4bd5b94378cde88f09cb5de5fa04440d0fada7f164329b8484feca09b7281: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
   s-f42a1e64eb2de3c9b8433e2153df2494e70c3c5609278b58a0b8547039017f42: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:73-75
+  s-2c2bf4c1fa389bc2b2445e521bb14c373d87f00aad76c28b135d08bc0da16cf6: sources/knowledge/media-documents/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md:77
+  s-5197534cf559ca1edcebb115358dc9cea85e90d6df2bc53b50ee29d86a2b06dc: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:23
+  s-10377a0aa3d9dde35fdd52b77d3dfade6c8b74e77083a543341a598bbbd3e4ee: sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:25
+  s-8ce9974a1cdbddda54d4feb515261a12e03eee1a00e05b3d956882153a1d2a63: sources/knowledge/media-documents/guide/INTERVIEWS.md:24-41
   s-cbb7978a813fedfedad4f239c304d5514fb1ce6ed56fc16e34667e3f99510b71: https://asrp.media/
   s-3bdb2aa3caf3d722c67d35a32425431819dce6eb8262cc695f7b5b41f9acea22: https://asrp.media/en/researches
-  s-582a7f030fa54ec2dde346eb49eec585e791b43dcdeb9c5572ed1429d734fdc2: sources/press/press-mentions/README.md:5
+  s-7d01e0eab4b9b7b84a08043b9887792cdcabb20404b83eeed8c116bdcd30075e: sources/knowledge/media-documents/metadata.yaml:22
   s-a55ab7d39f7e851bc3bda8391eeca7fe93f18ef7cbeec1d5e79cfda800118bc9: sources/press/README.md:20
   s-a34adbe960432e40958c624c7569a37eae319cfaa50b4cdafee6aa1808cd7e75: sources/press/metadata.yaml:53-59
+  s-943c9460ecb321a7d678e1111be6979727f54f17a7c204ae54134bb41d659c19: sources/press/guide/CATALOG.md:93-94
+  s-126a075a3d3ba257ac9e5567ab6eb007d877ac779218733a8aed4f32881c488f: sources/knowledge/media-documents/documents/kvantovyy-intellekt-life-before-birth-and-life-after-death/meta.yaml:8
+  s-cfab712137ca95606703fa03c0c26e2df34336754777dc33ea394dca09e0a792: sources/knowledge/media-documents/documents/lucid-dreaming-induction-methods-effectiveness-in-medicine-new-markets-and-practical-recommendations/meta.yaml:7
   s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1: https://habr.com/ru/articles/947040/
-  s-566aa3c5332eee0d7d2a80a5fa8ee9b30083bb636ebe89ea275c7a95cee3f6be: sources/press/metadata.yaml:48
+  s-b81aa0d8fc86b0f768e496fe19a183982b7ce0ceb4515eb4346db75a125649b7: sources/press/metadata.yaml:39-48
+  s-9df232c519ebc7015096661f141c0600c90517317188cc689782e31529454dff: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml:5-19
   s-3663c8c9dc2e555b945bcaaae234c9046a0c4618460b0fcf2f4fa99b0179caf9: https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne
+  s-2e20340a5237b9096322568f96bfa0ecb925cba1477bbe1954d4c0d2792ca2b1: https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii
+  s-3bde4261bcc8764cccdeba829a3beceb69e76b833eb07d4748d2ce3c61c7dad9: https://astanahub.com/ru/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii
+  s-c4b652716f20d0ada532b784ae4fe621876589cdbac77018427ab31e04e43801: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/metadata.yaml:11
+  s-7c7a5d2605dfaa20231e6a3d6cd5c36bf2fa54f3e6aed51ce284bf250c3c24d9: sources/press/press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:19
+  s-9d7da36859f1a465b568f52a28ab1a5f152757f99b087cfe75d93b1510799833: sources/press/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md:9-74
+  s-5478fd767c9880021ae562d0e111c7507db96ed5e424757e9ff48351717dd8a4: sources/press/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md:59-124
+  s-671c4c50fb3b497e7dee14db3b6bb2962e49328dd8a6afd76f3814f8e15aa5dd: sources/press/press-mentions/study-of-clear-dreams-in-russia/article.ru.md:7
+  s-8f8c4f6893706acb0f2865cbd540d09d9b5232f172946d00edc605416d6f3277: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.ru.md:5
+  s-36ac03545202e1d03ddd87fbab64aebc47cd9abd48f22e1c7d2893eae560eaa8: https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya
+  s-b4a1e843c478bffc6a5ff49bbfceecfbb58c6b7915cb0c3cd73755cfeee11139: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:27
+  s-a25e41e514ba61c004631e4b9a1ad0b466b3bbf79cbea07ac811e3920c03f05d: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:111
+  s-ae3f8bf3927f504e8e0c0ae66b18dba89cff4954d44808fa9820386f8b1ca84f: sources/press/guide/CATALOG.md:19-94
+  s-d02b7eeb9c48cb67bfada939e77292d458a7b6ff824508d78f0a223465b85c5e: sources/press/README.md:49
+  s-7574e4a902b237df57b912e55a147aab7177ed3f4b1c8a8a761afa6402c37d20: sources/press/press-mentions/README.md:158
+  s-163240ddd9971a19345a97656dbb1b432f2d80c9bbfda517d2bfd5fc60677270: sources/press/press-mentions/tproger-neurointerfaces-hr-2024-12-05/meta.yaml:23
+  s-2a4ac8f1d46ea6b153d417f04589c4dfb4aea3fef5176007dfb9623bc12522fd: sources/press/press-mentions/how-to-learn-lucid-dreaming/article.ru.md:17
+  s-4ff41bcb00cd7fb1c200c83a4e3836ac217b0a58ab50070cfdd6155f4e12ce2c: https://asrp.tech/ru/projects/asrp.art
+  s-7dcc2706de680a79c67db462750b59c042aab73f12eac480f92574fe9ec497ec: sources/press/press-mentions/README.md:17-88
+  s-cc7f314642087674bf8ab5aba671a89e0160f2152c9ae340eecd9a29b58e63eb: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:186-190
+  s-4061ab3f5f0739deea0892196b97fdafee901cfde047de1d84e681d06b779279: sources/press/press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md:74
+  s-d1897ad1c88ae0045fe73b9a755dfcd04fd90ebb4fb02ac6531ef60edeb631fa: sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/meta.yaml:16
+  s-a129709ad4ed276a469b01b0af88fa64eba8a3529bc7dec3e46a2a6e0c753e00: sources/press/press-mentions/how-does-sleep-quality-affect-health/article.ru.md:29
+  s-840d5a06b77d05df0732ab1f5b33775bfc69dc45232a8b459c413396c5206016: sources/research-hub/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf:p3
+  s-b2b5e1a672d6796235c4803c8747e58b729ece7d0902e46c5844c8bcef4adfc7: sources/press/press-mentions/README.md:13
+  s-5760251bbc7d9581fff4f511508cff0776d2d8c01f2b416e842168067a0d285f: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:7
+  s-443b95fa56e3c3983c4c093aa3c41a5455b9553d31096dc114330ceb4e790a50: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:35
+  s-7a70164661d1d8214a2d5fe861c55bf5554172f1c0d05a8eb023a237cc9c671f: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md:43-61
+  s-5e9578c1f42e7c0828aab35c544ad959211bea26e64b43633c74ff4a35182c6d: sources/press/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/meta.yaml:12
+  s-bb3062ad2e74c68f4d2332a02b6bb41ad777907512204991654f7f9475388fe6: sources/press/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.ru.md:21
+  s-46383a0569c32f447875e380878132afa4f907c158830d8b3ccdee9aaa2f996e: sources/press/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md:5-19
+  s-bb116424b9cd85ddf3377c7b5bb49e25d2ffcd27a6b588d02b7f5745f0faf2ba: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:113
+  s-2d0c6230c44ac2ca200e42803be200907bafd5463cf43f33db2bc2086e94a43a: sources/press/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.ru.md:11
+  s-14fafa36546db3bc689ae4449cef52dec07525a1c3d999092e29f1923f0c131f: sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:15
+  s-2e4e8ae3a49f9881fe345ad7533c7d8b18132a27ac3e5ea91d68f12c8541f60d: sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:203
+  s-421132d5a0d66b9b9aa9f5506986b5aa11cc95f206a4b674a822fe3283191edc: sources/knowledge/media-documents/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md:107
   s-495c5719a0f2678683c3eef43943a3f1c75eb6b86afc050d476b304668c57248: sources/press/README.md:11
+  s-ae6cfbb5cae2fafbc08e6cba814e920539f7ad9d1668267ad273c80bb827864c: sources/press/README.md:66
+  s-30c76774ee4cdb355e13b2facee89165651a7f2531560e5f18c05b31e256b736: sources/press/press-mentions/camerton-wikipedia/meta.yaml:5
 statements:
 - id: asrp-media.induction-interview-video-and-text-dates
-  revision: fa3c2d6f230414f5d57c7d573fbddcf413190e2efad97cfb8eda8542a002a40b
+  revision: 47a3d125bdccf800492ddae338140e3321c4e79d1c1dccc8ab27a7ff67ddad47
   order:
   - id
   - claim
@@ -93,51 +179,76 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: ASRP's interview on lucid-dream induction appeared as a video on the ASRPmedia YouTube channel on 5 February 2025
-      and as a text on ASRP.media on 6 March 2025. The page's annotation calls the interviewer an Izvestia journalist, while
-      the same page lists this person as an ASRP.media journalist; no Izvestia publication was found.
+      and as a page on ASRP.media on 6 March 2025; the page holds a video with a short introduction, not a text of the interview.
+      The page's annotation calls the interviewer an Izvestia journalist, while the same page lists this person as an ASRP.media
+      journalist; a limited search of iz.ru and Bing, recorded in ASRP's media archive on 9 December 2026, found no Izvestia
+      publication of this interview.
     status: stated
     external: caveat
     say_en: ASRP's interview on lucid-dream induction appeared as a video on the ASRPmedia YouTube channel on 5 February 2025
-      and as a text on ASRP.media on 6 March 2025. The page's annotation calls the interviewer an Izvestia journalist, while
-      the same page lists this person as an ASRP.media journalist; no Izvestia publication was found.
-    say_ru: Интервью ASRP об индукции осознанных снов вышло видео на YouTube-канале ASRPmedia 5 февраля 2025 года и текстом
-      на ASRP.media 6 марта 2025 года. Аннотация страницы называет интервьюера журналистом «Известий», но на той же странице
-      этот человек указан как журналист ASRP.media; публикации в «Известиях» не нашли.
+      and as a page on ASRP.media on 6 March 2025; the page holds a video with a short introduction, not a text of the interview.
+      The page's annotation calls the interviewer an Izvestia journalist, while the same page lists this person as an ASRP.media
+      journalist; a limited search of iz.ru and Bing, recorded in ASRP's media archive on 9 December 2026, found no Izvestia
+      publication of this interview.
+    say_ru: Интервью ASRP об индукции осознанных снов вышло видео на YouTube-канале ASRPmedia 5 февраля 2025 года и страницей
+      на ASRP.media 6 марта 2025 года; на странице — видео с коротким вступлением, а не текст интервью. Аннотация страницы
+      называет интервьюера журналистом «Известий», но на той же странице этот человек указан как журналист ASRP.media; ограниченный
+      поиск на iz.ru и в Bing, записанный в медиаархиве ASRP 9 декабря 2026 года, не нашёл публикации этого интервью в «Известиях».
   qualifiers:
     as_of: '2025-03-06'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: asrp-media.induction-interview-video-and-text-dates@2025-03-06
   measurement: {}
   evidence:
     source:
       source_id: s-ac2565b6d5a2ae3c01fd96c4c8e73df75302448236be809f2b9ffc721587bb47
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-d19a7bc493f9a8f1e2d514e72d1589e0e0b73067342855bd741a502ef1642d5e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-cfb4f500f707d48dd226a9313008994bf39e011f43d5f3ba9ef3ab77af737aa8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-60505db7036a22e8ba1e4cff1a370fea05b11f797263f930e1afa2a57e6c2ee0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-59bee304ada7ba8d0dd1cdb4c314d80ea42b8836f2990fe42c619faf9cc61930
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7c009f1964dd53030ba0c486a7f63b970c0cb941a7b8c3ec4dc85590d443628b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2f2e39a894cc1087b6234a39fa63de5b9da2499d7fd2186047d168bd9ca7695a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -147,8 +258,11 @@ statements:
       author: ASRP
       publisher: ASRP.media
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''As a text on ASRP.media'' → ''as a page'' with a video and a short introduction; the
+      bare ''no Izvestia publication was found'' now says where (iz.ru, Bing) and when (2026-12-09) it was looked for.'
 - id: asrp-media.sepehri-interview-2025-03-05
-  revision: f038db8c4a4c05131e458228bb61c9c5466ddb5a311038fd5ae9264fc773860f
+  revision: 2d882d4f93d35091308b1b10f57a6a976f3c13fef95877182d90972cf1c9712e
   order:
   - id
   - claim
@@ -163,6 +277,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: 'ASRP.media published an interview with Dr. Alireza Sepehri on 5 March 2025; its record lists four languages: Russian,
       English, Persian and Spanish. It is ASRP''s own interview.'
@@ -174,7 +290,7 @@ statements:
       русский, английский, фарси и испанский. Это собственное интервью ASRP.'
   qualifiers:
     as_of: '2025-03-05'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
     supersedes: null
@@ -183,22 +299,28 @@ statements:
     source:
       source_id: s-813fe9ca486b323097b7375580d134cc30bd987df2cb21e3c3d89eb97c65271e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-55f099b5ca0adc7b1b96284c246b86721414da1998c6b1a3adcf5e80606d35be
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-9e095e44cabe0efb5919af8e7739b1c9a3a3247c28a5f3d1898485b1d0e3faa5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ae23ee26745ffa5a2e136dd302a7793ce6dc13d0e842d650de51d936083f973f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -208,8 +330,11 @@ statements:
       author: ASRP
       publisher: ASRP.media
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Text unchanged; reference meta.yaml:23 added for ''ASRP''s own interview'', which no cited
+      line carried.'
 - id: asrp-media.bot-cta-in-articles
-  revision: 93cd0a120a8d25b287cd3601bbeb327b7282c0fcc604efbf58087de44b758e7a
+  revision: 03c4f735d46b65e4b69ec41ab31388f995e3f4691b24975f43e3475ab290f785
   order:
   - id
   - claim
@@ -224,19 +349,23 @@ statements:
   - origin
   - also
   - verified_by
+  - note
   assertion:
     claim: The dream-dictionary article has a 'Go to the Arcanum12th bot' step; the gadgets article says the bot (2023) was
-      built by Kapustin 'based on the research of Denis Banchenko' and links the Banchenko Algorithm article.
+      developed by Kapustin 'based on the research of Denis Banchenko' and refers readers to the Banchenko Algorithm article
+      by its title.
     status: proven
     external: ok
-    say_en: Media articles lead readers to the dream-diary bot.
-    say_ru: Статьи медиа ведут читателя к боту-дневнику снов.
+    say_en: Two ASRP.media articles present the Arcanum12th dream-diary bot to readers; one of them ends with a 'Go to the
+      Arcanum12th bot' step.
+    say_ru: Две статьи ASRP.media знакомят читателя с ботом-дневником снов Arcanum12th; одна из них заканчивается шагом «Перейти
+      в бот Arcanum12th».
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: asrp-media.bot-cta-in-articles@2026-11-20
   measurement: {}
   evidence:
     source:
@@ -244,20 +373,22 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-1f25cabcd9e061923af9f1516e3fe92734941b3b068ab20985f5307991ddde90
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The gadgets article names the Banchenko Algorithm article but does not link it: "links"
+      → "refers readers to … by its title"; "built" → "developed", as in the source. There was no first reading of this fact.'
 - id: asrp-media.articles-2023-cluster
   revision: 0aa22ba3728bbb2dc4d40297566524c23190038d59942db50295de0a9fb8861a
   order:
@@ -306,7 +437,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: provenance-auditor
 - id: asrp-media.you-have-match-2024-10-06
-  revision: 0af8203fb729979df8971bcacaa2ae062e8c9562045afa611be0c4df832f388c
+  revision: ea512cb0f1bdf23313f45da7dad257cddc8f8be4ea5b32d3f011a94b780b220d
   order:
   - id
   - claim
@@ -324,20 +455,24 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: 'Article ''you-have-match'' (publication_date 2024-10-06) describes a pattern where employees'' dreams show intentions
-      before a decision: the earliest GFS-precursor idea text in media.'
+    claim: 'The article ''you-have-match'' (publication_date 2024-10-06) quotes Denis Banchenko describing a pattern in which
+      employees'' dreams show intentions before a conscious decision; he says "Based on this data, we developed a system"
+      and names the Global Forecasting System (GFS). This is the speaker''s own statement: per the Patents Hub card, ASRP_Research_Hub
+      lists GFS as proposed and conceptual, not deployed. The GFS patent application was filed on 2025-11-08.'
     status: stated
     external: caveat
-    say_en: An October 2024 media text framed the forecasting idea about a year before the GFS patent application (filed November
-      2025).
-    say_ru: Статья октября 2024 года изложила идею прогнозирования примерно за год до патентной заявки GFS (подана в ноябре
-      2025 года).
+    say_en: In an ASRP.media article dated October 2024, Denis Banchenko names the Global Forecasting System (GFS) and links
+      it to patterns in employees' dreams; this is his own statement, and ASRP lists GFS as proposed and conceptual, not deployed.
+      The GFS patent application was filed about a year later, in November 2025.
+    say_ru: В статье ASRP.media, датированной октябрём 2024 года, Денис Банченко называет Global Forecasting System (GFS)
+      и связывает её с закономерностями в снах сотрудников; это его собственное утверждение, а у ASRP система GFS значится
+      как предложенная и концептуальная, не внедрённая. Патентная заявка на GFS подана примерно через год, в ноябре 2025 года.
   qualifiers:
     as_of: '2024-10-06'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
-    supersedes: asrp-media.you-have-match-2024-10-06@2026-11-20
+    supersedes: asrp-media.you-have-match-2024-10-06@2024-10-06
   measurement: {}
   evidence:
     source:
@@ -345,20 +480,26 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-86df65f96bf672a8ca51b939b9463144be64812aedae52e32c613eed3e91ed2d
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-f7d012e948f4453dd9ef3eeb8b488459407e463071ace1cf5a538a84bbcb6bc9
       relation: cited
-      support: not_supported
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9954cb1fe62ae45fe7d77b925a24691990242af9c3eaebd605238e2b1891f6fe
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -368,11 +509,14 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-21 (ADR-0013): say_en/say_ru no longer imply a 2024 Kazpatent filing (marketing chronology);
-      the GFS application was filed 2025-11-08 per the Patents Hub card.'
+      the GFS application was filed 2025-11-08 per the Patents Hub card. New version 2026-12-25: "GFS-precursor idea" replaced:
+      the article names the Global Forecasting System and quotes Denis Banchenko that it was developed on these data; the
+      unscoped "earliest" removed; the Patents Hub line on GFS as proposed and conceptual added (kz-2025-1096-1.md:23) so
+      that the speaker''s words are not read as proof of a working system.'
 - id: asrp-media.asrpart-2024-12-18
-  revision: f7336bba8d4fff809faa733f6fb17f88a0fc0fb468a6e0357c1c485973eb6f55
+  revision: 29befd74795fde12315314fef77c49396d1b341e34013c28acb2abab08201e93
   order:
   - id
   - claim
@@ -388,40 +532,43 @@ statements:
   - origin
   - also
   - verified_by
+  - note
   assertion:
-    claim: ASRPART interview (publication_date 2024-12-18) cites the GMS/GFS whitepaper and says a large-scale study is being
+    claim: ASRPART interview (publication_date 2024-12-18) cites the GMS/GFS preprint and says a large-scale study is being
       prepared.
     status: stated
     external: caveat
-    say_en: Interview-stage statements; the study is documented separately.
-    say_ru: 'Интервью: заявления о подготовке исследования; детали — в досье исследований.'
+    say_en: In an interview published by ASRP.media on 18 December 2024, the ASRP.art project said it was preparing a large-scale
+      study; this is a statement about preparation, not a result.
+    say_ru: В интервью, опубликованном ASRP.media 18 декабря 2024 года, проект ASRP.art сообщил, что готовит масштабное исследование;
+      это заявление о подготовке, а не результат.
   qualifiers:
     as_of: '2024-12-18'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: asrp-media.asrpart-2024-12-18@2024-12-18
   measurement: {}
   evidence:
     source:
       source_id: s-696642390dfa980cfde2378c7d3553e7530be415e426d6a4fe7f51ecc63f0569
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-727db50df43e6f168ba7bba87139d708d810b7ff9183323a9109f759898b32eb
+    - source_id: s-13027ef687a5b3da3f5bc3aa4efcdbf23317517046e76b8508e9bfbdb8a4bc6e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-17d0cd66917d5d7f9904ce66635d14dbb75ff9e2c8046f0286aaec8317e89135
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -431,9 +578,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Whitepaper" → preprint, the word the interview uses; pointer content.en.md:19 (title only
+      inside a link address) → :63; the say lines no longer imply that the study exists and is documented.'
 - id: asrp-media.hyperbolic-fields-2025-03-12
-  revision: 71299ce350c6d303a11643c18aacaf024e5d54ec80ac1f2ea614b622e883b77c
+  revision: d3edbdf17a0b8b4f562e37e42bc7d1e6e81518b364ddd5f6549e78bbd7da7be6
   order:
   - id
   - claim
@@ -448,16 +597,21 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - also
+  - note
   assertion:
-    claim: Pavlov interview 'hyperbolic fields and pyramids of Giza' (publication_date 2025-03-12) is the plain-language media
-      source on the hyperbolic field.
+    claim: 'ASRP.media published an interview with Dmitry Pavlov, "Hyperbolic Fields and the Pyramids of Giza: How Ancient
+      Civilizations Influenced Time and Space" (publication_date 2025-03-12), in which he speaks about hyperbolic fields and
+      says that the theory he and his colleagues are developing is "not yet fully created".'
     status: stated
     external: caveat
-    say_en: Pavlov's interview on the hyperbolic field is dated 12 March 2025.
-    say_ru: Интервью Павлова о гиперболическом поле датировано 12 марта 2025 года.
+    say_en: In an ASRP.media interview dated 12 March 2025, Dmitry Pavlov speaks about hyperbolic fields and says that the
+      theory he and his colleagues are developing is not yet fully created.
+    say_ru: В интервью ASRP.media от 12 марта 2025 года Дмитрий Павлов рассказывает о гиперболических полях и говорит, что
+      теория, которую он разрабатывает с коллегами, ещё до конца не создана.
   qualifiers:
     as_of: '2025-03-12'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
     supersedes: asrp-media.hyperbolic-fields-2025-03-12@2025-03-12
@@ -468,7 +622,20 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-65fc182e7faaf4a3b11e6e7a60feef87ad89702b2206796d914d395b321577d9
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-de4b4fb2507d24991cc761d0f3bb8d3fc7be240791dcbf2033c0fbb902e821ba
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -478,9 +645,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The description of this interview as "the plain-language media source on the hyperbolic
+      field" was removed, because the source does not say so and another ASRP.media interview also mentions hyperbolic fields.
+      The exact title, the speaker''s full name and his own statement that the theory is not yet fully created were added.'
 - id: asrp-media.ot-temnoj-2025-08-10
-  revision: 8579eb32710471acc03f071a5392427f74f6665a62c47a09190a84497be04f87
+  revision: 40ad9bbf1fb61115bddd64372227749190e739ea93f14bd229ba8367becea8f2
   order:
   - id
   - claim
@@ -496,37 +666,56 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - note
   assertion:
     claim: Banchenko interview 'From the dark side of force to the light', which discusses UAP among other topics (publication_date
-      2025-08-10); its own topic label is 'Lucid Dreaming'. The topic label 'UAP and Cosmology' is on the Pavlov interview
-      of 2025-03-12, which mentions UFO reports.
+      2025-08-10); its own topic label is 'Lucid Dreaming'. The topic label 'UAP and Cosmology' is on other interviews, among
+      them the Pavlov interview of 2025-03-12, which mentions UFOs.
     status: stated
     external: caveat
     say_en: The Banchenko interview that discusses UAP is dated 10 August 2025 and filed under "Lucid Dreaming". The label
-      "UAP and Cosmology" is on the Pavlov interview of 12 March 2025.
+      "UAP and Cosmology" is on other interviews, for example the Pavlov interview of 12 March 2025.
     say_ru: Интервью Банченко, где речь идёт и об UAP, датировано 10 августа 2025 года и стоит в рубрике «Lucid Dreaming».
-      Рубрика «UAP and Cosmology» — у интервью с Павловым от 12 марта 2025 года.
+      Рубрика «UAP and Cosmology» стоит у других интервью, например у интервью с Павловым от 12 марта 2025 года.
   qualifiers:
     as_of: '2025-08-10'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
     supersedes: asrp-media.ot-temnoj-2025-08-10@2025-08-10
   measurement: {}
   evidence:
     source:
-      source_id: s-d3a65d03a528d94acac5f525424cd9311de2ddb5453291cfc27fa6f7e4fdf013
+      source_id: s-882730e794b1ee33612fb356a88ab082a71b4198a4ce5fd1822c8459cd3335a0
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-4d59045d1e516fb24879538fc2754be35748b071e031033029451472671642cc
+    - source_id: s-c4b6ada2ea53189ef55beb98b47be33ed5c7c53f02b42a06865f679864642f32
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-92dcb072af7efa967678eeff43e7b5becc2384682013eabc306d191ed502a2f9
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0f5db50ea334acc39f912e3c5ee452c21a90cf4f12d4a1256624f58f0d086a6b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f99979b21f50fab78bd6414b8d25e5a61e46d25a48ea80e61d101d6ba51801bc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -536,9 +725,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The label ''UAP and Cosmology'' is no longer tied to the Pavlov interview alone (the Dubna
+      interview of 2025-12-09 has it too); ''mentions UFO reports'' → ''mentions UFOs''; pointers metadata.yaml:11 → :5-11
+      (label and date), and the UAP/UFO passages are now cited.'
 - id: asrp-media.blockjam-2025-09-10
-  revision: 215114dffbb16c02a9f55f260f2d0c62ae9fecac269ca1a27f8780e0eb6ba5ee
+  revision: c590efc0a9606aafab12563fab36591cfa50dd30300f347657df3c37890bb5d9
   order:
   - id
   - claim
@@ -553,18 +745,22 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - also
+  - note
   assertion:
-    claim: BlockJam 2025 interview (publication_date 2025-09-10) is the blockchain-event strand of the media archive.
+    claim: 'The media archive holds two interviews from the BlockJam 2025 hackathon at the European Theta Network conference
+      in Berlin: with Chang Cao (publication_date 2025-09-10) and with Siamon Piazolo (publication_date 2025-10-07).'
     status: stated
     external: caveat
-    say_en: The media archive also covers the 2025 BlockJam event.
-    say_ru: Архив медиа включает BlockJam 2025.
+    say_en: ASRP.media published two interviews from the BlockJam 2025 hackathon in Berlin, on 10 September and 7 October
+      2025.
+    say_ru: 'ASRP.media опубликовало два интервью с хакатона BlockJam 2025 в Берлине: 10 сентября и 7 октября 2025 года.'
   qualifiers:
-    as_of: '2025-09-10'
-    checked: '2026-11-20'
+    as_of: '2025-10-07'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: asrp-media.blockjam-2025-09-10@2025-09-10
   measurement: {}
   evidence:
     source:
@@ -572,7 +768,26 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-387c8999d1dee7741ee06c2c3daeb43cebea932735c590b374751e4b7a2cf913
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bb8e96cdef23090f55cb8bdde948cafbc253668afaf3c80bb6996d03373d624f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-783d2e9dd10ca83bc5cf44f0b238d18a1a8cfbc9e671b9926853a598010cc5ab
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -582,9 +797,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: One interview was presented as the whole BlockJam strand; the archive holds two (the second,
+      with Siamon Piazolo, is dated 2025-10-07); as_of 2025-09-10 → 2025-10-07.'
 - id: asrp-media.dubna-2025-12-09
-  revision: 306f3d1adc9c1a7b479796520428d19d3903e072a697581903d6bfbca377fc76
+  revision: 963a32dd5c69c6f473cdc1cd1ac69de1e83ee5a67ef20d88c3c27397c46f1361
   order:
   - id
   - claim
@@ -599,18 +816,24 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - also
+  - note
   assertion:
-    claim: Dubna article on EG&G and successors (publication_date 2025-12-09) is the latest dated deep-tech piece.
+    claim: The interview with a representative of the Joint Institute for Nuclear Research in Dubna (publication_date 2025-12-09,
+      topic "UAP and Cosmology"; EG & G and its successors are named in its title) has the latest publication date among the
+      31 documents in the public ASRP.media document repository, as read on 2026-12-25.
     status: stated
     external: caveat
-    say_en: Latest dated media item in the mirror is 2025-12.
-    say_ru: Последний датированный материал в зеркале — 2025-12.
+    say_en: As of 25 December 2026, the latest publication date in the public ASRP.media document repository is 9 December
+      2025.
+    say_ru: На 25 декабря 2026 года самая поздняя дата публикации в публичном репозитории документов ASRP.media — 9 декабря
+      2025 года.
   qualifiers:
-    as_of: '2025-12-09'
-    checked: '2026-11-20'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: asrp-media.dubna-2025-12-09@2025-12-09
   measurement: {}
   evidence:
     source:
@@ -618,7 +841,26 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-d08c2f2a9a1ac26a2e534093b2be4066140f702c78c43d78b34548506279163b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b855d585e695d7ad67b0076c27af35689c6a4b3e7b4849bcb9c8f653c9f85583
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a1824c325f69baf21c0b31f879df93cd36a7a3b89f74027bae3948e1351aae55
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -628,9 +870,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Article on EG&G … latest dated deep-tech piece" → an interview with a JINR representative,
+      topic "UAP and Cosmology", latest of all 31 dated documents: the source has no deep-tech class, and "EG&G" does not
+      occur in the English text, only in the title; the reading is now dated (as_of 2025-12-09 → 2026-12-25).'
 - id: asrp-media.media-dates-pattern
-  revision: 254d228d08302b021e2c5fbbecb3a0e2c2f4518c440f3455b5ebf4067095ad41
+  revision: c1b00d25068a52d7cbac4f60fec64d6f8c965b98debf51a6e301484df429621f
   order:
   - id
   - claim
@@ -646,6 +891,7 @@ statements:
   - note
   - origin
   - verified_by
+  - also
   assertion:
     claim: 24 of 29 media publication_date values share the time tail 25:06.805Z; the other five (ot-temnoj, dubna, path-of-knowledge
       and the two BlockJam interviews) show other times; the owner confirmed on 2026-11-20 that the dates themselves are real.
@@ -657,7 +903,7 @@ statements:
       суток не показательно.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
     supersedes: asrp-media.media-dates-pattern@2026-11-20
@@ -666,9 +912,40 @@ statements:
     source:
       source_id: s-3b6a96bea46960a6795be2549f518a5916f248d1dd6bd23ea7245d3656af8f28
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-d3a65d03a528d94acac5f525424cd9311de2ddb5453291cfc27fa6f7e4fdf013
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-129a028b66ca2855adbeb3d8884f2bf3998393ccf87dba8f64cec3a47cd7a948
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-efff4216f779b58aedb84b9411d747b274959021b7e88cd02978256b7055ac13
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e5d887b20d6d3ee8c5c3ad91afc813d27d7ca2bab608ef16008c619735265b75
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-387c8999d1dee7741ee06c2c3daeb43cebea932735c590b374751e4b7a2cf913
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -678,10 +955,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    note: 'Owner 2026-11-20: the dates are real; only the identical time tail 25:06.805Z is bulk-assigned.'
-    verified_by: provenance-auditor
+    note: 'Owner 2026-11-20: the dates are real; only the identical time tail 25:06.805Z is bulk-assigned. New version 2026-12-25:
+      References to the five records with other times added; recounted over all 29 metadata.yaml: 24 share the tail 25:06.805Z.
+      The owner confirmation of 2026-11-20 has no openable reference.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-media.journal-creator-line
-  revision: de23e5f8bde8698a1430ee200508164d0dcb949cdde09dd8c311465c72a7b845
+  revision: 03e2a60b5d7b6876f4cfff0f8e1a67f5552a2bce9717ec4946059ee6e606dd65
   order:
   - id
   - claim
@@ -697,34 +976,56 @@ statements:
   - origin
   - also
   - verified_by
+  - note
   assertion:
-    claim: The Banchenko UAP interview introduces him as 'creator of the scientific journal ASRP.science' (a self-description
-      inside ASRP's own media).
+    claim: The Banchenko UAP interview on ASRP.media (published 2025-08-10) introduces him as 'the creator of the scientific
+      journal ASRP.science'. The wording is that of ASRP.media, ASRP's own media, in its introduction and speaker label. The
+      journal is self-published by ASRP.
     status: stated
     external: caveat
-    say_en: The journal is ASRP's own self-published venue.
-    say_ru: Журнал — собственное самоиздаваемое издание ASRP.
+    say_en: ASRP.media, ASRP's own media outlet, introduces Denis Banchenko as the creator of the scientific journal ASRP.science;
+      the journal is self-published by ASRP.
+    say_ru: ASRP.media, собственное медиа ASRP, представляет Дениса Банченко как создателя научного журнала ASRP.science;
+      журнал самоиздаваемый, его издаёт сама ASRP.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: asrp-media.journal-creator-line@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-f7998338cb9a172623ba56311ad400896c13c65419c29330c7cff31b06f6fdf4
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-df057db08b6239e559f82e73b429dda03bab4219a095d545e1e78de356d5484b
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-dbe8cd030e10a728862e17a6730aab0b7cda808b5d97b627204c0bd268425946
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d3a65d03a528d94acac5f525424cd9311de2ddb5453291cfc27fa6f7e4fdf013
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-dd3bbd4df821c286cfb88f43c0d87d5a78988326fde21bf4a3b5537fac3f529c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -734,7 +1035,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The phrase is ASRP.media''s introduction and speaker label, not his self-description: ''a
+      self-description'' → ''the wording is that of ASRP.media''; the journal is now named in say_*, and ''self-published''
+      has its own reference (JOURNAL.md:9).'
 - id: asrp-media.no-journal-links
   revision: 1b457641a6e5757824002e96fc0ccca069bf6b7d44007bf9ffaf1d8fc03ec25e
   order:
@@ -774,7 +1078,7 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -784,7 +1088,7 @@ statements:
     note: 'New version 2026-12-21 (round 3 verify, top-5 #5): dated and sized; source pointed at the lines instead of the
       folder.'
 - id: asrp-media.journal-listed-as-channel
-  revision: 1e24d99424c19f1659b9f499fe8f5cce594ac64dcf09817c3c53d54066adb7fd
+  revision: 0e14c24b4450a0a93a2dc6ca10067c42a42f14d808f459b44358ba9f896672a8
   order:
   - id
   - claim
@@ -800,34 +1104,49 @@ statements:
   - origin
   - also
   - verified_by
+  - note
   assertion:
     claim: The ecosystem map lists ASRP.science as a long-form text channel next to Medium, X and VK, and 'for peer-style
-      articles'.
+      articles'. The journal is self-published by ASRP; the same map page says that its peer review is not documented.
     status: stated
     external: caveat
-    say_en: Say 'ASRP.science is ASRP's own journal'; no peer review is documented.
-    say_ru: ASRP.science — собственный журнал; рецензирование не задокументировано.
+    say_en: ASRP's ecosystem map lists ASRP.science next to Medium, X and VK as a channel for long texts. ASRP.science is
+      ASRP's own, self-published journal; the same map page says that its peer review is not documented.
+    say_ru: Карта экосистемы ASRP называет ASRP.science каналом для длинных текстов рядом с Medium, X и VK. ASRP.science —
+      собственный журнал ASRP, который она издаёт сама; на той же странице карты сказано, что рецензирование в нём не задокументировано.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: asrp-media.journal-listed-as-channel@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-df07fba996fe296aa3a826323b2d901d24488e42bda1311f0e1701ec6db2abef
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8d5dc95870c9bf63560c84373819fbf4c9824e256f237fe4366aec007dbe18f4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-90c5a1effc21951db7f03e239a479108640483c13743b721d96c3f98840046fa
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9a81dacdd2b736836b06777f329bb3a975235e656c3f900519a7d3157c2b2e2d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -837,9 +1156,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_en/say_ru: instruction ("Say ...") → statement; EN and RU now equal. The caveat they
+      carried (own journal, peer review not documented) had no source: added to claim with sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:23
+      and sources/science-documents/README.md:9.'
 - id: asrp-media.uap-lineage-claims
-  revision: b5f902fb7a947e4c0d6efeada34048137ac10aba2d4240f0b0e3e3df5f1c232c
+  revision: 49c4c4eb228fd00a6b245482186505bce602309373ffd7e6b488c9d802bd3191
   order:
   - id
   - claim
@@ -854,27 +1176,30 @@ statements:
   - supersedes
   - origin
   - verified_by
+  - note
   assertion:
-    claim: The UAP interview claims EG&G heirs PerkinElmer and AECOM 'continue reverse engineering UAP technologies'; unchecked
-      statements inside an interview.
+    claim: In the UAP interview Denis Banchenko names PerkinElmer Inc. and AECOM as the heirs of EG&G and says that PerkinElmer
+      'continues research in reverse engineering UAP (unidentified aerial phenomena) technologies' and that AECOM 'presumably
+      inherited EG&G's defense projects and became a key infrastructure contractor for testing and operating UAP technologies';
+      unchecked statements inside an interview.
     status: stated
     external: 'no'
     say_en: Interview claim; do not repeat as fact.
     say_ru: Утверждение интервью; не повторять как факт.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: fill:G4
-    supersedes: null
+    supersedes: asrp-media.uap-lineage-claims@2026-11-20
   measurement: {}
   evidence:
     source:
-      source_id: s-d8b1c2dce3cd7c85e171bb802194a78bffa49ecd746b967b1e07596b51a56abb
+      source_id: s-1fc0984637868f236229d3b00183812ba7f520b9bed14d13569906ff4f9e6263
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -884,9 +1209,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quoted words ''continue reverse engineering UAP technologies'' are not in the interview
+      and were applied to both companies; replaced with the exact words about PerkinElmer (line 260) and the hedged words
+      about AECOM (line 262).'
 - id: asrp-media.first-articles-2023-03-10
-  revision: 7177e05ecce5fc8e73e9f06e6f4a4270d22974885a15610d5dfc1a57b5ecd76d
+  revision: 13d0167082010fcbf34f8bc81657d3af3555178eb105ebe606962bce448c1542
   order:
   - id
   - claim
@@ -900,6 +1228,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: The first dated ASRP.media articles are two interviews published 2023-03-10 (Raduga; Schredl); the interview with
       Alexis Karkotis followed on 2023-03-27. The Schredl interview is cited in the Moscow Economic Journal article of August
@@ -912,7 +1242,7 @@ statements:
       позже цитировались в статьях.
   qualifiers:
     as_of: '2023-03-10'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: sleep:B1
     supersedes: asrp-media.first-articles-2023-03-10@2023-03-10
@@ -921,16 +1251,16 @@ statements:
     source:
       source_id: s-411cc2ddb5c9839b430f6db5920c698b4aaf443629fd420fc6b35a82635e9271
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8fc030bab67aeee58f5fb17da04c18a7defa917fa6693601f9a528565a2cdb50
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
@@ -940,16 +1270,32 @@ statements:
       level: LEVEL_U
     - source_id: s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a851f7a53a866b48b54460bd011adb024d82a28363d344c2faaa046bf02c1309
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-1e5b0d7e1a36f9b78a187e35e2dd6385e48324f1a58bd45a80fa065b9975b889
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Two open references added at the end: the card of the Raduga interview (dated 2023-03-10)
+      and the journal page of the Moscow Economic Journal article, whose reference 16 is the Schredl interview; the wording
+      is unchanged.'
 - id: asrp-media.journal-cites-media
-  revision: dece06d344cb391da1f8419ee80dc96770d73c9ea0f8f44d6966d8f3b75d5bd8
+  revision: c4448576cea2f4c502941c2bb63879c99f3ad61ac377f57dc61788d8abd5f9f5
   order:
   - id
   - claim
@@ -963,17 +1309,19 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: 'Journal papers cite ASRP.media articles: the forecasting paper (2024) cites ten 2023 pieces as references 20-29
-      (nine interviews and an article on Stephen LaBerge), and the Moscow Economic Journal paper (2023) cites the Schredl
-      interview; the existing flow note "no media-to-journal link" concerns links in the other direction.'
+      (nine interviews and an article on Stephen LaBerge), and the Moscow Economic Journal paper (2023) cites five interviews
+      (Blokhin, Dorokhov, Schredl, Karkotis and Raduga; references 11, 13, 16, 33 and 36).'
     status: proven
     external: caveat
     say_en: Some ASRP papers cite ASRP.media interviews as sources.
     say_ru: Некоторые работы ASRP цитируют интервью ASRP.media как источники.
   qualifiers:
     as_of: '2024-07-04'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: sleep:B1
     supersedes: asrp-media.journal-cites-media@2024-07-04
@@ -982,23 +1330,27 @@ statements:
     source:
       source_id: s-7d6489941c11ab37a24cc5e5839ea98b336433bce4bba14ff187897992b1edfd
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-e5fee52e895daa3c6930f5c6861995fffb4f69f806dd27f0ac3bed466266f42c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Removed the clause about an "existing flow note": no such note was found in the sources
+      searched; the Moscow Economic Journal paper cites five ASRP media interviews, not only the Schredl one; the unnamed
+      closed reference is replaced by the paper''s public DOI page, which prints the reference list.'
 - id: asrp-media.landing-shell-no-100-articles-claim
-  revision: 03e3ec77dbbbbe172c4940268e8fda3f4909d439b64a75fd5d690a64c3430aa1
+  revision: cf44b1ff55eda464b03f3f4b6253679727c13f357de85aa488af79137e395472
   order:
   - id
   - claim
@@ -1012,18 +1364,21 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The 2026-07-09 crawl of the asrp.media landing and about pages found no '100+ articles / 13 languages' claim; it
-      appears only in the school landing's cross-promo block.
+    claim: 'The 2026-07-09 crawl of the asrp.media landing and about pages found no ''100+ articles'' or ''13 languages''
+      figure. Among the pages crawled that day, the figures stood in the ASRP.media block of the Arcanum12th school landing,
+      as two separate counters: Languages 13, Articles 100+.'
     status: proven
     external: caveat
-    say_en: On 9 July 2026 the school landing page advertised "100+ articles / 13 languages". The ASRP.media landing and about
-      pages did not.
-    say_ru: 09.07.2026 фраза «100+ статей / 13 языков» найдена на лендинге школы, на главной и странице о проекте ASRP.media
-      её не нашли.
+    say_en: 'On 9 July 2026 the landing page of the Arcanum12th school showed two counters for ASRP.media: 13 languages and
+      100+ articles. The landing and about pages of ASRP.media itself showed no such figures that day.'
+    say_ru: '09.07.2026 на лендинге школы Arcanum12th стояли два счётчика об ASRP.media: 13 языков и 100+ статей. На главной
+      и на странице о проекте самого ASRP.media таких цифр в тот день не было.'
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:whole-2026-11-20
     supersedes: asrp-media.landing-shell-no-100-articles-claim@2026-07-09
@@ -1032,21 +1387,31 @@ statements:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-69d5d57f2b1397f1b5a3bcf3bad2b95558ee33e1645104c21736dc439e876803
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d81ee47722bf9a7038443120fa407daa4b889e3b4972ca1c584918b0030eba8f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The figures are two counters on the school landing, not one quoted phrase; ''only'' is
+      limited to the pages crawled on 2026-07-09; public archived copies of the school landing (2026-07-22) and the ASRP.media
+      landing (2026-07-18) added.'
 - id: asrp-media.repo-migrated-documents-29-en-ru-only-v2
   revision: 9625330039258963181217632c854a4f247ad67054da46e1aeb4cc5b942ed56b
   order:
@@ -1078,22 +1443,22 @@ statements:
     source:
       source_id: s-e75e7208199613822cf7815f898a9b020464b77bd6f9467404cdeda078a28e68
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-a80dd223ff13a266fd99077b7af09de5a1520ad77320e93554402983e2cce45f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1165,7 +1530,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     note: The archived breakdown describes the original set. README.md:11 reports a later check of 61 entries.
 - id: asrp-media.frequency-ladder
-  revision: 04c96cca371c1a3dd5326147616f56f854078a9eb31c2e73c1b3263fc7d74823
+  revision: deb1c8259809b00dd59ab22b6815f1aa1aed4c360cc57c5b3bb3d423d01ec12e
   order:
   - id
   - claim
@@ -1179,28 +1544,34 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: 'The ecosystem map''s ''Frequency Ladder'' says: journal builds credibility, media translates for a general audience,
-      YouTube gives depth, short-form brings scale, bot plus school convert attention into revenue; the map''s own page states
-      these figures and statuses are unverified.'
+      YouTube gives depth and monetization, short-form brings scale, bot plus school convert attention into revenue; the map''s
+      own page says that its statuses and figures are stated by the project and have not been independently re-verified.'
     status: stated
     external: caveat
-    say_en: Describe the ladder as ASRP's own plan for how channels should work together.
-    say_ru: Описывать лестницу как собственный план ASRP о совместной работе каналов.
+    say_en: The "Frequency Ladder" on ASRP's ecosystem map is ASRP's own plan for how its channels (the journal, ASRP.media,
+      YouTube, short videos, the bot and the school) should work together. The statuses and figures on that page are stated
+      by ASRP and have not been independently re-verified.
+    say_ru: '«Частотная лестница» в карте экосистемы ASRP — это собственный план ASRP о том, как должны работать вместе её
+      каналы: журнал, ASRP.media, YouTube, короткие ролики, бот и школа. Статусы и цифры на этой странице даны со слов ASRP
+      и независимо не перепроверялись.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:whole-2026-11-20
-    supersedes: null
+    supersedes: asrp-media.frequency-ladder@2026-11-20
   measurement: {}
   evidence:
     source:
-      source_id: s-d11a0d97576c6862b02b4e6f045b58e8ae9aa9addb24e8acc3b871889f65bfb4
+      source_id: s-340202dd02260ec9f68e0ff9b9fe4fbd0114bac09ba43b3aae263222b22bcad3
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1210,6 +1581,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer MEDIA_AND_CHANNELS.md:15-25 → 11-31 (five roles at 27-31, the not-re-verified notice
+      at 11); the claim follows the words of the notice and of the YouTube line; the short lines now say what "the ladder"
+      is. Also: say_en/say_ru: instruction to an editor ("Describe...") → statement that names the map; "figures" → "statuses
+      and figures", as in the source.'
 - id: asrp-media.cross-promo-banners-claimed
   revision: a0c67041f9495fcad369e710e44f67c2c79c605540fa0b04cae77cfe87d44c90
   order:
@@ -1277,7 +1653,7 @@ statements:
       version 2026-12-21 (round 4 narrowing): quotes around "realised" dropped (not in the map); the map line :98 says "owner-reported,
       not verified".'
 - id: asrp-media.about-us-seven-topics-stated
-  revision: f85fb43868a864bb01bd813e16777224532f056850bb2230591c7b5c7b8bd01b
+  revision: a4410b4a16f9c55c7e7d459292be4199c66c39099d07ec2b1eceba0c7b22650b
   order:
   - id
   - claim
@@ -1293,18 +1669,24 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
-    claim: The map says seven topics were featured in external media under the asrp.tech 'They talk about us' block; its evidence
-      table gives STATED because the page names no outlet, author or date; the block itself is a carousel of about 10 titles
-      served from the press archive.
+    claim: The ecosystem map (evidence table checked on 2026-11-17) says seven topics were featured in external media under
+      the asrp.tech "They talk about us" block and marks this STATED, because the page names no outlet, author or date. An
+      archived copy of the English about page of 2026-07-12 shows the block as a carousel of 10 titles; all 10 are entries
+      of the ASRP press archive, where 4 of them are marked as ASRP publications. On 2026-12-25 the block was not in the HTML
+      served for the English and Russian about pages.
     status: stated
     external: caveat
-    say_en: Describe the block as a selection from the press archive, which includes items written by ASRP people; it is not
-      a count of outlets.
-    say_ru: Описывать блок как подборку из архива прессы, где есть и материалы, написанные людьми ASRP; это не число изданий.
+    say_en: In an archived copy of 12 July 2026, the "They talk about us" block on the asrp.tech about page listed 10 titles;
+      4 of them are marked in the ASRP press archive as ASRP's own publications, so the block is not a count of independent
+      outlets. On 25 December 2026 the block was not found in the HTML served for that page.
+    say_ru: В архивной копии от 12 июля 2026 года блок «О нас говорят» на странице asrp.tech о компании (в английской версии
+      «They talk about us») содержал 10 заголовков; 4 из них в архиве прессы ASRP отмечены как собственные публикации ASRP,
+      поэтому это не число независимых изданий. На 25 декабря 2026 года в HTML-коде этой страницы блок не найден.
   qualifiers:
-    as_of: '2026-11-17'
-    checked: '2026-12-24'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:whole-2026-11-20
     supersedes: asrp-media.about-us-seven-topics-stated@2026-11-17
@@ -1313,16 +1695,40 @@ statements:
     source:
       source_id: s-65334a3db743d5009e830cbf42741eafda7f37de272e2380da86ae75b0216f53
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-77f6875c60d717d95a290036d0fb5cb0eb35fded9cf31e008d240815698e8c07
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-38391af0ddeb2a23d68df8c0070a8f7089150f6e09d111b28c8812ec9681a8fa
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9fe2e8458f701025e32f6fe8ef5caf649560df31ce95d645582f1a85a72aea00
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d03970681c7a18539537791f5e53a9dc207131072f3984d0e3e9917fc996399e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-02409998abf8162bc4cfd81d0bb2412d67dc80534285bd6f73f5a2d5f6336936
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1332,10 +1738,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    note: 'New version 2026-12-24: "third-party mentions" removed from the wording. The share of ASRP authors is counted for
-      the archive (press-mentions-archive-2021-2024.typology), not for this block.'
+    note: 'New version 2026-12-25: The 4 of 10 count covers only the titles shown in the archived copy of 12 July 2026, using
+      the attribution labels of the ASRP press archive; the split for the whole archive is a separate fact (press-mentions-archive-2021-2024.typology).
+      The absence on 25 December 2026 was checked in the HTML served for the English and Russian about pages.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-media.asrpart-what
-  revision: 5a979d574808f22bcfe58084cfcd3421148fdcd9776d82dfdae3535eeb3fa7c0
+  revision: da99bcdeaf9ec413de5b61ff10f342ac159305f82c5bffca6fde2d893ee1a37b
   order:
   - id
   - claim
@@ -1356,7 +1764,8 @@ statements:
     claim: 'Read in full 2026-11-20: the ASRPART interview (2024-12-18, topic "Art and Culture", an ASRP.media author, translation
       and editing Mykhailo Kapustin) is a two-voice piece with the founder and a biomedical engineer and artist who is the
       project''s co-author; it says ASRP.art was first mentioned in the founder''s article "Awakening of Art: Creativity through
-      Lucid Dreams and New Technologies" in the magazine "Russian Gallery XXI", No. 6 of 2024, pages 67-69.'
+      Lucid Dreams and New Technologies" in the magazine "Russian Gallery XXI", No. 6 of 2024, pages 67-69 (the press archive
+      records pp. 66-69).'
     status: stated
     external: caveat
     say_en: An ASRP.media interview of December 2024 says ASRP.art was first mentioned in an article in the magazine "Russian
@@ -1365,10 +1774,10 @@ statements:
       XXI» (№ 6, 2024). В интервью указаны с. 67–69, в архиве прессы — с. 66–69.
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: asrp-media.asrpart-what@2024-12-18
+    supersedes: asrp-media.asrpart-what@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -1376,14 +1785,44 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-bdb5053856d73e4e4983cc4b6cafc27a87e1188fb0883d24f978bc928c5adc7f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-6e7b02fb5212e771ae25d08883545170fd7a157119433b399295ca2d7d29721c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-893e3fec81ef8a8b23b412769b1dc83405969c887561afa14bca67c5bce578ec
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-6cbda62173dc7f6086b0461261b2c11a8cc83f4ea2d89efed33f7dda5268e87b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-223a10f75e00194ca385d6591c4a6af982b78177525d7cbd78ed384228a6a645
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-696642390dfa980cfde2378c7d3553e7530be415e426d6a4fe7f51ecc63f0569
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1393,9 +1832,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-24: the first mention is attributed to the interview; pages of the press archive are given
-      beside it (asrp-art.printed-mention-2024).'
+      beside it (asrp-art.printed-mention-2024). New version 2026-12-25: References added for the date, topic, author, translation
+      credit and "artist" (content.en.md:61, :153, :157; metadata.yaml:5, :11); the press archive''s pages 66-69, already
+      in say_*, are now in the claim beside the interview''s 67-69.'
 - id: asrp-media.asrpart-three-paintings
   revision: c56f6f0b69eef88c4a8ef1c78dbab46fc9cdf2c577f31767fa7e40b5fc1966a2
   order:
@@ -1448,7 +1889,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.asrpart-method-plan
-  revision: 60ab0e00a286fb84ebc61ea5c27139680b6c9b046aa155dcb7474d84d17a0e4c
+  revision: 27cfd3827ea4b8bad4a67eca96e00d7d36b2814ec6f0dd116ad4a977f1ce558a
   order:
   - id
   - claim
@@ -1463,30 +1904,47 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'Plan as described: record the artist''s polysomnography, then EEG through a portable neurointerface while painting,
       film everything, hang the painting in a gallery and record visitors'' EEG while they look; "This concept is currently
       in the implementation stage" and "we are preparing for a large-scale study". No viewer data are reported in the interview.'
     status: stated
     external: caveat
-    say_en: 'The ASRP.art study design (announced December 2024): record the artist''s sleep and brain activity while painting,
-      then record viewers'' brain activity in front of the canvas. No results were reported in the interview.'
-    say_ru: 'Дизайн исследования ASRP.art (объявлен в декабре 2024): записать сон художника и активность мозга во время работы,
-      затем — активность мозга зрителей перед холстом. Результатов в интервью нет.'
+    say_en: 'The ASRP.art study plan, as described in an ASRP.media interview published in December 2024: record the artist''s
+      sleep and brain activity while painting, then record viewers'' brain activity in front of the canvas. The interview
+      reports no viewer data.'
+    say_ru: 'План исследования ASRP.art, как он описан в интервью ASRP.media, опубликованном в декабре 2024 года: записать
+      сон художника и активность мозга во время работы, затем — активность мозга зрителей перед холстом. Данных о зрителях
+      в интервью нет.'
   qualifiers:
     as_of: '2024-12-18'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media.asrpart-method-plan@2024-12-18
   measurement: {}
   evidence:
     source:
       source_id: s-c3548807a79af09e62a2f520e8b2205b1281bfa51711dbf2f7983300861a4972
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-bb33d91d9d1b13f8546cad2a29b1161a9e26d6ede2c73daaa78059a6e335a236
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-696642390dfa980cfde2378c7d3553e7530be415e426d6a4fe7f51ecc63f0569
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1496,7 +1954,10 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Announced December 2024" → described in an interview published in December 2024 (the project
+      had been announced earlier); "no results" → no viewer data, as in the claim; added references for "portable" (line 35)
+      and the date.'
 - id: asrp-media.asrpart-risky-claims
   revision: 6452262b479b610863b824e42e4531e669e683b66e18eb90ccc54c8f5208fc45
   order:
@@ -1537,9 +1998,9 @@ statements:
     source:
       source_id: s-84a55600febe4c51be89f25b03ce76a0d0f4282de6629309f32f738528f7c22f
       relation: cited
-      support: partial
+      support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1551,7 +2012,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.asrpart-outside-artists
-  revision: 608e72db70583567e0d67afd6ec21b76274c991a7357afc3b6e58be243880c53
+  revision: 8355216edfda45b7bef141a39a9dfff2cc15e72d7090e3ebeb60eeef98226096
   order:
   - id
   - claim
@@ -1566,23 +2027,26 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'Outside artists named as examples of dream-based art: British artist Dave Green (draws during lucid dreams and
-      reproduces the drawings awake), Leningrad painter Oleg Marushkin ("dream realism") and St. Petersburg illustrator Tanya
-      Shatseva; and psychophysiologist Alexander Kaplan (Moscow State University) as a researcher of Tibetan meditation practices.
-      They are mentioned, not partners.'
+      reproduces the drawings awake), Leningrad painter Oleg Marushkin ("dream realism") and St. Petersburg artist Tanya Shatseva;
+      and psychophysiologist Alexander Kaplan (Moscow State University) as a researcher of Tibetan practices. The interview
+      of 2024-12-18 only mentions them and does not describe any of them as a partner of the project.'
     status: stated
     external: caveat
-    say_en: The interview points to existing dream-based artists (for example Dave Green in the UK); they are references,
-      not collaborators.
-    say_ru: Интервью ссылается на существующих художников, работающих со снами (например, Дэйв Грин в Великобритании); это
-      ссылки, а не партнёры.
+    say_en: The ASRP.art interview published by ASRP.media in December 2024 names existing artists who work with dreams (for
+      example Dave Green in the UK) as examples; it does not describe them as collaborators of the project.
+    say_ru: Интервью об ASRP.art, опубликованное ASRP.media в декабре 2024 года, называет существующих художников, работающих
+      со снами (например, Дэйва Грина из Великобритании), в качестве примеров; о сотрудничестве с ними в проекте в нём не
+      говорится.
   qualifiers:
     as_of: '2024-12-18'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media.asrpart-outside-artists@2024-12-18
   measurement: {}
   evidence:
     source:
@@ -1590,7 +2054,14 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: true
+      level: LEVEL_U
+    also:
+    - source_id: s-696642390dfa980cfde2378c7d3553e7530be415e426d6a4fe7f51ecc63f0569
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1600,9 +2071,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Not partners" was stated as a fact although the interview is silent; now limited to what
+      the interview of 2024-12-18 says. Also brought to the source words: illustrator → artist, Tibetan meditation practices
+      → Tibetan practices.'
 - id: asrp-media.asrpart-partner-logo-line
-  revision: c9d31899011a5aeced0c5eee8b6d32d4bcb62f6007164b79803ebe39c17c6b21
+  revision: 7f870edb119f60583895ac5419a846e3130478b5812a29d85870941bef93930d
   order:
   - id
   - claim
@@ -1617,27 +2091,44 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: The interview shows a partner-logo strip of a neurointerface maker with the ASRP logo and says the project uses
-      that company's portable neurointerfaces; the partnership is not documented here beyond the logo strip.
+    claim: The ASRP.media interview of 2024-12-18 says the ASRP.art project uses the portable neurointerfaces of one maker
+      and calls this a "collaboration"; the image caption names ASRP among that maker's partners and says the third logo from
+      the left is ASRP's. The image itself is a screenshot of the maker's website with a row of logos under the heading "Our
+      technologies are used in 45 countries" (in Russian); the word "partners" is not in it. The interview shows no agreement.
     status: stated
     external: 'no'
     say_en: Do not claim a partnership with a neurointerface maker on a campaign page without a signed document.
     say_ru: Не заявлять партнёрство с производителем нейроинтерфейсов на странице кампании без подписанного документа.
   qualifiers:
     as_of: '2024-12-18'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media.asrpart-partner-logo-line@2024-12-18
   measurement: {}
   evidence:
     source:
       source_id: s-a90448c87d652a9c44bb74cf5b67b1fcf003255b0f8a1a8f9d0ac7e5be43b204
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-b8d2d3a529afe0d0bc67c430de018da326ec043bf38385e9a838209049d01804
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-696642390dfa980cfde2378c7d3553e7530be415e426d6a4fe7f51ecc63f0569
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1647,9 +2138,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The image is no longer called a partner-logo strip: it is a screenshot of the maker''s
+      site headed "Our technologies are used in 45 countries"; the word "partners" is in the interview''s caption, and the
+      text also speaks of a collaboration. public-claims.neurointerface-partner-logo-2024 repeats the "partner-logo strip"
+      wording.'
 - id: asrp-media.asrpart-forgetting-quote
-  revision: 40c55e467f602316b1b80df675b63d474ecd3d87922acc5fc5e9adf30268a139
+  revision: 0cb479de04275ebc0d102feb09a6ffaf8536c71108d619953fa377a4f7846bf7
   order:
   - id
   - claim
@@ -1663,37 +2158,48 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'Founder''s line in the interview: "Have you noticed that dreams are forgotten after waking up? Only some visions
       are remembered for years."'
     status: proven
     external: caveat
-    say_en: '"Have you noticed that dreams are forgotten after waking up? Only some visions are remembered for years." (ASRP.media,
-      December 2024)'
-    say_ru: «Вы замечали, что сны забываются после пробуждения? Лишь некоторые видения помнятся годами». (ASRP.media, декабрь
-      2024)
+    say_en: '"Have you noticed that dreams are forgotten after waking up? Only some visions are remembered for years." (Denis
+      Banchenko, interview with ASRP.media, December 2024)'
+    say_ru: «Вы замечали, что сон забывается после пробуждения? Лишь некоторые видения помнятся годами». (Денис Банченко,
+      интервью ASRP.media, декабрь 2024)
   qualifiers:
     as_of: '2024-12-18'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media.asrpart-forgetting-quote@2024-12-18
   measurement: {}
   evidence:
     source:
-      source_id: s-203f31da9dce1da42c888560a4ed15d89b463858a919e5979fbc20b6d62932fb
+      source_id: s-fa69954b8c4dc41ee9c5a643642ae377855aa474f03f666b95629f2577cd8ed4
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-5e48abc2b8cf6613f5fd630b4a4a8759e7f16fa8c71a44e12f286c23fdfd8002
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The Russian line in quotation marks was a back-translation: «сны забываются» → the published
+      «сон забывается»; the speaker is named in both quotes and the Russian text is added as a reference.'
 - id: asrp-media.giza-what
-  revision: dc977f31048a9b30dabcfec5064638eae1b6304f884d8989e7de786a38d6384b
+  revision: c4032f07a29618fdbc341f2b2882d5e5759641f4fc6a0de8f5c2d20b58c168c2
   order:
   - id
   - claim
@@ -1709,6 +2215,7 @@ statements:
   - note
   - supersedes
   - origin
+  - also
   assertion:
     claim: 'Skimmed 2026-11-20 (all questions, the opening of every answer up to line 161 of 193): the Giza interview (2025-03-12,
       topic "UAP and Cosmology") is a conversation of 14 labelled questions after an introductory one with Dmitry Pavlov,
@@ -1723,7 +2230,7 @@ statements:
       работающего над финслеровыми моделями пространства-времени.
   qualifiers:
     as_of: '2025-03-12'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: asrp-media.giza-what@2025-03-12
@@ -1732,9 +2239,22 @@ statements:
     source:
       source_id: s-87d08c20b1e701f8bceffd577876ce3cedac4b0d53e2ed0acb97103322f21238
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-a3a108c23fdf9318d4754d7befff54006402967a5ad5ff089da2c1656b675a51
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c4b6ada2ea53189ef55beb98b47be33ed5c7c53f02b42a06865f679864642f32
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1744,11 +2264,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:fullcheck-2026-12-24
+    verified_by: agent:relready-2026-12-25
     note: 'Verifier 2026-11-21: file length corrected 188 → 193 lines. New version 2026-12-24: the introductory question is
-      counted separately.'
+      counted separately. New version 2026-12-25: References added for the questions and topics (content.en.md:11-185) and
+      for the date and topic label (metadata.yaml:5-11); text unchanged.'
 - id: asrp-media.giza-theory-unfinished
-  revision: bcf9f6dcec3b410df375177daa938c55fb97505df4bca6b21653e07510e902b1
+  revision: b4817ba0159a7d8c96333eb5e07392ebe732aeac4f8e05cf3e3a268c1458a891
   order:
   - id
   - claim
@@ -1763,6 +2284,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'Pavlov states the limits himself: "Our theory, which we have not yet fully created (this process will take a long
       time, we have only built separate bricks)"; "We cannot boast that we have an equivalent level of Maxwell''s equation
@@ -1770,24 +2293,33 @@ statements:
       data".'
     status: stated
     external: caveat
-    say_en: The author of the hyperbolic-field idea says in the interview that the theory is unfinished, has no equivalent
-      of Maxwell's equations yet, and rests on a two-dimensional toy model. Reuse of his words needs his permission.
-    say_ru: Автор идеи гиперболического поля сам говорит в интервью, что теория не завершена, аналога уравнений Максвелла
-      пока нет, а выводы получены на двумерной игрушечной модели. Для цитирования нужно его разрешение.
+    say_en: In an ASRP.media interview published in March 2025, Dmitry Pavlov says of the theory of hyperbolic fields he works
+      on ("our theory") that it is not yet fully created and that they cannot boast of an equation at the level of Maxwell's;
+      its cosmology results come from a two-dimensional toy model. Reuse of his words needs his permission.
+    say_ru: В интервью ASRP.media, опубликованном в марте 2025 года, Дмитрий Павлов говорит о теории гиперболических полей,
+      над которой работает («наша теория»), что она ещё не создана до конца и что похвастаться уравнением уровня уравнений
+      Максвелла они не могут; выводы о космологии получены на двумерной игрушечной модели. Для цитирования нужно его разрешение.
   qualifiers:
     as_of: '2025-03-12'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media.giza-theory-unfinished@2025-03-12
   measurement: {}
   evidence:
     source:
       source_id: s-7fda6c7598d561dce4bed5e0e79b6ace1783bc38873ca9cf27f827fbf0c6f4be
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-4d59045d1e516fb24879538fc2754be35748b071e031033029451472671642cc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1797,9 +2329,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The say lines spread the two-dimensional toy model over the whole theory; now limited to
+      the cosmology results, as in the claim, with the interview and its date named (added metadata.yaml:11 for the date).
+      Also: The say lines no longer call Pavlov "the author of the hyperbolic-field idea": the interview does not say so,
+      he speaks of "our theory"; the permission sentence is kept as a condition of use, its basis is a question to the owner.'
 - id: asrp-media.giza-brain-sand-declined
-  revision: 9d9ca3dd2a89e7a75f78977dd64c9d4680843a0b50b30d536ea10ff1d89d83d3
+  revision: 593dd46876da82454018ed5b3c2cd5709a888eeca4a64f69235c99466ad1b90b
   order:
   - id
   - claim
@@ -1814,6 +2350,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'ASRP''s interviewer asks whether pineal "brain sand" could be part of a hyperbolic-field system for seeing the
       future in dreams. Pavlov answers: "I do not know; our theory is not developed enough to suspect any connections here",
@@ -1821,24 +2359,35 @@ statements:
       - experiments need to be conducted."'
     status: stated
     external: caveat
-    say_en: Asked by ASRP whether crystals in the brain link dreams to his field, the theory's author answered "I do not know"
-      and said prophetic dreams would need experiments. Reuse of his words needs his permission.
-    say_ru: На вопрос ASRP, связывают ли кристаллы в мозге сны с его полем, автор теории ответил «не знаю», а о вещих снах
-      — что нужны эксперименты. Для цитирования нужно его разрешение.
+    say_en: Asked in an ASRP.media interview published in March 2025 whether "brain sand" crystals could be part of a hyperbolic-field
+      system for seeing the future in dreams, Dmitry Pavlov, who works on the theory of hyperbolic fields ("our theory"),
+      answered "I do not know". On prophetic dreams he said that according to the equations it is possible, but experiments
+      need to be conducted. Reuse of his words needs his permission.
+    say_ru: На вопрос в интервью ASRP.media, опубликованном в марте 2025 года, может ли «мозговой песок» быть частью системы
+      гиперболических полей, позволяющей видеть будущее во сне, Дмитрий Павлов, который работает над теорией гиперболических
+      полей («наша теория»), ответил «не знаю». О вещих снах он сказал, что по уравнениям это возможно, но надо проводить
+      эксперименты. Для цитирования нужно его разрешение.
   qualifiers:
     as_of: '2025-03-12'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media.giza-brain-sand-declined@2025-03-12
   measurement: {}
   evidence:
     source:
       source_id: s-0bfa46c9ffad6f42c4a6167e202ac713cb542c9a566f17c936f412226b8ebef1
       relation: cited
-      support: supports
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-4d59045d1e516fb24879538fc2754be35748b071e031033029451472671642cc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1848,9 +2397,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The say lines dropped half of the answer on prophetic dreams ("according to the equations
+      - it is possible") and left "his field" unclear; both are restored from the claim, with the speaker and the interview
+      named. The permission sentence is kept as a condition of use, not as words of the interview; its basis is a question
+      to the owner.'
 - id: asrp-media.giza-ufo-skeptic
-  revision: 245cf8110892936ce1035fe70a86d10ec30bf83173c8cad67422210b4229a592
+  revision: 169d201f93165f40b75c243233d5f748661dcabea229ac05dac7138b32670bd7
   order:
   - id
   - claim
@@ -1865,31 +2418,45 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'On UFO sightings Pavlov says: "I am extremely skeptical about any messages regarding observations of devices from
       a highly developed civilization", keeps the speed-of-light limit, and calls his own "perpendicular worlds" idea "quite
-      serious fiction". He nevertheless asserts that the pyramids are an engineering device of an earlier advanced civilisation
-      that acted remotely.'
+      serious fiction", while allowing that UFOs could theoretically come from such a world. He nevertheless attributes the
+      pyramids to an earlier highly developed civilisation, calls the probability that they are an engineering device "extremely
+      high", and assumes that they were built remotely.'
     status: stated
     external: caveat
-    say_en: The outside physicist interviewed by ASRP.media is openly sceptical of UFO sighting reports, while holding his
-      own unproven view that the pyramids were built by an earlier advanced civilisation.
-    say_ru: Сторонний физик в интервью ASRP.media открыто скептичен к сообщениям об НЛО, но придерживается собственного недоказанного
-      взгляда, что пирамиды построила более ранняя развитая цивилизация.
+    say_en: In an ASRP.media interview published in March 2025, Dmitry Pavlov says he is "extremely skeptical" about reports
+      of craft from a highly developed civilisation, though he allows that UFOs could in theory come from a "perpendicular"
+      world, an idea he himself calls "quite serious fiction"; he also holds his own unproven view that the pyramids were
+      made by an earlier highly developed civilisation.
+    say_ru: В интервью ASRP.media, опубликованном в марте 2025 года, Дмитрий Павлов говорит, что «крайне недоверчиво» относится
+      к сообщениям о наблюдениях аппаратов высокоразвитой цивилизации, хотя допускает, что НЛО теоретически могут происходить
+      из «перпендикулярного» мира, и сам называет эту идею «достаточно серьёзной фантастикой»; он также придерживается собственного
+      недоказанного взгляда, что пирамиды создала более ранняя высокоразвитая цивилизация.
   qualifiers:
     as_of: '2025-03-12'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media.giza-ufo-skeptic@2025-03-12
   measurement: {}
   evidence:
     source:
       source_id: s-bae887c853ab991ec6ef7dde9c996cc45617aaef15f3e5fa4734c39ad12564b5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-4d59045d1e516fb24879538fc2754be35748b071e031033029451472671642cc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1899,9 +2466,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Asserts" an engineering device that acted remotely → he calls the probability "extremely
+      high" and "assumes" remote construction; added that he allows UFOs in theory; "outside physicist" → his name, because
+      the source does not call him a physicist.'
 - id: asrp-media.giza-risky
-  revision: 99cd87ac5f5f2dc997daafe4a2fe67f95596e4a36bf78af8d989871f54348c82
+  revision: ba2156b7bdaa338337ee2514bafaa9e2beb736a555980c47307f243ce089108e
   order:
   - id
   - claim
@@ -1916,30 +2486,31 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Unproven statements in the interview: pyramids as "lenses" for a new field built by a civilisation that directed
       construction remotely; "There is no dark matter; there is a new fundamental interaction, which we have named hyperbolic";
       thrust "without having a gram of useful mass on the device"; a drop experiment from 12 metres offered as evidence.'
     status: stated
     external: 'no'
-    say_en: Hyperbolic-field statements in the interview are one author's unfinished theory; none is accepted physics. Crystal
-      pages must not borrow them as fact.
-    say_ru: Утверждения о гиперболическом поле в интервью — незавершённая теория одного автора; ни одно не является принятой
-      физикой. Страницы о кристаллах не должны брать их как факт.
+    say_en: Hyperbolic-field statements in the interview belong to a theory that, in the interviewee's words, is not yet fully
+      created; none is accepted physics. Crystal pages must not borrow them as fact.
+    say_ru: Утверждения о гиперболическом поле в интервью относятся к теории, которая, по словам собеседника, ещё не создана
+      до конца; ни одно не является принятой физикой. Страницы о кристаллах не должны брать их как факт.
   qualifiers:
     as_of: '2025-03-12'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media.giza-risky@2025-03-12
   measurement: {}
   evidence:
     source:
       source_id: s-763cdee2b044a21a047e33bb8d9728067af256a46b3741048d044b3aaa278e07
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -1949,7 +2520,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "One author''s unfinished theory" → a theory not yet fully created in the interviewee''s
+      words: the interviewee says "our theory", and an ASRP report names two authors.'
 - id: asrp-media.site-landing-medical-title
   revision: a9f76070bd546beeb69085a7b344fb9799859082aabe5a236fc88a2284b8cb94
   order:
@@ -2004,7 +2577,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.site-about-scope
-  revision: 15ca2470e11605a18f2f056ca01faa3d53d2702eb25b8d87dbdf47d1f1c9895c
+  revision: ea708315e63bf4d987037142c0c65ad744e27cae4ade9c23992074e3bb34e189
   order:
   - id
   - claim
@@ -2019,43 +2592,48 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The asrp.media about page calls it "an independent platform for interdisciplinary research" exploring "lucid dreaming,
       parallel worlds, higher and extraterrestrial civilizations, time travel", and says "We closely collaborate with leading
       scientists and research groups".
     status: proven
     external: caveat
-    say_en: ASRP.media describes itself as an independent platform for interdisciplinary research; "collaborates with leading
-      scientists" should be said as "has interviewed researchers such as ...".
-    say_ru: ASRP.media называет себя независимой платформой междисциплинарных исследований; «сотрудничает с ведущими учёными»
-      лучше говорить как «брало интервью у исследователей, таких как…».
+    say_en: On its about page ASRP.media calls itself "an independent platform for interdisciplinary research". That it closely
+      collaborates with leading scientists and research groups is the page's own statement.
+    say_ru: На странице «О нас» ASRP.media называет себя независимой платформой для междисциплинарных исследований. О тесном
+      сотрудничестве с ведущими учёными и исследовательскими группами говорит сама страница.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media.site-about-scope@2026-07-09
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-b35d4e379cc466603440dbbfe055f210c91548c3b8c984b158b836f7f80ada8b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_en and say_ru were an editing instruction with an unfinished phrase and a quote that
+      is not on the page; now they give the page''s words as its own statement. Wording advice for authors: instead of ''collaborates
+      with leading scientists'' say that ASRP.media has interviewed researchers, and name them. New version 2026-12-26: Say_ru:
+      «платформой о» → «платформой для», as the page and say_en have it.'
 - id: asrp-media.site-support-block
   revision: 4c69431f37a95b4a515164bba376474c7a9c6bdb7cec1ccd73e10bd82fc00962
   order:
@@ -2108,7 +2686,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media.outside-voices-register
-  revision: 576dd9a3ba89c71d414932d364ed83d4cf0c0e1ee93f06d563314bb187d01ef0
+  revision: 2ed7bb1392ce466c96d68931e22a5a2376f34498cc1c345b7f7c733cd50e9971
   order:
   - id
   - claim
@@ -2124,20 +2702,32 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'Outside voices in the 29 media documents, by reading: sleep and dream researchers (Schredl, Dorokhov, Erlacher,
-      Raduga, two Chinese researchers), an anthropologist (Karkotis), a physicist-engineer (Pavlov), a biophysicist-inventor
-      (Blokhin), a cybernetician (Gorelik), a nuclear physicist (unnamed, JINR), two neurotechnology and stress practitioners
-      (Bernadotte, Grivtsova), two event organisers (BlockJam) and a fiction author. In every case the outside voice is more
-      cautious than the framing around it; none of the texts contains a statement of support for ASRP''s own methods by an
-      outside researcher.'
+    claim: 'Outside voices in the 29 media documents, by reading, include: sleep and dream researchers (Schredl, Dorokhov,
+      Erlacher, Raduga, two Chinese researchers), an anthropologist (Karkotis), a Candidate of Technical Sciences who directs
+      a research institute of hypercomplex systems (Pavlov), a researcher of weak electromagnetic fields and sleep (Blokhin),
+      a cybernetician (Gorelik), an unnamed representative of the Joint Institute for Nuclear Research in Dubna (JINR), two
+      neurotechnology and stress practitioners (Bernadotte, Grivtsova), two event organisers (BlockJam) and a fiction author.
+      In the places cited, Gorelik (shared dreams), Pavlov (brain sand), Erlacher (induction devices) and the JINR representative
+      (practical use of superheavy elements) answer cautiously or in the negative; Grivtsova speaks categorically about their
+      own method. One interview prints a favourable description of practices from a study led by Denis Banchenko as the words
+      of the two Chinese researchers; nearly the same passage is printed as the words of Anna Budanova in another interview,
+      so its attribution is unclear. Apart from that passage, no statement of support for ASRP''s own methods by an outside
+      researcher was found in these texts.'
     status: stated
     external: caveat
-    say_en: No endorsement of ASRP's methods by outside researchers was found in the 29 documents.
-    say_ru: В 29 материалах не найдено заявлений внешних исследователей в поддержку методов ASRP.
+    say_en: In the 29 documents no clearly attributed statement of support for ASRP's own methods by an outside researcher
+      was found, and several outside interviewees answer cautiously. One interview prints a favourable description of practices
+      from a study led by Denis Banchenko as the words of two Chinese researchers; nearly the same passage is printed in another
+      interview as someone else's words, so it should not be quoted as outside support until its origin is checked.
+    say_ru: В 29 материалах не найдено ясно атрибутированных заявлений внешних исследователей в поддержку методов ASRP, а
+      несколько внешних собеседников отвечают осторожно. В одном интервью благоприятное описание практик из исследования под
+      руководством Дениса Банченко напечатано как слова двух китайских исследователей; почти тот же текст в другом интервью
+      напечатан как слова другого человека, поэтому приводить его как внешнюю поддержку нельзя, пока не проверено его происхождение.
   qualifiers:
     as_of: '2025-12-09'
-    checked: '2026-12-24'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-20
     supersedes: asrp-media.outside-voices-register@2025-12-09
@@ -2148,26 +2738,50 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-a23d0187bf9b8acdc0a00ab645a37c6244469ce5d23001162ec97716f614c0d6
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-eed4bd5b94378cde88f09cb5de5fa04440d0fada7f164329b8484feca09b7281
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-f42a1e64eb2de3c9b8433e2153df2494e70c3c5609278b58a0b8547039017f42
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2c2bf4c1fa389bc2b2445e521bb14c373d87f00aad76c28b135d08bc0da16cf6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-5197534cf559ca1edcebb115358dc9cea85e90d6df2bc53b50ee29d86a2b06dc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-10377a0aa3d9dde35fdd52b77d3dfade6c8b74e77083a543341a598bbbd3e4ee
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-8ce9974a1cdbddda54d4feb515261a12e03eee1a00e05b3d956882153a1d2a63
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2177,9 +2791,18 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "In every case more cautious" and "none of the texts contains a statement of support" were
+      removed: Grivtsova speaks categorically about their own method, and one interview prints favourable words about practices
+      of a study led by Denis Banchenko as the words of two Chinese researchers, while nearly the same passage stands in the
+      interview of Anna Budanova; references to these three places added. Also: three descriptions of speakers brought to
+      the words of the texts: "nuclear physicist" → representative of JINR, "biophysicist-inventor" → researcher of weak electromagnetic
+      fields and sleep (Blokhin), "physicist-engineer" → Candidate of Technical Sciences and institute director (Pavlov);
+      a reference to the table of speakers added. New version 2026-12-26: The conclusion of the reading is back in a narrower
+      form: apart from the one passage of unclear attribution, the texts hold no statement of support for ASRP''s own methods
+      by an outside researcher.'
 - id: asrp-media.site-live-2026-11-21
-  revision: f6aea4383b8d72fe12565aeda99191ba95ac932bc15c421971b51df9449fbb71
+  revision: 32b8aa7c8d1e36ae4e6af9c87f3199dcff0bc41d3ea069d4d313063b90dbd378
   order:
   - id
   - claim
@@ -2196,23 +2819,27 @@ statements:
   - origin
   - basis
   - note
+  - verified_by
   assertion:
     claim: 'Live asrp.media landing, 2026-11-21: title still "Scientific Articles on the Latest Medical Brain Research"; header
-      counter "All time: 31 articles, 12 writers" (the migrated archive holds 29); language selector shows English only; contributors
-      labelled "Independent science journalists"; latest dated items Dubna 2025-12-09, two BlockJam interviews 2025-10-07
+      counter "All time: 31 articles, 12 writers" (the migrated archive holds 29); the language selector label shows the current
+      language, English (the page header declares 14 language versions, checked 2026-12-25); most listed authors labelled
+      "Independent science journalist, ASRP.media"; latest dated items Dubna 2025-12-09, two BlockJam interviews 2025-10-07
       and 2025-09-10, founder UAP interview 2025-08-10, "The Path of Knowledge..." 2025-07-09, Giza 2025-03-12; per-article
       view counters inconsistent (one item shows 2,212 views in one place and 0 reads in the listing); footer credits Advanced
       Scientific Research Projects LLC and a media licence. No item dated after 2025-12-09 is visible.'
     status: stated
     external: caveat
-    say_en: ASRP.media lists 31 articles by 12 writers (site counter, November 2026); the newest is from December 2025.
-    say_ru: ASRP.media показывает 31 статью 12 авторов (счётчик сайта, ноябрь 2026); последняя — декабрь 2025.
+    say_en: The counter on ASRP.media showed "31 articles, 12 writers" in November 2026; the newest item on the page was dated
+      9 December 2025.
+    say_ru: Счётчик на ASRP.media в ноябре 2026 года показывал «31 статья, 12 авторов»; самый новый материал на странице был
+      датирован 9 декабря 2025 года.
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: asrp-media.site-live-2026-11-21@2026-11-21
   measurement: {}
   evidence:
     source:
@@ -2220,14 +2847,20 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-3bdb2aa3caf3d722c67d35a32425431819dce6eb8262cc695f7b5b41f9acea22
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7d01e0eab4b9b7b84a08043b9887792cdcabb20404b83eeed8c116bdcd30075e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2238,10 +2871,12 @@ statements:
       publisher: asrp.media
       archive: unknown
     basis: web page (fetched 2026-11-21)
-    note: 'Added 2026-12-24: "language selector shows English only" describes the label of the current language. The page
-      header lists 14 language versions, and each opened on 2026-12-24; the counter still showed 31 articles and 12 writers.'
+    note: 'New version 2026-12-25: The page header declares 14 language versions; each opened on 2026-12-24 and again on 2026-12-25,
+      and the counter still showed 31 articles and 12 writers. An earlier version of this fact wrongly said that the site
+      was in English only, because the selector shows just the current language.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-media.activity-by-year-2026-11-21
-  revision: f543445e7c62838de1b61a8a583ad75b27c36d3bdf508ae21ebfda374853a0a9
+  revision: 87a5144a5b0550cf5e55a87375e94038fb21ddec5dc631ed40743f96d2aaea7d
   order:
   - id
   - claim
@@ -2257,47 +2892,69 @@ statements:
   - supersedes
   - origin
   - basis
+  - verified_by
+  - note
   assertion:
-    claim: 'Agent count over the press archive (29 items) and the media archive (29 documents) plus four items found on the
-      web on 2026-11-21 (two tproger articles of December 2024, the Habr report of 2025-09-17, the Astana Hub posts undated):
-      outside-outlet items by year 2021: 7, 2022: 7, 2023: 12, 2024: 5 (3 archived plus the 2 tproger articles found on the
-      web), 2025: 1, 2026: 0; ASRP.media items by year 2023: 20, 2024: 3, 2025: 6, 2026: 0. All outside items found are in
-      Russian-language outlets; ASRP.media is EN/RU. The web search of 2026-11-21 found no outside item after 2025-09-17;
-      the archive later added some. Later count: the press archive (61 entries, 2026-12-19) dates 7 items to 2021, 7 to 2022,
-      15 to 2023, 12 to 2024, 15 to 2025 and 4 to 2026.'
+    claim: 'Agent count over the press archive (29 items) and the media archive (29 migrated documents) plus five items found
+      on the web on 2026-11-21 (two tproger articles of December 2024, the Habr report of 2025-09-17 and two Astana Hub posts,
+      undated in that count): outside-outlet items by year 2021: 7, 2022: 7, 2023: 12, 2024: 5 (3 archived plus the 2 tproger
+      articles found on the web), 2025: 1, 2026: 0; the two Astana Hub posts are not in these totals, and the press archive
+      now dates both to 2025-10-29. ASRP.media items among the 29 migrated documents by year 2023: 20, 2024: 3, 2025: 6, 2026:
+      0; two more interviews, of 5 and 6 March 2025, are kept in the media archive outside that set. All outside items found
+      then are in Russian; the 29 migrated documents are EN/RU. The web search of 2026-11-21 found no dated outside item after
+      2025-09-17; the archive later added some. Later count: the press archive (61 entries, 2026-12-19) dates 7 items to 2021,
+      7 to 2022, 15 to 2023, 12 to 2024, 15 to 2025 and 4 to 2026; one entry has no date.'
     status: stated
     external: caveat
-    say_en: The press archive dates 15 items to 2023, 12 to 2024, 15 to 2025 and 4 to 2026 (61 entries, as of 19 December
-      2026). Of the 15 items of 2025, 13 are ASRP's own publications.
-    say_ru: В архиве прессы 15 материалов за 2023 год, 12 за 2024, 15 за 2025 и 4 за 2026 (61 запись, на 19 декабря 2026 года).
-      Из 15 материалов 2025 года 13 — собственные публикации ASRP.
+    say_en: 'ASRP''s press archive holds 61 entries as of 19 December 2026: 7 dated to 2021, 7 to 2022, 15 to 2023, 12 to
+      2024, 15 to 2025, 4 to 2026 and one without a date. Of the 15 items of 2025, 13 are ASRP''s own publications.'
+    say_ru: 'В архиве прессы ASRP 61 запись на 19 декабря 2026 года: 7 за 2021 год, 7 за 2022, 15 за 2023, 12 за 2024, 15
+      за 2025, 4 за 2026 и одна без даты. Из 15 материалов 2025 года 13 — собственные публикации ASRP.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: asrp-media.activity-by-year-2026-11-21@2026-11-21
+    supersedes: asrp-media.activity-by-year-2026-11-21@2026-12-24
   measurement: {}
   evidence:
     source:
-      source_id: s-582a7f030fa54ec2dde346eb49eec585e791b43dcdeb9c5572ed1429d734fdc2
+      source_id: s-a55ab7d39f7e851bc3bda8391eeca7fe93f18ef7cbeec1d5e79cfda800118bc9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-a55ab7d39f7e851bc3bda8391eeca7fe93f18ef7cbeec1d5e79cfda800118bc9
-      relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
-      level: LEVEL_U
     - source_id: s-a34adbe960432e40958c624c7569a37eae319cfaa50b4cdafee6aa1808cd7e75
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-943c9460ecb321a7d678e1111be6979727f54f17a7c204ae54134bb41d659c19
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7d01e0eab4b9b7b84a08043b9887792cdcabb20404b83eeed8c116bdcd30075e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-126a075a3d3ba257ac9e5567ab6eb007d877ac779218733a8aed4f32881c488f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-cfab712137ca95606703fa03c0c26e2df34336754777dc33ea394dca09e0a792
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2308,8 +2965,12 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     basis: agent count over ASRP archives and web search
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''Four items found on the web'' → five (two tproger, one Habr, two Astana Hub); ASRP.media
+      counts limited to the 29 migrated documents; one undated press entry named; source press-mentions/README.md:5 (navigation
+      line) → sources/press/README.md:20.'
 - id: asrp-media.no-independent-coverage-2026-11-21
-  revision: 77f2ec06a44c31e19aa01e5cfadb506015bd494e17683d6c25d430166b13ffb8
+  revision: 914932b3010efa5d20fb9f90ce33bce35be2dc752b452e6464ad6a9e95dc309b
   order:
   - id
   - claim
@@ -2325,25 +2986,33 @@ statements:
   - origin
   - basis
   - also
+  - verified_by
+  - note
   assertion:
-    claim: Web searches of 2026-11-21 (standard mode, about 25 queries on ASRP, ASRP.media, asrp.science, asrp.tech, Arcanum12th,
+    claim: 'Web searches of 2026-11-21 (standard mode, about 25 queries on ASRP, ASRP.media, asrp.science, asrp.tech, Arcanum12th,
       Inspira-X, DAAT, hyperbolic field, GFS, ASRP.art, the Association of Sleep Research Projects, in English and Russian)
       found no independent article, broadcast or podcast about ASRP in 2024-2026; every hit was written by ASRP people (tproger,
-      Habr, Astana Hub) or was an ASRP-authored paper record (OAText, RePEc/OSF, Moscow Economic Journal index). The press
-      archive, updated later, attributes 36 of its 61 entries to third parties; some of them quote or mention ASRP. The acronym
-      ASRP collides with unrelated projects (an IETF protocol draft, an AI research platform), which hides ASRP in search.
+      Habr, Astana Hub) or was an ASRP-authored paper record (OAText, RePEc/OSF, Moscow Economic Journal index). The log of
+      these searches (queries and hits) is not among the cited references, so the negative result cannot be re-checked from
+      them. The searches were not complete: the press archive, updated later, attributes 36 of its 61 entries to third parties;
+      some of them quote or mention ASRP, and one is an interview with Denis Banchenko on the "economy of dreams" in Argumenty
+      i Fakty - Samara (10 June 2024). The acronym ASRP collides with unrelated projects (an IETF protocol draft, an AI research
+      platform), which hides ASRP in search.'
     status: stated
     external: caveat
-    say_en: A search on 21 November 2026 found no independent article about ASRP since 2024. Some outlets quote or mention
-      ASRP; say "quoted by" or "mentioned in", not "covered by".
-    say_ru: Поиск 21 ноября 2026 года не нашёл независимых статей об ASRP с 2024 года. Отдельные издания цитируют или упоминают
-      ASRP; говорить «цитирует» или «упоминает», а не «о нас писали».
+    say_en: 'A web search on 21 November 2026 found no independent article about ASRP since 2024, but it was not complete:
+      ASRP''s press archive lists as third-party a June 2024 interview with its founder in Argumenty i Fakty - Samara. Some
+      other outlets quote or mention ASRP; for those say "quoted by" or "mentioned in", not "covered by".'
+    say_ru: 'Поиск в интернете 21 ноября 2026 года не нашёл независимых статей об ASRP с 2024 года, но он был неполным: в
+      архиве прессы ASRP как материал третьей стороны значится интервью с основателем в «Аргументы и факты — Самара» (июнь
+      2024 года). Отдельные другие издания цитируют или упоминают ASRP; о них говорить «цитирует» или «упоминает», а не «о
+      нас писали».'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: asrp-media.no-independent-coverage-2026-11-21@2026-11-21
+    supersedes: asrp-media.no-independent-coverage-2026-11-21@2026-12-24
   measurement: {}
   evidence:
     source:
@@ -2351,14 +3020,20 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-566aa3c5332eee0d7d2a80a5fa8ee9b30083bb636ebe89ea275c7a95cee3f6be
+    - source_id: s-b81aa0d8fc86b0f768e496fe19a183982b7ce0ceb4515eb4346db75a125649b7
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9df232c519ebc7015096661f141c0600c90517317188cc689782e31529454dff
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2369,8 +3044,14 @@ statements:
       publisher: habr.com
       archive: unknown
     basis: web search (agent, 2026-11-21)
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Added that the search was incomplete: the press archive holds a third-party interview with
+      Denis Banchenko in Argumenty i Fakty - Samara of 10 June 2024, which the search did not find; its card is added as a
+      reference and the pointer metadata.yaml:48 is widened to 39-48 to carry the total of 61. Also: Added that no log of
+      the 2026-11-21 search is cited: the references carry one example of a hit and the press archive counts, not the queries
+      or the negative result; the rest of the text is unchanged.'
 - id: asrp-media.repetition-pattern-2026-11-21
-  revision: 94cc162d671329859a02b9a54e6e7690e704d14a340f77a686b453ff1c1cc0a8
+  revision: 5382b2af94b077da7b61c38f8c179e4997668944a36b1136699e469c8fb8fc31
   order:
   - id
   - claim
@@ -2386,19 +3067,24 @@ statements:
   - supersedes
   - origin
   - basis
+  - verified_by
+  - note
   assertion:
-    claim: 'Repetition between items (agent reading): the 2023-09-05 tproger pet-project article reappears as an Astana Hub
+    claim: 'Repetition between items (agent reading): the 2023-10-05 tproger pet-project article reappears as an Astana Hub
       post with the same title; the 2024-12-09 tproger article retells the 2023 Erlacher interview; the 2024-12-05 tproger
-      article grows out of the 2024-10-06 ASRP.media conversation; the 2023-02-28 insomnia item repeats the 2022-12-21 Moskovskaya
-      Pravda explainer; the 2022-01-18 announcement and the 2022-01-25 and 2022-02-22 texts tell the same RAS-laboratory project;
-      the 2024-06-10 AiF interview restates the 2023 market paper and the shared-dream preprint.'
+      article grows out of the 2024-10-06 ASRP.media conversation; the 2023-02-28 insomnia item repeats the explainer section
+      of the 2022-12-21 Moskovskaya Pravda interview; the 2022-01-18 announcement and the 2022-01-25 and 2022-02-22 texts
+      tell the same RAS-laboratory project; the 2024-06-10 AiF interview restates the 2023 market paper and the dream-synchronisation
+      study.'
     status: stated
     external: caveat
-    say_en: Reviewed items include repetitions and retellings, including tproger's account of the Erlacher interview.
-    say_ru: Среди просмотренных материалов есть повторы и пересказы, включая пересказ интервью Эрлахера в tproger.
+    say_en: 'Among the press and web items reviewed for ASRP by 21 November 2026 there are repetitions and retellings: for
+      example, a tproger article of 9 December 2024 retells ASRP.media''s 2023 interview with Daniel Erlacher.'
+    say_ru: 'Среди материалов прессы и веба, просмотренных для ASRP к 21 ноября 2026 года, есть повторы и пересказы: например,
+      статья в tproger от 9 декабря 2024 года пересказывает интервью Даниэля Эрлахера для ASRP.media 2023 года.'
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
     supersedes: asrp-media.repetition-pattern-2026-11-21@2026-11-21
@@ -2409,14 +3095,80 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-582a7f030fa54ec2dde346eb49eec585e791b43dcdeb9c5572ed1429d734fdc2
+    - source_id: s-2e20340a5237b9096322568f96bfa0ecb925cba1477bbe1954d4c0d2792ca2b1
       relation: cited
-      support: not_applicable
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3bde4261bcc8764cccdeba829a3beceb69e76b833eb07d4748d2ce3c61c7dad9
+      relation: cited
+      support: unknown
+      availability: unavailable
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c4b652716f20d0ada532b784ae4fe621876589cdbac77018427ab31e04e43801
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7c7a5d2605dfaa20231e6a3d6cd5c36bf2fa54f3e6aed51ce284bf250c3c24d9
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3b6a96bea46960a6795be2549f518a5916f248d1dd6bd23ea7245d3656af8f28
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9d7da36859f1a465b568f52a28ab1a5f152757f99b087cfe75d93b1510799833
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-5478fd767c9880021ae562d0e111c7507db96ed5e424757e9ff48351717dd8a4
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-671c4c50fb3b497e7dee14db3b6bb2962e49328dd8a6afd76f3814f8e15aa5dd
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-8f8c4f6893706acb0f2865cbd540d09d9b5232f172946d00edc605416d6f3277
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-36ac03545202e1d03ddd87fbab64aebc47cd9abd48f22e1c7d2893eae560eaa8
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-b4a1e843c478bffc6a5ff49bbfceecfbb58c6b7915cb0c3cd73755cfeee11139
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a25e41e514ba61c004631e4b9a1ad0b466b3bbf79cbea07ac811e3920c03f05d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2427,8 +3179,12 @@ statements:
       publisher: tproger.ru
       archive: unknown
     basis: agent reading of press and web items
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pet-project article date 2023-09-05 → 2023-10-05 (live tproger page; the press registry
+      still has the old date); "explainer" → explainer section of the Moskovskaya Pravda interview; "shared-dream preprint"
+      → dream-synchronisation study, as AiF names it; the navigation line README.md:5 replaced by a reference for each pair.'
 - id: asrp-media.outlets-tally-2026-11-21
-  revision: 2df8a29ebec6eb602be22d54a61a766342ec94d6d391ff453fa2edd95130da49
+  revision: 5a1b45fd02a1c6cea203a25b32b52d006dc8539da002bad593dccf9b3f9382d3
   order:
   - id
   - claim
@@ -2444,41 +3200,76 @@ statements:
   - supersedes
   - origin
   - basis
+  - verified_by
+  - note
   assertion:
     claim: 'Agent tally of outside items 2021-2025 (29 archived plus 5 found on the web 2026-11-21) by outlet: AiF Samara
-      7 (one a probable match), tproger.ru 6 (all by ASRP''s CTO), digital-report.ru 2 (both by the founder), Moskovskaya
-      Pravda 2, PRIME / 1prime.ru 2, Astana Hub 2 (ASRP''s own posts), and one each for Komsomolskaya Pravda, Argumenty Nedeli,
-      RZD-Partner, SeverPost, get-investor.ru, postnews.ru (probable), a phasetoday.com mirror and Habr; 4 archived items
-      have no outside original found and 1 is self-hosted. By format: about half guest articles or co-bylines by ASRP people,
-      8 expert comments among other experts, 4 interviews with the founder (AiF Samara x3, Moskovskaya Pravda), no broadcast,
-      and one unidentified podcast embed on asrp.tech.'
+      7 (one a probable match), tproger.ru 6 (all by ASRP''s CTO, one with a co-author), digital-report.ru 2 (both by the
+      founder), Moskovskaya Pravda 2, PRIME / 1prime.ru 2, Astana Hub 2 (ASRP''s own posts), and one each for Komsomolskaya
+      Pravda, Argumenty Nedeli, RZD-Partner, SeverPost, get-investor.ru, postnews.ru (probable), a phasetoday.com mirror and
+      Habr; for 5 archived items no original was found. By the origin labels the press archive gives these 34 items (read
+      2026-12-25): 16 are texts by ASRP people (2 of them translations), 10 journalism, 5 interviews (4 with the founder:
+      AiF Samara x3, Moskovskaya Pravda; 1 with the founder and a sleep researcher, original not found) and 3 not established;
+      no broadcast is among them. One podcast embed was seen on asrp.tech.'
     status: stated
     external: caveat
-    say_en: The 2021–2025 sample most often features AiF Samara (7, one probable match) and tproger (6, all written by ASRP's
-      CTO).
-    say_ru: В подборке за 2021–2025 годы чаще всего встречаются АиФ Самара (7, одно совпадение вероятное) и tproger (6, все
-      — тексты технического директора ASRP).
+    say_en: In a count of 21 November 2026 over 34 items of 2021–2025 (29 from ASRP's press archive and 5 found on the web),
+      the most frequent outlets were AiF Samara (7, one a probable match) and tproger.ru (6, all by ASRP's CTO, one with a
+      co-author).
+    say_ru: В подсчёте на 21 ноября 2026 года по 34 материалам за 2021–2025 годы (29 из архива прессы ASRP и 5 найденных в
+      сети) чаще всего встречаются АиФ Самара (7, одно совпадение вероятное) и tproger.ru (6, все — тексты технического директора
+      ASRP, один в соавторстве).
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
     supersedes: asrp-media.outlets-tally-2026-11-21@2026-11-21
   measurement: {}
   evidence:
     source:
-      source_id: s-582a7f030fa54ec2dde346eb49eec585e791b43dcdeb9c5572ed1429d734fdc2
+      source_id: s-ae3f8bf3927f504e8e0c0ae66b18dba89cff4954d44808fa9820386f8b1ca84f
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: true
       level: LEVEL_U
     also:
+    - source_id: s-d02b7eeb9c48cb67bfada939e77292d458a7b6ff824508d78f0a223465b85c5e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7574e4a902b237df57b912e55a147aab7177ed3f4b1c8a8a761afa6402c37d20
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-163240ddd9971a19345a97656dbb1b432f2d80c9bbfda517d2bfd5fc60677270
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2a4ac8f1d46ea6b153d417f04589c4dfb4aea3fef5176007dfb9623bc12522fd
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
     - source_id: s-6101d396e9544f9846a472cf31758f6fd0dc4d9529bcc866dbbfadf26fb9efc1
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4ff41bcb00cd7fb1c200c83a4e3836ac217b0a58ab50070cfdd6155f4e12ce2c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2489,8 +3280,12 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     basis: agent count over ASRP archives and web search
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''4 with no outside original and 1 self-hosted'' → 5 with no original found; the format
+      split now follows the archive''s origin labels (interviews 4 → 5; ''8 expert comments'' has no source and is removed);
+      the quotes carry the date and size of the sample; source README.md:5 (navigation line) → guide/CATALOG.md:19-94.'
 - id: asrp-media.coverage-gaps-2026-11-21
-  revision: ef1b35a17e43170236ba1218a1f2c0f4bcbd5c02c107e596838bc9752f08e15a
+  revision: c04a67a70e0f8a158c7ab09aa9c5003d14af2250550e99274c7e487f7bdab1c6
   order:
   - id
   - claim
@@ -2505,32 +3300,74 @@ statements:
   - supersedes
   - origin
   - basis
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'Agent comparison of topics: research with no outside coverage found - the DAAT crystal study, the hyperbolic-field
-      yeast, plasma and plant experiments (2026), Inspira-X, the UAP study and its perception session, the ASRP.science journal
-      itself; GFS appears only in ASRP''s own Habr report. Coverage with no ASRP research behind it - health advice on LED
-      lamps, melatonin pills and pineal calcification, expert comments on the lunar programme, FacePay, AI and religion, IQ
-      decline, crypto and exchanges, the 2021 Atlantis and meta-contact statements, the 2025 extraterrestrial statements.
-      Covered and researched - lucid-dream induction, dream synchronisation, dream-matching AI and the dream-market paper.'
+    claim: 'Agent comparison of topics, made on 21 November 2026: research with no outside coverage found - the DAAT crystal
+      study, the hyperbolic-field yeast, plasma and plant experiments (2026), Inspira-X, the UAP study and its perception
+      session, the ASRP.science journal itself; the press archive, as extended on 19 December 2026, has no entry on the first
+      four either; for GFS the same archive lists only pieces by ASRP or its authors (LinkedIn, Habr and Astana Hub posts
+      of 2025; a 2024 tproger.ru column also names it). Coverage for which the comparison found no ASRP research - health
+      advice on LED lamps, melatonin pills and pineal calcification, expert comments on the lunar programme, FacePay, AI and
+      religion, IQ decline, crypto and exchanges, the 2021 Atlantis and meta-contact statements, the 2025 extraterrestrial
+      statements (made in ASRP.media''s own interview with Denis Banchenko); on pineal calcification the archive shows a link,
+      since the postnews.ru piece dated 10 January 2024 there refers to ASRP''s 2023 "Banchenko Algorithm" paper, which discusses
+      calcification among its hypotheses. Covered and researched - lucid-dream induction, dream synchronisation, dream-matching
+      AI and the dream-market paper.'
     status: stated
     external: caveat
-    say_en: A search on 21 November 2026 found no outside coverage of ASRP's hyperbolic-field, DAAT, Inspira-X or UAP research.
-    say_ru: Поиск 21 ноября 2026 года не нашёл внешних публикаций об исследованиях ASRP по гиперболическому полю, DAAT, Inspira-X
-      и UAP.
+    say_en: An agent's comparison of topics made on 21 November 2026 found no outside coverage of ASRP's hyperbolic-field,
+      DAAT, Inspira-X or UAP research; the ASRP press archive, as extended on 19 December 2026, has no entry on the hyperbolic-field,
+      DAAT or Inspira-X research either.
+    say_ru: Сравнение тем, сделанное агентом 21 ноября 2026 года, не нашло внешних публикаций об исследованиях ASRP по гиперболическому
+      полю, DAAT, Inspira-X и UAP; в архиве прессы ASRP, дополненном 19 декабря 2026 года, записей об исследованиях по гиперболическому
+      полю, DAAT и Inspira-X тоже нет.
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-12-24'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-21
     supersedes: asrp-media.coverage-gaps-2026-11-21@2026-11-21
   measurement: {}
   evidence:
     source:
-      source_id: s-582a7f030fa54ec2dde346eb49eec585e791b43dcdeb9c5572ed1429d734fdc2
+      source_id: s-7dcc2706de680a79c67db462750b59c042aab73f12eac480f92574fe9ec497ec
       relation: cited
-      support: not_supported
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-cc7f314642087674bf8ab5aba671a89e0160f2152c9ae340eecd9a29b58e63eb
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4061ab3f5f0739deea0892196b97fdafee901cfde047de1d84e681d06b779279
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-d1897ad1c88ae0045fe73b9a755dfcd04fd90ebb4fb02ac6531ef60edeb631fa
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a129709ad4ed276a469b01b0af88fa64eba8a3529bc7dec3e46a2a6e0c753e00
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-840d5a06b77d05df0732ab1f5b33775bfc69dc45232a8b459c413396c5206016
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2541,8 +3378,17 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     basis: agent count over ASRP archives and web search
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: GFS was said to appear only in ASRP''s Habr report; the press archive also lists ASRP''s
+      own LinkedIn post and an Astana Hub post of 2025, and a 2024 tproger.ru column by an ASRP author names it. The 2025
+      extraterrestrial statements are kept and attributed to ASRP.media''s own interview with Denis Banchenko. "No ASRP research
+      behind it" is narrowed to what the comparison found, and pineal calcification is qualified: a 2024 postnews.ru piece
+      links to ASRP''s 2023 paper; whether the paper bears out the wording of that piece is not judged here. The short lines
+      now say that this was an agent''s comparison of topics and that the press archive has no entry on the four topics; the
+      source points to the list of entries instead of a navigation line. New version 2026-12-26: Say_en and say_ru: the words
+      on the press archive now cover only the topics the claim names for it, without the UAP study.'
 - id: asrp-media.tone-2026-11-21
-  revision: 6af270b5062b76e6e4cb01c17098b8b5041bdcdd9636d3e5e200d122c14679f3
+  revision: 5e7f97530159d8e5779197ba44664a873f296f9c079593ac7aa9a0e22e83b60b
   order:
   - id
   - claim
@@ -2557,30 +3403,112 @@ statements:
   - supersedes
   - origin
   - basis
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'Agent reading of tone: in 2021-2022 the founder appears as a mystic or psychokinetician next to cautious independent
-      experts (AiF Samara, kp.ru, Argumenty Nedeli); 2023 is the CTO''s enthusiastic technology writing and the founder''s
-      expert comments on sleep, finance and AI; 2024 adds market and dual-use framing (AiF Samara 2024-06-10); ASRP.media
-      moves from careful researcher interviews (2023) to assertive programme statements (2025 UAP and Dubna pieces). The only
-      critical outside texts are two short digests of ASRP papers kept in ASRP''s own archive.'
+    claim: 'Agent reading of tone: in 2021-2022 the founder appears as a mystic or psychokinetician (AiF Samara, kp.ru, Argumenty
+      Nedeli), in AiF Samara of 2021-11-17 next to more cautious independent sleep specialists; 2023 is the CTO''s enthusiastic
+      technology writing and the founder''s expert comments on sleep, finance and AI; the dream-market theme is in the archive
+      from 2023 and the military-use theme from 2021, and AiF Samara of 2024-06-10 brings them together and speaks of dual-use
+      technology; ASRP.media moves from careful researcher interviews (2023) to assertive programme statements (2025, for
+      example the August interview with the founder and the December Dubna piece on UAP reverse engineering). Of two short
+      digests of ASRP papers kept in ASRP''s own archive, one (2024-01-18) is critical: it says that the article was not peer
+      reviewed and that the method has no confirmation so far; the other (2023-09-22) carries only a general caution about
+      side effects.'
     status: stated
     external: caveat
-    say_en: ASRP's media voice has grown more assertive over time while the outside experts it quotes stay cautious.
-    say_ru: Голос ASRP в медиа со временем стал категоричнее, а цитируемые внешние эксперты остаются осторожными.
+    say_en: By an agent's reading of the ASRP archives (November 2026; a judgement, not a measurement), ASRP.media moved from
+      careful interviews with researchers in 2023 to more assertive programme statements in 2025.
+    say_ru: По оценке агента, прочитавшего архивы ASRP (ноябрь 2026 года; это суждение, а не измерение), ASRP.media перешло
+      от осторожных интервью с исследователями в 2023 году к более категоричным программным заявлениям в 2025-м.
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: asrp-media.tone-2026-11-21@2026-11-21
   measurement: {}
   evidence:
     source:
-      source_id: s-582a7f030fa54ec2dde346eb49eec585e791b43dcdeb9c5572ed1429d734fdc2
+      source_id: s-b2b5e1a672d6796235c4803c8747e58b729ece7d0902e46c5844c8bcef4adfc7
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-5760251bbc7d9581fff4f511508cff0776d2d8c01f2b416e842168067a0d285f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-443b95fa56e3c3983c4c093aa3c41a5455b9553d31096dc114330ceb4e790a50
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7a70164661d1d8214a2d5fe861c55bf5554172f1c0d05a8eb023a237cc9c671f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-5e9578c1f42e7c0828aab35c544ad959211bea26e64b43633c74ff4a35182c6d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bb3062ad2e74c68f4d2332a02b6bb41ad777907512204991654f7f9475388fe6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-46383a0569c32f447875e380878132afa4f907c158830d8b3ccdee9aaa2f996e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b4a1e843c478bffc6a5ff49bbfceecfbb58c6b7915cb0c3cd73755cfeee11139
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bb116424b9cd85ddf3377c7b5bb49e25d2ffcd27a6b588d02b7f5745f0faf2ba
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2d0c6230c44ac2ca200e42803be200907bafd5463cf43f33db2bc2086e94a43a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-14fafa36546db3bc689ae4449cef52dec07525a1c3d999092e29f1923f0c131f
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-2e4e8ae3a49f9881fe345ad7533c7d8b18132a27ac3e5ea91d68f12c8541f60d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-421132d5a0d66b9b9aa9f5506986b5aa11cc95f206a4b674a822fe3283191edc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2591,8 +3519,13 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
     basis: agent count over ASRP archives and web search
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "2024 adds market and dual-use framing" → market theme from 2023 and military-use theme
+      from 2021; "only critical outside texts are two digests" → one of two digests is critical; README.md:5 (navigation line)
+      → README.md:13 plus the texts read; the say lines now call this a judgement and drop the unsupported part about outside
+      experts.'
 - id: asrp-media.press-archive-61-entries-2026-12-14
-  revision: 250a1bb6b0bafe95512a82327e9d1a4f0e8ddb04c629f812e360a80a340259e0
+  revision: 989d86c99a8332ac1c03d16338dd3f3d66cd38c66b5fbaafc328051781caa6f1
   order:
   - id
   - claim
@@ -2607,29 +3540,53 @@ statements:
   - supersedes
   - origin
   - note
+  - also
+  - verified_by
   assertion:
-    claim: 'The press archive holds 61 entries dated 2021-08-10 to 2026-09-10: 36 pieces by other outlets and 25 ASRP publications;
-      link check as of 2026-12-19 (README): 51 live, 5 not found, 5 not checked yet.'
+    claim: 'The ASRP press archive holds 61 entries: 36 that it counts as pieces by other outlets (for 5 of them the original
+      outlet was not found) and 25 ASRP publications. The dated entries run from 2021-08-10 to 2026-09-10; 2 entries give
+      only the year and 1 has no date. Link check as of 2026-12-19 (README): 51 live, 5 not found, 5 not checked yet.'
     status: stated
     external: caveat
-    say_en: 'The press archive lists 61 entries from 2021 to 2026: 36 pieces by other outlets and 25 ASRP publications. On
-      2026-12-19, the archive reported that 51 original links opened, 5 could not be found and 5 had not yet been checked.'
-    say_ru: 'Архив прессы содержит 61 запись за 2021–2026 годы: 36 материалов других изданий и 25 публикаций ASRP. По данным
+    say_en: 'The ASRP press archive lists 61 entries: 36 that it counts as pieces by other outlets (for 5 of them the original
+      outlet was not found) and 25 ASRP publications. The dated ones run from 2021 to 2026; one has no date. As of 2026-12-19,
+      the archive reported that 51 original links opened, 5 could not be found and 5 had not yet been checked.'
+    say_ru: 'Архив прессы ASRP содержит 61 запись: 36 он относит к материалам других изданий (у 5 из них исходное издание
+      не найдено), ещё 25 — публикации ASRP. Датированные записи относятся к 2021–2026 годам, у одной даты нет. По данным
       архива на 2026-12-19, из ссылок на оригиналы 51 открылась, 5 не найдены, ещё 5 не проверены.'
   qualifiers:
     as_of: '2026-12-14'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: asrp-media.press-archive-24-live-5-not-found@2026-11-20
+    supersedes: asrp-media.press-archive-61-entries-2026-12-14@2026-12-14
   measurement: {}
   evidence:
     source:
       source_id: s-495c5719a0f2678683c3eef43943a3f1c75eb6b86afc050d476b304668c57248
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-d02b7eeb9c48cb67bfada939e77292d458a7b6ff824508d78f0a223465b85c5e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ae6cfbb5cae2fafbc08e6cba814e920539f7ad9d1668267ad273c80bb827864c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-30c76774ee4cdb355e13b2facee89165651a7f2531560e5f18c05b31e256b736
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -2639,11 +3596,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    note: 'Read from the press repository README as of 2026-12-19 (commit 874b695). The earlier count (29 mentions to 2024-06-10)
-      was right for its as_of; pointer fixed 2026-12-21 (round 3 verify): README.md:10 -> README.md:11 New version 2026-12-21
-      (round 4 narrowing): link-check date corrected to 2026-12-19 as in README.md:11 (the id keeps its original date). Review
-      fixes (PR #89): same-day re-edit: the existing supersedes chain is kept. The dated link check is also included in both
-      citation texts.'
+    note: 'New version 2026-12-25: Read from the press archive README, which gives the link-check date 2026-12-19 in commit
+      6cff25e; commit 874b695 gave 2026-12-14 with the same counts, and the id keeps that earlier date. The date range now
+      covers dated entries only, and the 5 pieces whose original outlet was not found are named, as the README states both.
+      The earlier count (29 mentions to 2024-06-10) was right for its date.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-media.current-status
   revision: 6347cdde8c07bf01e6d6baf18b7cb5d18d8c5fbfb38bcf1765eb884a8fdf41fd
   order:
@@ -2688,4 +3645,4 @@ statements:
       author: unknown
       publisher: asrp.media
       archive: unknown
-checksum: 3f82a7029e06109cc5a4fd211e510cd536ad4de8bd1375801a2bd90979296949
+checksum: 6e444954c5f99e6804fbc0a99fd4d33594220e26718a50747ac3bc6f8dc93880

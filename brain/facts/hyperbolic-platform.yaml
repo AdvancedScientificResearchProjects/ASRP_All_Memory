@@ -2,15 +2,21 @@ entity: hyperbolic-platform
 visibility: public
 facts:
 - id: hyperbolic-platform.current-status
-  claim: The Research Hub lists it as a planned theoretical umbrella over the field studies, with no results claimed.
+  claim: The ASRP Research Hub lists "Hyperbolic Field — Platform" as a planned theoretical umbrella over the Hyperbolic Field
+    studies, with no results claimed.
   status: proven
   source: sources/research-hub/docs/studies/hyperbolic-platform.md:34
   also:
   - sources/research-hub/docs/studies/hyperbolic-platform.md:26
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The Research Hub lists it as a planned theoretical umbrella over the field studies, with no results claimed.
-  say_ru: Research Hub числит его запланированной теоретической рамкой над исследованиями поля, результаты не заявлены.
-  supersedes: null
+  say_en: As of 24 December 2026 the ASRP Research Hub lists "Hyperbolic Field — Platform" as a planned theoretical umbrella
+    over the Hyperbolic Field studies, with no results claimed.
+  say_ru: На 24 декабря 2026 г. Research Hub ASRP числит «Hyperbolic Field — платформа» запланированной теоретической рамкой
+    над исследованиями Hyperbolic Field; результаты не заявлены.
+  supersedes: hyperbolic-platform.current-status@2026-12-24
   origin: agent:2026-12-24
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: "It" replaced by the name of the study, and the date added to the quotes; the content is
+    unchanged.'

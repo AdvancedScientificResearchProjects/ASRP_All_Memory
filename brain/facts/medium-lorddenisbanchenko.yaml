@@ -2,16 +2,22 @@ entity: medium-lorddenisbanchenko
 visibility: public
 facts:
 - id: medium-lorddenisbanchenko.profile
-  claim: Medium @lorddenisbanchenko is dormant since 05.2023, 27 followers, mirrors of interviews; canon is asrp.media.
+  claim: Medium @lorddenisbanchenko is dormant since 05.2023, 27 followers, mostly mirrors of interviews; canon is asrp.media.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: https://medium.com/@lorddenisbanchenko
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-12-25'
   external: 'no'
   say_en: A dormant Medium mirror of interviews.
   say_ru: Неактивное зеркало интервью на Medium.
-  supersedes: null
+  supersedes: medium-lorddenisbanchenko.profile@2026-11-19
+  also:
+  - https://medium.com/feed/@lorddenisbanchenko
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Checked 2026-12-25: "mirrors of interviews" became "mostly mirrors of interviews" (8 of the
+    10 items in the account feed are interviews, 2 announce ASRP papers), and the feed was added as a reference because the
+    profile page returns 403; the follower count was not re-checked.'
 - id: medium-lorddenisbanchenko.current-status
   claim: The newest post in the account feed at the check was dated 2023-05-28.
   status: stated

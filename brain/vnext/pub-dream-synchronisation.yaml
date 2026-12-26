@@ -13,20 +13,40 @@ sources:
   s-a118dc661e20f5ed9aaebd1dccd89b5ff450d53ec9f1e6372494e7636741e3e9: https://api.crossref.org/works/10.31219/osf.io/mgpxn
   s-b79f066013da5038fe2c216af55acebfc2280bac11549a55cff2dd58a8ca7f5a: sources/research-hub/metadata.yaml:565
   s-b6f175e46e435374b60a0e0ccbf2df69ee36ea9522c5983c56ca3cef355dc19c: https://osf.io/mgpxn
+  s-4af963f6a94dad3ef8e1aa8623cf4cd3fdebf0119a97d843fea9132c565d1da1: sources/research-hub/reports/banchenko-dream-synchronization/metadata.yaml:36
+  s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p1
+  s-54429d04bb8580cd5241ff271ec8df663cc8a451bdb058b9ea25f6a5b9231456: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p7
   s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p9
   s-3b0f75502567f48a1a07589783df6b96c462c2d23f15a445971e3032fa226546: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p10
   s-d4d19e62ee36fde7461e6e216f1b2baa8e17d47b73c8d6e61c645ed42a5efb03: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p11
+  s-c0a79db4531407d5d9be549c2e1548db913160d8b1d31527b76f9b643ab808e4: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p16
   s-83dda2bdaf361b46d154c33252d57cdadcb88c7e411a770c45e34700109dd7da: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p2
   s-ba83e574fdf64ec52ca0a531563c4ef35251288d31d22ece5a793734463530a6: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p8
-  s-c0a79db4531407d5d9be549c2e1548db913160d8b1d31527b76f9b643ab808e4: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p16
   s-88c5bbac710b8e9b5559359d6519272c6a2b1d3e2451a1ec281cac23e42d80bd: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p6
   s-10681c03a9f7aaa25c0dd49185b60a5328ac2d4b8be8d1d035ecfb484fb38539: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p17
   s-4a2dbca25888e74898a4e2fcbf7738e379c51434eeae3bc2df986b348204380b: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p5
   s-41a7e9d93b8efc17070286f898a7cc1c9554a026e55bf54e258253c85ad8c3d0: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p18
+  s-397b94713226e09ef78629232978feea39ad3ccdca4db48831ed38e41e3ee5d3: https://pubmed.ncbi.nlm.nih.gov/24816141/
+  s-b411eb0811d0beb04bdd6c25783bf52efc9d1641e94028528a41c3854b7173ee: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p13
+  s-fe5c146224b097646078a80bd048ca834e3e7befab49bfb859ac4b3338abfb2c: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p14
+  s-4fefbdd7394164040d19b330f54aa62cada6b6429782d050e8876bc2616f725d: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p15
   s-0fb0306a94dcadf40e455ff16de529f1fcf480d7d903a5607879e54ae8613989: sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p12
   s-651ce97dd96166e1df4fa2ec35d53989f20a8d788792439333890541e24adf0a: https://doi.org/10.33140/IIMJ.02.01.06
   s-8448c777d8877504d2d6262743db9a0d69795a4c5be91e7e7117bcab561ba8b7: https://api.crossref.org/works/10.33140/IIMJ.02.01.06
   s-9437e3fbf7c513eb16953ecc86d1fec6c1ee75e34283f4f03b917bf420baa67a: https://api.openalex.org/sources/issn:2837-4835
+  s-782c7f7466f780b02957e295320961aa58aad3ed9d888eba16d490b4a4db7132: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=nlmcatalog&term=2837-4835%5BISSN%5D
+  s-59dd02adc6ad1a93920a8c79785e1f79c77d88eb1f9d2fa0cb3230fedc48fec8: https://www.opastpublishers.com/journal/international-internal-medicine-journal/aims-and-scope
+  s-bad95192e44583f0761542c1d4539b3f6e8ea7ccd8b08b8df288765543f4df93: https://www.opastpublishers.com/journal/international-internal-medicine-journal/author-guidelines
+  s-f60adc885c650dc296bdec12eeda9ba975624d1e527c8b9d05bfbc7ef8f46305: https://consciousnesslibrary.org/research/45165-the-application-of-the-banchenko-s-mnemonic-dream
+  s-2941c8da75dab9f6f47b08ab70181203abc4f06efb7eb67ecce24a84eac02da2: https://consciousnesslibrary.org/research/46573-funding-for-fundamental-science-research-based-on-blockchain
+  s-addaf42c64e0e13dfc6e6c2dfcfe2c870014661e1b5b8f0035ca8755cc8f0bc1: https://consciousnesslibrary.org/research/65691-forecasting-social-geopolitical-and-economic-events-using
+  s-81f2bfcb11c0fc65ad75ff151ecde8487949418b1760dbbbdc982f687ba00496: https://consciousnesslibrary.org/research/44664-technological-transformations-formation-of-gms-global-mental
+  s-c88838833a23a335c3af3697c994b673c21275b30f10f23c9b1c874b2c88be37: https://consciousnesslibrary.org/research/45167-application-of-the-banchenko-dream-synchronization-mnemonics
+  s-26f553972447cf340617631467b5a1c9da63145a3a9aff92a0cf7572c2230856: https://consciousnesslibrary.org/research/41204-technological-transformations-formation-of-gms-global-mental
+  s-2745d87216f9c5ab41046af3682151702b5b6761b7d4c505d64d7319adf1e8a3: https://consciousnesslibrary.org/research?q=Banchenko
+  s-11a0edc10a2da3200bc56810edecdf0d84bbb139f0002b9262f1ec7e22d83e33: https://consciousnesslibrary.org/research?q=Banchenko&preprints=1
+  s-94901dad73ab02c5db08cd437865ba24a2a828d5af7cdbd0c35078c4307e2898: https://consciousnesslibrary.org/
+  s-ab52841d5465b452bccc56ca8ea860e8335eaa55434a1fd66c83b1675cbab5c6: https://consciousnesslibrary.org/methods
 statements:
 - id: pub-dream-synchronisation.doi
   revision: a4301ec1b486d062ef4c5a4ff9eed0e7e2cc7bdb50283c16992f82f0bc5297e5
@@ -100,7 +120,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: pub-dream-synchronisation.published-2024
-  revision: 5b97cdaaeaaf707f13004e97d63ed593198a99c3fcab8213cf66c4fff0cdcdb9
+  revision: d7e100895fd3b41495a9e1d16aab812dcacfd50b1f7fa269322d588ab0bcbd57
   order:
   - id
   - claim
@@ -115,6 +135,9 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
     claim: 'Publication #6 (dream-synchronisation), OSF mgpxn, 2024; reports the 2023 experiment.'
     status: stated
@@ -123,7 +146,7 @@ statements:
     say_ru: Статья о синхронизации снов опубликована в 2024 г.
   qualifiers:
     as_of: '2024'
-    checked: '2026-12-20'
+    checked: '2026-12-25'
   provenance:
     supersedes: null
     derived_from:
@@ -134,9 +157,28 @@ statements:
     source:
       source_id: s-b6f175e46e435374b60a0e0ccbf2df69ee36ea9522c5983c56ca3cef355dc19c
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-4af963f6a94dad3ef8e1aa8623cf4cd3fdebf0119a97d843fea9132c565d1da1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-54429d04bb8580cd5241ff271ec8df663cc8a451bdb058b9ea25f6a5b9231456
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -146,6 +188,10 @@ statements:
       author: unknown
       publisher: osf.io
       archive: unknown
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointers added 2026-12-25: the OSF record gives only the 2024 preprint; the number 6 is
+      in the report card (metadata.yaml:36), the journal publication date on p. 1 and the 2023 dates of the experiment on
+      p. 7 of the article.'
 - id: pub-dream-synchronisation.submit-accept-publish-2024
   revision: 5035ecfc8e5c0c91b544d6dd3ef486182d169b4351d28d5a7cacaf749ec3fc67
   order:
@@ -201,7 +247,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:553 -> 565'
 - id: pub-dream-synchronisation.tag-meme-table
-  revision: 2a415cac5ca16a94c70946d1533fb2db01f54ffc1a243bae954100db351f1462
+  revision: 6462f8252fae7acf18c46dfdd9cf72619cb8a01a0877422d34239d6c487bc4b7
   order:
   - id
   - claim
@@ -218,20 +264,25 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'Table 1 of the paper counts dream elements before / after the shared viewing as dreams (dreamers): energy flows
-      9(3) to 15(4), door 5(3) to 10(4), trees 4(3) to 8(3), hall 5(3) to 11(4), basement 0 to 3(2), labyrinth 2(2) to 5(2),
-      train 1(1) to 7(4), book 2(1) to 6(4). Elements unrelated to the series mostly stayed flat or fell (car 8 to 4, kitchen
-      6 to 3, bed 12 to 6).'
+    claim: 'Table 1 of the paper counts dream elements in two periods, the 30 days before the start of synchronisation and
+      the 30 days from its start (which include the shared viewing), as dreams (dreamers): energy flows 9(3) to 15(4), door
+      5(3) to 10(4), trees 4(3) to 8(3), hall 5(3) to 11(4), basement 0 to 3(2), labyrinth 2(2) to 5(2), train 1(1) to 7(4),
+      book 2(1) to 6(4). Of the other elements, some fell (car 8 to 4, kitchen 6 to 3, bed 12 to 6) and others rose (city
+      5 to 10, building 14 to 27, table 2 to 7). The authors'' own summary says that images unrelated to synchronization ''remained
+      largely unchanged or decreased'' (p. 16). These are raw counts; the number of recorded dreams rose from 164 to 202 (p.
+      9).'
     status: proven
     external: caveat
-    say_en: In Table 1 of the dream-synchronisation paper, doors appeared in 5 dreams before shared viewing and 10 after,
-      trees in 4 and 8.
-    say_ru: В таблице 1 статьи о синхронизации снов двери до и после совместного просмотра встречались в 5 и 10 снах, деревья
-      в 4 и 8.
+    say_en: In Table 1 of the 2024 dream-synchronisation paper (eight participants), doors appear in 5 of 164 dreams recorded
+      in the 30 days before synchronisation started and in 10 of 202 recorded in the 30 days from its start; trees in 4 and
+      8.
+    say_ru: В таблице 1 статьи 2024 года о синхронизации снов (восемь участников) двери встречаются в 5 из 164 снов, записанных
+      за 30 дней до начала синхронизации, и в 10 из 202 снов, записанных за 30 дней с её начала; деревья — в 4 и 8.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: pub-dream-synchronisation.tag-meme-table@2026-11-20
@@ -243,30 +294,51 @@ statements:
     source:
       source_id: s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-3b0f75502567f48a1a07589783df6b96c462c2d23f15a445971e3032fa226546
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-d4d19e62ee36fde7461e6e216f1b2baa8e17d47b73c8d6e61c645ed42a5efb03
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-54429d04bb8580cd5241ff271ec8df663cc8a451bdb058b9ea25f6a5b9231456
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c0a79db4531407d5d9be549c2e1548db913160d8b1d31527b76f9b643ab808e4
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''unrelated elements mostly stayed flat or fell'' is the authors'' summary (p. 16), not
+      what Table 1 shows (of its 75 rows 48 rise, 9 are equal, 18 fall; own count); ''before / after the shared viewing''
+      -> 30 days before and 30 days from the start of synchronisation; totals of recorded dreams (164 and 202) added.'
 - id: pub-dream-synchronisation.train-example
-  revision: bfd0ad7279b82b80628ae213dfd08023eb3b6a06757b742e4022804fdb644009
+  revision: 59504d85101dc5b958394d1341744d003b708bd54a4051d3d0d1fd68ed718356
   order:
   - id
   - claim
@@ -283,18 +355,21 @@ statements:
   - note
   - also
   assertion:
-    claim: The paper notes that trains were neither in the series nor in the participants' lives during the viewing, yet train
-      dreams rose from 1 dream (1 dreamer) to 7 dreams (4 dreamers); shortly before the start one group member "had a vivid
-      experience related to a train", and the paper concludes that the train 'also became a form of tag-meme'.
+    claim: The paper notes that trains were neither in the series nor in the participants' lives during synchronization, yet
+      train dreams rose from 1 dream (1 dreamer) in the 30 days before the start to 7 dreams (4 dreamers) in the 30 days after
+      it; all recorded dreams rose from 164 to 202. Shortly before the start one group member "had a vivid experience related
+      to a train", which, the paper says, "suggests that trains, in a way, also became a form of tag-meme".
     status: proven
     external: caveat
-    say_en: Shortly before the synchronisation one member had a vivid experience related to a train; after it four of the
-      eight participants dreamed of trains, seven dreams in all, against one dream before.
-    say_ru: Незадолго до синхронизации у одного участника было яркое переживание, связанное с поездом; после неё поезда приснились
-      четверым из восьми, всего семь снов против одного раньше.
+    say_en: In this study of eight people, trains appeared in 1 of the 164 dreams recorded in the 30 days before the synchronisation
+      started and in 7 of the 202 dreams, from four people, recorded in the 30 days after the start. The paper notes that
+      shortly before the start one member had a vivid experience related to a train.
+    say_ru: В этом исследовании с восемью участниками поезд встретился в 1 из 164 снов, записанных за 30 дней до начала синхронизации,
+      и в 7 из 202 снов, у четырёх человек, записанных за 30 дней после её начала. В статье отмечено, что незадолго до начала
+      у одного участника было яркое переживание, связанное с поездом.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: pub-dream-synchronisation.train-example@2026-11-20
@@ -303,24 +378,39 @@ statements:
     source:
       source_id: s-d4d19e62ee36fde7461e6e216f1b2baa8e17d47b73c8d6e61c645ed42a5efb03
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-3b0f75502567f48a1a07589783df6b96c462c2d23f15a445971e3032fa226546
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-54429d04bb8580cd5241ff271ec8df663cc8a451bdb058b9ea25f6a5b9231456
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:fullcheck-2026-12-24
+    verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-24: wording follows p. 11 ("had a vivid experience related to a train"); the table on p. 10
-      calls it an "active discussed experience of one member". The paper does not call it a journey.'
+      calls it an "active discussed experience of one member". The paper does not call it a journey. New version 2026-12-25:
+      Counts now carry their periods and totals (164 and 202 dreams; p. 7, p. 9), "after it" -> "in the 30 days after the
+      start", and "concludes that the train also became a form of tag-meme" -> the paper''s own "suggests that trains, in
+      a way".'
 - id: pub-dream-synchronisation.own-alternative-explanation
   revision: 80366da945b8ca03df3a7a415f0b2b37f0bd5875614eb8e5b47f352c2002ab3d
   order:
@@ -380,7 +470,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-dream-synchronisation.lucid-dreams-did-not-rise
-  revision: cfa0db0e785a11ec8ac95ce762411ea1fbb887a09f60787159d8b85b36ad784f
+  revision: feff44305cf7cb00993ebc8f53f44909c9f90509c64655e956ab2426ac36ba47
   order:
   - id
   - claim
@@ -397,6 +487,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'The paper''s own finding is negative for lucidity: lucid dreams 62 before and 48 after, the share of lucid dreams
       0.378 to 0.238, and the sentence ''Synchronization does not increase the number of lucid dreams'' is printed three times;
@@ -404,12 +495,15 @@ statements:
       of 21 to 10 of 55.'
     status: proven
     external: caveat
-    say_en: 'Shared viewing did not increase lucid dreams: 62 before, 48 after. The paper''s abstract describes the frequency
-      as stable.'
-    say_ru: 'Совместный просмотр не увеличил число осознанных снов: 62 до и 48 после. В аннотации статьи частота названа стабильной.'
+    say_en: The paper counts 62 lucid dreams among 164 recorded dreams in the 30 days before the shared viewing began and
+      48 among 202 in the first 30 days after it began, and itself concludes that synchronization does not increase their
+      number. Its abstract describes the frequency as stable.
+    say_ru: В статье 62 осознанных сна из 164 записанных за 30 дней до начала совместного просмотра и 48 из 202 за первые
+      30 дней после его начала; сами авторы делают вывод, что синхронизация не увеличивает их число. В аннотации частота названа
+      стабильной.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: pub-dream-synchronisation.lucid-dreams-did-not-rise@2026-11-20
@@ -421,22 +515,30 @@ statements:
     source:
       source_id: s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-83dda2bdaf361b46d154c33252d57cdadcb88c7e411a770c45e34700109dd7da
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-54429d04bb8580cd5241ff271ec8df663cc8a451bdb058b9ea25f6a5b9231456
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotable lines were changed to give the counts with their totals and periods and to
+      attribute the conclusion to the paper; page 7 was added for the periods.'
 - id: pub-dream-synchronisation.model-limits-stated
   revision: 40444ced25f8f1f7ef1df822ce97160ac38e8fb6216b6efc39a8544887b68e03
   order:
@@ -496,7 +598,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: pub-dream-synchronisation.mechanism-is-hypothesis-only
-  revision: 039db8d0a875e86805c8b6efac43d7e1da7f99d5c9ec6109ee7d9771bb581110
+  revision: 33f9940b426feddbdd2db9b5c1b991b746a439482a75385ede0ed649e60ace20
   order:
   - id
   - claim
@@ -511,50 +613,60 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The paper recorded no EEG or other physiology. Its mechanism sections (electromagnetic fields between brains, DNA
       luminescence, the seven-member 'dreaming cell' of the Cubbit theory, Schumann resonance, dark matter, qubits) are literature
-      and hypothesis; the paper says of the cell 'this hypothesis requires further research' and of the signal 'the mechanism
-      of signal encoding remains presently uncertain'.
+      and hypothesis; the paper says of larger collectives synchronising in groups of seven that 'this hypothesis requires
+      further research' and of the signal 'the mechanism of signal encoding remains presently uncertain'.
     status: proven
     external: 'no'
     say_en: The study measured dream reports only; how minds might synchronise is offered as a hypothesis, not a finding.
     say_ru: В исследовании измерялись только отчёты о снах; механизм синхронизации предложен как гипотеза, а не результат.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-dream-synchronisation.mechanism-is-hypothesis-only@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-c0a79db4531407d5d9be549c2e1548db913160d8b1d31527b76f9b643ab808e4
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-88c5bbac710b8e9b5559359d6519272c6a2b1d3e2451a1ec281cac23e42d80bd
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-10681c03a9f7aaa25c0dd49185b60a5328ac2d4b8be8d1d035ecfb484fb38539
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-54429d04bb8580cd5241ff271ec8df663cc8a451bdb058b9ea25f6a5b9231456
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quote "this hypothesis requires further research" is now given to what page 6 says
+      it of (larger collectives synchronising in groups of seven), not to the dreaming cell; page 7 (the study stages: dream
+      diaries, viewing, discussion) added for what was recorded.'
 - id: pub-dream-synchronisation.voss-abstract-first-person
-  revision: 6fc88e6af887d337f2800e0ca22dd004f0085d8e8cbec6ef67b50539363dcf56
+  revision: c4897a761c5343eb1db4552be505823b0163e6645d14afe001ae6f2a6d1ded2d
   order:
   - id
   - claim
@@ -569,43 +681,61 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: Page 5 reproduces first-person sentences of Voss et al. 2014 ('We found that stimulation of the lower gamma range
-      during rapid eye movement (REM) sleep ... induces self-reflective awareness within dreams') as running text, and cites
-      them as [23] (Kox et al. 2014) although Voss et al. is reference 22. ASRP ran no stimulation experiment.
+    claim: Page 5 repeats, with small changes of wording, first-person sentences from the abstract of Voss et al. 2014 ('We
+      found that stimulation of the lower gamma range during rapid eye movement (REM) sleep ... induces self-reflective awareness
+      within dreams') as running text, and cites them as [23] (Kox et al. 2014) although Voss et al. is reference 22. The
+      paper's own methods section (pages 6–9) describes joint video viewing, chat discussion and dream diaries, and no stimulation
+      experiment.
     status: proven
     external: 'no'
     say_en: The gamma-stimulation result quoted in the paper belongs to Voss et al. 2014 (Nature Neuroscience), not to ASRP.
     say_ru: Результат о гамма-стимуляции, приведённый в статье, принадлежит Voss et al. 2014 (Nature Neuroscience), а не ASRP.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-dream-synchronisation.voss-abstract-first-person@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-4a2dbca25888e74898a4e2fcbf7738e379c51434eeae3bc2df986b348204380b
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-41a7e9d93b8efc17070286f898a7cc1c9554a026e55bf54e258253c85ad8c3d0
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-54429d04bb8580cd5241ff271ec8df663cc8a451bdb058b9ea25f6a5b9231456
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-397b94713226e09ef78629232978feea39ad3ccdca4db48831ed38e41e3ee5d3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "ASRP ran no stimulation experiment" was a statement about all of ASRP that neither cited
+      page makes; it is narrowed to what the paper''s methods section describes (page 7 added), and "reproduces" is now "repeats,
+      with small changes of wording", as the abstract of Voss et al. shows (PubMed 24816141 added).'
 - id: pub-dream-synchronisation.funding-coi-limitation
-  revision: 5168be032fbdc4d0c74eb2b43beea23de1b3a290f410ac7ed235b805057f3671
+  revision: b4bcbc1c3b7d9b2635fbc2496222a0752251e132265e090db4a0629b96055bfd
   order:
   - id
   - claim
@@ -619,36 +749,51 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'End matter of the paper: ''Limitations: There is a limitation of the study due to the number of subjects. Funding:
-      No funding was received for this research.'' The authors declare no conflict of interest. No ethics or consent statement
-      is printed.'
+      No funding was received for this research.'' The conflict-of-interest section names seven of the eight authors as declaring
+      no conflict of interest and adds that ''All authors certify that they have no affiliations with or involvement in any
+      organization or entity with any financial interest'' in the subject matter. No ethics or consent statement is printed.'
     status: proven
     external: caveat
-    say_en: The paper states that it received no funding and that its main limit is the small number of participants.
-    say_ru: В статье указано, что финансирования не было и что главное ограничение — малое число участников.
+    say_en: The 2024 dream-synchronisation paper states that it received no funding; its 'Limitations' section names one limitation,
+      the number of subjects (eight participants).
+    say_ru: В статье 2024 года о синхронизации снов указано, что финансирования не было; в её разделе «Ограничения» (Limitations)
+      названо одно ограничение — число участников (их было восемь).
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-dream-synchronisation.funding-coi-limitation@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-10681c03a9f7aaa25c0dd49185b60a5328ac2d4b8be8d1d035ecfb484fb38539
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''main limit'' and ''small number'' are not in the paper, whose ''Limitations'' section
+      names one limitation, the number of subjects; the conflict-of-interest sentence names seven of the eight authors, and
+      the general certificate speaks for all; p. 1 added for the number of authors and participants.'
 - id: pub-dream-synchronisation.licence-cc-by
-  revision: 710d241d70f72fd650bfe765154f95a12b0a6fe5986270a3b69e2b4aea091883
+  revision: 952ee51f30d2d8da78f99bef036e8e877f3bad191e341b11734c322ae74960c6
   order:
   - id
   - claim
@@ -662,36 +807,72 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: 'The article is open access under the Creative Commons Attribution License, copyright 2024 the authors (p. 18),
-      so its text, table and five charts may be reused with credit. The stimulus was the Netflix series ''The OA'' (reference
-      2), a third-party work: it can be named, its images cannot be used.'
+    claim: The article is open access under the Creative Commons Attribution License, copyright 2024 the authors (p. 18),
+      so its text, table and five charts (pp. 9-15) may be reused with credit. The stimulus was the Netflix series 'The OA'
+      (reference 2, p. 17), a third-party work; the licence notice covers the article and does not mention the series.
     status: proven
     external: caveat
-    say_en: The 2024 paper is open access under a Creative Commons Attribution licence.
-    say_ru: Статья 2024 года опубликована в открытом доступе по лицензии Creative Commons Attribution.
+    say_en: The 2024 dream-synchronisation paper is open access under a Creative Commons Attribution licence.
+    say_ru: Статья 2024 года о синхронизации снов опубликована в открытом доступе по лицензии Creative Commons Attribution.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-dream-synchronisation.licence-cc-by@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-41a7e9d93b8efc17070286f898a7cc1c9554a026e55bf54e258253c85ad8c3d0
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-10681c03a9f7aaa25c0dd49185b60a5328ac2d4b8be8d1d035ecfb484fb38539
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-876978c060af0d9e0accf40db3b39631ea60a5adf63ada418c248d0f1e82bed6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b411eb0811d0beb04bdd6c25783bf52efc9d1641e94028528a41c3854b7173ee
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-fe5c146224b097646078a80bd048ca834e3e7befab49bfb859ac4b3338abfb2c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4fefbdd7394164040d19b330f54aa62cada6b6429782d050e8876bc2616f725d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''it can be named, its images cannot be used'' was our own inference and is removed (the
+      licence notice says nothing about the series); pointers added for reference 2 (p. 17), the use of the series (p. 1)
+      and the five graphs (pp. 13-15).'
 - id: pub-dream-synchronisation.emotion-reporting-fell
-  revision: 3d85cf8fbea100147c14888459081fec0ebf4a671768490a84008d9210015849
+  revision: df221f375b70b71ac153b949373c0957d044ddf1dc5689aca4637cac8498b52c
   order:
   - id
   - claim
@@ -707,22 +888,29 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: Emotion words in dream reports fell after the viewing started (joy 10 to 1, fear 10 to 4, surprise 10 to 6) while
-      anger and irritation rose 0 to 5; the paper reads this as participants 'paying less attention to describing emotions'
-      and notes that negative dreams rose for two participants, 'which might be related to personal experiences'.
+    claim: In the paper's table of dream elements (eight participants) the number of dreams with joy, fear and surprise fell
+      from the 30 days before the start of synchronisation (joint viewing of a TV series) to the 30 days after it (joy 10
+      to 1, fear 10 to 4, surprise 10 to 6), while dreams with anger and irritation rose from 0 to 5; the counts are not adjusted
+      for the number of recorded dreams (164, then 202). The paper reads this as participants on average 'paying less attention
+      to describing emotions' and notes that negative dreams increased in frequency for two participants, 'which might be
+      related to personal experiences'.
     status: proven
     external: caveat
-    say_en: 'Not everything moved one way: reports named fewer emotions after the viewing began, and two people had more negative
-      dreams.'
-    say_ru: 'Не всё изменилось в одну сторону: после начала просмотра в отчётах стало меньше эмоций, а у двоих стало больше
-      негативных снов.'
+    say_en: 'Not everything moved one way: in the 30 days after the joint viewing began, the paper counted fewer dreams with
+      joy, fear or surprise than in the 30 days before, but more with anger or irritation. Two of the eight participants had
+      negative dreams more often, which the authors say might be related to personal experiences.'
+    say_ru: 'Не всё изменилось в одну сторону: за 30 дней после начала совместного просмотра в статье насчитано меньше снов
+      с радостью, страхом или удивлением, чем за 30 дней до него, но больше снов с гневом или раздражением. У двоих из восьми
+      участников негативные сны стали чаще; по словам авторов, это может быть связано с личными переживаниями.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-dream-synchronisation.emotion-reporting-fell@2026-11-20
     derived_from:
     - series:dreams
     independent_sources: 1
@@ -731,17 +919,32 @@ statements:
     source:
       source_id: s-0fb0306a94dcadf40e455ff16de529f1fcf480d7d903a5607879e54ae8613989
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-ce9a2ccdccb18347eee32e4797885ac95132e94d075245211d456b5e22e4aa8b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-54429d04bb8580cd5241ff271ec8df663cc8a451bdb058b9ea25f6a5b9231456
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The table counts dreams that contain an element, not emotion words, and the quotes hid
+      that anger and irritation rose; periods (p7), counting unit and dream totals 164 / 202 (p9) added.'
 - id: pub-dream-synchronisation.venue-status-2026-11-20
-  revision: e9cbfe0b235bc9b9d8a1819e2c47a08a3ee954c6cc11aabcf3f7f9696c01d630
+  revision: e83023f2e3bf954d6ad33786731ec471011d031b0e32cfde9f5b632cba5023f2
   order:
   - id
   - claim
@@ -756,12 +959,13 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Web check 2026-11-20: the DOI is registered in Crossref by Opast Group LLC (''International Internal Medicine
-      Journal'', ISSN 2837-4835), issued 2024-01-29, cited-by 0. The journal is not in DOAJ and has no NLM Catalog record
-      (not PubMed/MEDLINE-indexed). The fee charged was not found on the publisher''s site. A dream study in an internal-medicine
-      journal is out of the journal''s stated field. The OSF preprint 10.31219/osf.io/mgpxn is registered as posted content
-      dated 2024-01-18.'
+      Journal'', ISSN 2837-4835), issued 2024-01-29, cited-by 0 in Crossref. The journal is not in DOAJ and has no NLM Catalog
+      record (not PubMed/MEDLINE-indexed). The OSF preprint 10.31219/osf.io/mgpxn is registered as posted content dated 2024-01-18.
+      Added 2026-12-25: the journal''s aims and scope page lists sleep medicine among its subjects; its author guidelines
+      page states an article publication charge, and what was charged for this article was not found.'
     status: proven
     external: caveat
     say_en: Published in 2024 in the 'International Internal Medicine Journal' (Opast); a preprint is on OSF. On 20 November
@@ -770,7 +974,7 @@ statements:
       20.11.2026 журнал не найден в DOAJ и NLM Catalog.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: pub-dream-synchronisation.venue-status-2026-11-20@2026-11-20
@@ -779,32 +983,180 @@ statements:
     source:
       source_id: s-651ce97dd96166e1df4fa2ec35d53989f20a8d788792439333890541e24adf0a
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8448c777d8877504d2d6262743db9a0d69795a4c5be91e7e7117bcab561ba8b7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-9437e3fbf7c513eb16953ecc86d1fec6c1ee75e34283f4f03b917bf420baa67a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-a118dc661e20f5ed9aaebd1dccd89b5ff450d53ec9f1e6372494e7636741e3e9
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-782c7f7466f780b02957e295320961aa58aad3ed9d888eba16d490b4a4db7132
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-59dd02adc6ad1a93920a8c79785e1f79c77d88eb1f9d2fa0cb3230fedc48fec8
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bad95192e44583f0761542c1d4539b3f6e8ea7ccd8b08b8df288765543f4df93
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''out of the journal''s stated field'' removed, because the journal''s scope lists sleep
+      medicine (also in the archived copy of 2023-08-04); the words on the fee charged that said the publisher''s site did
+      not show it -> the author guidelines state a charge, no record of a payment for this article was seen; NLM, scope and
+      guidelines links added.'
+- id: pub-dream-synchronisation.consciousness-library-records
+  revision: b0e8c57d3fad50ebb21cb6b1be61fbeb4cc35169e66ec72d0f3ab94100e475d1
+  order:
+  - id
+  - claim
+  - status
+  - source
+  - also
+  - as_of
+  - checked
+  - verified_by
+  - external
+  - say_en
+  - say_ru
+  - note
+  - origin
+  assertion:
+    claim: 'The Consciousness Library (consciousnesslibrary.org) has records of four journal papers of the ASRP team and of
+      two of the team''s OSF preprints; its search for "Banchenko" gives 4 results, and 6 with the option "Include preprints"
+      (pages read 2026-12-26). The journal papers are this dream-synchronisation paper (DOI 10.33140/iimj.02.01.06), the Moscow
+      Economic Journal paper of 2023 (DOI 10.55186/2413046x_2023_8_8_414), the Japan Journal of Research paper of 2024 (DOI
+      10.33425/2690-8077.1119) and the Journal of Investment, Banking and Finance paper of 2025 (DOI 10.33140/jibf.03.01.03);
+      the preprints are DOI 10.31219/osf.io/mgpxn and DOI 10.31219/osf.io/yq5wt. The record of the dream-synchronisation paper
+      gives the topics Dreaming and Lucid dreaming, a sample size of 8 and the key finding that synchronisation during wakefulness
+      influences dream content "but does not increase lucid dream frequency". The library states that it holds 72,130 articles
+      aggregated from PubMed, OpenAlex, Europe PMC, bioRxiv and other databases, and marks its study descriptions "AI-extracted
+      from the abstract": a record is a catalogue entry, not an expert assessment.'
+    status: proven
+    external: caveat
+    say_en: The Consciousness Library, an online library of 72,130 articles, has records of four journal papers and two preprints
+      by the ASRP team (as of 26 December 2026). Its record of the 2024 dream-synchronisation paper gives 8 participants and
+      the finding that synchronisation influences dream content but does not increase the frequency of lucid dreams. The library
+      collects records from PubMed, OpenAlex and other databases and extracts the descriptions from abstracts by machine,
+      so this is a catalogue entry, not an expert assessment.
+    say_ru: 'В онлайн-библиотеке The Consciousness Library, где собрано 72 130 статей, есть карточки четырёх журнальных статей
+      и двух препринтов команды ASRP (на 26 декабря 2026 года). В карточке статьи 2024 года о синхронизации сновидений указаны
+      8 участников и вывод: синхронизация влияет на содержание снов, но не повышает частоту осознанных сновидений. Библиотека
+      собирает записи из PubMed, OpenAlex и других баз, а описания извлекает из аннотаций автоматически, поэтому это запись
+      в каталоге, а не экспертная оценка.'
+  qualifiers:
+    as_of: '2026-12-26'
+    checked: '2026-12-26'
+  provenance:
+    origin: owner:2026-12-26
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-e624ba0b13608ab163eddc5930d4de5f7dcfe0652f5c9243ee8e43f68f913679
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-f60adc885c650dc296bdec12eeda9ba975624d1e527c8b9d05bfbc7ef8f46305
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2941c8da75dab9f6f47b08ab70181203abc4f06efb7eb67ecce24a84eac02da2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-addaf42c64e0e13dfc6e6c2dfcfe2c870014661e1b5b8f0035ca8755cc8f0bc1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-81f2bfcb11c0fc65ad75ff151ecde8487949418b1760dbbbdc982f687ba00496
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-c88838833a23a335c3af3697c994b673c21275b30f10f23c9b1c874b2c88be37
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-26f553972447cf340617631467b5a1c9da63145a3a9aff92a0cf7572c2230856
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-2745d87216f9c5ab41046af3682151702b5b6761b7d4c505d64d7319adf1e8a3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-11a0edc10a2da3200bc56810edecdf0d84bbb139f0002b9262f1ec7e22d83e33
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-94901dad73ab02c5db08cd437865ba24a2a828d5af7cdbd0c35078c4307e2898
+      relation: cited
+      support: partial
+      availability: available
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-ab52841d5465b452bccc56ca8ea860e8335eaa55434a1fd66c83b1675cbab5c6
+      relation: cited
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
-checksum: 09b3a8e978cf927c291f5ddaa9683c7a659dbc3b264cc4723657279629a0a4ae
+    verified_by: agent:relready-2026-12-26
+    note: 'Added 2026-12-26 at the owner''s request. The DOI identifies the work; the pages in `also` carry the statement,
+      all read on 2026-12-26: the record ("Sample size 8"; "Synchronization during wakefulness influences dream content, introducing
+      memes and tag-memes, but does not increase lucid dream frequency."), the three other journal records, the two preprint
+      records, the search page ("4 results for "Banchenko""; with preprints included, "6 results for "Banchenko"") and the
+      home page ("72,130 articles, aggregated from PubMed, OpenAlex, Europe PMC, bioRxiv, and more"). The methods page says
+      that a keyword filter and a language model select records by subject and that a language model writes the study facts
+      from the title and abstract. The number of articles changes as records are added.'
+checksum: e0922e74fa909dc6ec0201a8a944dd3574f9a12085c0c99bcfb9c897753a1daf

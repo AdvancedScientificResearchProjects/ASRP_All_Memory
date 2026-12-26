@@ -8,10 +8,13 @@ metadata:
   entity: ecp-protocol
   visibility: public
 sources:
-  s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-8b33644b681d6d9357145dbcd6a0390b161468e52e7755e4154ddc344d8b9391: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:87
+  s-122bbb31264a0ddbd477584bca805465903728f890e689dac163ae8e9c2e27b2: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:20
+  s-5e8769ed41c7d26424b41635a14b711aea5fe9749baceddf4f609e77af3c910e: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:71
+  s-243bac6905f5a72e7db774c876e732aca4221ad47725aee8058dbeec4d3cf6e3: sources/research-hub/studies/uap-reverse-engineering/guide/EXPERIMENT.md:45
 statements:
 - id: ecp-protocol.definition
-  revision: f1bd0d20865de60d36b56d322a864f63109f23790b303c135d8a97a3c2e2f01c
+  revision: 7df20cc36b863c8da892008db4f346196c1c3c049768e549f34899523d7c1fe5
   order:
   - id
   - claim
@@ -24,26 +27,50 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: 'ECP: perception-session protocol in the UAP repo (label ECP-2026-04-04); result 7 exact / 2 partial / 1 miss of
-      10 parameters, with no random baseline.'
+    claim: 'ECP (Extended Cognitive Perception): perception-session protocol in the UAP repo; ECP-2026-04-04 is the label
+      of its session, not of the protocol. The validation report of that session states 7 exact / 2 partial / 1 miss of 10
+      parameters, with no random baseline; the report''s own table shows exact matches for 6 parameters, partial or indirect
+      ones for 2, one incorrect answer ("Stationary") and one parameter not detected.'
     status: stated
     external: 'no'
     say_en: ECP is a perception protocol whose result has no random baseline.
     say_ru: 'Внутреннее: ECP — протокол восприятия, результат без случайного baseline.'
   qualifiers:
     as_of: '2026-11-19'
-    checked: '2026-11-19'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: ecp-protocol.definition@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+      source_id: s-8b33644b681d6d9357145dbcd6a0390b161468e52e7755e4154ddc344d8b9391
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-122bbb31264a0ddbd477584bca805465903728f890e689dac163ae8e9c2e27b2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-5e8769ed41c7d26424b41635a14b711aea5fe9749baceddf4f609e77af3c910e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-243bac6905f5a72e7db774c876e732aca4221ad47725aee8058dbeec4d3cf6e3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -53,4 +80,7 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-checksum: 3cba51c95b9925f65c658f45816f3c1bcf0ebf2e2a5ad9fc8d9622c41f9b3190
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ECP-2026-04-04 is the label of one session, not of the protocol; the summary 7 / 2 / 1
+      is attributed to the report, whose own table gives 6 / 2 / 2; public sources replace the closed reference.'
+checksum: 0bdcc044d9b1b1edfc0cd987d01be54719b563418f91f112e1d6a924aeb7d6d1

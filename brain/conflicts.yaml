@@ -654,7 +654,7 @@ entries:
   deciding_role: Аудитор извлечения школьного каталога
   sides:
   - label: A
-    register_text: '`brain/facts/arcanum12th-education.yaml:16` «6 show 1 to 33 lessons and 5 to 127 students each»'
+    register_text: '`brain/facts/arcanum12th-education.yaml:37` «6 show 1 to 33 lessons»'
     snapshot: Публичные версии раунда 2 по SHA в источниках стороны
     facts:
     - arcanum12th-education.lessons-zero-8-of-14
@@ -1331,11 +1331,11 @@ entries:
   register_row: round-2 register, row 82
   type: '`say`↔`claim`'
   importance: M
-  status: open
+  status: resolved:B
+  resolution: Обе готовые фразы теперь относят g = 0,09 к одному обзору — метаанализу 90 экспериментов 2015 года.
+  resolution_basis: round-2 register, row 82 (reconstructed)
   deciding_role: Библиограф научных обзоров
   register_context: '`pub-forecasting-banchenko-technology.psi-meta-analyses-cited`'
-  evidence_needed: Указать точный абзац и DOI обзора, к которому относится g = 0,09, и сверить область числа в обеих кратких
-    фразах.
   sides:
   - label: A
     register_text: '`say_en` приписывает g = 0,09 трём обзорам'
@@ -1357,6 +1357,10 @@ entries:
   type: ST-W
   importance: M
   status: open
+  resolution: 'В готовых фразах public-claims с пометкой NOT FOUND утверждения «no study … exists» больше нет: отсутствие
+    ограничено памятью, публичными архивами ASRP или самим материалом. Исключение одно: фраза о таблетках мелатонина говорит
+    «no ASRP study» без указания, где искали.'
+  resolution_basis: round-2 register, row 83 (reconstructed)
   deciding_role: Куратор статусов публичных заявлений
   sides:
   - label: A
@@ -1463,6 +1467,9 @@ entries:
   type: F-F, ST-W
   importance: M
   status: open
+  resolution: 'Публичный факт уточнён: в статье нет данных, обозначенных как полученные с самого устройства, и не указано,
+    какими приборами измерены показатели. Вывод, что приборы были другими, снят.'
+  resolution_basis: round-2 register, row 92 (reconstructed)
   deciding_role: Научный редактор публикации Inspira-X
   sides:
   - label: A
@@ -1502,6 +1509,9 @@ entries:
   type: F-VER, F-F
   importance: H
   status: open
+  resolution: 'Факт о DOI теперь приводит обе даты: у издателя том 8, 24.03.2023, в Crossref том 6, выпуск 2, 2022 год. Готовая
+    фраза о журнале год выхода больше не называет.'
+  resolution_basis: round-2 register, row 94 (reconstructed)
   deciding_role: Библиограф публикации об индукции снов
   sides:
   - label: A
@@ -1571,6 +1581,9 @@ entries:
   type: ST-W
   importance: M
   status: open
+  resolution: 'Готовая фраза больше не говорит об эффекте: +83% описаны как разница с контролем в среднем числе клеток по
+    двум из трёх циклов. Для первого цикла назван другой показатель и другой канал.'
+  resolution_basis: round-2 register, row 97 (reconstructed)
   deciding_role: Научный редактор результатов публикации
   sides:
   - label: A
@@ -1842,6 +1855,9 @@ entries:
   type: ST-W
   importance: H
   status: open
+  resolution: 'Готовая фраза факта теперь различает два прохода: в основной оценке моделям не сообщали, какая пробирка какая,
+    а главные цифры частоты сгустков взяты из прохода без ослепления. Прежняя фраза этого не оговаривала.'
+  resolution_basis: round-2 register, row 113 (reconstructed)
   deciding_role: Рецензент методологии оценки
   sides:
   - label: A
@@ -2021,6 +2037,11 @@ entries:
   type: P-F
   importance: M
   status: open
+  resolution: 'Дата по Флориде теперь есть в памяти: факт era-2017-founding.founded-2017-owner-statement приводит дату подачи
+    10 октября 2017 года со страницы карты экосистемы и говорит, что запись реестра не проверена. Факта с датой регистрации
+    компании в Казахстане (27 января 2024 года на той же странице) по-прежнему нет.'
+  resolution_basis: round-2 register, row 153 (reconstructed); https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/LEGAL_ENTITIES.md#L34;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/LEGAL_ENTITIES.md#L50
   deciding_role: Куратор корпоративных источников
   sides:
   - label: A
@@ -2290,6 +2311,10 @@ entries:
   type: F-F, ST-W
   importance: M
   status: open
+  resolution: 'Публичный факт исправлен: на странице сотрудничества девять карточек, а не девять отдельных партнёров, две
+    карточки повторяют уже названные организации. Среди ссылок факта (поле also) теперь есть открытая страница asrp.tech;
+    поле source по-прежнему называет закрытые материалы.'
+  resolution_basis: round-2 register, row 166 (reconstructed)
   deciding_role: Куратор списка партнёров
   sides:
   - label: A
@@ -4261,7 +4286,11 @@ entries:
   second_key: F0245
   type: ST-W
   importance: M
-  status: open
+  status: resolved:A
+  resolution: 'Готовые фразы сужены до слов claim: в интервью нет данных о зрителях. О результатах вообще они больше не говорят,
+    поэтому препринт из строки 63 им не противоречит.'
+  resolution_basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L332-L334;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L63
   finding: documented_disagreement
   review_axis: say_vs_claim
   review_verdict: partial
@@ -4270,8 +4299,6 @@ entries:
     ru: stronger
     strong: 'yes'
   deciding_role: Редактор кратких формулировок
-  evidence_needed: В видимых строках результаты измерений у зрителей не приведены. Строка 75 содержит заявление о записи,
-    а строки 57 и 59 описывают план и заявленную стадию его реализации.
   review_sources:
   - source_kind: crosscheck
     field: source
@@ -4478,7 +4505,12 @@ entries:
   second_key: F0260
   type: ST-W
   importance: M
-  status: open
+  status: resolved:A
+  resolution: 'Готовые фразы исправлены: они передают слова об уравнении «уровня Максвелла» как сравнение, а не как отсутствие
+    аналога, и относят двумерную модель только к выводам о космологии.'
+  resolution_basis: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/a68bb91fd70083051438c4302cca1ed0b17a4e1b/brain/facts/asrp-media.yaml#L431-L433;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L33;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L103
   finding: documented_disagreement
   review_axis: say_vs_claim
   review_verdict: supports
@@ -4486,8 +4518,6 @@ entries:
     en: stronger
     ru: stronger
   deciding_role: Редактор кратких формулировок
-  evidence_needed: Сохранить сравнение по степени разработки из строки 33 и ограничить вывод о модели космологическим примером
-    из строки 103.
   review_sources:
   - source_kind: crosscheck
     field: source
@@ -4536,7 +4566,12 @@ entries:
   second_key: F0261
   type: SRC
   importance: M
-  status: open
+  status: resolved:B
+  resolution: 'Поле claim исправлено по интервью: инженерное назначение пирамид передано как «крайне вероятное», дистанционное
+    строительство — как предположение, развитая цивилизация — как мнение собеседника.'
+  resolution_basis: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L29;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L49;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/ee81dcdcb8396d389f593b320fb163722cd3647a/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L63
   finding: documented_disagreement
   review_axis: claim_vs_source
   review_verdict: partial
@@ -4545,8 +4580,6 @@ entries:
     ru: lost
     strong: 'yes'
   deciding_role: Редактор ссылок и атрибуции
-  evidence_needed: Передать каждую часть с той степенью уверенности, которую выразил собеседник. Скепсис и предел скорости
-    подтверждает строка 61, оценку идеи как фантастики — строка 67.
   review_sources:
   - source_kind: crosscheck
     field: source
@@ -7114,6 +7147,11 @@ entries:
   type: SRC
   importance: M
   status: open
+  resolution: 'Обе величины есть в документах исследования: README до 19 ноября 2026 года называет пять групп, включая CH17+CH19,
+    а файл OSF_PREREGISTRATION.md — четыре условия. Поле en больше не отрицает регистрацию до сбора данных: теперь вопрос
+    назван нерешённым.'
+  resolution_basis: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L188;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L60
   finding: documented_disagreement
   review_axis: claim_vs_source
   review_verdict: partial
@@ -7122,8 +7160,8 @@ entries:
     ru: stronger
     strong: 'yes'
   deciding_role: Редактор ссылок и атрибуции
-  evidence_needed: Для описания условий используйте перечень строки 60. Дату регистрации может установить исходная запись
-    OSF. Результат в доступной версии файла сам по себе эту дату не устанавливает.
+  evidence_needed: 'Нужна исходная запись OSF osf.io/vxkum от 4 апреля 2026 года с текстом гипотез и числом групп: она покажет
+    дату и план. Файл в репозитории внесён 10 июня 2026 года и этого не доказывает.'
   review_sources:
   - source_kind: crosscheck
     field: source
@@ -9356,7 +9394,11 @@ entries:
   second_key: F0904
   type: SRC
   importance: M
-  status: open
+  status: resolved:B
+  resolution: 'Поле claim исправлено: разрешение записано как «≤ 10–50 пс», как в строке 134, и названо проектной целью без
+    оборудования и измерений.'
+  resolution_basis: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L134;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L62-L63
   finding: documented_disagreement
   review_axis: claim_vs_source
   review_verdict: partial
@@ -9364,7 +9406,6 @@ entries:
     ru: stronger
     strong: 'yes'
   deciding_role: Редактор ссылок и атрибуции
-  evidence_needed: Воспроизвести обозначение из строки 134 как проектное требование.
   review_sources:
   - source_kind: crosscheck
     field: source
@@ -11088,7 +11129,12 @@ entries:
   second_key: F1108
   type: SRC
   importance: M
-  status: open
+  status: resolved:B
+  resolution: 'Факт исправлен: исходного фото нет по пути, который требует конвейер, поэтому из клона в исходном виде он не
+    запускается; копия в каталоге контрольных изображений названа. Вывода о невозможности воспроизведения больше нет.'
+  resolution_basis: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/README.md#L168;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/pipeline/config.py#L10;
+    https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/pipeline/README.md#L32
   finding: documented_disagreement
   review_axis: claim_vs_source
   review_verdict: partial
@@ -11097,8 +11143,6 @@ entries:
     status: 'yes'
     strong: 'yes'
   deciding_role: Редактор ссылок и атрибуции
-  evidence_needed: Строка 168 подтверждает отсутствие файла по конкретному пути. Для вывода о воспроизводимости нужны сведения
-    об идентичности копии и документированный результат запуска из клона.
   review_sources:
   - source_kind: crosscheck
     field: source

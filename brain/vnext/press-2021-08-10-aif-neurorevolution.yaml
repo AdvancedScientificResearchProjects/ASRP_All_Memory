@@ -9,15 +9,19 @@ metadata:
   visibility: public
 sources:
   s-bbc05519f689f41f62642359719903e5870c3fb9036d04a6da014e1c4fe99ea5: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/meta.yaml:11
-  s-1b3e1f6c5dabe64576aab0bb8ee9ca9d0851ad1fd75f660398c73bf3e1f9303d: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:7
-  s-b1d9fa69cb16364d5db05be0c02cf0c9325575a78f29328acb4f0024fe1491c6: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:31-33
-  s-8d20f42db7475b5b72a82648954fd1383c916833bb0e50ca7429ac6af12328ef: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:21
-  s-981d9a34ce80e544641aa0205f05a325e80a18a432accbacbe34b9e22d36f9e0: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:43-85
-  s-e3b8b3dceddff9f64eac07eecff5af1fddf13cae35420d0797dfb4d1b84f6cdc: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:51
+  s-850381faecf09777a750fd909bbdda85a8160b1a5db4231321d40d835565c35a: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:11
+  s-b2b5e1a672d6796235c4803c8747e58b729ece7d0902e46c5844c8bcef4adfc7: sources/press/press-mentions/README.md:13
+  s-497404ac4bdb81212fb0d162626d33ea37b496fded85c25a6e0720dbbe2bde01: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:35-37
+  s-9bfc86821f1ac60675727d3002c8a3a904fb84cc907aa7ae43b3cc532140f4f1: https://www.osti.gov/api/v1/records/21137140
+  s-37365587b9a45a024d1ef1a55b5a99f8d34e28195ef2bc3bd02c56c49e4facd7: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:25
+  s-c165e0e6c8d063963d9df9f90b9fd1014080b94685ca1f5873449e2a8bdc2995: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:43-89
+  s-c8963f308a0b4ba37f49ec3f4ec04610a02a6a66e6bc6c0ba719d2c6d08a28b0: sources/press/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.en.md:55
+  s-d7400184cec816b0732711c055a96d4b3afb5ee2ad4a8aa710c3090461c31571: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:39
   s-3b8a125d0c02cd75710da6c72771a57f7c7823ef4b55756840b297ab000fc60b: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:43
+  s-e86964ee88202581f25bf293d857840ec45512ecbab84eeccc0649c4b9b56377: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/metadata.yaml:11
 statements:
 - id: press-2021-08-10-aif-neurorevolution.what
-  revision: 25f6ebf8ffb380451de4ad8dfc603c55384661ede20b5098cc2e1466b6f8de74
+  revision: 00c9c543c55c405d67bf8d296943307b0e8e9302b313c008431e077399520155
   order:
   - id
   - claim
@@ -32,43 +36,54 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: AiF Samara interview of 2021-08-10 by Marina Kutsina; archive status live on 2026-07-10. It is the earliest item
-      in the press archive and introduces the interviewee as head of the European office of a robotics company, before ASRP
-      is named in the press.
+    claim: AiF Samara interview of 2021-08-10 by Marina Kutsina; archive status live on 2026-07-10. It is the earliest-dated
+      item in the press archive and introduces the interviewee as head of the European office of a robotics company.
     status: proven
     external: caveat
-    say_en: The earliest press item in the archive is an August 2021 AiF Samara interview on space technology and neurointerfaces.
-    say_ru: Самый ранний материал пресс-архива — интервью «АиФ-Самара» в августе 2021 года о космических технологиях и нейроинтерфейсах.
+    say_en: The earliest dated item in the ASRP press archive is an August 2021 AiF Samara interview on space technology and
+      neurointerfaces.
+    say_ru: Самый ранний из датированных материалов пресс-архива ASRP — интервью «АиФ-Самара» в августе 2021 года о космических
+      технологиях и нейроинтерфейсах.
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2021-08-10-aif-neurorevolution.what@2026-07-10
   measurement: {}
   evidence:
     source:
       source_id: s-bbc05519f689f41f62642359719903e5870c3fb9036d04a6da014e1c4fe99ea5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-1b3e1f6c5dabe64576aab0bb8ee9ca9d0851ad1fd75f660398c73bf3e1f9303d
+    - source_id: s-850381faecf09777a750fd909bbdda85a8160b1a5db4231321d40d835565c35a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b2b5e1a672d6796235c4803c8747e58b729ece7d0902e46c5844c8bcef4adfc7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer moved from article.en.md:7 to :11; "before ASRP is named in the press" removed,
+      because the dossier in the same article names a company whose name matches the Russian name of the ASRP company in Kazakhstan;
+      "earliest" became "earliest-dated" (one archive entry has no date) with a reference to the archive index.'
 - id: press-2021-08-10-aif-neurorevolution.laser-lightcraft
-  revision: 2567bca470be48aeb814c351b90cc25a55218c8ec3e61c50e733bcd5a7ee941a
+  revision: 9d3d9af43b77a8946ddd012d3a1195a9694d3d5c05a97800603cf0f57d3c1c21
   order:
   - id
   - claim
@@ -83,28 +98,41 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: The interview describes a parabolic mirror craft pushed by air micro-explosions in a ground laser beam and cites
-      a 2008 article on the US DOE OSTI site by "William Larson"; the craft matches the published laser Lightcraft experiments
-      (the interview's attribution was not checked).
+    claim: 'The interview describes a parabolic mirror craft pushed by air micro-explosions in a ground laser beam and cites
+      a 2008 article on the US DOE OSTI site by "William Larson", without its title; an OSTI record fits the reference: C.
+      William Larson, "Perspective on One Decade of Laser Propulsion Research at Air Force Research Laboratory", 2008-04-28,
+      which reports flight tests of a model Laser Lightcraft vehicle (record read on 2026-12-25). The interview itself does
+      not use the word Lightcraft.'
     status: stated
     external: caveat
-    say_en: The 2021 interview refers to laser-propelled "lightcraft" experiments as a fuel-free launch idea.
-    say_ru: Интервью 2021 года упоминает опыты с лазерным «лайткрафтом» как идею запуска без топлива.
+    say_en: In a 2021 AiF Samara interview Denis Banchenko describes a craft driven by a laser beam from the ground as a launch
+      idea that needs no fuel, and refers to a 2008 article on the subject on the OSTI site of the US Department of Energy.
+    say_ru: В интервью «АиФ-Самара» 2021 года Денис Банченко описывает аппарат, который движется в луче лазера с Земли, как
+      идею запуска без топлива и ссылается на статью 2008 года на сайте OSTI Министерства энергетики США.
   qualifiers:
     as_of: '2021-08-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2021-08-10-aif-neurorevolution.laser-lightcraft@2021-08-10
   measurement: {}
   evidence:
     source:
-      source_id: s-b1d9fa69cb16364d5db05be0c02cf0c9325575a78f29328acb4f0024fe1491c6
+      source_id: s-497404ac4bdb81212fb0d162626d33ea37b496fded85c25a6e0720dbbe2bde01
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-9bfc86821f1ac60675727d3002c8a3a904fb84cc907aa7ae43b3cc532140f4f1
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -114,9 +142,12 @@ statements:
       author: Марина Куцина
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer moved from article.en.md:31-33 to :35-37; "attribution was not checked" replaced
+      by the result of the check of 2026-12-25 (OSTI record 21137140, C. William Larson, 2008-04-28); the quotes no longer
+      put the word "lightcraft" into the interview, which does not use it.'
 - id: press-2021-08-10-aif-neurorevolution.uap-pat-term
-  revision: 855add1d4eed08c1b655c7da58605e97b47ea0dc0887c511f67556b9558a32f2
+  revision: 3b03b92009bba60659f04cb7460453947c52702278e9c08c8c6ee5466b8ce32b
   order:
   - id
   - claim
@@ -130,6 +161,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The interview uses the term "progressive aerospace transport (UAPTF)" in 2021, the earliest press use of the PAT
       wording in this archive.
@@ -139,26 +171,27 @@ statements:
     say_ru: Выражение «прогрессивный аэрокосмический транспорт» встречается в прессе уже в августе 2021 года.
   qualifiers:
     as_of: '2021-08-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2021-08-10-aif-neurorevolution.uap-pat-term@2021-08-10
   measurement: {}
   evidence:
     source:
-      source_id: s-8d20f42db7475b5b72a82648954fd1383c916833bb0e50ca7429ac6af12328ef
+      source_id: s-37365587b9a45a024d1ef1a55b5a99f8d34e28195ef2bc3bd02c56c49e4facd7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Article.en.md:21 -> article.en.md:25 (line 21 is a link to a related article); text unchanged.'
 - id: press-2021-08-10-aif-neurorevolution.risky-claims
-  revision: a2f0bff72c77f8de4cb8b5d18eb0fc165785585df7f508b7378dee4fa6433acc
+  revision: f953ca0b3c57e858e78b99f1fe5e7f2a107e89cbf0e828fa83ffc27fd90cef56
   order:
   - id
   - claim
@@ -173,6 +206,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'The interview presents as fact: an "artifact from the time of Atlantis" (the Crown of Upper Egypt as a wireless
       neurointerface), "meta-contact" technology with personal experience of it, a human brain consuming "about 25 Watts per
@@ -185,18 +219,18 @@ statements:
       не брать.
   qualifiers:
     as_of: '2021-08-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2021-08-10-aif-neurorevolution.risky-claims@2021-08-10
   measurement: {}
   evidence:
     source:
-      source_id: s-981d9a34ce80e544641aa0205f05a325e80a18a432accbacbe34b9e22d36f9e0
+      source_id: s-c165e0e6c8d063963d9df9f90b9fd1014080b94685ca1f5873449e2a8bdc2995
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -206,9 +240,11 @@ statements:
       author: Марина Куцина
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer article.en.md:43-85 -> :43-89, because the Mars "trophies" passage is on line 89;
+      text unchanged.'
 - id: press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs
-  revision: 8032a14572741de2dd98627d77c1264150b2206ed5df0d002a5900667e896e31
+  revision: c0f26b56909b18d9c75a4498e4a568a579f14619f093d5a9b9f0589b232656f9
   order:
   - id
   - claim
@@ -224,38 +260,55 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: The interview cites Kaznacheev & Mikhailova, "Ultraweak Radiations in Intercellular Interactions" (1981) and N.V.
-      Krasnogorskaya (ed.), "Electromagnetic Fields in the Biosphere" (1984) for rabbit experiments of 1965-1967 on "biological
-      communication"; the same references are put as a question to Blokhin in 2023, who answers that such signals do not leave
-      the body.
+    claim: The interview cites Kaznacheev & Mikhailova, "Ultraweak Radiations in Intercellular Interactions" (1981) for work
+      on biological communication systems first published in 1966, and N.V. Krasnogorskaya (ed.), "Electromagnetic Fields
+      in the Biosphere" (1984) for rabbit experiments of 1965-1967. The same references are put as a question to Ilya Blokhin
+      in an ASRP.media interview of 2023. He does not comment on the rabbit experiments; he says that electromagnetic communication
+      between cells can exist only in the far visible and ultraviolet ranges, is very weak and does not go beyond the body,
+      and that weak electromagnetic fields do have a biological effect.
     status: stated
     external: caveat
-    say_en: 'The Soviet "biological communication" references reused in ASRP texts were answered by an outside researcher
-      in 2023: such signals are too weak to leave the body.'
-    say_ru: 'На советские ссылки о «биологической связи» сторонний исследователь ответил в 2023 году: такие сигналы слишком
-      слабы, чтобы выйти за пределы тела.'
+    say_en: Asked by ASRP.media in 2023 about Soviet work on "biological communication", the researcher Ilya Blokhin answered
+      that electromagnetic communication between cells is very weak and does not go beyond the body, so it gives no ground
+      to speak of "telepathic" processes; he did not comment on the Soviet rabbit experiments themselves.
+    say_ru: На вопрос ASRP.media в 2023 году о советских работах по «биологической связи» исследователь Илья Блохин ответил,
+      что электромагнитное сообщение между клетками очень слабое и не выходит за пределы организма, поэтому говорить на его
+      основе о «телепатических» процессах не приходится; сами советские опыты на кроликах он не комментировал.
   qualifiers:
     as_of: '2021-08-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs@2021-08-10
   measurement: {}
   evidence:
     source:
-      source_id: s-e3b8b3dceddff9f64eac07eecff5af1fddf13cae35420d0797dfb4d1b84f6cdc
+      source_id: s-c8963f308a0b4ba37f49ec3f4ec04610a02a6a66e6bc6c0ba719d2c6d08a28b0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-d7400184cec816b0732711c055a96d4b3afb5ee2ad4a8aa710c3090461c31571
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
     - source_id: s-3b8a125d0c02cd75710da6c72771a57f7c7823ef4b55756840b297ab000fc60b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e86964ee88202581f25bf293d857840ec45512ecbab84eeccc0649c4b9b56377
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -265,5 +318,9 @@ statements:
       author: Марина Куцина
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
-checksum: 3489203449925c0c644e55017774169eba702b2e3ebecc4e7f256e92ca26784a
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The interview ties the 1981 book to the biological-communication work first published in
+      1966, not to the rabbit experiments; Blokhin''s "does not go beyond the body" concerns electromagnetic communication
+      between cells, and he did not comment on the rabbit experiments; "outside researcher" removed (not in the source); pointers
+      article.en.md:51 -> :55, content.en.md:43 -> :39 and :43.'
+checksum: 33822c76824168d7e7a24f18688327acaec0fbe62ed7654644c044b3437f2a34

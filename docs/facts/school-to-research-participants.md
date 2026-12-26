@@ -9,38 +9,40 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `school-to-research-participants.biodata-claim-not-verified`
 
-Not for outside use (status: open): Do not claim the school collects participants' biodata or that it feeds forecasts.
+Not for outside use (status: open): Not confirmed: the ecosystem map says that Arcanum12th courses collect biological data from students for publications and forecasts, and itself marks this as not verified. Do not claim that this happens.
 
-- **Status:** open · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-21 · external: no
+- **Status:** open · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L164
-- **Say (EN):** Not for outside use (status: open): Do not claim the school collects participants' biodata or that it feeds forecasts.
-- **Говорить (RU):** Не для внешнего использования (статус: открыто): Не утверждать, что школа собирает биоданные учеников и питает прогнозы.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: open): Not confirmed: the ecosystem map says that Arcanum12th courses collect biological data from students for publications and forecasts, and itself marks this as not verified. Do not claim that this happens.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Не подтверждено: карта экосистемы говорит, что курсы Arcanum12th собирают у учеников биологические данные для публикаций и прогнозов, и сама помечает это как непроверенное. Не утверждать, что это происходит.
+- **Replaces:** `school-to-research-participants.biodata-claim-not-verified@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-school-to-research-participants.user-funnel-claim"></a>
 <a id="school-to-research-participants.user-funnel-claim"></a>
 
 ### `school-to-research-participants.user-funnel-claim`
 
-Not for outside use (status: stated): Statement of the funnel design; the code ingests free-text dreams only.
+Not for outside use (status: stated): This is the page's own statement of the funnel; the same page marks the biosensor dataset as "stated, not verified".
 
-- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-20 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_RESEARCH.md#L112
-- **Say (EN):** Not for outside use (status: stated): Statement of the funnel design; the code ingests free-text dreams only.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Описание воронки; код принимает только текст снов.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Not for outside use (status: stated): This is the page's own statement of the funnel; the same page marks the biosensor dataset as "stated, not verified".
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Это описание воронки со слов самой страницы; набор данных биосенсоров на той же странице помечен как заявленный, но не проверенный («stated, not verified»).
+- **Replaces:** `school-to-research-participants.user-funnel-claim@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-school-to-research-participants.yeast-cohort-at-school"></a>
 <a id="school-to-research-participants.yeast-cohort-at-school"></a>
 
 ### `school-to-research-participants.yeast-cohort-at-school`
 
-Article 003 and the platform synthesis describe the yeast lab study as hosted at arcanum12th.education (April 2026 cohort).
+Article 003 describes the yeast work as a laboratory study at arcanum12th.education (April 2026 cohort).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko
 - **Publisher:** ASRP.science
 - **Archive:** unknown
@@ -48,4 +50,4 @@ Article 003 and the platform synthesis describe the yeast lab study as hosted at
 - **Say (EN):** Article 003 describes the yeast work as a laboratory study at arcanum12th.education, the April 2026 cohort.
 - **Говорить (RU):** Статья 003 описывает работу с дрожжами как лабораторное исследование arcanum12th.education, когорта апреля 2026 года.
 - **Replaces:** `school-to-research-participants.yeast-cohort-at-school@2026-11-20`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

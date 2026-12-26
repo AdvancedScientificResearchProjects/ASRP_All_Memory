@@ -9,16 +9,17 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `ref-lakens-2017-equivalence-tests.reading`
 
-The paper introduces two one-sided tests (TOST) for equivalence, which let a study state 'no meaningful difference' as a tested finding rather than as a failure to find an effect.
+The paper, a practical primer, explains the two one-sided tests (TOST) procedure for equivalence: with bounds specified from the smallest effect size of interest, a study can statistically reject effects large enough to be considered worthwhile, so 'no meaningful difference' is a tested finding rather than a failure to find an effect.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-20 · checked 2026-12-20 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
 - **Author:** Daniël Lakens
 - **Publisher:** SAGE Publications
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1177/1948550617697177
-- **Say (EN):** Equivalence tests (Lakens, 2017) let a null result be stated as a finding.
-- **Говорить (RU):** Тесты эквивалентности (Lakens, 2017) позволяют сформулировать нулевой результат как вывод.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
+- **Say (EN):** Equivalence tests (Lakens, 2017) let a study support the absence of a meaningful effect by a separate test against bounds based on the smallest effect size of interest; a nonsignificant result alone does not show that there is no effect.
+- **Говорить (RU):** Тесты эквивалентности (Lakens, 2017) позволяют обосновать отсутствие значимого по величине эффекта отдельной проверкой относительно границ, заданных по наименьшему эффекту, представляющему интерес; сам по себе статистически незначимый результат не доказывает, что эффекта нет.
+- **Replaces:** `ref-lakens-2017-equivalence-tests.reading@2026-12-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-lakens-2017-equivalence-tests.record"></a>
 <a id="ref-lakens-2017-equivalence-tests.record"></a>
@@ -27,8 +28,9 @@ The paper introduces two one-sided tests (TOST) for equivalence, which let a stu
 
 Crossref: Social Psychological and Personality Science 8(4):355-362, May 2017; 2 226 citing works in Crossref on 2026-11-20. Crossref gives the short title "Equivalence Tests".
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1177/1948550617697177
 - **Say (EN):** External reference: Lakens 2017, Soc. Psychol. Personal. Sci. 8:355.
-- **Говорить (RU):** Внешняя работа: Lakens, 2017.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Говорить (RU):** Внешняя работа: Lakens, 2017, Soc. Psychol. Personal. Sci. 8:355.
+- **Replaces:** `ref-lakens-2017-equivalence-tests.record@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

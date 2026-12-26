@@ -78,14 +78,17 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/anthropology-of-dreams-alexis-karkotis-scientific-research-on-the-mystical-world-of-lucid-dreaming-among-the-ngbe-people/content.en.md:18-19
   as_of: '2023-03-27'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: Population and area figures for the Ngöbe-Buglé comarca in this interview are the interviewee's and are not checked
-    against a census.
-  say_ru: Цифры населения и площади комарки — со слов собеседника, по переписи не проверены.
-  supersedes: null
+  say_en: Population and area figures for the Ngöbe-Buglé comarca in the 2023 ASRP.media interview with Alexis Karkotis are
+    the interviewee's own and are not checked against a census.
+  say_ru: Цифры населения и площади комарки Нгобе-Бугле в интервью ASRP.media 2023 года с Алексисом Каркотисом — со слов собеседника,
+    по переписи не проверены.
+  supersedes: asrp-media-interview-2023-karkotis.population-numbers@2023-03-27
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Say_ru did not name the comarca and neither line named the interviewee; both now name Karkotis,
+    ASRP.media and the Ngöbe-Buglé comarca; the claim and its figures are unchanged.'
 - id: asrp-media-interview-2023-karkotis.asrp-self-name
   claim: The interviewer introduces the organisation as "Advanced Scientific Research Projects & Association of Sleep Research
     Projects ... a scientific research group in the field of sleep" — the double expansion of the abbreviation ASRP used in

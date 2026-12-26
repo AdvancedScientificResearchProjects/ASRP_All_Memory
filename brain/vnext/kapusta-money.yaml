@@ -57,7 +57,7 @@ statements:
       publisher: unknown
       archive: unknown
 - id: kapusta-money.current-status
-  revision: cd9017380b9b0ace859e3c344532229264ebfbabc12fe149308ebc41efa90d31
+  revision: 587e8a46fd8f0d19b356ee9e035fa5b3dd3da3a724d877493e6a41796870e937
   order:
   - id
   - claim
@@ -72,48 +72,53 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The rating and settlement system is described on the site, but no token is issued and no exchange is live; what
-      is recorded as existing is an internal activity counter.
+    claim: Kapusta.money is described on its site page as a means of settlement and a cryptocurrency, and in the ASRP ecosystem
+      map also as a rating system; according to the same map, as read on 2026-12-25, no token is issued and no exchange is
+      live. What is recorded as existing in internal ASRP materials is an internal activity counter.
     status: stated
     external: caveat
-    say_en: The rating and settlement system is described on the site, but no token is issued and no exchange is live; what
-      is recorded as existing is an internal activity counter.
-    say_ru: Система рейтинга и расчётов описана на сайте, но токен не выпущен и биржа не запущена; существующим записан только
-      внутренний счётчик активности.
+    say_en: The Kapusta.money site page describes a means of settlement and a cryptocurrency, and the ASRP ecosystem map also
+      describes a rating system; according to that map, as read on 25 December 2026, no token is issued and no exchange is
+      live. What internal ASRP materials record as existing is an internal activity counter.
+    say_ru: Страница Kapusta.money на сайте описывает средство расчётов и криптовалюту, а карта экосистемы ASRP — ещё и систему
+      рейтинга; по данным этой карты на 25 декабря 2026 года, токен не выпущен и биржа не запущена. Во внутренних материалах
+      ASRP как существующий записан внутренний счётчик активности.
   qualifiers:
-    as_of: '2026-12-24'
-    checked: '2026-12-24'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: kapusta-money.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-052d7a2218e761267a6e25ed57852488d34fa5d2ca6a36ff7d92f1cb0fa0dc16
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-2ca95e897a49a1b37e1e28c71b9e0b383b50cfc52a0f76165f0e79879d456009
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: true
       level: LEVEL_U
     - source_id: s-6f9559ddb173e6f3b031b2eb4234a06af79e1b85b6380b16df80ef37d08b9e1f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -123,4 +128,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-checksum: f3ef32be933a25b9cf5c69ba0f19a4ee6fc5774fdb0505a1bc7c45eab6c85edb
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The rating system is now attributed to the ecosystem map, not to the site (the site page,
+      EN and RU, has no word about a rating); the project is named, the negative is attributed and dated, and the activity
+      counter is marked as resting on internal materials. Also: "only" removed from say_en and say_ru: the claim does not
+      have it and the internal materials do not establish that nothing else exists.'
+checksum: 5ace3f6e8ffe8c82154d93742f5099bd654271d0ae69d3bf6965ad6cbe9340b3

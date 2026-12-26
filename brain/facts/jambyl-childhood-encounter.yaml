@@ -19,12 +19,19 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:21
   as_of: '2021-06-18'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: He says that evening split his life into before and after.
-  say_ru: Он говорит, что тот вечер разделил его жизнь на до и после.
-  supersedes: null
+  say_en: In a 2021 memoir essay the author says that 15 minutes of one evening in his childhood, when he says he saw an aircraft
+    of unknown shape, split his life into before and after.
+  say_ru: В мемуарном очерке 2021 года автор говорит, что 15 минут одного вечера в детстве, когда он, по его словам, увидел
+    летательный аппарат неизвестной формы, разделили его жизнь на до и после.
+  supersedes: jambyl-childhood-encounter.life-divider@2021-06-18
   origin: agent:bio-2026-11-20
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: 2026-12-25: the wordings now say who speaks and about what (''He'' and ''that evening'' were
+    unclear without the card) and give the 15 minutes, as in the claim; the claim is unchanged.'
 - id: jambyl-childhood-encounter.object-description
   claim: He describes a silent silvery object from a few stepped discs, about three to four metres across and one metre high,
     that passed within arm's reach, first looking like a low-flying An-2 aircraft and then like a giant bird.
@@ -48,30 +55,42 @@ facts:
   note: 'New version 2026-12-24: the Russian original says three to four metres.'
   verified_by: agent:fullcheck-2026-12-24
 - id: jambyl-childhood-encounter.classification-p1
-  claim: The author matches the object to type 'P1' in a witness-based classifier of reported UFO shapes.
+  claim: The author says the object was closest in shape to the image marked 'P1' in a chart of UFO types reported by witnesses.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
-  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:39-43
   as_of: '2021-06-18'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: He classifies the object as type P1 in a published UFO shape chart.
-  say_ru: Он относит объект к типу P1 в опубликованной классификации форм НЛО.
-  supersedes: null
+  say_en: He says the object was closest in shape to type P1 in a chart of UFO types reported by witnesses.
+  say_ru: Он говорит, что объект по форме был ближе всего к типу P1 на схеме типов НЛО, описанных очевидцами.
+  supersedes: jambyl-childhood-encounter.classification-p1@2021-06-18
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: "Matches / classifies as type P1 in a published chart" -> "closest in shape to P1 in a chart":
+    the author states a resemblance and does not say that the chart was published; pointer 39 -> 39-43 to include the chart
+    caption.'
 - id: jambyl-childhood-encounter.aftermath
-  claim: Afterwards he ran into the house shouting, found only broken branches in the poplars where the object left, and says
-    he later regretted not observing and sketching it calmly.
+  claim: 'He says that he ran into the house shouting while the object was drifting away towards the poplars, that on running
+    back out he found only broken branches between the poplars in the direction it had flown, and, looking back, that his
+    reaction was foolish: it would have been better to keep observing the object and then sketch it.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
   as_of: '2021-06-18'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: "After a childhood sighting the author found only broken branches and recalls later regretting not having calmly observed and sketched the object."
-  say_ru: "После случая в детстве автор нашёл лишь сломанные ветки и говорит, что позже жалел, что спокойно не рассмотрел и не зарисовал объект."
+  say_en: In his memoir account of a childhood sighting (2021), the author says he ran into the house shouting and, on running
+    back out, found only broken branches; looking back, he writes that it would have been better to keep observing the object
+    and then sketch it.
+  say_ru: В мемуарном рассказе о случае из детства (2021) автор пишет, что с криком побежал в дом, а выбежав обратно, нашёл
+    лишь сломанные ветки; оглядываясь назад, он считает, что лучше было бы продолжать наблюдать за объектом, а потом зарисовать
+    его.
   supersedes: jambyl-childhood-encounter.aftermath@2021-06-18
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: 2026-12-25: ''later regretted'' removed: the text does not speak of regret, it judges the
+    reaction foolish in hindsight; the order of events follows the text (he ran in while the object was still leaving).'
 - id: jambyl-childhood-encounter.lazar-caption
   claim: A figure caption in part five says the object in the photo is identical to the one that flew close to the author
     and was part of Bob Lazar's project.
@@ -95,13 +114,16 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:45
   as_of: '2021-06-18'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: He says that while writing he also looked for the most rational earthly explanation.
-  say_ru: Он говорит, что во время работы над текстом искал и наиболее рациональное земное объяснение.
+  say_en: In a 2021 memoir essay about a childhood sighting, the author says that while writing it he also tried to find the
+    most rational earthly origin of the object he describes.
+  say_ru: В мемуарном очерке 2021 года о случае из детства автор говорит, что во время работы над текстом пытался найти и
+    наиболее рациональное земное происхождение описанного объекта.
   supersedes: jambyl-childhood-encounter.rational-explanation-search@2021-06-18
   origin: agent:bio-2026-11-20
   note: 'rechecked 2026-12-21 (round 4): the last sentences of line 45 at 8c9d2df say the author tried to find the most rational
     earthly origin and promises the result in the next part; wording unchanged. New version 2026-12-24: "first" is not in
-    the text.'
-  verified_by: agent:fullcheck-2026-12-24
+    the text. New version 2026-12-25: 2026-12-25: the wordings now say who speaks and what was to be explained (unclear without
+    the card); the claim is unchanged.'
+  verified_by: agent:relready-2026-12-25

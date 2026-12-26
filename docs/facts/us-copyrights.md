@@ -18,7 +18,7 @@ Four US Copyright Office public records relate to ASRP works: TXu002114560 (Glob
 - **Source:** https://publicrecords.copyright.gov/detailed-record/30414706
 - **Say (EN):** Four ASRP-related works have US copyright registrations; they are copyrights, not patents.
 - **Говорить (RU):** Четыре работы, связанные с ASRP, зарегистрированы в US Copyright Office; это авторские права, не патенты.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-us-copyrights.hub-three-related"></a>
 <a id="us-copyrights.hub-three-related"></a>
@@ -33,7 +33,7 @@ The ASRP Patents Hub lists 3 US Copyright Office registrations related to the ap
 - **Say (EN):** The Patents Hub links three US copyright registrations to application families. The wider list adds a fourth for the tarot course. These registrations cover works, not patents or patent applications.
 - **Говорить (RU):** Патентный хаб связывает с семействами заявок три регистрации авторских прав США. В более широком перечне есть четвёртая, на курс таро. Это регистрации произведений, а не патенты и не патентные заявки.
 - **Replaces:** `us-copyrights.hub-three-related@2026-12-21`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-us-copyrights.not-a-patent"></a>
 <a id="us-copyrights.not-a-patent"></a>
@@ -49,4 +49,4 @@ A US copyright registration records a work (text, painting, course), not an inve
 - **Source:** https://publicrecords.copyright.gov/detailed-record/30445851
 - **Say (EN):** TXu002116250 is a US copyright of a work, not a patent.
 - **Говорить (RU):** TXu002116250 — US-копирайт на произведение, не патент.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

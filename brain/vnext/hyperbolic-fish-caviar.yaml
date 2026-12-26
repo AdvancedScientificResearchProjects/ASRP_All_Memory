@@ -12,10 +12,11 @@ sources:
   s-e39bb6efe516daaf2ca921625ac4816d3de762416c598cc7032f11a92cce2e4a: https://doi.org/10.17605/OSF.IO/JGT3H
   s-24f7c56f9283d7ad6b9420f2e9b4808ad1492b4376286fddf98ef7d4ba2b3fa9: sources/research-hub/docs/families/hyperbolic-field.md:43
   s-c03fe03ee1d05248521e814e967217921eaf0bec19e3e60d17414374d0987678: sources/research-hub/metadata.yaml:108
+  s-9cd87fe5a97c43d0b0d609fa5020ab597114ad593b3fa2c93cef89bb570f6c1b: sources/research-hub/docs/families/hyperbolic-field.md:40
   s-992dbc833950be12d92cb2e6a40299f9838a75c2cdf867a253ee5e888c4840a4: sources/ecosystem-map/README.md:338
 statements:
 - id: hyperbolic-fish-caviar.osf-prereg-jgt3h
-  revision: 42831d34e158cc6b5bd95b2d8627f4c7c4cb9ff0f71b395e267f8c67caeb66ce
+  revision: a26cf47992b1df254f29103023db556b8e660cf7fcd23f1abd4e43024e1bd711
   order:
   - id
   - claim
@@ -29,34 +30,45 @@ statements:
   - say_ru
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: The same OSF pre-registration 10.17605/OSF.IO/JGT3H (declared 2026-04-22) also covers the fish-caviar study.
     status: refuted
     external: caveat
-    say_en: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation
-      study; no registration identifier for the fish-caviar study is documented.
-    say_ru: osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей;
-      идентификатор регистрации для исследования икры не задокументирован.
+    say_en: 'osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is not a pre-registration of ASRP''s fish-caviar study: as of 25 December
+      2026 it is an OSF project, not a registration, and its title and description concern yeast fermentation only. No registration
+      identifier for the fish-caviar study is documented: the ASRP Research Hub says only that filing one was planned for
+      22 April 2026 and does not record whether it was done.'
+    say_ru: 'osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — не предрегистрация исследования рыбьей икры ASRP: на 25 декабря 2026 г.
+      это проект OSF, а не регистрация, и его название и описание относятся только к брожению дрожжей. Идентификатор регистрации
+      для исследования икры не задокументирован: в Research Hub ASRP сказано только, что подать её планировали 22 апреля 2026
+      г., а сделано ли это, не записано.'
   qualifiers:
     as_of: '2026-04-22'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
-    supersedes: hyperbolic-fish-caviar.osf-prereg-jgt3h@2026-07-14
+    supersedes: hyperbolic-fish-caviar.osf-prereg-jgt3h@2026-04-22
   measurement: {}
   evidence:
     source:
       source_id: s-8e73c22b34f34efe8b45f7eb2f33d42901a5fa35125b82c1682f013d577ac660
       relation: cited
-      support: not_supported
+      support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-e39bb6efe516daaf2ca921625ac4816d3de762416c598cc7032f11a92cce2e4a
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-24f7c56f9283d7ad6b9420f2e9b4808ad1492b4376286fddf98ef7d4ba2b3fa9
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -66,9 +78,12 @@ statements:
       study title, created 2026-03-28) contradicts the pre-registration claim; see hyperbolic-field.osf-jgt3h-live-2026-11-20.
       Round 4 recheck 2026-12-21: JGT3H is a project created 2026-03-28, registration false (OSF API); its DOI was registered
       2026-04-10 (DataCite), which does not certify a study pre-registration. Coverage of the fish-caviar study is not confirmed.
-      Matches the astra edit, no wording change.'
+      Matches the astra edit, no wording change. New version 2026-12-25: The quotes now say what exactly is refuted, as of
+      which date, and where the silence about a caviar registration was seen (docs/families/hyperbolic-field.md:43, added);
+      the OSF record rechecked 2026-12-25 is unchanged.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-fish-caviar.hub-readme-declared
-  revision: 77ea1eb5c6ae093980e8532605208b28d7aed057801b14bb6ac1646aa92b6f6b
+  revision: 867d148cfe03062e875903c27966272a078c6d24b71bc0f2e8453c0591e7c6f6
   order:
   - id
   - claim
@@ -83,19 +98,24 @@ statements:
   - origin
   - also
   - note
+  - verified_by
   assertion:
     claim: The research hub's Hyperbolic Field family page lists the fish-caviar study only with 'OSF pre-registration was
       planned for 2026-04-22; its status is not recorded here'.
     status: proven
     external: caveat
-    say_en: The fish-egg study is mentioned only as a planned registration whose status is not recorded.
-    say_ru: Исследование на рыбьей икре упомянуто только как запланированная регистрация, статус которой не записан.
+    say_en: As of 21 December 2026, the ASRP Research Hub page on the Hyperbolic Field family lists the fish-caviar study
+      as planned, with no repository yet, and says only that an OSF pre-registration was planned for 22 April 2026 and that
+      its status is not recorded there.
+    say_ru: По состоянию на 21 декабря 2026 года страница семейства Hyperbolic Field в Research Hub ASRP называет исследование
+      рыбьей икры запланированным, без репозитория, и сообщает только, что пререгистрация на OSF планировалась на 22 апреля
+      2026 года, а её статус там не записан.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: hyperbolic-fish-caviar.hub-readme-declared@2026-11-19
+    supersedes: hyperbolic-fish-caviar.hub-readme-declared@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -103,14 +123,20 @@ statements:
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-c03fe03ee1d05248521e814e967217921eaf0bec19e3e60d17414374d0987678
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9cd87fe5a97c43d0b0d609fa5020ab597114ad593b3fa2c93cef89bb570f6c1b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -118,9 +144,11 @@ statements:
   extensions:
     note: 'New version: the hub README became a short landing page on 2026-12-19 (commit 0bcb957); the study line moved to
       the family page (old: README listed ''pre-registration on OSF declared for 2026-04-22''). pointer moved with repin 2026-12-21:
-      sources/research-hub/metadata.yaml:96 -> 108'
+      sources/research-hub/metadata.yaml:96 -> 108 New version 2026-12-25: Quotes limited to the one hub page the claim is
+      about, with the date; another public page also describes the study.'
+    verified_by: agent:relready-2026-12-25
 - id: hyperbolic-fish-caviar.current-status
-  revision: 4e367d7a13aa54e426d7d115fd0272613a67645a0f953d484b86851713838fc8
+  revision: 8681e338f42a5eec58d9d3fe1c3dfe78451d3d06d9c5befba0992574ae1fcd60
   order:
   - id
   - claim
@@ -134,39 +162,46 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: 'Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record
-      whether it was made.'
+    claim: 'For the Hyperbolic Field Fish Caviar Study the ASRP Research Hub and Ecosystem Map document only a plan: an OSF
+      pre-registration was planned for 2026-04-22 and the Research Hub does not record whether it was made.'
     status: proven
     external: caveat
-    say_en: 'Only a plan is documented: a pre-registration was planned for 2026-04-22 and the Research Hub does not record
-      whether it was made.'
-    say_ru: 'Задокументирован только план: предрегистрация намечалась на 2026-04-22, и Research Hub не записывает, состоялась
-      ли она.'
+    say_en: 'For the Hyperbolic Field Fish Caviar Study, the ASRP Research Hub and Ecosystem Map document only a plan (as
+      of 24 December 2026): an OSF pre-registration was planned for 22 April 2026, and the Research Hub does not record whether
+      it was made.'
+    say_ru: 'По исследованию рыбьей икры (Hyperbolic Field Fish Caviar Study) в Research Hub и Ecosystem Map ASRP задокументирован
+      только план (по состоянию на 24 декабря 2026 года): предрегистрация на OSF намечалась на 22 апреля 2026 года, и Research
+      Hub не записывает, состоялась ли она.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: hyperbolic-fish-caviar.current-status@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-24f7c56f9283d7ad6b9420f2e9b4808ad1492b4376286fddf98ef7d4ba2b3fa9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-992dbc833950be12d92cb2e6a40299f9838a75c2cdf867a253ee5e888c4840a4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
-checksum: 959b092c590e25b99482a88b8955cfd040c7473a4ad5640136d78572621e52e6
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The text now names the study, the two places searched and the date, because the earlier
+      line did not say which study it was about; the content is the same.'
+checksum: 2fed03b085e247446a23775cd378d37c8bc174972cef30a5dd196d64fb771d32

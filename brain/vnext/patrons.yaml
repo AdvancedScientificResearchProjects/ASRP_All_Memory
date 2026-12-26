@@ -10,12 +10,13 @@ metadata:
 sources:
   s-56330e4e49895252db9db20287007564208f011d81aedb7dbc15374181c2b129: sources/ecosystem-map/docs/FUNDING.md:21
   s-5069582f0456b82ec8e7584385668c593e6fbbcc7bb927cb895268f5a399f484: sources/ecosystem-map/docs/FUNDING.md:95
+  s-c6788038bc7bc6b452c166622b4a0ce02b7558a71bdcc8deaec67212eeb22928: sources/ecosystem-map/docs/FUNDING.md:37
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-008a4f34c2d9640ed3666de5ee461e59e7627ba5e3e795d1f13ebd3bfbe2c4d9: sources/ecosystem-map/docs/FUNDING.md:96
   s-87cc04783acecb4f7b5c12785e2420b9a338b000734bd9bb894deab6b1523aa9: sources/ecosystem-map/docs/FUNDING.md:97
 statements:
 - id: patrons.c4-165k
-  revision: a90032044d19d131d657ee566026916eb6d4227e745c671ebb842bb8232ee273
+  revision: 92c7efa07423c0b6fd762d1912a8b4cd8742d31f438ecbca7812932b4bd40a72
   order:
   - id
   - claim
@@ -33,6 +34,7 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: 'Founder-disclosed figure: the funding page gives patron community support of about 165k USD as ''stated (self-reported;
       the list below sums to $164.1 k) - gifts, not revenue''; the list has 22 named patrons; no bank statement or third-party
@@ -40,14 +42,16 @@ statements:
       the v1 commerce canon.'
     status: stated
     external: ok
-    say_en: ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company.
-    say_ru: Около $165k от 22 патронов (пожертвования) - раскрыто основателем, независимо не подтверждено.
+    say_en: ASRP's public funding page gives patron gifts of about $165k from 22 named patrons (its itemised list adds up
+      to $164.1k). The figure is self-reported by the company and not independently verified.
+    say_ru: 'На открытой странице ASRP о финансировании указаны пожертвования патронов: около $165k от 22 названных по имени
+      патронов (сумма по списку — $164,1k). Это данные самой компании, независимо не проверенные.'
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
-    supersedes: patrons.c4-165k@2026-07-14
+    supersedes: patrons.c4-165k@2026-12-21
   measurement: {}
   evidence:
     source:
@@ -55,20 +59,26 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-5069582f0456b82ec8e7584385668c593e6fbbcc7bb927cb895268f5a399f484
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c6788038bc7bc6b452c166622b4a0ce02b7558a71bdcc8deaec67212eeb22928
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -83,7 +93,10 @@ statements:
     note: 'self-description: owner 2026-11-20 - the figure is published on the company site (asrp.tech patrons page), may
       be said outside as the company''s own figure. Patron names stay out of memory (owner 2026-11-20). Source word ''confirmed''
       removed at 9d18e62. closed-sources key patrons.c4-165k carries the masked also-cites (FUNDING.md:93 there now reads
-      ''7 streams'', not the patron sum -- re-check when re-masking).'
+      ''7 streams'', not the patron sum -- re-check when re-masking). New version 2026-12-25: Say_en and say_ru brought to
+      the same content in the source''s words (company''s funding page, self-reported, not verified; RU no longer names the
+      founder as the speaker); amount and status unchanged; reference FUNDING.md:37 added.'
+    verified_by: agent:relready-2026-12-25
 - id: patrons.table-sums-164k
   revision: ddc2699f9522c4dd10dc5e67e30ff9108c575f608707a4e7d8abf442ce413b1d
   order:
@@ -183,4 +196,4 @@ statements:
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
     verified_by: provenance-auditor
-checksum: 4774e1972de73007d3f5756b7f3075d518e57e8f3484ae755ee244567722ed6c
+checksum: 6bebfa0db3841a89842963cee3bb017d4e49446ed45ebf21c144b166e7c370f3

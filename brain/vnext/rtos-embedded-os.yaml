@@ -53,15 +53,15 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-1b15f3f50b72e2f6b819453050a66cc47bafd12949405a9ceb69b5c4aedb06c0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -70,7 +70,7 @@ statements:
     basis: site crawl
     note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: rtos-embedded-os.public-catalog-entry-2026-12-21
-  revision: f5d91de97b64aa00eb9d6a0e8d4cde8da4947fa68373ca2085c724e82977e511
+  revision: 36884ced01eb4e16e639440e34c24e4553ad8162f7b70c7634538b654a2e1c2b
   order:
   - id
   - claim
@@ -85,19 +85,20 @@ statements:
   - origin
   - supersedes
   - note
+  - verified_by
   assertion:
     claim: 'ASRP_Courses_Catalog lists the course "RTOS and Embedded Operating Systems" as on sale on the Arcanum12th school
       website as of 2026-12-21 (group: engineering stack; frame: technical); per the school page it is a multi-module programme
       (4 modules, no lessons listed (0)).'
     status: proven
     external: caveat
-    say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the
-      page); details and purchase on the school site.
-    say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности
-      и покупка — на сайте школы.
+    say_en: As of 21 Dec 2026 the course "RTOS and Embedded Operating Systems" is on sale on the Arcanum12th school website
+      (4 modules, no lessons listed on the page); details and purchase on the school site.
+    say_ru: На 21.12.2026 курс «RTOS и встраиваемые операционные системы» продаётся на сайте школы Arcanum12th (4 модуля,
+      уроки на странице не перечислены); подробности и покупка — на сайте школы.
   qualifiers:
     as_of: '2026-12-21'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: rtos-embedded-os.public-catalog-entry-2026-12-21@2026-12-21
@@ -106,44 +107,46 @@ statements:
     source:
       source_id: s-3042de27a77fb704bd8690160132d796ab9a6b3adf60678de7fb050ad9cc17c9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-c69a5f88c4d2f8fadc7a60935dc9fc67eeb581b0c0b8410e1dafd6556f54d067
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-14a6ba7170e0218250e602f93893254a707efc53e96cd379726edfcb5777531e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-d65941f34377d3bf95e0a2806a9e89ba43200b534a51ac392c2d155627df8d97
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-23f8838d28c4faa67c9a3f56e4404c2c03c21e32d6d37c46d27346568ef381c2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-71900bc7f2ba893cdfc04b20c247ab834613c584a1bba6bf003b965bd258b394
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
-checksum: c3de4886fafad2e79f77797bd4c3b5091fe859bcad11e54d4ca3557650d270d3
+    note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: The
+      course is now named in say_en and say_ru, which did not say which course is meant; references unchanged.'
+    verified_by: agent:relready-2026-12-25
+checksum: aabdcb2211b4d9addc87d8cbfea56b88692a15095a4ad45a75fd5bc71d9a5f91

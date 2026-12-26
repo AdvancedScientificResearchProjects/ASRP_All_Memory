@@ -24,15 +24,15 @@ generated: tools/build_public.py
 
 | Поток | Фактов | По статусам |
 |---|--:|---|
-| Поток: публичные заявления ASRP<br>действует | 50 | ■ 2 · □ 11 · ┄ 31 · ✕ 6 |
+| Поток: публичные заявления ASRP для внешней аудитории<br>действует | 50 | ■ 2 · □ 11 · ┄ 31 · ✕ 6 |
 | [Поток: медиа — журнал](media-to-journal.md) (EN)<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
-| [Поток: один аккаунт для медиа, школы и журнала](media-to-school-to-journal.md) (EN)<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Поток: школа — участники исследований и данные<br>не установлено | 3 | ■ 0 · □ 2 · ┄ 1 · ✕ 0 |
+| [Поток: медиа, школа и журнал](media-to-school-to-journal.md) (EN)<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| Поток: от школы к участникам исследований и данным<br>не установлено | 3 | ■ 0 · □ 2 · ┄ 1 · ✕ 0 |
 | [Поток: исследования — статьи журнала](research-to-journal.md) (EN)<br>действует | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 | [Поток: интервью об НЛО — исследование UAP](uap-media-to-study.md) (EN)<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-24**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-26**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

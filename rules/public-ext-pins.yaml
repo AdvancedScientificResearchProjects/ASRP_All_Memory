@@ -6,7 +6,7 @@ basis:
     legal wording merge); previously 1.1.1 (b7cfa3f)'
   ASRP_Hyperbolic_Field_Agricultural_Study: 'rule: newest commit <= end of 2026-11-21
     (latest `checked` of the 1 facts citing it)'
-  ASRP_Hyperbolic_Field_BloodPlasma_Study: 'rule: newest commit <= end of 2026-11-21
+  ASRP_Hyperbolic_Field_BloodPlasma_Study: 'rule: newest commit <= end of 2026-12-24
     (latest `checked` of the 1 facts citing it)'
   ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study: 'rule: newest commit <= end
     of 2026-11-21 (latest `checked` of the 4 facts citing it)'
@@ -17,7 +17,7 @@ basis:
 pins:
   ASRP_Courses_Catalog: d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84
   ASRP_Hyperbolic_Field_Agricultural_Study: 12be42c3b5a4eb26778757d0af58c2113c9732fc
-  ASRP_Hyperbolic_Field_BloodPlasma_Study: 6f4f4b695fd7a26796eb9503bc2f215ab5f899f2
+  ASRP_Hyperbolic_Field_BloodPlasma_Study: fb44dbf2790c47bddb3e294a04c39bee4a693795
   ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study: 85a99ae2971a5040c9efd394d12e5ebb974fde5f
   ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA: 791127a9d94e4b0cf68357bcc2fbc418ab9ca0bf
   ASRP_UAP_Reverse_Engineering_Study: 2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3

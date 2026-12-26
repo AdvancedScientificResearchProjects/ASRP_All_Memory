@@ -9,11 +9,13 @@
 
 [Evidence history](../evolution.md)
 
-The yeast preregistration file was committed after the data, so it is not a prospective preregistration.
+The preregistration file in the yeast study repository was first committed on 10 June 2026, after the dated photographs (19 to 22 April 2026), and already contains a result, so this file is not a prospective preregistration. The text of the OSF page dated April 2026 is not in the repository, so the file does not show what was registered there before the data.
 
-Fact as of (`as_of`) 2026-11-19 · Source checked 2026-11-19 · Journal cutoff 2026-12-26
+Fact as of (`as_of`) 2026-11-19 · Source checked 2026-12-25 · Journal cutoff 2026-12-26
 
 Evidence level: E1 (a document exists; data not shown or not reproducible) · source: supports · outside use: allowed as worded · record: in use
+
+The source mark above comes from the review of 2026-11-19. The statement was checked again on 2026-12-25; that check is not in the journal yet.
 
 Documentary support concerns the recorded statement. Replication requires its own event.
 

@@ -2,9 +2,10 @@ entity: linkedin-asrp-llc
 visibility: public
 facts:
 - id: linkedin-asrp-llc.company-page
-  claim: 'LinkedIn company page ''ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC'' (plus a second company page and project groups
-    ASRP.art / ASRP.science): 50+ followers; the map calls LinkedIn the highest-yield single channel. Reach is stated, not
-    verified.'
+  claim: ASRP's ecosystem map (figures as of 2026-Q2) lists a LinkedIn company page 'ADVANCED SCIENTIFIC RESEARCH PROJECTS
+    LLC' with 50+ followers, says that ASRP runs two LinkedIn company pages plus project groups (ASRP.art, ASRP.science),
+    and calls LinkedIn the highest-yield single channel. The map marks these statements NOT VERIFIED and gives no company-page
+    URL; elsewhere it lists the project groups among platforms not yet represented in its public matrix.
   status: stated
   provenance:
     author: unknown
@@ -15,26 +16,43 @@ facts:
   - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:217
   - closed ASRP materials
   - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:182
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:187
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:222
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:11
   as_of: '2026-11-19'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: ASRP has a LinkedIn company page with 50+ followers.
-  say_ru: У ASRP есть страница компании в LinkedIn (50+ подписчиков).
+  say_en: By its own account, ASRP has a LinkedIn company page with 50+ followers (figure as of the second quarter of 2026,
+    not verified).
+  say_ru: По собственным данным ASRP, у неё есть страница компании в LinkedIn, 50+ подписчиков (данные на второй квартал 2026
+    года, не проверены).
   supersedes: linkedin-asrp-llc.company-page@2026-11-19
   note: 'New version 2026-12-24: "50-65 followers", "8 employees" and "St. Petersburg FL" removed; the public source gives
-    only "50+ followers" (line 182), marked NOT VERIFIED.'
-  verified_by: agent:fullcheck-2026-12-24
+    only "50+ followers" (line 182), marked NOT VERIFIED. New version 2026-12-25: Follower count and channel statements attributed
+    to the ecosystem map with its own date (2026-Q2) and its NOT VERIFIED marks; the map''s differing line on project groups
+    added (:187); references :187, :222, :11 added.'
+  verified_by: agent:relready-2026-12-25
 - id: linkedin-asrp-llc.current-status
-  claim: 'Activity not established: the channel inventory names the company page but gives no address, and no post date is
-    recorded.'
+  claim: 'Current activity of ASRP''s LinkedIn company page is not established: the channel inventory names the page but gives
+    no address. The ASRP press archive records one post of the page, dated about 14 September 2025; whether anything newer
+    was posted was not checked.'
   status: open
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:182
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: 'Activity not established: the channel inventory names the company page but gives no address, and no post date is
-    recorded.'
-  say_ru: 'Активность не установлена: перечень каналов называет страницу компании, но адреса не даёт, даты записей нигде не
-    записаны.'
-  supersedes: null
+  say_en: 'Current activity of ASRP''s LinkedIn company page is not established: the channel inventory names the page but
+    gives no address. The ASRP press archive records one post of the page, dated about 14 September 2025; whether anything
+    newer was posted was not checked.'
+  say_ru: 'Текущая активность страницы компании ASRP в LinkedIn не установлена: перечень каналов называет страницу, но адреса
+    не даёт. В архиве прессы ASRP записана одна публикация этой страницы, примерно от 14 сентября 2025 года; есть ли записи
+    новее, не проверялось.'
+  supersedes: linkedin-asrp-llc.current-status@2026-12-24
   origin: agent:2026-12-24
+  also:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:217
+  - sources/press/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/meta.yaml:5-13
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: "No post date is recorded" was untrue: the press archive holds one post of the company page,
+    of about 14 September 2025 (meta.yaml:5-12, live page checked 2026-12-25); references meta.yaml:5-12 and MEDIA_AND_CHANNELS.md:217
+    added.'

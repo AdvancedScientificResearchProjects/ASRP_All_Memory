@@ -11,30 +11,32 @@ Around these facts: [definition](../../pages/definitions.md#asrptech--asrp-tech)
 
 The live asrp.tech about page (2026-11-21) carries an embedded audio player titled "Podcast about ASRP" with no episode title, outlet or date visible; no "They talk about us" press block is rendered on the page.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-21 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-21 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** asrp.tech
 - **Archive:** unknown
 - **Source:** https://asrp.tech/en/about
-- **Say (EN):** The about page has a podcast player about ASRP; its source and date are not shown.
-- **Говорить (RU):** На странице «О нас» есть плеер подкаста об ASRP; источник и дата не указаны.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** On 21 November 2026 the asrp.tech about page had an audio player titled "Podcast about ASRP"; the page showed no episode title, outlet or date for it.
+- **Говорить (RU):** На 21 ноября 2026 года на странице «О нас» сайта asrp.tech был аудиоплеер «Подкаст об ASRP»; название выпуска, издание и дата на странице не указаны.
+- **Replaces:** `asrp-tech.about-podcast-embed-2026-11-21@2026-11-21`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-tech.contacts-address-404-2026-12-24"></a>
 <a id="asrp-tech.contacts-address-404-2026-12-24"></a>
 
 ### `asrp-tech.contacts-address-404-2026-12-24`
 
-The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.
+The contact address asrp.tech/contacts, given in the ASRP ecosystem map, does not open: it returned error 404 on 17 November 2026, and the map marks the link as unavailable as of 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Author:** ASRP
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PARTNERSHIPS_AND_TERMS.md#L63
-- **Say (EN):** The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.
-- **Говорить (RU):** Адрес для связи asrp.tech/contacts из карты экосистемы не открывается: ошибка 404 17 ноября и снова 24 декабря 2026 года. В карте указана и почта info@asrp.tech; читают ли этот ящик, не проверяли.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The contact address asrp.tech/contacts, given in the ASRP ecosystem map, does not open: it returned error 404 on 17 November 2026, and the map marks the link as unavailable as of 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.
+- **Говорить (RU):** Адрес для связи asrp.tech/contacts из карты экосистемы ASRP не открывается: 17 ноября 2026 года он вернул ошибку 404, а по состоянию на 24 декабря 2026 года карта помечает ссылку как недоступную. В карте указана и почта info@asrp.tech; читают ли этот ящик, не проверяли.
+- **Replaces:** `asrp-tech.contacts-address-404-2026-12-24@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-tech.current-status"></a>
 <a id="asrp-tech.current-status"></a>
@@ -50,47 +52,49 @@ The site is online; its project page opened at the check.
 - **Source:** https://asrp.tech/en/projects
 - **Say (EN):** The site is online; its project page opened at the check.
 - **Говорить (RU):** Сайт работает; страница проектов при проверке открылась.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22
 
 <a id="f-asrp-tech.events-page-gfs-hackathon-demonstration"></a>
 <a id="asrp-tech.events-page-gfs-hackathon-demonstration"></a>
 
 ### `asrp-tech.events-page-gfs-hackathon-demonstration`
 
-The asrp.tech events page lists the 2025-09-11 Berlin Theta hackathon as a GFS demonstration ('Showcasing GFS at the Hackathon') with six participants and no award listed.
+The asrp.tech events page lists 'Showcasing GFS at the Hackathon', Berlin, 11 September 2025. The page text does not name the hackathon; the title of the recording it links to names Theta Network. The archived copy of 2026-07-12 shows six event members, the live page on 2026-12-25 five; neither mentions an award for this event.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: ok
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** The asrp.tech events page lists a GFS demonstration at a Berlin hackathon. The page lists no award.
-- **Говорить (RU):** На странице событий asrp.tech указан показ GFS на хакатоне в Берлине. О награде на странице не сообщается.
+- **Say (EN):** The asrp.tech events page lists a GFS demonstration at a hackathon in Berlin on 11 September 2025. As of 25 December 2026 the page mentions no award for it.
+- **Говорить (RU):** На странице событий asrp.tech указан показ GFS на хакатоне в Берлине 11 сентября 2025 года. На 25 декабря 2026 года о награде за него на странице не сообщается.
 - **Replaces:** `asrp-tech.events-page-gfs-hackathon-demonstration@2026-07-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-tech.public-partner-count"></a>
 <a id="asrp-tech.public-partner-count"></a>
 
 ### `asrp-tech.public-partner-count`
 
-The collaborations page lists 9 public partners (was 7; Waverox and NeuroSputnik were added 2026-07-14 because they were on the site but missing in the registry).
+The asrp.tech collaborations page has nine entries (read 2026-12-25; the same nine in the archived copy of 2026-08-07): Neiry; Medical Center 'Strategy'; Rebis; Woolf University; OSNOVA GmbH; Tesla for Business Partner Program; DARPA; Neiry / Waverox; Rebis / NeuroSputnik / Strategy. The last two repeat names listed above and add Waverox and NeuroSputnik; the Tesla and DARPA entries say that ASRP is accredited in the Tesla for Business program and in the DARPA BAA system; this is the page's own statement.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-14 · checked 2026-11-20 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2026-12-25 · checked 2026-12-25 · external: ok
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** ASRP lists nine public partners on its collaborations page.
-- **Говорить (RU):** ASRP указывает девять публичных партнёров на странице сотрудничества.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The ASRP collaborations page has nine entries (read on 25 December 2026), not nine separate partners. Two of them repeat names already listed and add Waverox and NeuroSputnik; in the Tesla and DARPA entries the page says that ASRP is accredited in a Tesla business program and in a DARPA system, which is ASRP's own statement.
+- **Говорить (RU):** На странице сотрудничества ASRP девять карточек (прочитано 25 декабря 2026 года), а не девять отдельных партнёров. Две из них повторяют уже названные организации и добавляют Waverox и NeuroSputnik; в карточках Tesla и DARPA страница пишет, что ASRP аккредитована в программе Tesla для бизнеса и в системе DARPA, — это собственное утверждение ASRP.
+- **Replaces:** `asrp-tech.public-partner-count@2026-07-14`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-tech.site-about-scope"></a>
 <a id="asrp-tech.site-about-scope"></a>
 
 ### `asrp-tech.site-about-scope`
 
-The asrp.tech about page says ASRP "unites alternative media, research institutes and educational institutions" and lists focus areas including "xenobiology", "cryptobiology, cryptophysics", "sciences of lost civilizations" and "esoteric knowledge through modern academic perspectives". Its "They talk about us" carousel (about ten press titles and a "View all mentions" link) was deliberately not captured in the site content and lives in the press archive.
+The asrp.tech about page says "We unite alternative media, research institutes and educational institutions", names among its areas of interest "xenobiology" and "the sciences of lost civilizations", and says that ASRP also turns to "cryptobiology, cryptophysics" and "esoteric and occult knowledge, considering them through the prism of modern academic views" (same wording in the archived copy of 2026-07-12 and on the live page on 2026-12-25). Its "They talk about us" carousel (ten press titles and a "View all mentions" link in the copy of 2026-07-12, not found on the live page on 2026-12-25) was deliberately not captured in the site content and lives in the press archive.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines, including esoteric knowledge read through an academic lens.
-- **Говорить (RU):** На asrp.tech ASRP называет себя международной исследовательской группой на стыке дисциплин, включая эзотерическое знание в академической оптике.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** On its about page (read on 25 December 2026) ASRP calls itself an international research group working at the intersection of disciplines, and says it also turns to esoteric and occult knowledge, "considering them through the prism of modern academic views".
+- **Говорить (RU):** На странице «О нас» сайта asrp.tech (прочитана 25 декабря 2026 года) ASRP называет себя международной исследовательской группой на стыке дисциплин и пишет, что обращается также к эзотерическому и оккультному знанию, рассматривая его через призму современных академических взглядов.
+- **Replaces:** `asrp-tech.site-about-scope@2026-07-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-tech.site-collaborations-listed"></a>
 <a id="asrp-tech.site-collaborations-listed"></a>
@@ -99,28 +103,29 @@ The asrp.tech about page says ASRP "unites alternative media, research institute
 
 Not for outside use (status: stated): Partner list on asrp.tech is the site's own statement; a campaign page should name a partner only with a document or the partner's consent.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-12-20 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** asrp.tech
 - **Archive:** unknown
 - **Source:** https://asrp.tech/en/collaborations
 - **Say (EN):** Not for outside use (status: stated): Partner list on asrp.tech is the site's own statement; a campaign page should name a partner only with a document or the partner's consent.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Список партнёров на asrp.tech — заявление самого сайта; на странице кампании партнёра называть только при наличии документа или его согласия.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `asrp-tech.site-collaborations-listed@2026-07-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-tech.site-events-2025-2026"></a>
 <a id="asrp-tech.site-events-2025-2026"></a>
 
 ### `asrp-tech.site-events-2025-2026`
 
-Events page (crawl 2026-07-09): GFS shown at the Theta Network hackathon, Berlin, 2025-09-11; GITEX AI Central Asia & Caucasus, Almaty, 4-5 May 2026; a Berlin session on UAP on 2026-05-21; an entrepreneurs' camp in Moldova, 5-7 June 2026. The two BlockJam interviews on ASRP.media come from the Berlin hackathon.
+Events page (crawl 2026-07-09): GFS shown at a hackathon in Berlin, 2025-09-11 (the page says only "the Hackathon"; the title of the linked recording names Theta Network); GITEX AI Central Asia & Caucasus, Almaty, 4-5 May 2026; a Berlin session on UAP on 2026-05-21; an entrepreneurs' camp in Moldova, Traktor CAMP 6, 5-7 June 2026. The two BlockJam interviews on ASRP.media come from the Berlin hackathon.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-09 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** The asrp.tech events page lists a GFS demonstration at the Theta Network hackathon in Berlin in September 2025.
-- **Говорить (RU):** На странице событий asrp.tech указан показ GFS на хакатоне Theta Network в Берлине в сентябре 2025 года.
+- **Say (EN):** The asrp.tech events page lists a GFS demonstration at a hackathon in Berlin on 11 September 2025; the title of the recording it links to names Theta Network.
+- **Говорить (RU):** На странице событий asrp.tech указан показ GFS на хакатоне в Берлине 11 сентября 2025 года; Theta Network названа в заголовке видеозаписи, на которую ведёт страница.
 - **Replaces:** `asrp-tech.site-events-2025-2026@2026-07-09`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-tech.site-gfs-two-descriptions"></a>
 <a id="asrp-tech.site-gfs-two-descriptions"></a>
@@ -133,7 +138,7 @@ Not for outside use (status: documented): Page correction: the site gives two un
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): Page correction: the site gives two unrelated one-line descriptions of GFS (energy flows vs dream-based forecasting).
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Правка страницы: на сайте два несвязанных описания GFS (потоки энергии и прогноз по снам).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-tech.site-journal-called-peer-reviewed"></a>
 <a id="asrp-tech.site-journal-called-peer-reviewed"></a>
@@ -146,4 +151,4 @@ Not for outside use (status: documented): Page correction: asrp.tech calls ASRP.
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): Page correction: asrp.tech calls ASRP.science "peer-reviewed"; say "self-published journal".
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Правка страницы: asrp.tech называет ASRP.science «рецензируемым»; говорить «самоиздаваемый журнал».
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

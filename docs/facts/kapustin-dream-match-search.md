@@ -11,27 +11,29 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Kapustin Dream Match Search AI Model: AI model for dream matching/search (author M. Kapustin, CTO).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
-- **Source:** source held in a closed ASRP repository
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/whitepaper/README.md#L120
 - **Say (EN):** An AI model for matching dreams, authored by M. Kapustin.
 - **Говорить (RU):** AI-модель сопоставления снов, автор М. Капустин.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `kapustin-dream-match-search.definition@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-kapustin-dream-match-search.stage4-in-2024-paper"></a>
 <a id="kapustin-dream-match-search.stage4-in-2024-paper"></a>
 
 ### `kapustin-dream-match-search.stage4-in-2024-paper`
 
-In the study's summary of the 2024 forecasting paper the Kapustin Markers Algorithm is stage 4 of the method: it matches dream entities (locations, objects, people, companies, tickers) against real events, computes a similarity index and notifies on a match.
+In the 2024 paper "Forecasting Social, Geopolitical, and Economic Events Using the 'Banchenko-Technology'" (p. 5), stage 4 of the method, "Data Merging and Analysis", first uses the Kapustin Markers algorithm to extract elements from dreams and other data sources (such as locations, objects, individuals, company names and stocks). Matches between dreams and real news are then compared; if several similar markers are found, Kapustin's AI Dream Matching Model attempts to reconstruct the events, notes discrepancies and calculates a similarity index for the dream. If the similarities are significant, a notification is sent to confirm the match.
 
-- **Status:** stated · **source support:** not checked · **as of** 2024-07-04 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2024-07-04 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33425/2690-8077.1119
-- **Say (EN):** In the 2024 paper the matching algorithm compares entities in dreams with real events and computes a similarity index.
-- **Говорить (RU):** В статье 2024 года алгоритм сопоставления сравнивает сущности из снов с реальными событиями и вычисляет индекс сходства.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The 2024 paper on forecasting with the 'Banchenko-Technology' describes how dreams are compared with news in stage 4 of its method: the Kapustin Markers algorithm extracts elements such as places, people and company names from dreams and other data, and, if several markers are similar, Kapustin's AI Dream Matching Model compares the dream with real news and calculates a similarity index. This is the authors' description of their method, not a test of its accuracy.
+- **Говорить (RU):** В статье 2024 года о прогнозировании по «Banchenko-Technology» описано, как на четвёртом этапе метода сны сопоставляют с новостями: алгоритм маркеров Капустина выделяет из снов и других данных элементы, например места, людей и названия компаний, а если похожих маркеров несколько, ИИ-модель сопоставления снов Капустина сравнивает сон с реальными новостями и вычисляет индекс сходства. Это описание метода самими авторами, а не проверка его точности.
+- **Replaces:** `kapustin-dream-match-search.stage4-in-2024-paper@2024-07-04`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

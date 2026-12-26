@@ -12,7 +12,7 @@ sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
 statements:
 - id: ref-lakens-2017-equivalence-tests.record
-  revision: 6568dd9ba8bd263aa7c490bcef94284a641b94900415849d5243311817ad703a
+  revision: fe7db65d77e3f294d3df999ac7a086f7575d29558938f8ec814ea660b6526829
   order:
   - id
   - claim
@@ -27,42 +27,45 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref: Social Psychological and Personality Science 8(4):355-362, May 2017; 2 226 citing works in Crossref
       on 2026-11-20. Crossref gives the short title "Equivalence Tests".'
     status: proven
     external: caveat
     say_en: 'External reference: Lakens 2017, Soc. Psychol. Personal. Sci. 8:355.'
-    say_ru: 'Внешняя работа: Lakens, 2017.'
+    say_ru: 'Внешняя работа: Lakens, 2017, Soc. Psychol. Personal. Sci. 8:355.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-lakens-2017-equivalence-tests.record@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-39560b6738d8648f7a9d382a158889a6eac5a81373cc7a1208190396dd4e81ff
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Journal, volume and page added to say_ru to match say_en; the dated citation count is kept
+      as a snapshot.'
 - id: ref-lakens-2017-equivalence-tests.reading
-  revision: 014f59bcb74499af1f940373e7c174edd9ff8616def43f5038cc89b84ec0612c
+  revision: 12f7f5565ef85f796ca88904e6a0318bbf137a3c4046619853f0ace4ba95bccb
   order:
   - id
   - claim
@@ -77,27 +80,32 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
-    claim: The paper introduces two one-sided tests (TOST) for equivalence, which let a study state 'no meaningful difference'
-      as a tested finding rather than as a failure to find an effect.
+    claim: 'The paper, a practical primer, explains the two one-sided tests (TOST) procedure for equivalence: with bounds
+      specified from the smallest effect size of interest, a study can statistically reject effects large enough to be considered
+      worthwhile, so ''no meaningful difference'' is a tested finding rather than a failure to find an effect.'
     status: stated
     external: caveat
-    say_en: Equivalence tests (Lakens, 2017) let a null result be stated as a finding.
-    say_ru: Тесты эквивалентности (Lakens, 2017) позволяют сформулировать нулевой результат как вывод.
+    say_en: Equivalence tests (Lakens, 2017) let a study support the absence of a meaningful effect by a separate test against
+      bounds based on the smallest effect size of interest; a nonsignificant result alone does not show that there is no effect.
+    say_ru: Тесты эквивалентности (Lakens, 2017) позволяют обосновать отсутствие значимого по величине эффекта отдельной проверкой
+      относительно границ, заданных по наименьшему эффекту, представляющему интерес; сам по себе статистически незначимый
+      результат не доказывает, что эффекта нет.
   qualifiers:
     as_of: '2026-12-20'
-    checked: '2026-12-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-20
-    supersedes: null
+    supersedes: ref-lakens-2017-equivalence-tests.reading@2026-12-20
   measurement: {}
   evidence:
     source:
       source_id: s-39560b6738d8648f7a9d382a158889a6eac5a81373cc7a1208190396dd4e81ff
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -107,5 +115,8 @@ statements:
       author: Daniël Lakens
       publisher: SAGE Publications
       archive: unknown
-    note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 9e779e4487b191ef58be45408e16d899661558cc123b15d5b6069cb7b1ea4798
+    note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
+      "Introduces" → "explains" (the paper is a primer on the procedure), and the say lines now carry the condition: a separate
+      test against bounds from the smallest effect size of interest, not a nonsignificant result alone.'
+    verified_by: agent:relready-2026-12-25
+checksum: 057fcc9521dfab78821b6303f676d12beaef0c5be940b26679e0a1f0e378b4c2

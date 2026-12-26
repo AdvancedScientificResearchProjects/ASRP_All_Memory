@@ -18,7 +18,7 @@ The ASRP Patents Hub states that the applications are filed by ASRP researchers 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L23
 - **Say (EN):** The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and the authority to dispose of each application are established by each application's own documents; a confirmed chain of title is not presented in this overview.
 - **Говорить (RU):** Хаб патентов указывает, что заявки поданы исследователями ASRP как физическими лицами. Заявители и полномочия на распоряжение устанавливаются по документам каждой заявки; подтверждённая цепочка прав в этом обзоре не представлена.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-kazpatent.hub-7-applications-6-families"></a>
 <a id="kazpatent.hub-7-applications-6-families"></a>
@@ -32,7 +32,7 @@ The ASRP Patents Hub lists 7 patent applications in 6 families filed with Kazpat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L7
 - **Say (EN):** The Patents Hub lists 7 patent applications in 6 families as of 2026-07-14: 6 national in Kazakhstan and 1 PCT, which the Hub records as deemed withdrawn since 12 May 2026; applications, not patents.
 - **Говорить (RU):** Хаб патентов на 2026-07-14 перечисляет 7 патентных заявок в 6 семействах: 6 национальных в Казахстане и 1 PCT, которую хаб отмечает как считающуюся отозванной с 12 мая 2026 года; это заявки, а не патенты.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-kazpatent.no-grant-documented"></a>
 <a id="kazpatent.no-grant-documented"></a>
@@ -41,12 +41,13 @@ The ASRP Patents Hub lists 7 patent applications in 6 families filed with Kazpat
 
 The ASRP Patents Hub documents no grant for any of its 7 listed filings; they are patent applications, not patents (as of each card's source date, latest stage date 2026-07-14).
 
-- **Status:** documented · **source support:** supports · **as of** 2026-07-14 · checked 2026-12-21 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-14 · checked 2026-12-25 · external: caveat
 - **Value:** 0 grants
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L22
-- **Say (EN):** No grant is documented for any of them; all are applications, not patents.
-- **Говорить (RU):** Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** The ASRP Patents Hub lists 7 patent applications, not patents; no grant is documented for any of them as of each card's source date (the latest is 14 July 2026), and nothing is confirmed after those dates.
+- **Говорить (RU):** В ASRP Patents Hub перечислены 7 патентных заявок, а не патентов; ни по одной из них выдача патента не задокументирована на дату источника в каждой карточке (самая поздняя — 14 июля 2026 года), после этих дат ничего не подтверждено.
+- **Replaces:** `kazpatent.no-grant-documented@2026-07-14`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-kazpatent.pct-deemed-withdrawn-2026-05-12"></a>
 <a id="kazpatent.pct-deemed-withdrawn-2026-05-12"></a>
@@ -60,4 +61,4 @@ PCT/KZ2026/000010 (ASRP.art family, filed 2026-03-07) is deemed withdrawn since 
 - **Say (EN):** The 12 May 2026 notice deems PCT/KZ2026/000010 withdrawn from that date. Kazpatent still displayed Registration on 14 July 2026.
 - **Говорить (RU):** По уведомлению от 12.05.2026 заявка PCT/KZ2026/000010 считается отозванной с этой даты. В кабинете Kazpatent 14.07.2026 ещё отображалось Registration.
 - **Replaces:** `kazpatent.pct-deemed-withdrawn-2026-05-12@2026-05-12`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

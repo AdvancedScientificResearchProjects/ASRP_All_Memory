@@ -3,49 +3,69 @@ visibility: public
 facts:
 - id: ref-pavlov-2020-vacuum-diode.record
   claim: Crossref shows the paper in Metafizika (Metaphysics, RUDN University, ISSN 2224-7580), 2020 No. 4, pp. 115-125, 15
-    Dec 2020, six authors; 0 citing works in Crossref on 2026-11-20. It is the only item of the hypercomplex knowledge base
-    that carries a DOI.
+    Dec 2020, six authors; 0 citing works in Crossref on 2026-11-20.
   status: proven
   source: https://doi.org/10.22363/2224-7580-2020-4-115-125
   also:
-  - closed ASRP materials
+  - https://api.crossref.org/works/10.22363/2224-7580-2020-4-115-125
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: Pavlov et al. 2020, Metafizika No. 4, pp. 115-125, DOI 10.22363/2224-7580-2020-4-115-125.'
-  say_ru: 'Внешняя работа: Павлов и др., 2020, «Метафизика» № 4, с. 115-125.'
-  supersedes: null
+  say_ru: 'Внешняя работа: Павлов и др., 2020, «Метафизика» № 4, с. 115-125, DOI 10.22363/2224-7580-2020-4-115-125.'
+  supersedes: ref-pavlov-2020-vacuum-diode.record@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Removed the sentence "the only item of the hypercomplex knowledge base that carries a DOI":
+    no public source supports it and a check of the closed base does not confirm it; the closed reference that served only
+    that sentence is replaced by the Crossref record; the DOI is added to the Russian line.'
 - id: ref-pavlov-2020-vacuum-diode.finding
   claim: The publisher page abstract says the article describes experiments on the high-current pulsed electron accelerator
     Terek-2 which "in their main features, reproduce the results obtained earlier in the Proton-21 laboratory", motivated
-    by an attempt to test the hyperbolic-lens idea of the same authors. The paper reports observations (anode destruction,
-    elements not in the listed electrode composition), calls them preliminary and leaves the mechanism open. It does not report
-    a detected hyperbolic field. The standing of the Proton-21 results it reproduces was not checked in this pass.
+    by an attempt to test the hyperbolic-lens idea from an earlier paper by two of the same authors. The paper reports observations
+    (anode destruction, elements not in the listed electrode composition), calls the finding on elements preliminary and leaves
+    the mechanism open. It does not report a detected hyperbolic field. The standing of the Proton-21 results it reproduces
+    was not checked in this pass.
   status: proven
   source: https://doi.org/10.22363/2224-7580-2020-4-115-125
   also:
   - https://journals.rudn.ru/metaphysics/article/view/26242
   as_of: '2026-11-20'
-  checked: '2026-12-24'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: "The authors of a 2020 paper on experiments at the Terek-2 electron accelerator call the results preliminary. The mechanism remains open and no detection of a hyperbolic field is reported. The Proton-21 results it reproduces were not independently checked in this review."
-  say_ru: "Авторы статьи 2020 года об опытах на ускорителе электронов «Терек-2» называют результаты предварительными. Механизм открыт, об обнаружении гиперболического поля не сообщается. Результаты «Протон-21», которые она воспроизводит, в этом обзоре независимо не проверяли."
+  say_en: The authors of a 2020 paper on experiments at the Terek-2 electron accelerator report, on the destroyed anodes,
+    chemical elements that were not found in the original anode material, and call this finding preliminary. They leave the
+    question of the mechanism open and report no detection of a hyperbolic field. The Proton-21 results, which they say they
+    reproduced, were not independently checked in this review.
+  say_ru: Авторы статьи 2020 года об опытах на ускорителе электронов «Терек-2» сообщают, что на разрушенных анодах найдены
+    химические элементы, которых не обнаружили в исходном материале анода, и называют этот результат предварительным. Вопрос
+    о механизме они оставляют открытым, об обнаружении гиперболического поля не сообщают. Результаты «Протон-21», которые
+    они, по их словам, воспроизвели, в этом обзоре независимо не проверяли.
   supersedes: ref-pavlov-2020-vacuum-diode.finding@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Checked against an archive copy of the publisher page: "preliminary" is said of the finding
+    on elements, not of all results; «Механизм открыт» could be read as "the mechanism has been discovered" and is reworded;
+    the lens idea is from a paper by two of the six authors.'
 - id: ref-pavlov-2020-vacuum-diode.reading
-  claim: The article reports exploratory accelerator experiments motivated by the hyperbolic-geometry idea in a small university
-    journal; it is not experimental confirmation of a hyperbolic field, and no replication is recorded.
+  claim: The article, in the journal Metafizika of the Peoples' Friendship University of Russia, reports exploratory accelerator
+    experiments motivated by the idea of a "hyperbolic lens". Its authors say the experiments reproduce, in their main features,
+    earlier results of the Proton-21 laboratory and leave the physical mechanism open, so it is not experimental confirmation
+    of a hyperbolic field. A search of Crossref and OpenAlex on 2026-12-25 found no later publication that repeats these experiments.
   status: stated
   provenance: {"author": "D. G Pavlov; S. S Kokarev; Yu. V Gorlova; A. V Lapshin; M. S Panchelyuga; V. A Panchelyuga", "publisher": "Peoples' Friendship University of Russia", "archive": "unknown"}
   source: https://doi.org/10.22363/2224-7580-2020-4-115-125
-  as_of: '2026-12-20'
-  checked: '2026-12-20'
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
   external: caveat
   say_en: Pavlov et al. 2020 is an exploratory experiment, not confirmation of a hyperbolic field.
   say_ru: Павлов и др., 2020 — поисковый эксперимент, а не подтверждение гиперболического поля.
-  supersedes: null
+  supersedes: ref-pavlov-2020-vacuum-diode.reading@2026-12-20
   origin: agent:2026-12-20
-  note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
+  note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
+    "small university journal" -> the journal and its publisher by name; "no replication is recorded" -> a dated Crossref
+    and OpenAlex search, with the authors'' own statement that they reproduce Proton-21 results; the open mechanism is now
+    cited to the article''s conclusion (p. 124-125, archive copy).'
+  also:
+  - https://web.archive.org/web/20260301113900/https://journals.rudn.ru/metaphysics/article/download/26242/19339
+  verified_by: agent:relready-2026-12-25

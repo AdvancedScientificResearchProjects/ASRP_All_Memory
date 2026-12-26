@@ -11,22 +11,32 @@ sources:
   s-4e7eb3f489adffce4790612dde250db31d1e5046e2e7aaff44e5dbb135b1e131: sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/metadata.yaml:8
   s-3cb35aadced030bb5c676806793afe6ffa2a94bc32f4b62f22b34a92d31e5939: sources/knowledge/arcanum12th-documents/documents/hard-in-learning-easy-in-space/metadata.yaml:8
   s-7891d997750e299123b9e0d5fdc93cc48339981261c266aeecc1a76d08272826: sources/knowledge/arcanum12th-documents/documents/does-magic-exist/metadata.yaml:8
+  s-11716c2ba83ae0856bce2a6d05a113e60d9fc7bde1ec1853248ede8068367b3b: sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/metadata.yaml:15
+  s-9b033e39d0730bc91aaa24e9787d7a997e6e81fb631d8808548a30a582b60109: sources/knowledge/arcanum12th-documents/README.md:8-11
   s-6916aa6a2228a1a550dac90e74e75e90fd9a086ba92ff8d8c273bfc53a507bd5: sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:130
   s-2aea2830e8df7675953f8374b8c5ad2adc6676462f019249bb12ae6bc8dadc9d: sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:26
   s-86ca893bd092dc4fa8d303fcd8d556ad4915576e59e88dabe717c3441e3a0034: sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:167
   s-5fb10f7a1a973b0c35e98325e2d10059789b523278879bb8105c9f3fbd360eac: sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:200
-  s-8fba952df6e2e0ef9d4a01f6771545848bdffcf1c54df692a8d2e5b9135008e4: sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:145
-  s-06d30f1ce61d42a04c4c924a4338a1c218f5efb867dedbeab2aa21d712dde5b7: sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:13
+  s-05c8efa2ec598fbb5f7524109b4232b5768ff244c0cc53c6a073297d7ee089a2: sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:211
+  s-d64f66d78ad90a6cc56f079f72f7c0972689fdd6b9e39eec0e6a9db173152dfa: sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:222
+  s-4bc777f1e6f0a008513a97995bf08609d6d0ce6c7e42d5af5817ff626e52fd87: sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:231
+  s-6b9eccea4b3a034e89164acf9d26eb093f0139a1a786005292904d083f174064: sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:153
+  s-0050149a72c03469875a16e8da6f8cb64def314f06250e0533958988296b2fba: sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:37
+  s-14f64257078605e99488f3feb973b4bc91ad537b2c66e24adb8d3e317b69f846: sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:20-22
   s-b201761b217c4e1c2dfe6c5f1b61a31cc74865bb0b19d282962c462890d8145b: sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:150
   s-1cb5fa5aa9012345942593db8bc45f831e4a7c09b756c6d8e1a831a3bb60662d: sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:15
   s-772879fa5a6db8f29cf4fb59588e6520e5411cb46f19d1a96bb375ee8266a2a9: sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:39
   s-d943d15f4411f160e4abfa262b1ccac44b2acb362f32077a405b1c1a836d0ade: sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:51
+  s-96772d5d8b32c4048ceeafb84b548ea3ea6a43241a15f6816d0c32f0ddaa0807: sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:112
+  s-4c5171212ec79ce6e9c4d9bdf9bd85cd890593d70aa5a0bacff39801ced74b15: sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:120
   s-a65b0028e616b04fefa4a6a7453998ca32ffcd7325c0c66b06369362c18b1d69: sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:140
   s-939db4e718339f5f244003f2d7944c837d4f407a49fbdd5f8dc9aa185154fb3e: sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:156
+  s-aedb35fdc58e619f60b2a7ac0d7fa8b5549b97ea28934d8889fa67e5617bb4d3: sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/metadata.yaml:8
   s-33294e1470fe794f8b0996b50680237d29b4d4603667dd7d6b1f358ce7505745: sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:249
   s-9f24887c9ee0b8556dbae101b06e592c702e900f79e9ffb662cd61aae9da14fe: sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:236
+  s-1e079a47faac574d3c6a362934f73b6b8fa6ee0d8de1068ef6aefff7e9743763: sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:241
   s-acf8d9248db19270d8ee677fe826d5dbde8e70b196852383be8f7cc174800c04: sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:109
-  s-cc10abfffb169e769dd0231c43c8012695e532b655732510e5a646e85c21c366: sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:105
+  s-414da707b86fb66866b06d762185a3cfc3e55cb238695889844f97fe5dba0b43: sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/metadata.yaml:8
   s-679489b285b44f16d821ac0df2882480b789e356f15c601895afe81c41586be0: sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:109
   s-2219d9a08b0d139535809541cc3b69ce78c0c5cf342fa2f85e1932d587c88f0b: sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:13
   s-f02a25e883db185acc1d2eee83f140ce591fd4b16141d6dbe54b743ca2f85cd2: sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/content.en.md:57
@@ -39,39 +49,57 @@ sources:
   s-1f5004aa2915da00c80442243bf154d68fdc537a8579ab0f7e75cd60be74f07a: sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/metadata.yaml:13
   s-d8450186c830778747159db4fabb2237e81576428516afa6d500724c192b4eef: sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:19
   s-fb403d030a40f50a65d0b78134788937be0f603ff8c1873f2c95b99b977c0127: sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:71
-  s-67b7860ba5a582438f592c00f7174f942daad0024987853ea96551fc686954aa: sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:124
+  s-2a73e4aff7e7ac22623872022d9330fb9ed832bd04db34453047c3f538f72331: sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:122
   s-b22b6c39f9be4fbe2edf18e1f157e5fcd07dbb9669f0cf8846e8c57d13a3f66c: sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:3
   s-b74665394361da9889484753a0339013a087fe836a61df131a7ef00c322be503: sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:71
   s-5740a81ff4a8e967284969fd0cbdca6eded27e34e849dcb53d299bbd2a3c1594: sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:121
   s-d7f6b68bf5bc253a75d5eea3e091362a741d9a27cee37ab034a60d2696d5c22c: sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:125
   s-edde7480eac58d431dfe0b0f93889a31d7348dc2c6b5bece03ceb9884b75abc8: sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:135
   s-560d02d0f818ca8da9d1782ae685f7bbe689277de91de31da6ddf2a119918624: sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:88
+  s-87ee460e70cd8cf4f3a518dadc402c6983c5d452384a2e6e5096542714494cdb: sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:425
+  s-5f45ddc56f1533fbc1f6f9afbb8ab1f43f79b47f161f630293b52760faf426f0: sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/metadata.yaml:8
+  s-56e3da5d7e046d93b0d27560f283f62c7eefd964012c32357f7f05fb9b80275b: sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:49
+  s-ee051f489c5d57d25f24f9d7a10fa5b56c1c4a07b859fd736cc7753948f8b1d0: sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/metadata.yaml:8
   s-797754dbdc0ba4f29a3fd2159d0cb06a8e3504c068be0c495378f2e4c152d316: sources/knowledge/arcanum12th-documents/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md:67
+  s-9c0638a26575be71649984c30dcd9f206ce0d6e375f08ff0e06bd88eb522413a: sources/knowledge/arcanum12th-documents/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md:63
+  s-ef39b96bbd0dbc6aec5486eca364fbcde2d09dc53427cc93e73dd1a84f51b9c2: sources/knowledge/arcanum12th-documents/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:1
   s-8789edd53ee94d73e30b60c963e427c8b5db32fbe5655a5223ce15b249b43614: sources/knowledge/arcanum12th-documents/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:11
+  s-7e58e895625ae47a7f19c9783c08420003905233f8f92887a7094efcaba91c45: sources/knowledge/arcanum12th-documents/documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md:77
   s-dce53776221028a327db0c1741556ecc995ade83684455603adf5cfd5db00059: sources/knowledge/arcanum12th-documents/documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md:121
+  s-f3a8b5aad8fcce5bad2b31b5a36d4ab21e95950da4ff86d0a532494f00490e46: sources/knowledge/arcanum12th-documents/documents/know-your-caste/content.ru.md:43
   s-a8e4af23c5076199549830cb10e1716843b9065dd7576fff4b4bfbb8b62009c8: sources/knowledge/arcanum12th-documents/documents/know-your-caste/content.ru.md:45
-  s-170718de0616f50915510ddaf7d3c0f4105f585a8f7335d781b8ba50b0eadd27: sources/knowledge/arcanum12th-documents/documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md:85
   s-6a429e06901b6028f577ab860b5cac688fd104eeb6c420e1e287c64f7f7dc8d0: sources/knowledge/arcanum12th-documents/documents/know-your-caste/content.ru.md:53
+  s-ec2b1714f5a04725988b8e145b40c2401676ce6d854aeed1db24c9f44d46e42e: sources/knowledge/arcanum12th-documents/documents/know-your-caste/content.ru.md:69
   s-f1e4e1116857d8ceaaadb8e03d5a83b2f04ad9280d31c55a411d42ff4f77687d: sources/knowledge/arcanum12th-documents/documents/know-your-caste/content.ru.md:57
   s-43ba39c77e7cb635f9a9b04fec71b573d8506254c415f49374718616835c15d5: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:131
   s-d8077f2b99075c5e0b78ef034a77966a0c8d5cb49a1e1c17bebbfda49ad9223c: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:135
   s-d55c3718d894b363637559f98d5d2310d6a9e2eaba2b0573ef89349de6ea3bfd: sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:147
   s-0cafad4893d8821b47030cccb563f11b0738a341f9488ada23cd5d8367bb358a: sources/knowledge/arcanum12th-documents/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:13
+  s-c07ec27aced54bab1951e2f8e06bd8a1e684fc50091fe49feb7cf1e37d74a086: sources/knowledge/arcanum12th-documents/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:44
   s-91f5cd00897471326dd6a39671c0d68a5039f6dc68cd44ec64ad3077fb042bf7: sources/knowledge/arcanum12th-documents/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:58
   s-3fa4e3f9636e885b306b0e8ef8fc500d042f53af680cc3e0312bd5cf00cca432: sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:45
   s-1ee4afe53d0a344522d69202fb12e543182d22e6d13731d3d2eb4c095d09c590: sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:53
   s-811b6cdcea5dff701e1740df0f099c68b4fd3cfcbe8332941cff856c4a66c627: sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:13
+  s-c6314f1a5d6806c2d7c661dcd1c6a2c1cff01e8e9208a5d9ccd37b6405bede46: sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:161
   s-db68cfe3e5ce53fda1951e454b98de696f4aa722fe4f3be231b70b6c9b6ec507: sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/content.ru.md:13
   s-69c9574a8a89af6848af818f20cdb4121af9ca8f689736b9640fdc5c6b404563: sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/content.ru.md:29
+  s-7d0459c9e8ff8e6d02606ac5799edae9e0da7f995dc4a2c8c4c83d07cede9148: sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/content.ru.md:95
+  s-f22b910d73ea738c70330043f613becb0e49dd073813a6c3fa2eea87930b271a: sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/content.ru.md:99
   s-9caac0ed6c302fa51b7a70d0d0ed79c8744c4f5d4e4bc6b7cee6d46ae19af0f5: sources/knowledge/arcanum12th-documents/documents/hard-in-learning-easy-in-space/content.ru.md:3
   s-74631bf723e3ae84f575e9561baad67faa9c5c32fc51286de3d78544c39d4c7c: sources/knowledge/arcanum12th-documents/documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:7
   s-d284b21043925c0daca9553177b430e775fb26b076e49b2670554977db779157: sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/content.en.md:7
+  s-a93cd333215a551be254ae1e43e21edc91d62efe3d9c113f06d8c656b0f880c6: sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/content.en.md:61
   s-b48ceb2d32252efd3db567eb5d27dc1130cea160789f998c5a5b77b027b9f2d9: sources/knowledge/arcanum12th-documents/documents/liberate-yourself/content.en.md:7
-  s-3a87b9b29790461fc4a9f065dc9512eec6bd39f0a25393978ae939b196dd821d: sources/knowledge/arcanum12th-documents/documents/philosophy-and-the-secret-meaning-donation/content.ru.md:9
+  s-24d4241a2be9ef13452dbc0e4fa422f098ede9255826767c5a6af9d831035b70: sources/knowledge/arcanum12th-documents/documents/liberate-yourself/content.en.md:29
+  s-aa7e088e5b364659ecde8b776ae040438eea3a727c80b281fe0d896865fd9591: sources/knowledge/arcanum12th-documents/documents/liberate-yourself/metadata.yaml:8
+  s-3e842ec9ed18e3758155a14e620d35efafdd100aba27aa9bcb2b5d2f33db995c: sources/knowledge/arcanum12th-documents/documents/philosophy-and-the-secret-meaning-donation/content.ru.md:84
+  s-6d9c4b75b615f7eec2f8463116b35ce7c70914fb793adb4b15f696a18d935a91: sources/knowledge/arcanum12th-documents/documents/philosophy-and-the-secret-meaning-donation/metadata.yaml:8
   s-4b046393be2c5ea788ec17bcc004f5b5ed53c335384d4e4ff6e6b57838b3c370: sources/knowledge/arcanum12th-documents/documents/you-have-the-right/content.ru.md:7
+  s-7abfb82dae07bbdca95b21791570bed8294a64117763f0cce4473b6aad3d38fb: sources/knowledge/arcanum12th-documents/documents/you-have-the-right/content.ru.md:11
+  s-7c8c7474ff0367f29ef19c2cbcdbdd859c52045cd7eac63c1265c5d298493df2: sources/knowledge/arcanum12th-documents/documents/you-have-the-right/metadata.yaml:8
 statements:
 - id: school-essays-magic-worldview-2020-2023.what-it-is
-  revision: 8011c646ecd3a90aea8ae172c77200f45fa3b0606ab4f9167179c35899e2280b
+  revision: 97cf3008b1c9dc0d48413916a613de6ff9215f84fea235b52d8efefd248cc6e6
   order:
   - id
   - claim
@@ -91,41 +119,55 @@ statements:
   assertion:
     claim: 'A collection neuron for the essays of the 2020-2023 school layer on the hub that are neither course lessons with
       their own neuron nor the "way home" series: worldview essays, the caste series, service descriptions and memoir pieces,
-      all signed or attributable to Denis Banchenko by byline or first-person voice. The corpus digest files about 22 hub
-      articles here (19 in its essay table, counting the two parts of "For the chosen ones" separately, plus "Totem", "Know
-      your caste" and "You have the right"); the writer''s count was 21. They were first posted on Facebook/Medium; hub dates
-      run 2020-09-18 to 2023-06-30.'
+      all signed or attributable to Denis Banchenko by byline or first-person voice. The corpus digest (internal, not public)
+      files about 22 hub articles here (19 in its essay table, counting the two parts of "For the chosen ones" separately,
+      plus "Totem", "Know your caste" and "You have the right"); the writer''s count was 21. Most of the texts link to the
+      author''s Facebook or Medium pages; the hub cards do not record where each was first posted. Hub dates run 2020-09-18
+      to 2023-06-30.'
     status: stated
     external: caveat
-    say_en: About twenty essays from the 2020-2023 school years are kept on the school site as an archive.
-    say_ru: Около двадцати эссе школьных лет 2020-2023 хранятся на сайте школы как архив.
+    say_en: About twenty essays from the 2020-2023 school years are kept in the public documents repository of the Arcanum12th
+      school.
+    say_ru: Около двадцати эссе школьных лет 2020-2023 хранятся в публичном репозитории документов школы Arcanum12th.
   qualifiers:
     as_of: '2023-06-30'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-essays-magic-worldview-2020-2023.what-it-is@2023-06-30
   measurement: {}
   evidence:
     source:
       source_id: s-4e7eb3f489adffce4790612dde250db31d1e5046e2e7aaff44e5dbb135b1e131
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-3cb35aadced030bb5c676806793afe6ffa2a94bc32f4b62f22b34a92d31e5939
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-7891d997750e299123b9e0d5fdc93cc48339981261c266aeecc1a76d08272826
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-11716c2ba83ae0856bce2a6d05a113e60d9fc7bde1ec1853248ede8068367b3b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-9b033e39d0730bc91aaa24e9787d7a997e6e81fb631d8808548a30a582b60109
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -135,11 +177,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Verifier 2026-11-21: the count "21 essays" does not match the digest inventory (school-articles.md, section 1),
-      which files 22 hub articles under this neuron; now given as "about 22" with the breakdown.'
+      which files 22 hub articles under this neuron; now given as "about 22" with the breakdown. New version 2026-12-25: Removed
+      "first posted on Facebook/Medium" (the hub cards record no original address and at least two texts mention neither platform);
+      the place corrected from the school site to the public documents repository; the digest marked as internal.'
 - id: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
-  revision: 44ec63f578800a15e1ed4d699566e7675e4900b9098e3d3f84d957708f30df1d
+  revision: 024eb6d610021c7821396483da3fb7ee3c39b580047ecba3f7edbfd6e90ea8e5
   order:
   - id
   - claim
@@ -155,60 +199,86 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: '"Does magic exist" (2023-02-20) and its earlier two-part Russian version "For the chosen ones" (2020-12-20, 2020-12-25)
-      argue that disbelief in magic is like disbelief in unseen radio waves, give an expanded definition of magic as changing
-      surrounding space and objects by one''s own means, retell the Semmelweis story as a parable of rejected knowledge, quote
-      Castaneda''s four enemies (fear, clarity, strength, old age), and say magic lacks people able to build "magical machines",
-      artifacts and devices - "how will you study bacteria without a microscope".'
+      argue that disbelief in magic is like disbelief in unseen radio waves, give (in part one; the 2023 text links to it)
+      an expanded definition of magic as the art of changing the surrounding space with ultra-high-technology devices, voice
+      and audio commands and sequences of actions based on closed or secret information, retell the Semmelweis story as a
+      parable of rejected knowledge, quote Castaneda''s four enemies (fear, clarity, strength, old age), and say magic lacks
+      people able to build "magical machines", artifacts and devices - "how will you study bacteria without a microscope".'
     status: stated
     external: caveat
     say_en: The founder wrote in 2023 that esoteric practice needs instruments the way microbiology needed the microscope.
     say_ru: Основатель писал в 2023 году, что эзотерической практике нужны приборы так же, как микробиологии был нужен микроскоп.
   qualifiers:
     as_of: '2023-02-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-essays-magic-worldview-2020-2023.does-magic-exist-2023@2023-02-20
   measurement: {}
   evidence:
     source:
       source_id: s-6916aa6a2228a1a550dac90e74e75e90fd9a086ba92ff8d8c273bfc53a507bd5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-2aea2830e8df7675953f8374b8c5ad2adc6676462f019249bb12ae6bc8dadc9d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-86ca893bd092dc4fa8d303fcd8d556ad4915576e59e88dabe717c3441e3a0034
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-5fb10f7a1a973b0c35e98325e2d10059789b523278879bb8105c9f3fbd360eac
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-    - source_id: s-8fba952df6e2e0ef9d4a01f6771545848bdffcf1c54df692a8d2e5b9135008e4
+    - source_id: s-05c8efa2ec598fbb5f7524109b4232b5768ff244c0cc53c6a073297d7ee089a2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-    - source_id: s-06d30f1ce61d42a04c4c924a4338a1c218f5efb867dedbeab2aa21d712dde5b7
+    - source_id: s-d64f66d78ad90a6cc56f079f72f7c0972689fdd6b9e39eec0e6a9db173152dfa
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4bc777f1e6f0a008513a97995bf08609d6d0ce6c7e42d5af5817ff626e52fd87
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-6b9eccea4b3a034e89164acf9d26eb093f0139a1a786005292904d083f174064
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0050149a72c03469875a16e8da6f8cb64def314f06250e0533958988296b2fba
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-14f64257078605e99488f3feb973b4bc91ad537b2c66e24adb8d3e317b69f846
+      relation: cited
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -219,9 +289,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The definition of magic was corrected from "by one''s own means" to the wording of part
+      one (devices, commands, closed information); pointers part one :145 -> :153, part two :13 -> :37, and lines for the
+      other three enemies were added.'
 - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021
-  revision: b1538642e29f410231e9b082e63ca31374461753995d9782162dd87d19480123
+  revision: 8ebd20fc830bb1c5f8c88296c5f06217705dff6a05fd7d9e4ed567752296231a
   order:
   - id
   - claim
@@ -237,62 +310,81 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: '"Psychokinesis, psionics are myths and charlatan fabrications?" (2021-10-19) lists as "facts" the Kaznacheev-Mikhailova
-      book on ultra-weak emissions (1981), the two-volume "Electromagnetic fields in the biosphere" (1984), a 2019 article
-      in the Russian Defence Ministry''s "Army Collection" on "metacommunication", and a US Justice Department record on a
-      psychic consultant, and repeats the claim that in REM sleep the right hemispheres of all sleepers "are united through
-      biological communication systems into a single network... this is the dream space", "used for training psychokinetic
-      skills".'
+    claim: '"Psychokinesis, psionics are myths and charlatan fabrications?" (2021-10-19) lists under "Facts" the Kaznacheev-Mikhailova
+      book on ultra-weak emissions (1981), the two-volume "Electromagnetic fields in the biosphere" (dated 1978 and 1984 in
+      the essay) and a 2019 article in the Russian Defence Ministry''s "Army Collection" on "metacommunication"; in a later
+      section, "Personal and International Experience", it cites a US Justice Department record on a psychic consultant. It
+      repeats the claim that in REM sleep the right hemispheres of all sleepers "are united through biological communication
+      systems into a single network... this is the dream space", "used for training psychokinetic skills".'
     status: stated
     external: 'no'
     say_en: The "single network of sleepers" idea is restated in a 2021 essay; it remains an untested claim.
     say_ru: Идея «единой сети спящих» повторена в эссе 2021 года; она остаётся непроверенным утверждением.
   qualifiers:
     as_of: '2021-10-19'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-essays-magic-worldview-2020-2023.psychokinesis-2021@2021-10-19
   measurement: {}
   evidence:
     source:
       source_id: s-b201761b217c4e1c2dfe6c5f1b61a31cc74865bb0b19d282962c462890d8145b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-1cb5fa5aa9012345942593db8bc45f831e4a7c09b756c6d8e1a831a3bb60662d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-772879fa5a6db8f29cf4fb59588e6520e5411cb46f19d1a96bb375ee8266a2a9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-d943d15f4411f160e4abfa262b1ccac44b2acb362f32077a405b1c1a836d0ade
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-96772d5d8b32c4048ceeafb84b548ea3ea6a43241a15f6816d0c32f0ddaa0807
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4c5171212ec79ce6e9c4d9bdf9bd85cd890593d70aa5a0bacff39801ced74b15
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-a65b0028e616b04fefa4a6a7453998ca32ffcd7325c0c66b06369362c18b1d69
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-939db4e718339f5f244003f2d7944c837d4f407a49fbdd5f8dc9aa185154fb3e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-aedb35fdc58e619f60b2a7ac0d7fa8b5549b97ea28934d8889fa67e5617bb4d3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -302,9 +394,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The US Justice Department record is cited in the section "Personal and International Experience",
+      not under "Facts"; the two volumes are dated 1978 and 1984 in the essay (was 1984 only); lines 112 and 120 and the publication
+      date (metadata.yaml:8) added to the references.'
 - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
-  revision: c12def1657012969156c93981d84ffc2800bb0d2076d83423829c04c994e8123
+  revision: 47b02ed9bf9127c7fe471f0bf92cc7539ec0bcc8547490b5984019acf72f5283
   order:
   - id
   - claim
@@ -319,57 +414,72 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: '"Secret spell known to all USSR citizens" (2021-04-30) describes shifting the assembly point by a sequence of
       yoga, music, reading and film, and says: "Castaneda kept a dream diary. By recording dreams in a special way, when read,
-      they shift a person''s assemblage point to a position corresponding to... that specific dream... by rereading dream
-      diaries, a person destabilizes the position of the assemblage point", which eases mastery of the art of dreaming. It
-      also says contact between worlds is made "through dreams, that is, through Sephirah Netzach".'
+      they shift a person''s assemblage point to a position corresponding to... that specific dream, or at least bring the
+      assemblage point closer to that position... by rereading dream diaries, a person destabilizes the position of the assemblage
+      point", which eases mastery of the art of dreaming. It also supposes ("Suppose...") that architects and engineers in
+      both worlds make contact "through ''Dreams'', that is, through ''Sephirah Netzach''".'
     status: proven
     external: caveat
-    say_en: 'The school taught that a dream diary is not only a record: rereading it brings back the state of the dream.'
-    say_ru: 'Школа учила, что дневник снов - не только запись: перечитывание возвращает состояние сна.'
+    say_en: A 2021 essay of the school says that dreams recorded in a diary "in a special way", when reread, shift the "assemblage
+      point" to the position it had in that dream, or at least closer to it.
+    say_ru: В эссе школы 2021 года говорится, что сны, записанные в дневник «особым образом», при перечитывании сдвигают «точку
+      сборки» в то положение, которое она занимала в этом сне, или хотя бы приближают к нему.
   qualifiers:
     as_of: '2021-04-30'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary@2021-04-30
   measurement: {}
   evidence:
     source:
       source_id: s-33294e1470fe794f8b0996b50680237d29b4d4603667dd7d6b1f358ce7505745
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-9f24887c9ee0b8556dbae101b06e592c702e900f79e9ffb662cd61aae9da14fe
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-1e079a47faac574d3c6a362934f73b6b8fa6ee0d8de1068ef6aefff7e9743763
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-acf8d9248db19270d8ee677fe826d5dbde8e70b196852383be8f7cc174800c04
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-    - source_id: s-cc10abfffb169e769dd0231c43c8012695e532b655732510e5a646e85c21c366
+    - source_id: s-414da707b86fb66866b06d762185a3cfc3e55cb238695889844f97fe5dba0b43
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The author''s own hedge ("or at least ... closer to that position") was restored in the
+      claim and the say lines, which had promised a return of the state of the dream; the film step got its line (:241), and
+      :105, which does not mention dreams or the diary, was removed. Also: Contact between worlds is now given as the author''s
+      supposition about architects and engineers ("Suppose", content.en.md:109), not as a flat statement; the publication
+      date got its line (metadata.yaml:8).'
 - id: school-essays-magic-worldview-2020-2023.totem-2021
-  revision: 62442ad60f3f9c734bb7e9e3d0b6bfb852677f4269035187993461c7100d86be
+  revision: c527c60cd234bd460c2537068f527c00dbd76f337c872162a8042ebbcfd91ae4
   order:
   - id
   - claim
@@ -393,79 +503,81 @@ statements:
       roots, an owl the author raised, an earthquake in childhood).'
     status: stated
     external: caveat
-    say_en: A 2021 school lesson says ancient idols or figurines made of a specific material served as an "access terminal"
-      to an animal "totem", which it describes as a shared super-consciousness of a species.
-    say_ru: В уроке школы 2021 года сказано, что древние идолы или фигурки из определённого материала служили «терминалом
-      доступа» к «тотему» животных, который урок описывает как общее сверхсознание вида.
+    say_en: A 2021 lesson of the Arcanum12th school says that "magical civilizations" made idols or animal figurines of a
+      specific material that served as an "access terminal" to an animal "totem", which it describes as a shared super-consciousness
+      of a species.
+    say_ru: В уроке школы Arcanum12th 2021 года сказано, что «магические цивилизации» делали идолов или фигурки животных из
+      определённого материала и те служили «терминалом доступа» к «тотему» животных, который урок описывает как общее сверхсознание
+      вида.
   qualifiers:
     as_of: '2021-03-13'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: school-essays-magic-worldview-2020-2023.totem-2021@2026-11-21
+    supersedes: school-essays-magic-worldview-2020-2023.totem-2021@2021-03-13
   measurement: {}
   evidence:
     source:
       source_id: s-679489b285b44f16d821ac0df2882480b789e356f15c601895afe81c41586be0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-2219d9a08b0d139535809541cc3b69ce78c0c5cf342fa2f85e1932d587c88f0b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-f02a25e883db185acc1d2eee83f140ce591fd4b16141d6dbe54b743ca2f85cd2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-ea793cef507f6607363482632cf62df438379d91a5087c1ba370dbe336500eda
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-01d948c7719348298efc3afbf73c98cc39bcc757fbf9855f3cb36f51f49037fc
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8947af91b1e8cc3e25280533359987501df6af3c65a0c8461cb6fc30f17dad7b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-0da890495b7cc8973da97ee38605462c6b0b275f0e86c886f9e5acdc5cf65ea4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-bb570587ee2ffb1cfb179b6ede106faa39147e2a9587715ec968b1df407c9fa5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-4809e658951dfd4bd7ee483f134e86daab353aaa12d4d2f32b099899f1d5381c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-1f5004aa2915da00c80442243bf154d68fdc537a8579ab0f7e75cd60be74f07a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -475,12 +587,13 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:110 -> content.en.md:109 New version 2026-12-21 (round
       4 narrowing): say limited to what the lesson states; also :63, :115, :121 and metadata:8, :13 added (species, teacher,
-      earthquake, date, course id).'
+      earthquake, date, course id). New version 2026-12-25: Say_en and say_ru: "ancient idols" → idols made by "magical civilizations":
+      the lesson names them as the makers and does not call the idols ancient; the school is now named.'
 - id: school-essays-magic-worldview-2020-2023.evp-2020
-  revision: 0d46945e93ee2f09a23baa8cd16bc5faad4985667de40e981b224fe8de50a0a0
+  revision: adc750ad5057fab58aa560422aa597f00db547c98eeb1b4a901c1183f21e3f2c
   order:
   - id
   - claim
@@ -498,12 +611,13 @@ statements:
   - origin
   - note
   assertion:
-    claim: '"How to call the other side, or the phenomenon of electronic voice" (2020-11-03, 428 lines) is a history of electronic
-      voice phenomena: Jurgenson, Raudive ("Breakthrough", 1968), Bacci, George Meek''s "Spiricom", ending with Tesla and
-      Crookes. Its author writes "I continue a series of articles-posts" on "Magical Technologies"; the 2021 "Magical technologies
-      - part one" opens "I begin a series". Part one tells of the Taraz TV tower, compares the anti-ballistic "defence towers"
-      of the film "Inhabited Island" to TV towers, and says a "magical technology" of broadcasting states to people is in
-      the hands of others, whose aim, it says, is to suppress and control people; it also presents I.V. Smirnov''s "psychoecology".'
+    claim: '"How to call the other side, or the phenomenon of electronic voice" (2020-11-03; English text 427 lines as of
+      2026-12-25) is a history of electronic voice phenomena: Jurgenson, Raudive ("Breakthrough", 1968), Bacci, George Meek''s
+      "Spiricom", ending with Tesla and Crookes. Its author writes "I continue a series of articles-posts" on "Magical Technologies";
+      the 2021 "Magical technologies - part one" opens "I begin a series". Part one tells of the Taraz TV tower, compares
+      the anti-ballistic "defence towers" of the film "Inhabited Island" to TV towers, and says a "magical technology" of
+      broadcasting states to people is in the hands of others, whose aim, it says, is to suppress and control people; it also
+      presents I.V. Smirnov''s "psychoecology".'
     status: stated
     external: 'no'
     say_en: Two 2020-2021 essays survey fringe "technologies" (electronic voices, towers said to influence people's states);
@@ -512,67 +626,91 @@ statements:
       людей); это только архив.
   qualifiers:
     as_of: '2020-11-03'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: school-essays-magic-worldview-2020-2023.evp-2020@2026-11-21
+    supersedes: school-essays-magic-worldview-2020-2023.evp-2020@2020-11-03
   measurement: {}
   evidence:
     source:
       source_id: s-d8450186c830778747159db4fabb2237e81576428516afa6d500724c192b4eef
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-fb403d030a40f50a65d0b78134788937be0f603ff8c1873f2c95b99b977c0127
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-    - source_id: s-67b7860ba5a582438f592c00f7174f942daad0024987853ea96551fc686954aa
+    - source_id: s-2a73e4aff7e7ac22623872022d9330fb9ed832bd04db34453047c3f538f72331
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-b22b6c39f9be4fbe2edf18e1f157e5fcd07dbb9669f0cf8846e8c57d13a3f66c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-b74665394361da9889484753a0339013a087fe836a61df131a7ef00c322be503
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-5740a81ff4a8e967284969fd0cbdca6eded27e34e849dcb53d299bbd2a3c1594
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-d7f6b68bf5bc253a75d5eea3e091362a741d9a27cee37ab034a60d2696d5c22c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-edde7480eac58d431dfe0b0f93889a31d7348dc2c6b5bece03ceb9884b75abc8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-560d02d0f818ca8da9d1782ae685f7bbe689277de91de31da6ddf2a119918624
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-87ee460e70cd8cf4f3a518dadc402c6983c5d452384a2e6e5096542714494cdb
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-5f45ddc56f1533fbc1f6f9afbb8ab1f43f79b47f161f630293b52760faf426f0
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-56e3da5d7e046d93b0d27560f283f62c7eefd964012c32357f7f05fb9b80275b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ee051f489c5d57d25f24f9d7a10fa5b56c1c4a07b859fd736cc7753948f8b1d0
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -582,13 +720,17 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:20 -> content.en.md:19 New version 2026-12-21 (round 4
       narrowing): "first of a series" replaced by the author''s "I continue a series" (part one: "I begin a series"); the
       TV-tower argument restated as the text has it and re-pointed to part one RU :71/:121/:125 (old also :249, Stalin/Hitler/Gurdjieff,
-      unrelated, dropped). Review fixes (PR #89): Bacci restored (EVP essay :88); part-one :125 added to the claim.'
+      unrelated, dropped). Review fixes (PR #89): Bacci restored (EVP essay :88); part-one :125 added to the claim. New version
+      2026-12-25: Length 428 -> 427 lines (English text, dated; one line went in the hub''s text clean-up of 2026-12-19);
+      pointer for Meek and "Spiricom" :124 -> :122; pointers added for the ending (:425), the date (metadata.yaml:8) and the
+      Taraz TV tower (part one :49). Also: Reference added for the year of "Magical technologies - part one" (metadata.yaml:8,
+      published 2021-09-16).'
 - id: school-essays-magic-worldview-2020-2023.caste-series-2020
-  revision: 2ba6aa1fb5dcf1b43ca09b204b81d88ac6034d126f6e6fd88e753cd6d4428234
+  revision: adcc2ed1fcbd668223e72af1401c8fda0a08c535ba0211d7cb530a49e15ece97
   order:
   - id
   - claim
@@ -604,54 +746,85 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Four 2020 texts set out the "caste" doctrine: three castes of people (workers, merchants, warriors) and a fourth
       of magi, each tied to the position of the assembly point at a chakra and, the texts claim, to physical differences in
       brain structure; a higher-caste person is said to "lose energy" when communicating with a lower one. A paid "Know your
-      caste" service is described, done extrasensorily or with a tarot spread.'
+      caste" service is described, done by two duplicating methods together, extrasensorily and with a tarot spread.'
     status: stated
     external: 'no'
     say_en: The caste doctrine of the 2020 essays ranks people and must not appear in any campaign.
     say_ru: Доктрина каст из эссе 2020 года ранжирует людей и не должна появляться ни в одной кампании.
   qualifiers:
     as_of: '2020-11-03'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-essays-magic-worldview-2020-2023.caste-series-2020@2020-11-03
   measurement: {}
   evidence:
     source:
       source_id: s-797754dbdc0ba4f29a3fd2159d0cb06a8e3504c068be0c495378f2e4c152d316
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-9c0638a26575be71649984c30dcd9f206ce0d6e375f08ff0e06bd88eb522413a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ef39b96bbd0dbc6aec5486eca364fbcde2d09dc53427cc93e73dd1a84f51b9c2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
     - source_id: s-8789edd53ee94d73e30b60c963e427c8b5db32fbe5655a5223ce15b249b43614
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7e58e895625ae47a7f19c9783c08420003905233f8f92887a7094efcaba91c45
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-dce53776221028a327db0c1741556ecc995ade83684455603adf5cfd5db00059
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f3a8b5aad8fcce5bad2b31b5a36d4ab21e95950da4ff86d0a532494f00490e46
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-a8e4af23c5076199549830cb10e1716843b9065dd7576fff4b4bfbb8b62009c8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
-    - source_id: s-170718de0616f50915510ddaf7d3c0f4105f585a8f7335d781b8ba50b0eadd27
+    - source_id: s-6a429e06901b6028f577ab860b5cac688fd104eeb6c420e1e287c64f7f7dc8d0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-ec2b1714f5a04725988b8e145b40c2401676ce6d854aeed1db24c9f44d46e42e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -661,9 +834,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Extrasensorily or with a tarot spread" was corrected to both methods together, as the
+      service text says; the brain-structure pointer :85 -> :77, and lines were added for the fourth caste, the chakra link,
+      the tarot method and the payment.'
 - id: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact
-  revision: 4eb65da2a439c2ca5e458729741ad172b50c45a7685213e4fc719ca28f3e61ca
+  revision: 2b9de7a91e1d3a844a61b4065906aac39bc26394b644e79f20c9a9a833e9a9a3
   order:
   - id
   - claim
@@ -678,43 +854,45 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: '"Know your caste" says the tarot deck is an artifact: each card "has a fine-material structure linked by one part
       of its range to one of the system channels of Gaia and by the other to the physical object itself", so that the reader
       working with the deck gains access to the collective unconscious.'
     status: proven
     external: caveat
-    say_en: The school’s essay describes each tarot card as having a subtle structure that links the physical card to one
-      of the “system channels of Gaia”.
-    say_ru: В эссе школы говорится, что у каждой карты таро есть тонкоматериальная структура, которая связывает физическую
-      карту с одним из «системных каналов Геи».
+    say_en: The Arcanum12th school’s essay “Know Your Caste” says that each tarot card has a subtle structure that links the
+      physical card to one of the “system channels of Gaia”.
+    say_ru: В эссе школы Arcanum12th «Знай свою Касту» говорится, что у каждой карты таро есть тонкоматериальная структура,
+      которая связывает физическую карту с одним из «системных каналов Геи».
   qualifiers:
     as_of: '2020-11-03'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact@2020-11-03
   measurement: {}
   evidence:
     source:
       source_id: s-6a429e06901b6028f577ab860b5cac688fd104eeb6c420e1e287c64f7f7dc8d0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-f1e4e1116857d8ceaaadb8e03d5a83b2f04ad9280d31c55a411d42ff4f77687d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_* now name the essay and the Arcanum12th school; the claim is unchanged.'
 - id: school-essays-magic-worldview-2020-2023.covid-essay-2020
   revision: cc678e746b479565f1544feeb9b91b2ea045b5a3b4a3f71dce119c473952ab1a
   order:
@@ -779,7 +957,7 @@ statements:
     note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:132 -> content.en.md:131 New version 2026-12-21 (round
       4 narrowing): quote corrected to "reacted much faster than usual"; say marks the effects as attributed by the author.'
 - id: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
-  revision: e5d928410f087e85c7c37d5697dd686760fed0d7a7b8ca046bc2858446ed6d2d
+  revision: a12ef8002a0f7df66fb1b2710a69a01dfd137af3c3163b705824938d16d84017
   order:
   - id
   - claim
@@ -795,53 +973,67 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: '"The seductive mummy" (2020-10-10) presents mummification as "consciousness preservation" and cites a withdrawn
-      Russian paper on reincarnation experiments; "I see you" (2020-12-03) explains "vision" as seeing the energetic side
-      of the world once the assembly point is fixed above Anahata, with origin stories of lost civilisations (Mu, Atlanteans).'
+    claim: '"The seductive mummy" (2020-10-10) presents mummification as "consciousness preservation" and cites a Russian
+      paper on reincarnation experiments which, the essay says, had been withdrawn from the Scientific Electronic Library
+      for retraction; "I see you" (2020-12-03) explains "vision" as seeing the energetic side of the world once the assembly
+      point is fixed above Anahata, with origin stories of lost civilisations (Mu, Atlanteans).'
     status: stated
     external: 'no'
     say_en: Two 2020 essays on reincarnation and "vision" are mythology of the school era.
     say_ru: Два эссе 2020 года о реинкарнации и «видении» - мифология школьной эпохи.
   qualifiers:
     as_of: '2020-12-03'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays@2020-12-03
   measurement: {}
   evidence:
     source:
       source_id: s-0cafad4893d8821b47030cccb563f11b0738a341f9488ada23cd5d8367bb358a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-c07ec27aced54bab1951e2f8e06bd8a1e684fc50091fe49feb7cf1e37d74a086
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
     - source_id: s-91f5cd00897471326dd6a39671c0d68a5039f6dc68cd44ec64ad3077fb042bf7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-3fa4e3f9636e885b306b0e8ef8fc500d042f53af680cc3e0312bd5cf00cca432
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-1ee4afe53d0a344522d69202fb12e543182d22e6d13731d3d2eb4c095d09c590
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-811b6cdcea5dff701e1740df0f099c68b4fd3cfcbe8332941cff856c4a66c627
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c6314f1a5d6806c2d7c661dcd1c6a2c1cff01e8e9208a5d9ccd37b6405bede46
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -851,9 +1043,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The withdrawal of the paper is now attributed to the essay, because the library record
+      is closed to unregistered users (checked 2026-12-25); pointers were added for the subject of the paper (:44) and for
+      Atlantis (:161).'
 - id: school-essays-magic-worldview-2020-2023.memoir-pieces
-  revision: 9d41f1ef325d5d61c9fff654a9f4cbc1366365dcbfc43471a00c857f923cf153
+  revision: 4e88ea80263ed4f0ff954fd97918ba2c9c49079794c234c514d0890d2bc3284c
   order:
   - id
   - claim
@@ -868,21 +1063,22 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Memoir texts: "When everything fell into place" (2021-05-04, RU) tells how one night of reading a translation
-      of Castaneda''s "The Art of Dreaming" changed the author''s understanding and started group experiments; "Hard in learning,
-      easy in space" (2023-06-30, RU, 3 long lines) is an unfinished memoir of moving to Baikonur; "The path to the spirit,
-      or the warrior''s way" (2022-08-07) mentions work on a comic script from the author''s life; "Why am I so complicated"
-      (2020-09-18) defends long, dense writing.'
+      of Castaneda''s "The Art of Dreaming" changed the author''s understanding, and then describes later experiments in a
+      group in Baikonur; "Hard in learning, easy in space" (2023-06-30, RU, one long paragraph) is an unfinished memoir of
+      moving from Baikonur to Kaliningrad; "The path to the spirit, or the warrior''s way" (2022-08-07) mentions work on a
+      comic script from the author''s life; "Why am I so complicated" (2020-09-18) defends long, dense writing.'
     status: proven
     external: caveat
-    say_en: The founder recalls that one night of reading Castaneda's "The Art of Dreaming" brought a new understanding and
-      started group experiments.
-    say_ru: Основатель вспоминает, что ночь за чтением «Искусства сновидения» Кастанеды дала новое понимание и положила начало
-      групповым опытам.
+    say_en: The founder recalls that one night of reading Castaneda's "The Art of Dreaming" brought a new understanding; experiments
+      in a group in Baikonur came later.
+    say_ru: Основатель вспоминает, что ночь за чтением «Искусства сновидения» Кастанеды дала новое понимание; опыты в группе
+      в Байконуре были позже.
   qualifiers:
     as_of: '2023-06-30'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: school-essays-magic-worldview-2020-2023.memoir-pieces@2023-06-30
@@ -891,42 +1087,63 @@ statements:
     source:
       source_id: s-db68cfe3e5ce53fda1951e454b98de696f4aa722fe4f3be231b70b6c9b6ec507
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-69c9574a8a89af6848af818f20cdb4121af9ca8f689736b9640fdc5c6b404563
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7d0459c9e8ff8e6d02606ac5799edae9e0da7f995dc4a2c8c4c83d07cede9148
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f22b910d73ea738c70330043f613becb0e49dd073813a6c3fa2eea87930b271a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-9caac0ed6c302fa51b7a70d0d0ed79c8744c4f5d4e4bc6b7cee6d46ae19af0f5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-74631bf723e3ae84f575e9561baad67faa9c5c32fc51286de3d78544c39d4c7c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-d284b21043925c0daca9553177b430e775fb26b076e49b2670554977db779157
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a93cd333215a551be254ae1e43e21edc91d62efe3d9c113f06d8c656b0f880c6
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The move was corrected from "to Baikonur" to "from Baikonur to Kaliningrad", the claim
+      that the night of reading started the group experiments was removed (the text places them later and does not link them),
+      and "3 long lines" became "one long paragraph".'
 - id: school-essays-magic-worldview-2020-2023.service-and-donation-texts
-  revision: 605153a373dcfa7d0926247b4234d37afc7c6cf38cc34db2d1a64410396e704f
+  revision: 007d9182ecd80ef695ccbddd940031e60c1e3630f62605140a73ff35c858ee52
   order:
   - id
   - claim
@@ -941,46 +1158,84 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'Three texts are service or payment pages: "Liberate yourself" (2021-01-22, a paid service for removing attachment
-      to another person), "Philosophy and the secret meaning - donation" (2021-01-08, with payment methods), and "You have
-      the right" (2020-11-03, about the copyright registration of the tarot book and course). Prices and payment details are
-      not recorded here.'
+    claim: 'Two texts are service or payment pages: "Liberate yourself" (2021-01-22, a paid service for removing attachment
+      to another person) and "Philosophy and the secret meaning - donation" (2021-01-08, with payment methods). A third text,
+      "You have the right" (2020-11-03), is about the copyright registration of the tarot book and course. Prices and payment
+      details are not recorded here.'
     status: proven
     external: 'no'
-    say_en: Some 2020-2021 hub texts are paid-service and donation pages of the founder's former practice.
-    say_ru: Часть текстов хаба 2020-2021 годов - страницы платных услуг и пожертвований прежней практики основателя.
+    say_en: 'Two texts of the Arcanum12th Documents Hub, both of January 2021, are service or payment pages: one describes
+      a paid service, the other explains donations and lists ways to donate.'
+    say_ru: 'Два текста хаба документов Arcanum12th, оба за январь 2021 года, — страницы услуги или оплаты: один описывает
+      платную услугу, другой объясняет пожертвования и перечисляет способы их внести.'
   qualifiers:
     as_of: '2021-01-22'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: school-essays-magic-worldview-2020-2023.service-and-donation-texts@2021-01-22
   measurement: {}
   evidence:
     source:
       source_id: s-b48ceb2d32252efd3db567eb5d27dc1130cea160789f998c5a5b77b027b9f2d9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-3a87b9b29790461fc4a9f065dc9512eec6bd39f0a25393978ae939b196dd821d
+    - source_id: s-24d4241a2be9ef13452dbc0e4fa422f098ede9255826767c5a6af9d831035b70
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-aa7e088e5b364659ecde8b776ae040438eea3a727c80b281fe0d896865fd9591
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3e842ec9ed18e3758155a14e620d35efafdd100aba27aa9bcb2b5d2f33db995c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-6d9c4b75b615f7eec2f8463116b35ce7c70914fb793adb4b15f696a18d935a91
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-4b046393be2c5ea788ec17bcc004f5b5ed53c335384d4e4ff6e6b57838b3c370
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7abfb82dae07bbdca95b21791570bed8294a64117763f0cce4473b6aad3d38fb
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-7c8c7474ff0367f29ef19c2cbcdbdd859c52045cd7eac63c1265c5d298493df2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
-checksum: 92de82e22b54fbfac2ec9d06068440c565ec019ba504dea25d429ece49a40bfd
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Three texts are service or payment pages" was corrected to two, because "You have the
+      right" only tells about copyright certificates; the donation pointer :9 -> :84 (payment methods), and :29 was added
+      for the paid service. Also: The say lines no longer speak of "the founder''s former practice", because the cited texts
+      do not say that any practice has ended; references were added for the three dates (metadata.yaml:8 of each text) and
+      for the tarot book and course (you-have-the-right/content.ru.md:11).'
+checksum: 878f54df42429735a56e3a4bf6a00101c039e3e14adc027a639315e9545b9d01

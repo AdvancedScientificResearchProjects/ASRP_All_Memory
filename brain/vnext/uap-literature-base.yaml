@@ -9,22 +9,45 @@ metadata:
   visibility: public
 sources:
   s-a09b3c0550dbefa06081a88f2ffde8cd00931322cbb9a14a1093ad3f90dd808f: ext/ASRP_UAP_Reverse_Engineering_Study/references/README.md:38
-  s-d1b44fa92561731ff23edd42aef2f2ae2eadb946caf750762b1401eec53a6caf: ext/ASRP_UAP_Reverse_Engineering_Study/references/sources.json:1
+  s-8858aaa4bcae2d6aab26090ce4c1138b13a82a025304a62e7dda6186ab5baa98: ext/ASRP_UAP_Reverse_Engineering_Study/references/sources.json:631
+  s-176acdeaf80c6e9b543340e3d6b82938afa5f092f6197a6d0573ba17e8c82ad0: ext/ASRP_UAP_Reverse_Engineering_Study/references/sources.json:669
+  s-c00ad3ee4d707634ff5a287365f3141a64eae5d314e3e9ad91e5870fb0e81ba3: ext/ASRP_UAP_Reverse_Engineering_Study/references/sources.json:864
+  s-4b41fbfcb8defcd5802fde9426c79110cabf6a094d33c0632483fe16d071ad62: ext/ASRP_UAP_Reverse_Engineering_Study/references/sources.json:1374
+  s-b3607f254bd9ddcf52381cc6af6705f33e5f5163a5976066dfc07704e71f1e9a: ext/ASRP_UAP_Reverse_Engineering_Study/references/sources.json:2021
+  s-b1bb06962383adcc38087e567603127275607ff0a1e5085758334225e4020973: ext/ASRP_UAP_Reverse_Engineering_Study/references/sources.json:2103
+  s-2647067a87b330411c882655015f0044a799f256dbc32db184cbe43722c66354: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/ohrstrom2016.md:8
+  s-16d1872f1d46608c01275d298dfe6f6b2f25494ab3b591a9b2547efa16f2f0b8: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/ohrstrom2016.md:20
+  s-2fe7ca40138a6577f2092d936a2be5af7cd8a596302e24592aebe455bf9495fb: ext/ASRP_UAP_Reverse_Engineering_Study/references/sources.json:620
   s-e28830ff0d07dc1909dc41601dfde4b42696d996fb8560824901e9933d683bd8: ext/ASRP_UAP_Reverse_Engineering_Study/references/README.md:54
+  s-2dfa4655b70fcf16ef1e6b766556c06ff67097f5ed2224cc8b4ce919063e55ef: ext/ASRP_UAP_Reverse_Engineering_Study/references/README.md:48
+  s-e72c17bbb45d2f6609628bfaf2b81de008169372ebab1c473d45ce969b5f79f7: ext/ASRP_UAP_Reverse_Engineering_Study/references/README.md:52
   s-9a990ab587e92eb9af0d2b4ebf0d4b5afcd9d0055fcec8b3ad6746349e9ce4a0: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nubase2020.md:17
   s-1ba943292706857a0145139ce0c38b0a3f801a62abb9b42e16fb62fd92e8b0cd: https://doi.org/10.1088/1674-1137/abddae
   s-d87ea6a3203e9c15ec39d96420790ddb1644560d6ce39157003689bece9ec668: ext/ASRP_UAP_Reverse_Engineering_Study/dubna-element-115-analysis/analysis/MASTER_claims.md:65
   s-6d632e6260bdfeb732d8de79571c5d6fb4f7b4ef4d86a89556ab5fac2a72c0cf: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nubase2020.md:18
+  s-e9b844fa961bd6281f4141edf196caa6169ecace6d177211af34fb167d93282e: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nubase2020.md:32
+  s-c847af5d4fc02d2d4dd972b303488583c697e2b5bb1c6ddfa1f0c685472e046b: https://www-nds.iaea.org/amdc/ame2020/nubase_4.mas20.txt
   s-4261cda21d32da9a8636f4c565320efe1202dc449816ea48ab61b98efd429b08: ext/ASRP_UAP_Reverse_Engineering_Study/dubna-element-115-analysis/analysis/MASTER_claims.md:44
   s-828c12dcc979cae9bfa8d0a6bcfe0bdd6500dc4d35e2e1bd7223da16a8d2b287: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/iupac2015.md:14
   s-c019ae2e67a714bf529c421e33b6bc9903f86885645738992bf5fce9bed243c0: https://iupac.org/discovery-and-assignment-of-elements-with-atomic-numbers-113-115-117-and-118/
   s-006ff267ba615d6a66cae265648dd1dd2c7309f6572fb40da5b88ad20c1c66b6: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/karol2016.md:25
   s-26cca7274309ca2c6fe22de4c2c81d5430cab2f2cc07a9512d154edc81474744: ext/ASRP_UAP_Reverse_Engineering_Study/dubna-element-115-analysis/analysis/jinr-facts-and-history.md:93
+  s-a16d9eb237d93f0ca6cc9103ac5085105495e87663d903d0820feaabdba8b8ac: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/karol2016.md:8
+  s-e04a8932f25a9cee87909523d1d67222c9eb59b7dbe95206c5677016b5d26535: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/karol2016.md:16
+  s-3a7de14f064e2926f7f0a83ff341bff197ffc7a1aa6266a0a6a36f95a0033ecf: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/karol2016.md:27
   s-5fabb701394bd81d10b528ce7b6127c421c77030c6323e071c15579eccad52e3: ext/ASRP_UAP_Reverse_Engineering_Study/dubna-element-115-analysis/analysis/lazar-dubna-connection.md:55
-  s-f892c1ecc321b67f2e732914bd32debfc2f267b052ed8c1e8af37eaffb09d926: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/giuliani2019.md:26
-  s-c5b18c85054ca6ff19f9e9e2e1a27805fba0bdae03bc831f8cf2b519debbdd8d: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/szydagis2025.md:27
-  s-9ae52ed04d4731686a7e2b0b825ebabd978df3bbb2d14c2e54ce361bea985f17: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/powell2022.md:28
+  s-76305254d58d293ad8e887834aacc71cdf95148b893f8e252bf508e4dfa52f4c: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/giuliani2019.md:14
+  s-963cf3ad500d7be449fdda441e343cbd93f99259a9b1f605e911fb202284e3bc: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/giuliani2019.md:28
+  s-dce995e8ca503ac7ac2e9f337cbf3d6fd8d7c4adcf49674d036df59c08989361: ext/ASRP_UAP_Reverse_Engineering_Study/dubna-element-115-analysis/analysis/lazar-dubna-connection.md:44
+  s-f3b5233af4201064a7038bbc4a3d02b295bb9ba1f5e9c6a1a1005d3457e6091c: ext/ASRP_UAP_Reverse_Engineering_Study/dubna-element-115-analysis/analysis/lazar-dubna-connection.md:45
+  s-3fc7632aa970e557092c0d589a8504320af51e12600fd37f757733035898ddd6: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/szydagis2025.md:29
+  s-747e9382a7f0c703999ba05f90b76c1065d11844b42fcb3f7dea31e39c550c08: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/powell2022.md:30
+  s-6efd13ed371919d6c99ec07fa380eb2ed5cef7db437434d538a4af8cec9f9bbb: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/lomas2025.md:26
+  s-6551b7e27a9bfe775142d6b4024a1f76db249a16606928841301181454ad91cd: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/vallee2025.md:25
+  s-c6eec601534d7d100e9e89934cc3fa2b339567f518335068b291b55693033d4c: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/grosvenor2025.md:26
+  s-0a31a0974bd45d31c2539edcacba963675a0ba47a27d3f7072d78fd844edb059: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/medina2023.md:27
   s-fbc76d12001081330c7106398c35f89fa6b234273afc041f8bbbf77340e43454: ext/ASRP_UAP_Reverse_Engineering_Study/uap-scientific-publications/sources/szydagis-uapx-2025.md:15
+  s-1a40a21926611874e9737818281ff643cf6b10e4a19cf42b506f8361c1ed5232: ext/ASRP_UAP_Reverse_Engineering_Study/uap-scientific-publications/sources/szydagis-uapx-2025.md:18
   s-5e575689cabdfb50b5d5631c17db8688e24db421620ea91e8c54b64b5eb21638: ext/ASRP_UAP_Reverse_Engineering_Study/uap-scientific-publications/sources/powell-2022-ubatuba-isotope.md:39
   s-107dd338fda568134ce10a54c0f19d4be144c8e8af82d7c90317673fc27a387a: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nasa2023.md:16
   s-8fe336e59be29e30208085c90067c1fc790146d8f402835a23231bace5701675: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nasa2023.md:14
@@ -33,15 +56,22 @@ sources:
   s-1c57e88bc184e2c1d7de85ba9715f1314a6e4150b7a318b0d872c25bda2aec7b: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/odni2022.md:14
   s-07234368ea1bddc878598ad536fd860ad64827d0e6e74fa7d177912fa1ca0084: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/odni2022.md:15
   s-0774ceebd096f18795177bd19979a91915d6f355d7e6fcbed792ac4a60b96a52: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/powell2022.md:15
+  s-2785586f32d7ace9fa0be4d01ac0b592eef236fe6475d8a976ddb43858c01977: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/powell2022.md:10
+  s-0d3988226f91adeae20fecd81daf2adc2202347cb7f34bb8098f586d61b3c8b3: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/powell2022.md:16
   s-dbe62c16e812b2db2e02b27f27334d0b475ac8143fa684db47e2d7e75e66570a: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/powell2022.md:17
   s-a2623b87945c2802c13ade15cbf90a75fd729af903db01d4d45fdaaa2a6970d4: https://doi.org/10.31275/20222415
+  s-f38e083080436853c50b43a6018a498a5878540ce3b4e408e03b3d5a395eff10: https://journalofscientificexploration.org/index.php/jse/article/download/2415/1565
   s-373d584275cd3351ee519683729c8036f99c0a842e6f51deea0fe946a6bcc403: ext/ASRP_UAP_Reverse_Engineering_Study/uap-scientific-publications/analysis/government-reports-uap.md:61
-  s-ea319833637ac143bb16a29d08a3818352224c4c795d8ddc14a551368580b8f4: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/aaro2024.md:25
+  s-4abaeccac8382a726c3c2d3d558c69b5e2542fb7cf0abde1dc35f43df9fe8455: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/aaro2024.md:5
+  s-89453508fd3009d7ce3876d7059d42ce7169d9ffd52aa2a86d1731511f51f9c3: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/aaro2024.md:8
+  s-0fff588c89db7c07b67e95ca31c8f78185197bd7d7cb7874122c8d29c94c71a9: ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/aaro2024.md:27
+  s-5d5608ff9d7a506925aaae8b3df8deeba4e6d9ed4f6903d009c03ee53fc81d03: https://upload.wikimedia.org/wikipedia/commons/1/11/AARO_Historical_Record_Report_Volume_1_2024.pdf
   s-9fadba75d626ec1768bb891d0c9a86f28117b66ac794ab8f9a33e4ef3252e1bd: ext/ASRP_UAP_Reverse_Engineering_Study/graph/REFERENCES-LAYER.md:31
   s-b41f6568942e921a399db990903ac29a1d96e5ca281b1a794ef6e8363419473f: ext/ASRP_UAP_Reverse_Engineering_Study/graph/REFERENCES-LAYER.md:54
+  s-4c51d3722fb7f4c7f85ba377293ae2f4593de340e013c1e69e1f8e893e6485cc: ext/ASRP_UAP_Reverse_Engineering_Study/graph/REFERENCES-LAYER.md:11
 statements:
 - id: uap-literature-base.verdict-totals
-  revision: ee736cb9d75c6f2de759763298e518e12abf326baef4154917e4b0f6f13c984d
+  revision: 7a1cee82aeef862b4a7a41b1d9b29013fea5dc2798f2e5918df5e5704e84e1e9
   order:
   - id
   - claim
@@ -59,8 +89,11 @@ statements:
   - note
   - verified_by
   assertion:
-    claim: 'Each outside source that an ASRP text cites was compared with that text. Totals in the base README: 15 matches,
-      2 overstated, 8 misreported, 3 not checked, 8 context sources that no ASRP text cites. The record file sources.json
+    claim: 'The literature base of the UAP study compares outside sources with the ASRP texts that cite them. Totals in the
+      base README on 20 November 2026: 15 matches, 2 overstated, 8 misreported, 3 not checked, 8 context sources (labelled
+      as cited by no ASRP text). Seven outside sources with a cited_in entry in the record file sources.json carry no verdict
+      in their own records; for one of them, the IUPAC news release on the names approved on 28 November 2016 (page published
+      on 30 November 2016), the comparison is written in the reading note of another source (Öhrström 2016). The same file
       carries the verdict "not checked (no full text)" on 5 records, against 3 in the README; two of the five have no reading
       note.'
     status: proven
@@ -70,7 +103,7 @@ statements:
       неверно.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
     supersedes: uap-literature-base.verdict-totals@2026-11-20
@@ -79,16 +112,64 @@ statements:
     source:
       source_id: s-a09b3c0550dbefa06081a88f2ffde8cd00931322cbb9a14a1093ad3f90dd808f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-d1b44fa92561731ff23edd42aef2f2ae2eadb946caf750762b1401eec53a6caf
+    - source_id: s-8858aaa4bcae2d6aab26090ce4c1138b13a82a025304a62e7dda6186ab5baa98
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-176acdeaf80c6e9b543340e3d6b82938afa5f092f6197a6d0573ba17e8c82ad0
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c00ad3ee4d707634ff5a287365f3141a64eae5d314e3e9ad91e5870fb0e81ba3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4b41fbfcb8defcd5802fde9426c79110cabf6a094d33c0632483fe16d071ad62
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b3607f254bd9ddcf52381cc6af6705f33e5f5163a5976066dfc07704e71f1e9a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b1bb06962383adcc38087e567603127275607ff0a1e5085758334225e4020973
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2647067a87b330411c882655015f0044a799f256dbc32db184cbe43722c66354
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-16d1872f1d46608c01275d298dfe6f6b2f25494ab3b591a9b2547efa16f2f0b8
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-2fe7ca40138a6577f2092d936a2be5af7cd8a596302e24592aebe455bf9495fb
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -96,10 +177,14 @@ statements:
   extensions:
     basis: ASRP document
     note: 'New version 2026-12-24: the stated reason for the difference is not in the source; the two counts are given side
-      by side.'
-    verified_by: agent:fullcheck-2026-12-24
+      by side. New version 2026-12-25: "Each outside source ... was compared" removed: seven cited outside sources have verdict
+      null in sources.json; pointer sources.json:1 → the lines of the verdicts (631 as an example of null; 669, 864, 1374,
+      2021, 2103 for the five not checked). Also: 28 November 2016 is the date on which IUPAC approved the names; the page
+      of the news release was published on 30 November 2016 (sources.json:620, added). The venue field of the same record
+      gives 28 November as the date of the release.'
+    verified_by: agent:relready-2026-12-25
 - id: uap-literature-base.moscovium-half-lives
-  revision: 2052b0fdda69cb415e016c4debbb73944f03d178b322cc7e65c38be9734343c7
+  revision: f95bf5f76af1db7341af80228aa0ee12c435851ce6aacbd6a3877fa0a5c1001b
   order:
   - id
   - claim
@@ -114,16 +199,20 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: Five isotopes of element 115 (moscovium) are known, 286Mc to 290Mc; their measured half-lives run from 20 ms (286Mc,
-      2022) to about 0.65 s (290Mc, ENSDF; 0.84 s in NUBASE2020). No stable isotope has been observed.
+      2022) to about 0.65 s (+0.49, -0.20) (290Mc, ENSDF; 0.84 ± 0.36 s in NUBASE2020). No stable isotope has been observed.
     status: proven
     external: caveat
-    say_en: The five known moscovium isotopes have measured half-lives below one second. No stable isotope has been observed.
-    say_ru: Измеренные периоды полураспада пяти известных изотопов московия меньше секунды. Стабильный изотоп не наблюдался.
+    say_en: The measured half-lives of the five known moscovium isotopes are below one second (central values; for the longest-lived,
+      290Mc, the uncertainty range extends above one second). No stable isotope has been observed.
+    say_ru: Измеренные периоды полураспада пяти известных изотопов московия меньше секунды (центральные значения; у самого
+      долгоживущего, 290Mc, интервал погрешности заходит за одну секунду). Стабильный изотоп не наблюдался.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
     supersedes: uap-literature-base.moscovium-half-lives@2026-11-20
@@ -132,30 +221,45 @@ statements:
     source:
       source_id: s-e28830ff0d07dc1909dc41601dfde4b42696d996fb8560824901e9933d683bd8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-2dfa4655b70fcf16ef1e6b766556c06ff67097f5ed2224cc8b4ce919063e55ef
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e72c17bbb45d2f6609628bfaf2b81de008169372ebab1c473d45ce969b5f79f7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
     - source_id: s-9a990ab587e92eb9af0d2b4ebf0d4b5afcd9d0055fcec8b3ad6746349e9ce4a0
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-1ba943292706857a0145139ce0c38b0a3f801a62abb9b42e16fb62fd92e8b0cd
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     basis: full text (NUBASE2020 evaluation table) and abstract (Phys. Rev. C 106, 064306)
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The uncertainties of the 290Mc values are added, because the interval reaches above one
+      second (0.65 +0.49 −0.20 s; 0.84 ± 0.36 s); table lines README.md:48 and :52 are added as references.'
 - id: uap-literature-base.half-life-range-sentence
-  revision: d78e09ac2326dff0420757bb02007f7454462984dca05f4cdc97a099741a21ad
+  revision: e8c1ad17e251d36a25b68911d4d814e19565b939574725ff302958c79707c0a0
   order:
   - id
   - claim
@@ -170,18 +274,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: 'The study text says: "no isotope in the 113-118 range exceeds ~1 s." The NUBASE2020 table gives 286Nh about 12
-      s (recommended 9.5 s) and 289Fl about 2.1 s, so the sentence is wrong for the range; it holds for element 115 only.'
+    claim: 'The study text says: "no isotope in the 113–118 range exceeds ~1 s." The NUBASE2020 table gives 286Nh (element
+      113) about 12 s (9.5 s before symmetrizing) and 289Fl (element 114) about 2.1 s, so the sentence is wrong for the range:
+      it fails for elements 113 and 114. For element 115 every measured isotope in the table is below about 1 s.'
     status: refuted
     external: caveat
-    say_en: The roughly one-second half-life ceiling applies to known isotopes of element 115 but fails across 113–118. The
-      listed half-life for ²⁸⁹Fl is about 2.1 s.
-    say_ru: 'Предел периода полураспада около 1 с верен для известных изотопов элемента 115, но не для всего диапазона 113–118:
-      для ²⁸⁹Fl указано около 2,1 с.'
+    say_en: 'The study''s sentence that no isotope of elements 113–118 lives longer than about one second is wrong: the NUBASE2020
+      table gives a half-life of about 12 s for ²⁸⁶Nh (element 113) and about 2.1 s for ²⁸⁹Fl (element 114). For element 115
+      itself, every measured isotope in that table has a half-life below about one second.'
+    say_ru: 'Фраза исследования о том, что ни один изотоп элементов 113–118 не живёт дольше примерно одной секунды, неверна:
+      в таблице NUBASE2020 период полураспада ²⁸⁶Nh (элемент 113) — около 12 с, ²⁸⁹Fl (элемент 114) — около 2,1 с. У самого
+      элемента 115 период полураспада всех измеренных изотопов в этой таблице меньше примерно одной секунды.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
     supersedes: uap-literature-base.half-life-range-sentence@2026-11-20
@@ -190,24 +299,40 @@ statements:
     source:
       source_id: s-d87ea6a3203e9c15ec39d96420790ddb1644560d6ce39157003689bece9ec668
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-6d632e6260bdfeb732d8de79571c5d6fb4f7b4ef4d86a89556ab5fac2a72c0cf
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e9b844fa961bd6281f4141edf196caa6169ecace6d177211af34fb167d93282e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c847af5d4fc02d2d4dd972b303488583c697e2b5bb1c6ddfa1f0c685472e046b
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     basis: full text (NUBASE2020 table pp. 030001-178 and -179)
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "It holds for element 115 only" removed: in NUBASE2020 all measured values for elements
+      116-118 are below 1 s too, the sentence fails for elements 113 and 114; the say lines name the sentence and the table;
+      references to the note :32 and to the NUBASE2020 table added.'
 - id: uap-literature-base.iupac-credit-sentence
-  revision: 3d16182765488c6e544c876ef626da43df7da23c2729da4fd27a5192e25139c1
+  revision: 00c4cc9c6bb96ff3dbbc9d7e761b53886dfebf9d86b60b09622ed2a34e0792f6
   order:
   - id
   - claim
@@ -222,49 +347,54 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: 'The study text says moscovium is "credited to JINR / JINR+LLNL". The IUPAC statement of 30 Dec 2015 names three
       institutions for element 115: JINR (Dubna), Lawrence Livermore National Laboratory and Oak Ridge National Laboratory.
-      Oak Ridge is missing from the study text.'
+      The study text leaves Oak Ridge out of the credit for element 115.'
     status: refuted
     external: caveat
     say_en: IUPAC recognised element 115 on 30 December 2015 and gave priority to JINR, LLNL and Oak Ridge National Laboratory.
     say_ru: ИЮПАК признал 115-й элемент 30 декабря 2015 года и отдал приоритет ОИЯИ, LLNL и Окриджской национальной лаборатории.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-literature-base.iupac-credit-sentence@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-4261cda21d32da9a8636f4c565320efe1202dc449816ea48ab61b98efd429b08
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-828c12dcc979cae9bfa8d0a6bcfe0bdd6500dc4d35e2e1bd7223da16a8d2b287
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-c019ae2e67a714bf529c421e33b6bc9903f86885645738992bf5fce9bed243c0
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     basis: full text (official IUPAC statement)
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "Oak Ridge is missing from the study text" narrowed to the credit for element 115: the
+      same line names Oak Ridge for element 117.'
 - id: uap-literature-base.gsi-cause-overstated
-  revision: cf760752c4ef0d6dffb75a8eff4761b611a15f8d2c07d4b6d4c5c6aef7d5eeee
+  revision: 2d0d7d58b2073b2d76c0965f2baebd29a19526c188e1568e4d9a09f059c06f31
   order:
   - id
   - claim
@@ -279,19 +409,23 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: The study text says IUPAC "accepted it following the August 2013 GSI Darmstadt / Lund University independent replication".
       The IUPAC report abstract and statement do not mention GSI or Lund; the order in time is right, the cause is not shown.
-      The body of the IUPAC report (Pure Appl. Chem. 88, 139) was not read because of a browser check.
+      The body of the IUPAC report (Pure Appl. Chem. 88, 139) had not been read as of 2026-11-20 because of a browser check.
     status: open
     external: 'no'
-    say_en: For element 115, the IUPAC abstract and statement did not attribute recognition to the GSI replication. The full
-      report was not checked.
-    say_ru: В аннотации и заявлении IUPAC по элементу 115 нет указания, что признание вызвано повторением в GSI. Полный текст
-      отчёта не проверен.
+    say_en: The UAP study writes that the International Union of Pure and Applied Chemistry (IUPAC) accepted element 115 following
+      its independent replication at GSI Darmstadt and Lund University. The abstract of the IUPAC report and the IUPAC statement
+      do not mention this replication; the full report had not been read as of 20 November 2026.
+    say_ru: Исследование UAP пишет, что Международный союз теоретической и прикладной химии (IUPAC) признал элемент 115 после
+      его независимого повторного получения в GSI (Дармштадт) и Лундском университете. Аннотация отчёта IUPAC и заявление
+      IUPAC об этом повторении не упоминают; полный текст отчёта на 20 ноября 2026 года не был прочитан.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
     supersedes: uap-literature-base.gsi-cause-overstated@2026-11-20
@@ -300,24 +434,47 @@ statements:
     source:
       source_id: s-006ff267ba615d6a66cae265648dd1dd2c7309f6572fb40da5b88ad20c1c66b6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-26cca7274309ca2c6fe22de4c2c81d5430cab2f2cc07a9512d154edc81474744
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a16d9eb237d93f0ca6cc9103ac5085105495e87663d903d0820feaabdba8b8ac
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e04a8932f25a9cee87909523d1d67222c9eb59b7dbe95206c5677016b5d26535
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3a7de14f064e2926f7f0a83ff341bff197ffc7a1aa6266a0a6a36f95a0033ecf
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     basis: abstract and official statement
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The sentence that the body of the IUPAC report was not read is now dated 2026-11-20: on
+      2026-12-25 an archived copy of the full report opened, see the owner entry. Also: The say lines now state what the UAP
+      study writes and what the two IUPAC texts do not mention, with the date kept for the unread full report. References
+      were added to the lines of the reading note that carry this; line 25 holds only the verdict word.'
 - id: uap-literature-base.non-trivial-prediction-sentence
-  revision: 64d0c962232559b7b122c17f45fc7847e91c008736b950eb3ac19c86d3ec5483
+  revision: 3189e3a5be78b780d6215b2de665bcb21b4f3ab80c825057b16148e6ede23f79
   order:
   - id
   - claim
@@ -332,44 +489,78 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The study text calls the 1989 element-115 claim "a non-trivial 1989 prediction". An island of long-lived superheavy
-      nuclei around Z = 114, N = 184 was in print from 1966 (Giuliani et al. 2019 review), so the novelty part is contradicted;
-      the new part of the 1989 claim, a stable isotope in weighable amounts, is contradicted by measurement.
+    claim: 'The study text calls Bob Lazar''s 1989 claim that element 115 is real "a non-trivial 1989 prediction". An island
+      of long-lived superheavy nuclei around Z = 114, N = 184 was in print from 1966 (Giuliani et al. 2019 review), so the
+      novelty part is contradicted; the new part of the 1989 claim, a stable isotope in weighable amounts, is not borne out
+      by measurement: according to the study text no stable isotope has been observed, the known isotopes have half-lives
+      from milliseconds to about a second, and only single atoms have been obtained.'
     status: refuted
     external: caveat
-    say_en: The 1989 claim repeated an expectation published since 1966; its stable-isotope part is contradicted by measurement.
-    say_ru: Заявление 1989 года повторяло ожидание, опубликованное с 1966 года; его часть о стабильном изотопе опровергнута
-      измерениями.
+    say_en: 'The ASRP study text calls Bob Lazar''s 1989 claim that element 115 is real "a non-trivial 1989 prediction". The
+      novelty does not hold: long-lived superheavy nuclei around element 114 had been predicted in print since 1966. The new
+      part of the claim, a stable isotope in weighable amounts, is not borne out by measurement: no stable isotope has been
+      observed, the known isotopes have half-lives from milliseconds to about a second, and only single atoms have been obtained.'
+    say_ru: 'Текст исследования ASRP называет заявление Боба Лазара 1989 года о том, что 115-й элемент реален, «нетривиальным
+      предсказанием 1989 года». Новизны здесь нет: долгоживущие сверхтяжёлые ядра в районе 114-го элемента предсказывали в
+      печати с 1966 года. Новая часть заявления, стабильный изотоп в весовых количествах, измерениями не подтверждается: стабильный
+      изотоп не наблюдался, периоды полураспада известных изотопов — от миллисекунд до примерно секунды, а получены только
+      единичные атомы.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-literature-base.non-trivial-prediction-sentence@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-5fabb701394bd81d10b528ce7b6127c421c77030c6323e071c15579eccad52e3
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-f892c1ecc321b67f2e732914bd32debfc2f267b052ed8c1e8af37eaffb09d926
+    - source_id: s-76305254d58d293ad8e887834aacc71cdf95148b893f8e252bf508e4dfa52f4c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-963cf3ad500d7be449fdda441e343cbd93f99259a9b1f605e911fb202284e3bc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-dce995e8ca503ac7ac2e9f337cbf3d6fd8d7c4adcf49674d036df59c08989361
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f3b5233af4201064a7038bbc4a3d02b295bb9ba1f5e9c6a1a1005d3457e6091c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     basis: full text (Rev. Mod. Phys. 91, 011001, OSTI manuscript p. 4)
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The lines to quote did not say whose claim or which wording is refuted and presented the
+      1966 prediction (nuclei around Z = 114) as the same claim; both are now stated, and the pointer giuliani2019.md:26 →
+      :14 and :28. Also: "Contradicted by measurement" was narrowed to what was measured (no stable isotope observed, known
+      isotopes live from milliseconds to about a second, single atoms only), because measurements of known isotopes do not
+      exclude one not yet made; references lazar-dubna-connection.md:44 and :45 were added.'
 - id: uap-literature-base.track9-card-errors
-  revision: 53f935620ae3044580ce630311c517fb597b474f2d1d124798310afac9e818a8
+  revision: 5626c304c280cf9b70f4cea8778c3f26c1a2eb742bb7f0e35ca53c24bcf64ac7
   order:
   - id
   - claim
@@ -384,6 +575,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: 'Six source cards of the Track 9 publications catalogue carry wrong bibliographic data: the Szydagis et al. 2025
       card gives the DOI of another article in the same issue and wrong first names; the Lomas, Vallee, Grosvenor and Medina
@@ -395,45 +588,79 @@ statements:
     say_ru: В нескольких карточках каталога исследования UAP неверны авторы или DOI; их надо исправить до цитирования.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-literature-base.track9-card-errors@2026-11-20
   measurement: {}
   evidence:
     source:
-      source_id: s-c5b18c85054ca6ff19f9e9e2e1a27805fba0bdae03bc831f8cf2b519debbdd8d
+      source_id: s-3fc7632aa970e557092c0d589a8504320af51e12600fd37f757733035898ddd6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-9ae52ed04d4731686a7e2b0b825ebabd978df3bbb2d14c2e54ce361bea985f17
+    - source_id: s-747e9382a7f0c703999ba05f90b76c1065d11844b42fcb3f7dea31e39c550c08
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-6efd13ed371919d6c99ec07fa380eb2ed5cef7db437434d538a4af8cec9f9bbb
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-6551b7e27a9bfe775142d6b4024a1f76db249a16606928841301181454ad91cd
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c6eec601534d7d100e9e89934cc3fa2b339567f518335068b291b55693033d4c
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0a31a0974bd45d31c2539edcacba963675a0ba47a27d3f7072d78fd844edb059
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-fbc76d12001081330c7106398c35f89fa6b234273afc041f8bbbf77340e43454
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-1a40a21926611874e9737818281ff643cf6b10e4a19cf42b506f8361c1ed5232
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-5e575689cabdfb50b5d5631c17db8688e24db421620ea91e8c54b64b5eb21638
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     basis: full text and Crossref records
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: References corrected: szydagis2025.md:27 → :29 and powell2022.md:28 → :30 (the old lines
+      held only the verdict word); lines added for the Lomas, Vallee, Grosvenor and Medina cards and for the DOI on the Szydagis
+      card; text unchanged.'
 - id: uap-literature-base.nasa-2023-no-et-source
-  revision: 6117988376d2091173251cd42d3770ea5e273c932c405a2f19b6c0ced602d2a2
+  revision: a66e353ffc26c2538d0296522f89a28e7495f7f04b0017ea0b8984d0419280f7
   order:
   - id
   - claim
@@ -448,6 +675,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: 'NASA''s UAP Independent Study Team report (14 Sep 2023) states: "At this point there is no reason to conclude
       that existing UAP reports have an extraterrestrial source" (PDF p. 35), and that analysis "is hampered by poor sensor
@@ -455,14 +684,16 @@ statements:
       5).'
     status: proven
     external: caveat
-    say_en: 'NASA, 2023: "there is no reason to conclude that existing UAP reports have an extraterrestrial source" (p. 35).'
-    say_ru: 'NASA, 2023: «нет оснований заключать, что существующие сообщения об UAP имеют внеземной источник» (с. 35).'
+    say_en: 'NASA, 2023: "At this point there is no reason to conclude that existing UAP reports have an extraterrestrial
+      source" (p. 35).'
+    say_ru: 'NASA, 2023: «На данный момент нет оснований заключать, что существующие сообщения об UAP имеют внеземной источник»
+      (с. 35).'
   qualifiers:
     as_of: '2023-09-14'
-    checked: '2026-11-21'
+    checked: '2026-12-26'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-literature-base.nasa-2023-no-et-source@2023-09-14
   measurement: {}
   evidence:
     source:
@@ -490,6 +721,9 @@ statements:
   disputes: []
   extensions:
     basis: official statement (full text)
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-26: The quotation in say_en and say_ru is given with its opening words "At this point", as
+      in the claim.'
 - id: uap-literature-base.odni-report-counts
   revision: ea9f28bef494dde697f002d6bf4c453b42067b93a186de749a26d6ef887e48a8
   order:
@@ -550,7 +784,7 @@ statements:
   extensions:
     basis: official count (full text)
 - id: uap-literature-base.ubatuba-precedent
-  revision: aa1ca2e977747a9808c06ad22b6d32aecb99c638f9793865567ada12d7535fd8
+  revision: dbe4319e0fcdad982c22513aa61924b01036be06a2ada8fc22668d6ac1920c6c
   order:
   - id
   - claim
@@ -565,52 +799,90 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: 'The one published precedent of a laboratory test of an alleged UAP fragment that the base reads in full (Powell
-      et al. 2022, Journal of Scientific Exploration 36(1):39-48): two commercial laboratories in 2017-2018 found magnesium
-      isotope ratios "within terrestrial limits"; trace-element results were inconclusive; the authors say neither laboratory
-      was expert in the isotopes measured and the sample is not conclusively tied to a UFO event.'
+      et al. 2022, Journal of Scientific Exploration 36(1):39-48): one sample was tested by two commercial laboratories in
+      2017-2018. The abstract says the magnesium isotope ratios fall "within terrestrial limits"; in the body, the Cleveland
+      laboratory''s result is consistent with terrestrial abundances for 26Mg and 25Mg, "although not quite for 24Mg", while
+      the Austin laboratory''s result falls well off the terrestrial line, most likely, the authors say, through a measurement
+      error. Trace-element isotope results were inconclusive; the authors say neither laboratory was expert in the isotopes
+      measured and the sample is not conclusively tied to a UFO event.'
     status: proven
     external: caveat
-    say_en: The best-known fragment test (Ubatuba, 2022) found terrestrial magnesium ratios and showed why two expert labs
-      are needed.
-    say_ru: Самая известная проверка фрагмента (Убатуба, 2022) нашла земные соотношения магния и показала, зачем нужны две
-      профильные лаборатории.
+    say_en: A 2022 paper (Powell et al., Journal of Scientific Exploration) reports tests of one sample of the Ubatuba fragment
+      by two commercial laboratories in 2017-2018. Its abstract says the magnesium isotope ratios were within terrestrial
+      limits; in the body, one laboratory's result agrees with terrestrial values for two of the three isotopes and not quite
+      for the third, and the other's falls off the terrestrial line, most likely, the authors say, because of a measurement
+      error. Trace-element isotope results were inconclusive. The authors say neither laboratory was expert in the isotopes
+      measured and the sample is not conclusively tied to a UFO event.
+    say_ru: В статье 2022 года (Powell и соавторы, Journal of Scientific Exploration) описана проверка одного образца фрагмента
+      из Убатубы в двух коммерческих лабораториях в 2017–2018 годах. В аннотации сказано, что изотопные соотношения магния
+      оказались в земных пределах; по тексту статьи результат одной лаборатории согласуется с земными значениями для двух
+      из трёх изотопов и не вполне — для третьего, а результат другой не ложится на земную линию — вероятнее всего, как пишут
+      авторы, из-за ошибки измерения. Изотопные результаты по микроэлементам не дали определённого вывода. Авторы пишут, что
+      ни одна из лабораторий не специализировалась на измеряемых изотопах, а связь образца с событием НЛО окончательно не
+      установлена.
   qualifiers:
-    as_of: '2022-03-01'
-    checked: '2026-11-21'
+    as_of: '2022-05-22'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-literature-base.ubatuba-precedent@2022-03-01
   measurement: {}
   evidence:
     source:
       source_id: s-0774ceebd096f18795177bd19979a91915d6f355d7e6fcbed792ac4a60b96a52
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-2785586f32d7ace9fa0be4d01ac0b592eef236fe6475d8a976ddb43858c01977
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0d3988226f91adeae20fecd81daf2adc2202347cb7f34bb8098f586d61b3c8b3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
     - source_id: s-dbe62c16e812b2db2e02b27f27334d0b475ac8143fa684db47e2d7e75e66570a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-a2623b87945c2802c13ade15cbf90a75fd729af903db01d4d45fdaaa2a6970d4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-f38e083080436853c50b43a6018a498a5878540ce3b4e408e03b3d5a395eff10
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     basis: full text
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Removed "the best-known fragment test", which no source says; the inconclusive trace-element
+      result, the 2017-2018 test dates and the authors'' limits are added, and as_of 2022-03-01 → 2022-05-22 (publication
+      date). Also: "Two commercial laboratories found magnesium isotope ratios within terrestrial limits" corrected: that
+      is the abstract''s summary; in the body only the Cleveland result fits (not quite for 24Mg) and the Austin result is
+      off the terrestrial line, which the authors put down to a likely measurement error; the article PDF is added.'
 - id: uap-literature-base.aaro-quote-unchecked
-  revision: efa93d2b5e8dbf4ed8ccfa7f687340d21003496a18adb47601d29afa1272b11f
+  revision: 180e9a0bfd990c786b474698ac00e203b111153d42f4958fbb79d166f5a30457
   order:
   - id
   - claim
@@ -625,42 +897,79 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: The study prints a sentence in quotation marks from the AARO Historical Record Report Vol. I (March 2024) without
-      a page; it has not been compared with the report, because the report could not be fetched by script (HTTP 403 / no answer).
+    claim: 'The study prints a sentence in quotation marks, without a page, as a finding of the AARO Historical Record Report
+      Vol. I (title page February 2024, released March 2024): "AARO found no verifiable evidence of recovered extraterrestrial
+      technology or active reverse-engineering programmes". Its own reading note of 2026-11-20 says that the sentence had
+      not been compared with the report, because the file could not be fetched by script. Compared on 2026-12-25 with an archived
+      copy of the 63-page report: this sentence is not in it. The report says on p. 7: "AARO found no empirical evidence for
+      claims that the USG and private companies have been reverse-engineering extraterrestrial technology."'
     status: open
     external: 'no'
-    say_en: The AARO quotation in the UAP study is unchecked; quote it only with a page after reading the report.
-    say_ru: Цитата AARO в исследовании UAP не проверена; приводить её только со страницей после чтения отчёта.
+    say_en: 'The UAP study prints a sentence in quotation marks from the March 2024 report of AARO (the All-domain Anomaly
+      Resolution Office of the US Department of Defense), but the report does not contain that sentence (63-page copy checked
+      on 25 December 2026). Do not repeat it as a quotation. The report''s own words, p. 7: "AARO found no empirical evidence
+      for claims that the USG and private companies have been reverse-engineering extraterrestrial technology."'
+    say_ru: 'Исследование UAP приводит в кавычках фразу из отчёта AARO (управление Министерства обороны США по аномальным
+      явлениям) за март 2024 года, но такой фразы в отчёте нет (копия на 63 страницах проверена 25 декабря 2026 года). Не
+      повторять её как цитату. Слова самого отчёта, с. 7: «AARO found no empirical evidence for claims that the USG and private
+      companies have been reverse-engineering extraterrestrial technology.» (AARO не нашло эмпирических свидетельств в пользу
+      утверждений о том, что правительство США и частные компании занимаются обратной разработкой внеземных технологий).'
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-11-21'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-literature-base.aaro-quote-unchecked@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-373d584275cd3351ee519683729c8036f99c0a842e6f51deea0fe946a6bcc403
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-ea319833637ac143bb16a29d08a3818352224c4c795d8ddc14a551368580b8f4
+    - source_id: s-4abaeccac8382a726c3c2d3d558c69b5e2542fb7cf0abde1dc35f43df9fe8455
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-89453508fd3009d7ce3876d7059d42ce7169d9ffd52aa2a86d1731511f51f9c3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0fff588c89db7c07b67e95ca31c8f78185197bd7d7cb7874122c8d29c94c71a9
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-5d5608ff9d7a506925aaae8b3df8deeba4e6d9ed4f6903d009c03ee53fc81d03
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     basis: not fetched
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The fact said that the quotation had not been compared with the report; on 2026-12-25 it
+      was compared with an archived 63-page copy, the printed sentence is not there, and the report''s own sentence from p.
+      7 was added. A close wording ("no verifiable evidence for claims that the U.S. government and private companies have
+      access to or have been reverse-engineering extraterrestrial technology") comes from the Pentagon press secretary''s
+      statement of March 2024, not from the report.'
 - id: uap-literature-base.graph-layer
-  revision: e3e666918a83c3a154067d3793111bc2f475be5c1260462e09545063be1a5e52
+  revision: 46959d0a5da3b35bd1c11d93747e84365886f2b47127e07f4f0daf3cd62532dc
   order:
   - id
   - claim
@@ -675,6 +984,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
     claim: 'A separate references layer for the study graph (graph/uap_references_kumu.json, built by graph/build_references_layer.py)
       adds 98 elements and 245 connections to the unchanged base graph of 499 elements and 896 connections: 63 sources, 20
@@ -683,33 +994,42 @@ statements:
       at tag pre-showcase-2026-11.'
     status: proven
     external: 'no'
-    say_en: The UAP study graph has a new, unpublished layer linking claims to outside sources and experiments.
-    say_ru: У графа исследования UAP есть новый неопубликованный слой, связывающий утверждения с внешними источниками и экспериментами.
+    say_en: The UAP study graph has a separate layer linking claims to outside sources and experiments.
+    say_ru: У графа исследования UAP есть отдельный слой, связывающий утверждения с внешними источниками и экспериментами.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: uap-literature-base.graph-layer@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-9fadba75d626ec1768bb891d0c9a86f28117b66ac794ab8f9a33e4ef3252e1bd
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-b41f6568942e921a399db990903ac29a1d96e5ca281b1a794ef6e8363419473f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4c51d3722fb7f4c7f85ba377293ae2f4593de340e013c1e69e1f8e893e6485cc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     basis: ASRP document
-checksum: 754c81a7693b87da845e13c87a324cbd4bbab4b35c8fcc5ac5d0b4ff99d1b1c8
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "New, unpublished" → "separate": the layer was committed on 2026-11-21 and is served from
+      the public main branch (HTTP 200 on 2026-12-25); reference for the test gate added (line 11).'
+checksum: 353c066d25e84dd72e0eb4dc17d702276ba3b8bcd37b0358b01ba2b0b7a25064

@@ -12,9 +12,11 @@ sources:
   s-f6c48e6a4db46c9163b92a33d1a3d11fc71ea12ab1c7b7795779caa99d05ec9a: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:35
   s-41e9f10c12ecac8be344ca2f7b6dc0646ee31bd42bbfa3247fc5e6aecce0d939: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:17
   s-3cda544db0fff5a702cf2862b33f0f66eb372d60d51efc538a6063e111a25455: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:91
-  s-5a0dd613b51686766084d894ae4309dc11759dd919c137c40f2e0ea1c89ab161: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55-101
+  s-eed4bd5b94378cde88f09cb5de5fa04440d0fada7f164329b8484feca09b7281: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:55
+  s-58a79fb89339aad8382009accc309ebf42333cd75e55c58f4e8ebe3904bdc621: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:101
   s-45276a1f3ccee96ad9782f9545681d90f2054759c0b19e6249c9fa67fe2bd0f2: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:65
   s-3780ef95a3bf9d2472d9a61cd86eeaad72578e6e8ce9c6546c63f6df786ee70c: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:45
+  s-5889e185cfa9a6ec98faf44f8788a36a1825499924b4749ed76f2718dc88119f: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.ru.md:45
   s-792b38c4761c32caf9a12beefaecd3e95b50fc6ee6b8f89d5ccdd776d8b0e761: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:27-35
   s-d9fb3b5f8c05f61fd9f331dcab4ffd53c8a7b30ef4d8b0c504502893e410152c: sources/knowledge/media-documents/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md:25
 statements:
@@ -115,9 +117,9 @@ statements:
     source:
       source_id: s-41e9f10c12ecac8be344ca2f7b6dc0646ee31bd42bbfa3247fc5e6aecce0d939
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -129,7 +131,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-interview-2023-erlacher.uses-80-fun
-  revision: 60619a4ba3295e486d1366baef71c2141a17cb4a10fcdcf84b8a51c849f51cec
+  revision: 3e7d45392883cb7816963782d50aba836b047dd12b9c638094cca3f33c7760ef
   order:
   - id
   - claim
@@ -144,31 +146,32 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Erlacher: asked what lucid dreamers use the state for, "in 80% of cases they use it for entertainment"; then nightmares,
       creative inspiration and problem solving; skill training comes fourth or fifth.'
     status: stated
     external: caveat
-    say_en: 'Erlacher: lucid dreamers mostly use the state for fun (about 80% in his survey); skill training comes fourth
-      or fifth. Reuse of the interviewee''s words on a campaign page needs the interviewee''s permission; cite as an ASRP.media
-      interview, never as an endorsement.'
-    say_ru: 'Эрлахер: осознанные сны чаще всего используют ради удовольствия (около 80% в его опросе); тренировка навыков
-      — на четвёртом-пятом месте. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media,
-      а не поддержка проекта.'
+    say_en: Erlacher told ASRP.media that when lucid dreamers were asked what they usually use the state for, "in 80% of cases"
+      it was entertainment; skill training came fourth or fifth. Reuse of the interviewee's words on a campaign page needs
+      the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
+    say_ru: Эрлахер сказал ASRP.media, что, когда людей, видящих осознанные сны, спросили, для чего они обычно используют
+      это состояние, «в 80% случаев» это было развлечение; тренировка навыков — на четвёртом-пятом месте. Цитировать на странице
+      кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
   qualifiers:
     as_of: '2023-11-06'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-interview-2023-erlacher.uses-80-fun@2023-11-06
   measurement: {}
   evidence:
     source:
       source_id: s-3cda544db0fff5a702cf2862b33f0f66eb372d60d51efc538a6063e111a25455
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -178,9 +181,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_en/say_ru gave "about 80% in his survey" without saying who was asked or in what unit;
+      they now say that lucid dreamers were asked and keep his unit, "in 80% of cases"; the claim is unchanged.'
 - id: asrp-media-interview-2023-erlacher.no-perfect-device
-  revision: 9756b4fb97d1169c2225945bd77d3efe55318161e48e9efc355df8df870d3a2e
+  revision: 48ce9e6cc24c67e96f71bbbf346f78527b0e0e10dacc84543d16bdcae3ebeba3
   order:
   - id
   - claim
@@ -195,31 +200,41 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'Erlacher: cue devices face the threshold problem (strong enough to enter the dream, not strong enough to wake),
       "none of these stimuli provide a 100% guarantee of lucid dreaming", "it will take more time before we get the perfect
       device", and "We still don''t have an easy way to access lucid dreaming. In VR, it''s much easier."'
     status: stated
     external: caveat
-    say_en: Erlacher told ASRP.media that no cue device guarantees a lucid dream and that there is still no easy way in; it
-      takes practice. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media
-      interview, never as an endorsement.
-    say_ru: Эрлахер сказал ASRP.media, что ни одно устройство не гарантирует осознанный сон и простого пути пока нет — нужна
-      практика. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
+    say_en: Erlacher told ASRP.media in 2023 that no cue device guarantees a lucid dream and that there is still no easy way
+      in. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview,
+      never as an endorsement.
+    say_ru: Эрлахер сказал ASRP.media в 2023 году, что ни одно устройство с сигналами-подсказками не гарантирует осознанный
+      сон и простого способа попасть в него пока нет. Цитировать на странице кампании только с разрешения собеседника; это
+      интервью ASRP.media, а не поддержка проекта.
   qualifiers:
     as_of: '2023-11-06'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-interview-2023-erlacher.no-perfect-device@2023-11-06
   measurement: {}
   evidence:
     source:
-      source_id: s-5a0dd613b51686766084d894ae4309dc11759dd919c137c40f2e0ea1c89ab161
+      source_id: s-eed4bd5b94378cde88f09cb5de5fa04440d0fada7f164329b8484feca09b7281
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-58a79fb89339aad8382009accc309ebf42333cd75e55c58f4e8ebe3904bdc621
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -229,9 +244,12 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_ru said that no device at all guarantees a lucid dream; it now says cue devices, as
+      say_en and the source do; "it takes practice", which the claim does not carry, is removed from both lines, the year
+      is added, and the pointer is narrowed from :55-101 to :55 and :101.'
 - id: asrp-media-interview-2023-erlacher.practice-drops
-  revision: 1d666c15a451510b8d10bb7843b8df04f1af401da853e435ef87813ce27fd5ef
+  revision: e61cccb7c9b6ea0048214a66f3243da2b6d0dfd6565b292aff3afb1a52450ed5
   order:
   - id
   - claim
@@ -246,18 +264,20 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Erlacher on his own experience: with regular reality checks "you get more lucid dreams. But if you stop practicing,
       then you also decrease the frequency of your lucid dreams."'
     status: stated
     external: caveat
-    say_en: Erlacher reports more lucid dreams with regular reality checks and fewer after stopping. Campaign quotations require
-      permission. The interview implies no endorsement.
-    say_ru: По опыту Эрлахера, при регулярных проверках реальности осознанные сны учащаются, после прекращения практики становятся
-      реже. Для цитирования в кампании нужно разрешение, интервью не означает поддержки.
+    say_en: Erlacher told ASRP.media that, in his own experience, lucid dreams become more frequent with regular reality checks
+      and less frequent after stopping. Campaign quotations require permission. The interview implies no endorsement.
+    say_ru: Эрлахер сказал ASRP.media, что, по его собственному опыту, при регулярных проверках реальности осознанные сны
+      учащаются, а после прекращения практики становятся реже. Для цитирования в кампании нужно разрешение, интервью не означает
+      поддержки.
   qualifiers:
     as_of: '2023-11-06'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: asrp-media-interview-2023-erlacher.practice-drops@2023-11-06
@@ -266,9 +286,9 @@ statements:
     source:
       source_id: s-45276a1f3ccee96ad9782f9545681d90f2054759c0b19e6249c9fa67fe2bd0f2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -278,9 +298,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_en lacked "in his own experience", which the claim and say_ru carry, so "Erlacher reports"
+      could be read as a research result; both lines now name the ASRP.media interview and his own experience.'
 - id: asrp-media-interview-2023-erlacher.dreams-common-ground
-  revision: 85d02f2e04f8b39f8ef8bd75b135a40b879fd6681679d4a39182bd9c97abb1a8
+  revision: 8911b22f3649a1de38be50c8c1d2caac9f2e0437b6734fc7e3c6605fa75fabda
   order:
   - id
   - claim
@@ -295,6 +317,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'Erlacher on the Japan comparison: Japanese respondents reported fewer lucid dreams than Europeans, contrary to
       expectation; and "talking and discussing our dreams is a good common ground for communication ... Because everyone has
@@ -304,22 +328,29 @@ statements:
     say_en: 'Erlacher: talking about dreams, for example at breakfast, is common ground for everyone, "because everyone has
       dreams". Reuse of the interviewee''s words on a campaign page needs the interviewee''s permission; cite as an ASRP.media
       interview, never as an endorsement.'
-    say_ru: 'Эрлахер: разговор о снах, например за завтраком, — общая почва для всех, «потому что сны видят все». Цитировать
+    say_ru: 'Эрлахер: разговор о снах, например за завтраком, — общая почва для всех, «потому что все видят сны». Цитировать
       на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.'
   qualifiers:
     as_of: '2023-11-06'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-interview-2023-erlacher.dreams-common-ground@2023-11-06
   measurement: {}
   evidence:
     source:
       source_id: s-3780ef95a3bf9d2472d9a61cd86eeaad72578e6e8ce9c6546c63f6df786ee70c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-5889e185cfa9a6ec98faf44f8788a36a1825499924b4749ed76f2718dc88119f
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -329,7 +360,9 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Russian quotation brought to the published Russian text: «потому что сны видят все» → «потому
+      что все видят сны»; reference to that text added.'
 - id: asrp-media-interview-2023-erlacher.natural-ability-doubt
   revision: e5703e09d9d6e7e146528e385b7fb5ef1af93740d3499e848f93be6ef0fa9fd7
   order:
@@ -381,7 +414,7 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-media-interview-2023-erlacher.learning-languages
-  revision: b64a90832570f3b6c8453ea52fa161f1d761ffe3966117784a8cb03222c99326
+  revision: 46bed258c32ed90d9525f1d1a607eb454848ffa00b94281813eb7af854c379d1
   order:
   - id
   - claim
@@ -396,31 +429,34 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: Asked about learning languages in lucid dreams, Erlacher says the same mechanisms should in principle work for
       semantic material, but only for rehearsing what was first studied while awake ("what will you repeat and practice in
       your dream?"), and stresses he studies athletes and is not a psychologist.
     status: stated
     external: caveat
-    say_en: 'Erlacher: in a lucid dream one could at most rehearse material already learned while awake; he speaks as a sport
-      scientist. Reuse of the interviewee''s words on a campaign page needs the interviewee''s permission; cite as an ASRP.media
-      interview, never as an endorsement.'
-    say_ru: 'Эрлахер: в осознанном сне можно разве что повторять уже выученное наяву; он говорит как спортивный учёный. Цитировать
-      на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.'
+    say_en: Asked about learning languages in lucid dreams, Erlacher told ASRP.media that it should in principle be possible,
+      but only as rehearsal of what was first studied while awake; he adds that he studies athletes and is not a psychologist.
+      Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview,
+      never as an endorsement.
+    say_ru: На вопрос об изучении языков в осознанных снах Эрлахер ответил ASRP.media, что в принципе это должно быть возможно,
+      но только как повторение того, что сначала изучено наяву; он оговаривает, что изучает спортсменов и не является психологом.
+      Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
   qualifiers:
     as_of: '2023-11-06'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-interview-2023-erlacher.learning-languages@2023-11-06
   measurement: {}
   evidence:
     source:
       source_id: s-d9fb3b5f8c05f61fd9f331dcab4ffd53c8a7b30ef4d8b0c504502893e410152c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -430,5 +466,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
-checksum: bbe95fb4f688c376f54328cf5072dad1792cf6e2401b637821f6fd7c9ee64872
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_en/say_ru now name the language question, keep his hedge ("should in principle be possible"
+      instead of a flat "could at most rehearse") and give his own disclaimer instead of "speaks as a sport scientist"; the
+      claim and the source are unchanged.'
+checksum: 7651535c5f82a7c99dd5a21f8a18f14de55078392820ccc0aa8c25be7621ae8f

@@ -2,7 +2,7 @@ entity: asrp-shop
 visibility: public
 facts:
 - id: asrp-shop.current-status
-  claim: The ecosystem map lists the shop as planned, technical launch pending.
+  claim: As of 24 December 2026, the ASRP ecosystem map lists the ASRPshop store as planned, with its technical launch pending.
   status: stated
   provenance:
     author: unknown
@@ -12,9 +12,13 @@ facts:
   also:
   - sources/ecosystem-map/README.md:312
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The ecosystem map lists the shop as planned, technical launch pending.
-  say_ru: Карта экосистемы числит магазин запланированным, технический запуск впереди.
-  supersedes: null
+  say_en: As of 24 December 2026, the ASRP ecosystem map lists the ASRPshop store as planned, with its technical launch pending.
+  say_ru: По состоянию на 24 декабря 2026 года карта экосистемы ASRP числит магазин ASRPshop запланированным, технический
+    запуск впереди.
+  supersedes: asrp-shop.current-status@2026-12-24
   origin: agent:2026-12-24
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: ''the shop'' → ''the ASRPshop store'', ''the ecosystem map'' → ''the ASRP ecosystem map'',
+    and the date of the state added, so that the line can be quoted without its card; the content is unchanged.'

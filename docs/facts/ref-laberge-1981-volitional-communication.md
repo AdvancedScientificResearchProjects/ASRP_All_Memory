@@ -9,16 +9,17 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `ref-laberge-1981-volitional-communication.asrp-use`
 
-The crowdfunding dreams dossier lists "LaBerge 1980/1981" in the course reading list (dreams-A-science.md:100). It is the primary experiment behind the sentence "lucid dreaming is a state verified in the laboratory"; campaign pages currently cite LaBerge 2000 and Voss 2009 for that sentence, which are a commentary and a later EEG study. The 1981 paper is the better citation for the eye-signal method.
+La Berge et al. 1981 reports that lucid dreaming was verified for 5 selected subjects, who signaled that they knew they were dreaming during unequivocal REM sleep. For the statement that lucid dreaming has been verified in this way, it is a primary report, though not the earliest: a 2023 article in Sleep Science names Hearne (1978) as the first to confirm lucid dreaming under laboratory conditions, by observing pre-agreed eyelid movements. ASRP's crowdfunding campaign pages cite LaBerge 2000 (a three-page article) and Voss 2009 (a later EEG study) on lucid dreaming as a laboratory subject and do not cite the 1981 paper there (closed ASRP materials, as of 2026-11-20).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-26 · external: caveat
 - **Author:** Stephen P. La Berge; Lynn E. Nagel; William C. Dement; Vincent P. Zarcone
 - **Publisher:** SAGE Publications
 - **Archive:** unknown
 - **Source:** https://doi.org/10.2466/pms.1981.52.3.727
-- **Say (EN):** For "verified in the laboratory", cite LaBerge et al. 1981.
-- **Говорить (RU):** Для «подтверждено в лаборатории» ссылаться на LaBerge и др., 1981.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** For the statement that lucid dreaming was verified by signals given during REM sleep, cite La Berge et al. 1981 (5 selected subjects).
+- **Говорить (RU):** Для утверждения, что осознанные сновидения подтверждены сигналами, поданными во время REM-сна, ссылаться на La Berge и др., 1981 (5 отобранных испытуемых).
+- **Replaces:** `ref-laberge-1981-volitional-communication.asrp-use@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-26
 
 <a id="f-ref-laberge-1981-volitional-communication.record"></a>
 <a id="ref-laberge-1981-volitional-communication.record"></a>
@@ -27,8 +28,9 @@ The crowdfunding dreams dossier lists "LaBerge 1980/1981" in the course reading 
 
 Crossref: Perceptual and Motor Skills 52(3):727-732, June 1981 (author spelled "La Berge" in the record); 176 citing works in Crossref on 2026-11-20. The abstract was not opened in this check; the title states the finding (lucid dreaming verified by volitional signals during REM sleep).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.2466/pms.1981.52.3.727
 - **Say (EN):** External reference: LaBerge et al. 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727.
-- **Говорить (RU):** Внешняя работа: LaBerge и др., 1981, Percept. Mot. Skills 52:727.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Говорить (RU):** Внешняя работа: LaBerge и др., 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727.
+- **Replaces:** `ref-laberge-1981-volitional-communication.record@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

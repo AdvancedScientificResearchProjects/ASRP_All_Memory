@@ -11,11 +11,12 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The abstract reports a theoretical prediction of strongly superradiant states in organised networks of more than 10^5 tryptophan dipoles in microtubule architectures, with an enhancement of fluorescence quantum yield "confirmed by our experiments" on tubulin structures at thermal equilibrium. It says nothing about consciousness, crystals or fields.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1021/acs.jpcb.3c07936
-- **Say (EN):** A 2024 experiment found a collective quantum optical effect in protein networks at body-like temperatures (Babcock et al.); it shows such effects can survive in warm biology, and nothing about minds or crystals.
-- **Говорить (RU):** Эксперимент 2024 года обнаружил коллективный квантово-оптический эффект в белковых сетях при обычных температурах (Babcock и др.); это не говорит ничего о сознании или кристаллах.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Say (EN):** A 2024 paper (Babcock et al.) predicts a collective quantum optical effect, superradiance, in large networks of the amino acid tryptophan in microtubules, and reports laboratory fluorescence measurements on tubulin structures at thermal equilibrium that agree with the prediction. Its abstract says nothing about consciousness or crystals.
+- **Говорить (RU):** Статья 2024 года (Babcock и др.) предсказывает коллективный квантово-оптический эффект, сверхизлучение, в больших сетях аминокислоты триптофана в микротрубочках и сообщает о лабораторных измерениях флуоресценции структур из тубулина при тепловом равновесии, которые согласуются с предсказанием. В аннотации ничего не говорится о сознании и кристаллах.
+- **Replaces:** `ref-babcock-2024-superradiance.finding@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-babcock-2024-superradiance.reading"></a>
 <a id="ref-babcock-2024-superradiance.reading"></a>
@@ -31,7 +32,7 @@ The paper concerns collective optical (superradiant) states of tryptophan networ
 - **Source:** https://doi.org/10.1021/acs.jpcb.3c07936
 - **Say (EN):** Babcock et al. 2024 is about collective optics in tryptophan networks, not about consciousness.
 - **Говорить (RU):** Babcock и др., 2024 — о коллективной оптике сетей триптофана, а не о сознании.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-12-20
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-20
 
 <a id="f-ref-babcock-2024-superradiance.record"></a>
 <a id="ref-babcock-2024-superradiance.record"></a>
@@ -40,8 +41,9 @@ The paper concerns collective optical (superradiant) states of tryptophan networ
 
 Crossref and PubMed (PMID 38641327): The Journal of Physical Chemistry B 128(17):4035-4046, 19 April 2024; 94 citing works in Crossref on 2026-11-20.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1021/acs.jpcb.3c07936
 - **Say (EN):** External reference: Babcock et al. 2024, J. Phys. Chem. B 128:4035.
-- **Говорить (RU):** Внешняя работа: Babcock и др., 2024, J. Phys. Chem. B.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next 2027-11-21
+- **Говорить (RU):** Внешняя работа: Babcock и др., 2024, J. Phys. Chem. B 128:4035.
+- **Replaces:** `ref-babcock-2024-superradiance.record@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25

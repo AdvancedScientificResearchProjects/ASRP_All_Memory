@@ -9,11 +9,11 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `asrp-uk-entity.mf15-uk`
 
-Original claim refuted. Correction — The canonical record lists the UK entity as dissolved in 2019 and marks the reinstatement claim as refuted on 14 July 2026.
+Original claim refuted. Correction — The UK entity was dissolved on 26 March 2019 (Companies House). The earlier statement that it is being reinstated is refuted.
 
-- **Status:** refuted · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-24 · external: no
+- **Status:** refuted · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Source:** source held in a closed ASRP repository
-- **Say (EN):** Original claim refuted. Correction — The canonical record lists the UK entity as dissolved in 2019 and marks the reinstatement claim as refuted on 14 July 2026.
-- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — По канону британская компания ликвидирована в 2019 году. Заявление о её восстановлении опровергнуто 14.07.2026.
-- **Replaces:** `asrp-uk-entity.mf15-uk@2026-07-14`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** Original claim refuted. Correction — The UK entity was dissolved on 26 March 2019 (Companies House). The earlier statement that it is being reinstated is refuted.
+- **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Британская компания ликвидирована 26 марта 2019 года (Companies House). Прежнее заявление о том, что её восстанавливают, опровергнуто.
+- **Replaces:** `asrp-uk-entity.mf15-uk@2026-12-24`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

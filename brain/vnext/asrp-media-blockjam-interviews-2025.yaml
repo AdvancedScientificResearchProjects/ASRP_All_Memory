@@ -8,13 +8,17 @@ metadata:
   entity: asrp-media-blockjam-interviews-2025
   visibility: public
 sources:
-  s-3c3a1c00ac903507ed06fb642b756f4266978b346806cea2b817117a8ffa9da4: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3
-  s-783d2e9dd10ca83bc5cf44f0b238d18a1a8cfbc9e671b9926853a598010cc5ab: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:3
-  s-d85fe2fc0478979d03dcc044f27aac09e6fdb8fefc1a6b12d56a27960eebb365: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:7-23
-  s-051fe6f5c34c680340f304719c8461cdde0e257ea55eb1669fa7717d7e2cf0f9: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:7-23
+  s-79c089d66988fa91c7101d8adbfa9a333b6a5e2131009781fd7b3e851d767d35: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3-19
+  s-a544099756929aab9ad187d15e92a2e91cc696920b21e80f2a5f3c0e9f0ff289: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/metadata.yaml:11-19
+  s-cdbb3f20b7e9711acf07e8853d182e97b6da965ca2eab16baca0412ee61ec2f5: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:3-19
+  s-09546ab1ecc950b318396dfe59c38bd45176c6168a30d3f59096119ad3bf1582: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/metadata.yaml:11-19
+  s-a10675d4ff06f536d76676ce7168fb45bac1369b1093c1c236632ee0154842ac: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:1-27
+  s-931dab30e3c9dc704e8e6407093901a710c8cd7df5128678e4701a1a30843511: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:1-27
+  s-bacb64e20885c0a42b73aed4d24ba62a337796a95b65ce8a6321463f2e79538e: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/metadata.yaml:33-34
+  s-c643a87c53c3f59c5c85ad570010d94d5974ac255e1de172c9801186ad0ebe18: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/metadata.yaml:33-34
 statements:
 - id: asrp-media-blockjam-interviews-2025.what
-  revision: fe0f62c5d2fb1917e10b4a395b84d5895ebcee6cd79422613730b9342ffa4cfa
+  revision: 7549e4b4e24fe4f3dddce61a1ebc9b7627e28e1ad736c333de14401dad9b176a
   order:
   - id
   - claim
@@ -29,43 +33,61 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: Two short English-language interviews recorded by ASRP's CTO at the THETA EuroCon conference and BlockJam hackathon
-      in Berlin, published 2025-09-10 (Chang Cao) and 2025-10-07 (Siamon Piazolo); both organisers answer the same three questions
-      about the hackathon.
+    claim: 'Two short interviews recorded for ASRP.media at the THETA EuroCon conference and BlockJam hackathon in Berlin
+      and available in English and Russian, published 2025-09-10 (Chang Cao; the interviewer introduces himself as Mykhailo
+      Kapustin, CTO and co-founder of ASRP) and 2025-10-07 (Siamon Piazolo; the interviewer is not named in the text). Both
+      organisers are asked three similar questions: what makes the hackathon stand out, what participants gain from it, and
+      what is planned for the conference and the Theta cloud platform.'
     status: proven
     external: caveat
     say_en: ASRP.media published two short interviews with the organisers of the Berlin BlockJam hackathon in autumn 2025.
     say_ru: Осенью 2025 года ASRP.media опубликовало два коротких интервью с организаторами берлинского хакатона BlockJam.
   qualifiers:
     as_of: '2025-10-07'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-blockjam-interviews-2025.what@2025-10-07
   measurement: {}
   evidence:
     source:
-      source_id: s-3c3a1c00ac903507ed06fb642b756f4266978b346806cea2b817117a8ffa9da4
+      source_id: s-79c089d66988fa91c7101d8adbfa9a333b6a5e2131009781fd7b3e851d767d35
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-783d2e9dd10ca83bc5cf44f0b238d18a1a8cfbc9e671b9926853a598010cc5ab
+    - source_id: s-a544099756929aab9ad187d15e92a2e91cc696920b21e80f2a5f3c0e9f0ff289
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-cdbb3f20b7e9711acf07e8853d182e97b6da965ca2eab16baca0412ee61ec2f5
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-09546ab1ecc950b318396dfe59c38bd45176c6168a30d3f59096119ad3bf1582
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Claim corrected: the CTO is named as interviewer only in the Chang Cao text, and the third
+      question is about the conference and the cloud platform, not the hackathon; pointers content.en.md:3 → 3-19 in both
+      interviews, metadata.yaml:11-19 added for dates and languages.'
 - id: asrp-media-blockjam-interviews-2025.five-days-incubator
-  revision: a45a60e73abb906acaa8c53df0b656f3819fdb70b500440d519cc44d234415dc
+  revision: fa0064bef90aa39038676e115834d00017c91c7c8c12588ee3b99f331b3bdd5d
   order:
   - id
   - claim
@@ -83,37 +105,50 @@ statements:
   - supersedes
   - origin
   assertion:
-    claim: The organisers say the hackathon ran five days instead of the usual 24-48 hours, that winners get six months in
-      an incubator "with funding and our support", and one says they "saw the last year in Prague" the first Theta Hackathon
-      and this year wanted to make everything bigger and organise a hackathon themselves. Neither interview mentions ASRP's
-      project or result.
+    claim: 'Two organisers of the BlockJam hackathon in Berlin say it ran five days: Siamon Piazolo contrasts this with a
+      24- or 48-hour hackathon and says that winners get six months in an incubator "with funding and our support"; Chang
+      Cao contrasts it with two or three days and says they "saw the last year in Prague" the first Theta Hackathon and this
+      year wanted to make everything bigger and organise a hackathon themselves. The questions and answers of neither interview
+      mention ASRP''s project or result, although the published descriptions of both name "the role of ASRP''s dream data".'
     status: stated
     external: caveat
-    say_en: ASRP's CTO interviewed the organisers of a five-day hackathon in Berlin in 2025; the interviews do not mention
-      ASRP's own project or result.
-    say_ru: Технический директор ASRP взял интервью у организаторов пятидневного хакатона в Берлине в 2025 году; в интервью
-      не упоминается ни проект ASRP, ни его результат.
+    say_en: ASRP.media interviewed two organisers of a five-day hackathon in Berlin in 2025; the questions and answers do
+      not mention ASRP's own project or result, although the page descriptions name ASRP's dream data.
+    say_ru: ASRP.media взяло интервью у двух организаторов пятидневного хакатона в Берлине в 2025 году; в вопросах и ответах
+      не упоминается ни проект ASRP, ни его результат, хотя в описаниях страниц названы данные о сновидениях ASRP.
   qualifiers:
     as_of: '2025-10-07'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-media-blockjam-interviews-2025.five-days-incubator@2025-10-07
   measurement: {}
   evidence:
     source:
-      source_id: s-d85fe2fc0478979d03dcc044f27aac09e6fdb8fefc1a6b12d56a27960eebb365
+      source_id: s-a10675d4ff06f536d76676ce7168fb45bac1369b1093c1c236632ee0154842ac
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-051fe6f5c34c680340f304719c8461cdde0e257ea55eb1669fa7717d7e2cf0f9
+    - source_id: s-931dab30e3c9dc704e8e6407093901a710c8cd7df5128678e4701a1a30843511
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bacb64e20885c0a42b73aed4d24ba62a337796a95b65ce8a6321463f2e79538e
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-c643a87c53c3f59c5c85ad570010d94d5974ac255e1de172c9801186ad0ebe18
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -123,8 +158,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-    verified_by: agent:memory-verify-2026-11-21
-    note: 'Verifier 2026-11-21: the Prague sentence was misread ("this year''s was the conference''s first hackathon"): the
-      source says the first Theta Hackathon was seen in Prague the year before; say_en/say_ru claimed ASRP "took part" in
-      September 2025, which these sources do not show.'
-checksum: 4fd19dd92194a7f0a7a5866d39b3c0e2bfe410a0ab5bf889aaf7c06900eb681e
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Siamon Piazolo says "This year’s hackathon was our very first", while Chang Cao says they
+      saw the first Theta Hackathon in Prague the year before; these are statements of two different organisers. The questions
+      and answers of these two interviews do not show whether ASRP took part in the hackathon.'
+checksum: c0b40fab26075f00284d30b3b173023ca6af290448d01fcdb359a8d0f9458867

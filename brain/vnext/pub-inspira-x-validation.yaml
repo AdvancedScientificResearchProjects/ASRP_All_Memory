@@ -9,13 +9,32 @@ metadata:
   visibility: public
 sources:
   s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25: https://doi.org/10.66082/asrp-2026-001
-  s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633: sources/research-hub/metadata.yaml:490
+  s-70fcb1ab5867c8b33e439fe0f9d9617f9f4f8200ca05dc9c74a0ab3d5acad8d3: sources/research-hub/metadata.yaml:490-499
+  s-54a1d21034cdf5060ebfdf78be05b5beb3564b9435921cf6fa6c8b93ba79bab7: sources/science-documents/documents/inspira-x/content.en.md:5
+  s-a0d7e18baa12ff841747eb7913c78783631b507f9016d71ae8c30f63c9d11e24: sources/science-documents/documents/inspira-x/metadata.yaml:6-7
+  s-65eed9d7bfacda5cdf26640c0da271aad8bd845d13e2a1fa330dee8eae24753d: https://api.crossref.org/works/10.66082/asrp-2026-001
+  s-75bc4cfbafddf439eb94f32be681101d999227599a9ae85150fbbf9074b9d709: sources/ecosystem-map/whitepaper/README.md:61
   s-de30746154cb30a5e66b326246acb63c187e3bb394fa2caf517d3454005b764b: https://www.researchgate.net/publication/404163473
   s-055c356937514fac42e9340aa782fd6f7dfce559be6807fed4b1996a21b19296: sources/research-hub/metadata.yaml:490-502
-  s-65eed9d7bfacda5cdf26640c0da271aad8bd845d13e2a1fa330dee8eae24753d: https://api.crossref.org/works/10.66082/asrp-2026-001
+  s-4b50eaeb6fef34f9acc092430d6d1d88dc10d909d4ddbf97e2c73f02c06ad4ba: sources/science-documents/documents/inspira-x/content.en.md:27
+  s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633: sources/research-hub/metadata.yaml:490
+  s-e72aff26028d252c5f09ef4881ddca03ad7c41b503429ee47c43b1aa97914456: sources/science-documents/guide/EVIDENCE.md:52-62
+  s-31c843ae2103029aa505b05c720f2fe4a957cbd36b772a368e290586f6143277: sources/science-documents/guide/OPEN.md:15-17
+  s-3097d90e73727d2eeaee0303020e1cdb576aa23117e260f9868849dacd6afb66: sources/science-documents/documents/inspira-x/content.en.md:61-68
+  s-a50ff64c48fdeed73945485180a79dfa9cac6a6f263dcfdc41388d0dbca636fc: sources/science-documents/documents/inspira-x/content.en.md:80-83
+  s-e2a3d8b437f1653e5ee383bf922dd8249f5ed612b02c2183d24dd64ea99949ce: sources/science-documents/documents/inspira-x/content.en.md:95-101
+  s-cc0f0f3b176a7f763f89e49c69c71213e5fa33aebb988d221fe594c252fd9992: sources/science-documents/documents/inspira-x/content.en.md:111-113
+  s-708a2e69b5e22bc8cc02db59151b7b8ba89eee5c6b1618666284d9e509f674f2: sources/science-documents/documents/inspira-x/content.en.md:27-33
+  s-0dd45c13932959d2810d9268f4c2c61670149a4b1430c8dc65b14b39e22325f7: sources/science-documents/documents/inspira-x/pdf/inspira-x.en.pdf:p2
+  s-5af67f0eab70d37c7e34f70d272d8e8f11db4b8fdd213a6c2e609544cda0a8b0: sources/science-documents/documents/inspira-x/content.en.md:37-119
+  s-ffc179ab7085a8ca1ad6d2cc505a5d09a6944d63cf25effb558a05a87a4c118a: sources/science-documents/guide/OPEN.md:24
+  s-33fe0d0acf216d2c504456a52aa10552046c306df81c4b7552262f48a2128b50: sources/science-documents/documents/inspira-x/content.en.md:63
+  s-d2cba3c4b734bb942be009e92900593ec510aa06b30f4ec6c3f3a7d9c24d72b2: sources/science-documents/documents/inspira-x/content.en.md:97
+  s-8cb20c1bc56c8e9fba80892dc1f77de98be562f9baa8d9007d4db360cf740fd4: sources/science-documents/documents/inspira-x/content.en.md:98
+  s-a1cee69a374a1c4a52726778314a2bcbbd71473e010317f8526987ff76791847: sources/science-documents/documents/inspira-x/content.en.md:101
 statements:
 - id: pub-inspira-x-validation.doi
-  revision: df120c5624dd44d785469d25d776e618e2d28dd12baa7384c704ffb9ecabf1b5
+  revision: b13a82f593e5785b9538e28d141c648f153adfb3697b0fd3c1bf9944c2ca4e63
   order:
   - id
   - claim
@@ -39,13 +58,15 @@ statements:
       checked against Crossref).'
     status: stated
     external: caveat
-    say_en: Self-published by ASRP (DOI 10.66082/asrp-2026-001); not an independent clinical validation.
-    say_ru: Опубликовано ASRP самостоятельно (DOI 10.66082/asrp-2026-001); не независимая клиническая валидация.
+    say_en: The article “Clinical Validation of the Inspira-X System” is self-published by ASRP (DOI 10.66082/asrp-2026-001);
+      despite its title, it is not an independent clinical validation.
+    say_ru: Статья «Clinical Validation of the Inspira-X System» опубликована ASRP самостоятельно (DOI 10.66082/asrp-2026-001);
+      несмотря на название, это не независимая клиническая валидация.
   qualifiers:
     as_of: '2026-04-11'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: pub-inspira-x-validation.doi@2026-04-11
     derived_from:
     - doi:10.66082/asrp-2026-001
     independent_sources: 0
@@ -54,16 +75,34 @@ statements:
     source:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+    - source_id: s-70fcb1ab5867c8b33e439fe0f9d9617f9f4f8200ca05dc9c74a0ab3d5acad8d3
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
+      level: LEVEL_U
+    - source_id: s-54a1d21034cdf5060ebfdf78be05b5beb3564b9435921cf6fa6c8b93ba79bab7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a0d7e18baa12ff841747eb7913c78783631b507f9016d71ae8c30f63c9d11e24
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-65eed9d7bfacda5cdf26640c0da271aad8bd845d13e2a1fa330dee8eae24753d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -73,12 +112,13 @@ statements:
       author: Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
       publisher: ASRP.science
       archive: unknown
-    verified_by: provenance-auditor
-    note: 'DOI recorded in an ASRP-written metadata.yaml; not independently resolved Re-sourced 2026-12-19 to the public record
-      (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin
-      2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Checked 2026-12-25: the DOI resolves to the article page on asrp.science, and Crossref
+      has the same title (record type ''dataset'', created 2026-04-11). References added for the date in the article header
+      and for the journal database date; the quotes now name the article. Re-sourced 2026-12-19 to the public record (DOI
+      / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14).'
 - id: pub-inspira-x-validation.rg-id
-  revision: 28d39ad24383a48d6b76bbfaba6205a0cb833c77e043f810bfbac3b16bff3360
+  revision: fddb9e0c4a24e62712edae162ed26a1f59bab7b0cca2b3d32240a0db7c39fa2d
   order:
   - id
   - claim
@@ -91,25 +131,38 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: ResearchGate publication id is 404163473.
+    claim: ASRP's public publication list gives ResearchGate publication id 404163473 for the self-published article 'Clinical
+      Validation of the Inspira-X System'. The ResearchGate page itself could not be opened for checking (HTTP 403 on 2026-12-25).
     status: stated
     external: caveat
-    say_en: ResearchGate id 404163473.
-    say_ru: ResearchGate id 404163473.
+    say_en: ASRP's publication list gives ResearchGate id 404163473 for its self-published article “Clinical Validation of
+      the Inspira-X System”; the ResearchGate page itself could not be opened for checking (HTTP 403 on 2026-12-25).
+    say_ru: В списке публикаций ASRP у её самостоятельно изданной статьи «Clinical Validation of the Inspira-X System» указан
+      номер ResearchGate 404163473; саму страницу ResearchGate для проверки открыть не удалось (HTTP 403 на 2026-12-25).
   qualifiers:
-    as_of: '2026-11-19'
-    checked: '2026-11-19'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: pub-inspira-x-validation.rg-id@2026-11-19
   measurement: {}
   evidence:
     source:
-      source_id: s-de30746154cb30a5e66b326246acb63c187e3bb394fa2caf517d3454005b764b
+      source_id: s-75bc4cfbafddf439eb94f32be681101d999227599a9ae85150fbbf9074b9d709
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-de30746154cb30a5e66b326246acb63c187e3bb394fa2caf517d3454005b764b
       relation: cited
       support: unknown
       availability: unavailable
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -119,8 +172,12 @@ statements:
       author: unknown
       publisher: www.researchgate.net
       archive: unknown
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The fact did not say which work the id belongs to and rested only on a ResearchGate page
+      that refuses automated access (HTTP 403); it now says what ASRP''s public list gives, with that list as source and the
+      ResearchGate page moved to also.'
 - id: pub-inspira-x-validation.c18-validated
-  revision: 6062a247348b14179a64f2fd1afe9cf9c0499cd590163e4308e0413808ccf537
+  revision: faee86280d2f36800f55f77edbcfe586f25f55816cd2a05f55d1d1447eda437e
   order:
   - id
   - claim
@@ -138,53 +195,62 @@ statements:
   - refs
   - note
   assertion:
-    claim: 'Claim: ''Inspira-X is clinically validated''; the article validates the respiratory biosensor of the DAAT stack.'
+    claim: 'Two claims: that ''Inspira-X is clinically validated'', and that the article validates the respiratory biosensor
+      of the DAAT stack.'
     status: refuted
     external: caveat
-    say_en: The cited article describes a before-and-after pilot; no comparison group is described. It does not establish
-      regulatory validation of the device.
-    say_ru: В указанной статье описан пилот до и после; группа сравнения не описана. Публикация не устанавливает регуляторную
-      валидацию устройства.
+    say_en: The ASRP Science article on Inspira-X describes a before-and-after pilot; no comparison group is described. It
+      does not establish regulatory validation of the device.
+    say_ru: В статье ASRP Science об Inspira-X описан пилот до и после; группа сравнения не описана. Публикация не устанавливает
+      регуляторную валидацию устройства.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
-    supersedes: pub-inspira-x-validation.c18-validated@2026-11-20
+    supersedes: pub-inspira-x-validation.c18-validated@2026-11-19
   measurement: {}
   evidence:
     source:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-055c356937514fac42e9340aa782fd6f7dfce559be6807fed4b1996a21b19296
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-65eed9d7bfacda5cdf26640c0da271aad8bd845d13e2a1fa330dee8eae24753d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4b50eaeb6fef34f9acc092430d6d1d88dc10d909d4ddbf97e2c73f02c06ad4ba
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: C18
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     refs:
     - pub-inspira-x-validation.c18-design
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). New version 2026-12-21 (round 4 not_supported recheck): dropped the ''uncontrolled pilot'' design
       wording; say now states what the hub registry itself says (not a clinical validation in the regulatory sense); registry
       lines 478-490 and Crossref record named. pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478-490
-      -> 490-502'
+      -> 490-502 New version 2026-12-25: The second clause read as the memory''s own assertion; both clauses are now marked
+      as the refuted claims, and the say lines name the article. The article text does not mention DAAT; its study-design
+      line is added as a reference.'
 - id: pub-inspira-x-validation.c18-design
   revision: 58b277dfbff6f033ceba8339d23e7d5a3164b23a77293e9f2f7f585da61bb8a4
   order:
@@ -247,7 +313,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: pub-inspira-x-validation.c18-percent
-  revision: a795bbaba75314de4c0db68a0c7aedcb5feafecb5db17070626d0c59c1b8be78
+  revision: eefe12eecfd95353c19c3a01b963b62a13eb5385bb6091658f54881e2a4fcd6b
   order:
   - id
   - claim
@@ -266,17 +332,23 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: 5 of 12 percentages in the tables do not recompute from their own before/after values (RR 32.00 % vs 27.6 %); the
-      Inspira-X row of table 4 differs from tables 1-2.
+    claim: '5 of 12 percentages checked in tables 1-3 do not recompute when the change is divided by the value before (tolerance
+      0.5 percentage points; for example RR in table 3: stated 32.00 %, recomputed 27.6 %). Four of the five, all in table
+      3, match the change divided by the midpoint of before and after; the fifth, QoL in table 2 (stated 19.11 %), fits neither
+      rule, and the article names no rule. The Inspira-X row of table 4 differs from the changes in tables 1-2.'
     status: proven
     external: caveat
-    say_en: Several percentages in the Inspira-X article do not match its own tables.
-    say_ru: Часть процентов в статье об Inspira-X не сходится с её собственными таблицами.
+    say_en: 'In the Inspira-X article, 5 of 12 percentages checked in its tables do not recompute from the value before: four
+      of them match another base (the midpoint of before and after), one fits neither, and the article does not name the base
+      it uses.'
+    say_ru: 'В статье об Inspira-X 5 из 12 проверенных процентов в таблицах не сходятся при пересчёте от значения «до»: четыре
+      из них соответствуют другой базе (середине между «до» и «после»), один не подходит ни к той, ни к другой, а сама статья
+      базу расчёта не называет.'
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: pub-inspira-x-validation.c18-percent@2026-11-19
     derived_from:
     - pub-inspira-x-validation.c18-design
     independent_sources: 1
@@ -285,25 +357,58 @@ statements:
     source:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+    - source_id: s-e72aff26028d252c5f09ef4881ddca03ad7c41b503429ee47c43b1aa97914456
       relation: cited
-      support: not_applicable
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-31c843ae2103029aa505b05c720f2fe4a957cbd36b772a368e290586f6143277
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3097d90e73727d2eeaee0303020e1cdb576aa23117e260f9868849dacd6afb66
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a50ff64c48fdeed73945485180a79dfa9cac6a6f263dcfdc41388d0dbca636fc
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e2a3d8b437f1653e5ee383bf922dd8249f5ed612b02c2183d24dd64ea99949ce
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-cc0f0f3b176a7f763f89e49c69c71213e5fa33aebb988d221fe594c252fd9992
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     ledger: C18
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490 New version 2026-12-25:
+      The base of the recalculation is now stated: 5 of 12 fail only against the value before, and four of the five match
+      the midpoint rule; the registry line sources/research-hub/metadata.yaml:490, which holds only the DOI, is replaced by
+      the public recalculation and the tables.'
 - id: pub-inspira-x-validation.training-protocol
   revision: 0e09c8ad85db43b69b88298e400ae1fa41b1bcbf2ea73ac73d9c4694738149a0
   order:
@@ -358,7 +463,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: pub-inspira-x-validation.sample-composition
-  revision: e8262f6270d04140326d8aede1182f1711b3c7e4a2c31da8974e7ba58bb3d4f6
+  revision: fcb899077cee0c21e2e71dd9110a1a745618d16edc4ef4a37bcb334291d41a4c
   order:
   - id
   - claim
@@ -373,6 +478,7 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
     claim: 'Sample as stated: N=77 recruited outside clinical settings: 44 adults (18-64), 28 elderly (65-82) and 5 children
       (10-14); about 48% with chronic or past respiratory conditions. The article has no ethics statement and no consent statement,
@@ -383,7 +489,7 @@ statements:
     say_ru: Выборка пилота — 77 человек разного возраста, включая пятерых детей; в статье нет заявления об этике и согласии.
   qualifiers:
     as_of: '2025-09-13'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: null
@@ -392,25 +498,40 @@ statements:
     source:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
+    - source_id: s-708a2e69b5e22bc8cc02db59151b7b8ba89eee5c6b1618666284d9e509f674f2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-0dd45c13932959d2810d9268f4c2c61670149a4b1430c8dc65b14b39e22325f7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
     - source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
       relation: cited
-      support: not_applicable
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
+      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490 New version 2026-12-25:
+      References to the public text of the article were added (inspira-x/content.en.md:27-33 and PDF p. 2): the DOI landing
+      page and the registry line do not show the sample; the wording is unchanged.'
+    verified_by: agent:relready-2026-12-25
 - id: pub-inspira-x-validation.no-device-signal-in-article
-  revision: dfa436a8f7f5c56f576e31131c0f701025d816ff6cfca9560ec9ea60daa49f3e
+  revision: 42135d592b35e4afd8b237acb1cfa959a075576aab392b732290adfd638068e9
   order:
   - id
   - claim
@@ -427,20 +548,24 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
-    claim: 'The article reports no output of the Inspira-X device itself: no belt trace, no chest-to-abdomen ratio, no adherence
-      or session log. Every reported outcome (SpO2, heart rate, spirometry, questionnaires) comes from other instruments,
-      and the article does not name those instruments or who measured.'
+    claim: 'The article reports no output identified as coming from the Inspira-X device itself: no belt trace, no chest-to-abdomen
+      ratio, no adherence or session log. It gives SpO2, respiratory rate, heart rate, spirometry, dyspnea (mMRC scale) and
+      quality-of-life results without naming the measuring devices or saying who measured, so it does not show whether any
+      reading, respiratory rate for example, was taken from Inspira-X.'
     status: proven
     external: caveat
-    say_en: The pilot article shows no recording from the device itself; its outcomes come from other, unnamed instruments.
-    say_ru: В статье о пилоте нет ни одной записи с самого устройства; результаты получены другими, неназванными приборами.
+    say_en: The pilot article on Inspira-X reports no output identified as coming from the device itself and does not say
+      which devices its physiological readings were measured with.
+    say_ru: В статье о пилотном исследовании Inspira-X нет данных, обозначенных как полученные с самого устройства, и не указано,
+      какими приборами измерены физиологические показатели.
   qualifiers:
     as_of: '2025-09-13'
-    checked: '2026-11-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: pub-inspira-x-validation.no-device-signal-in-article@2025-09-13
     derived_from:
     - pub-inspira-x-validation.c18-design
     independent_sources: 1
@@ -449,23 +574,33 @@ statements:
     source:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
+    - source_id: s-5af67f0eab70d37c7e34f70d272d8e8f11db4b8fdd213a6c2e609544cda0a8b0
       relation: cited
-      support: not_applicable
+      support: supports
       availability: available
-      inferred: null
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-ffc179ab7085a8ca1ad6d2cc505a5d09a6944d63cf25effb558a05a87a4c118a
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-      (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
+    note: 'New version 2026-12-25: Source is the article''s public DOI, with the public text of the article in ASRP''s journal
+      repository. Corrected 2026-12-25: ''every reported outcome comes from other instruments'' removed, because the article
+      does not say what anything was measured with, and respiratory rate, missing from the old list, could have come from
+      the device; the publication-registry pointer (no word on instruments) was replaced by the article text and the journal''s
+      list of open questions.'
+    verified_by: agent:relready-2026-12-25
 - id: pub-inspira-x-validation.text-table-mismatches
   revision: f20134bc131fed5d30427b94b5a5f47eb71575e7f6f4115ad250248d06e2e8ad
   order:
@@ -520,7 +655,7 @@ statements:
     note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
 - id: pub-inspira-x-validation.percent-columns-two-formulas
-  revision: 19e490f7839ef7e2163a28e10bf9d7392d1d85d78ef02a860ee3d3f4e1bd290b
+  revision: 4239a430a5d116acc40017d06394f934c06b72648908d7ca67986f74621475f2
   order:
   - id
   - claim
@@ -535,6 +670,7 @@ statements:
   - note
   - supersedes
   - origin
+  - verified_by
   assertion:
     claim: In the article, Table 1's percent column is the change divided by the before value (SpO2 3.8 / 94.2 = 4.03%), while
       Table 3's percent column is the change divided by the midpoint of before and after (SpO2 3.2 / 95.4 = 3.35%; RR 4.8
@@ -545,7 +681,7 @@ statements:
     say_ru: В статье проценты изменений в двух таблицах посчитаны двумя разными способами.
   qualifiers:
     as_of: '2026-12-12'
-    checked: '2026-12-12'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-12
     supersedes: null
@@ -554,16 +690,40 @@ statements:
     source:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: true
       level: LEVEL_U
     also:
     - source_id: s-0d5451e694a0ee3d3e6f33ce82e951a70f7050aaf8b3e0bb707d8b246fd77633
       relation: cited
-      support: not_applicable
+      support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-33fe0d0acf216d2c504456a52aa10552046c306df81c4b7552262f48a2128b50
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-d2cba3c4b734bb942be009e92900593ec510aa06b30f4ec6c3f3a7d9c24d72b2
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-8cb20c1bc56c8e9fba80892dc1f77de98be562f9baa8d9007d4db360cf740fd4
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
+      level: LEVEL_U
+    - source_id: s-a1cee69a374a1c4a52726778314a2bcbbd71473e010317f8526987ff76791847
+      relation: cited
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -572,9 +732,12 @@ statements:
     note: 'Arithmetic re-done by the writer at research-hub 6a51575. Deep study 2026-12-12, numbers group, verified. The Table
       4 item of that group was not imported (an inference, not shown by the file). Re-sourced 2026-12-19 to the public record
       (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin
-      2026-12-21: sources/research-hub/metadata.yaml:478 -> 490'
+      2026-12-21: sources/research-hub/metadata.yaml:478 -> 490 New version 2026-12-25: Pointers added 2026-12-25: the arithmetic
+      was recomputed and is right, but the registry line metadata.yaml:490 carries only the DOI; the table values are in the
+      public article text at content.en.md:63 (Table 1) and :97, :98, :101 (Table 3).'
+    verified_by: agent:relready-2026-12-25
 - id: pub-inspira-x-validation.journal-record-2026-04-11
-  revision: 9413369951ad226d40d501b98f33782c2a59b95c0866bffb18f344946723b392
+  revision: 1e8d2f569dc1e4fbb722d700df7820f89c060f151643ae8091f16fa1f6f66fdb
   order:
   - id
   - claim
@@ -590,6 +753,8 @@ statements:
   - say_ru
   - supersedes
   - verified_by
+  - also
+  - note
   assertion:
     claim: The header of article 001 (Inspira-X) is dated 13 September 2025, while its DOI 10.66082/asrp-2026-001 carries
       the year 2026.
@@ -599,7 +764,7 @@ statements:
     say_ru: Статья по Inspira-X датирована 13 сентября 2025 г. в шапке; её DOI несёт год 2026.
   qualifiers:
     as_of: '2026-04-11'
-    checked: '2026-12-20'
+    checked: '2026-12-25'
   provenance:
     supersedes: null
     derived_from:
@@ -610,9 +775,16 @@ statements:
     source:
       source_id: s-f35bed9580d66d571e8c1a90b766118e7fd397abbc663c55dd7967a3a85e3a25
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-54a1d21034cdf5060ebfdf78be05b5beb3564b9435921cf6fa6c8b93ba79bab7
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -622,5 +794,8 @@ statements:
       author: Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
       publisher: ASRP.science
       archive: unknown
-    verified_by: provenance-auditor
-checksum: 689ee7e2c12e73e845092558a94153494e35409ff2c50dd3555455d203a3461f
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer added 2026-12-25: the text was right; the page behind the DOI shows only ''Issue
+      №1 2025'', and the full date is printed in the header of the article PDF embedded there and in the public article text
+      at content.en.md:5.'
+checksum: cb3e2c9704c5fbca6dbe8d7f62f79fd379b5bce08027706527a2b17a85121328

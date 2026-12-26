@@ -10,9 +10,10 @@ metadata:
 sources:
   s-34fd023a3bc7ba7b12b0e6fc46a97e51ddf93c1fe0078b18d369a4a0e5dc4831: https://doi.org/10.1038/nrn3976
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
+  s-c44f2b5f5fcc65447bc0459e4f3e4d0dacf97d3c6e8dd62fcbedca8343a2b1da: https://pmc.ncbi.nlm.nih.gov/articles/PMC6013051/
 statements:
 - id: ref-wager-atlas-2015-placebo.record
-  revision: 0c65a11e97a8d6985e06da570591ec89af3f382b0bde9a2d8512c4bce34fd789
+  revision: cda0efe4449a620fb2a1d7be097b48d8121f494768526071811109ab5be61a7c
   order:
   - id
   - claim
@@ -27,42 +28,45 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'Crossref: Nature Reviews Neuroscience 16(7):403-418, 19 June 2015; 821 citing works in Crossref on 2026-11-20.
-      A narrative review, outside ASRP.'
+    claim: 'Crossref: Nature Reviews Neuroscience 16(7):403-418, published online 19 June 2015; 821 citing works in Crossref
+      on 2026-11-20. A review article (the abstract calls it "an empirical review"), outside ASRP.'
     status: proven
     external: caveat
     say_en: 'External reference: Wager & Atlas 2015, Nat. Rev. Neurosci. 16:403.'
-    say_ru: 'Внешняя работа: Wager & Atlas, 2015, Nat. Rev. Neurosci.'
+    say_ru: 'Внешняя работа: Wager & Atlas, 2015, Nat. Rev. Neurosci. 16:403.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-wager-atlas-2015-placebo.record@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-34fd023a3bc7ba7b12b0e6fc46a97e51ddf93c1fe0078b18d369a4a0e5dc4831
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The Russian line now gives the volume and page (16:403) as the English one does; "narrative
+      review" is replaced by the authors'' own words "empirical review", and the date is marked as the online date.'
 - id: ref-wager-atlas-2015-placebo.reading
-  revision: 2bf82bde23e3131288d358a9e288f6a9654702564c31ed3582db11a5d76d36a7
+  revision: e62319694d5d1e44808f3a437b3e0ebb1b9debdb962fce86d938998371cbe22b
   order:
   - id
   - claim
@@ -77,27 +81,39 @@ statements:
   - supersedes
   - origin
   - note
+  - also
+  - verified_by
   assertion:
-    claim: The review shows that expectancy alters autonomic and brain measures, so studies that use such outcomes must measure
-      and control expectation.
+    claim: 'The review reports that placebo effects, which are mediated by learning, expectations and social cognition among
+      other processes, are associated with changes in autonomic and brain measures. Our reading, not a statement of the review:
+      studies that use such outcomes should measure and control expectation.'
     status: stated
     external: caveat
-    say_en: Expectation changes autonomic and brain measures (Wager and Atlas, 2015); studies must control for it.
-    say_ru: Ожидания меняют вегетативные и мозговые показатели (Wager, Atlas, 2015); исследования должны это контролировать.
+    say_en: Placebo effects, in which expectation is one of several processes, are associated with changes in autonomic and
+      brain measures (Wager and Atlas, 2015). Our own reading is that studies using such measures should control for expectation.
+    say_ru: 'Эффекты плацебо, в которых ожидания — один из нескольких механизмов, связаны с изменениями вегетативных и мозговых
+      показателей (Wager, Atlas, 2015). Наш собственный вывод: исследования с такими показателями должны контролировать ожидания.'
   qualifiers:
     as_of: '2026-12-20'
-    checked: '2026-12-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-20
-    supersedes: null
+    supersedes: ref-wager-atlas-2015-placebo.reading@2026-12-20
   measurement: {}
   evidence:
     source:
       source_id: s-34fd023a3bc7ba7b12b0e6fc46a97e51ddf93c1fe0078b18d369a4a0e5dc4831
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-c44f2b5f5fcc65447bc0459e4f3e4d0dacf97d3c6e8dd62fcbedca8343a2b1da
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -107,5 +123,8 @@ statements:
       author: Tor D. Wager; Lauren Y. Atlas
       publisher: Springer Science and Business Media LLC
       archive: unknown
-    note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 982f9e61107a3632428ac00f32a08c935041a494dcdc4f1804528c2a23638757
+    note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
+      The review ties autonomic and brain changes to placebo effects, not to expectancy alone, and does not state the demand
+      to control expectation; the finding is narrowed and the demand is marked as our reading. The open full text is added.'
+    verified_by: agent:relready-2026-12-25
+checksum: 2fe920ff16e20f2efc821a6d9f0acfbceecfd336c4e9624c1ee3dd5485288eae

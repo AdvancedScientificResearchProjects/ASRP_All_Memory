@@ -8,15 +8,20 @@ metadata:
   entity: press-2022-01-25-fund-lucid-dream-research
   visibility: public
 sources:
-  s-f8b8490e14b905dd4e68144fc09880152e274529b6f48498685cd76d7f194f48: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml:11
-  s-853afd59cae41657c97e2b097d51dbfb7eceebffa3c10cc90e08fc3c08ca4893: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:33
-  s-3effb7ca40af28cc8128f5ac8995ee7c4466d232772bdd7ad33f58d4551b9ffc: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:3-17
+  s-43f871c1c90b627819bc5b52c47d5a03ce615b210ae5f85db8c26dd480fa325a: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml:5-11
+  s-74dfa217ea486d1598fa364322b4911e9816640684b49c76c8ccb5634ea440c3: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:3
+  s-a02fdf53db1dbdade75aa3b397d666b7004a26cf4dab8220c25b1de2d4d6bffb: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:7
   s-1649616716de952d4a8b7531afb670c9e8a4cdc227671296177d276c4d124ee9: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:21
-  s-de0a1feb24f44c37bbbee784fd392b4bf62276916cf40714496053a69d73354b: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:9-17
-  s-d7ea765393ef159de9f4017fed088ea68e8cb551d40f51374fbaacf011280a50: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:29
+  s-82c9763f161f923932f9cf2cb0739b78fb0391c0958f5103218a050cf6fa624b: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:13-21
+  s-6b3dd5e1f78656eb1070408d321e05e9b381283cbbdc55dd8bfedccaea5653a3: https://api.crossref.org/works/10.1371/journal.pone.0201246
+  s-1471e4b0d66aa078d475d59ca48c2bdb6c5be6fb0e18cda64620d88d8a461d00: https://api.crossref.org/works/10.1016/j.cub.2021.01.026
+  s-b5e6458aa7038092a738bd403fbaec61ad45e254af437a07e890a26f165dd4fd: https://fr.wikipedia.org/wiki/L%C3%A9on_d%27Hervey_de_Saint-Denys
+  s-233a51c3ff54d680a953c6c53247521b60d5cf845846029aeced08999ce432a5: https://api.crossref.org/works/10.4000/160xp
+  s-92f32e1c14db8c485154257684870a454fb37f317808ced175403a776767cf68: https://web.archive.org/web/2016id_/http://www.lucidity.com/vanEeden.html
+  s-853afd59cae41657c97e2b097d51dbfb7eceebffa3c10cc90e08fc3c08ca4893: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:33
 statements:
 - id: press-2022-01-25-fund-lucid-dream-research.what
-  revision: 5e4e1e978569884b9cfe19c8826f9638db544e8fa0689bd07a2f6919744581b0
+  revision: 925b88aa8630b0ee1252901e8a67200e4d8f8fe361478a250cee5624d672ffcc
   order:
   - id
   - claim
@@ -31,9 +36,10 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: Essay by Denis Banchenko published on digital-report.ru on 2022-01-25 (the archive marks the original live on 2026-07-10,
-      found manually); it is an authored piece in an outside outlet, not independent reporting about ASRP.
+    claim: Essay by Denis Banchenko published on digital-report.ru on 2022-01-25 (the archive marks the original live on 2026-07-10);
+      it is an authored piece in an outside outlet, not independent reporting about ASRP.
     status: proven
     external: caveat
     say_en: In January 2022 Denis Banchenko published an essay on lucid-dream research funding on digital-report.ru.
@@ -41,33 +47,35 @@ statements:
       снов.
   qualifiers:
     as_of: '2026-07-10'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2022-01-25-fund-lucid-dream-research.what@2026-07-10
   measurement: {}
   evidence:
     source:
-      source_id: s-f8b8490e14b905dd4e68144fc09880152e274529b6f48498685cd76d7f194f48
+      source_id: s-43f871c1c90b627819bc5b52c47d5a03ce615b210ae5f85db8c26dd480fa325a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-853afd59cae41657c97e2b097d51dbfb7eceebffa3c10cc90e08fc3c08ca4893
+    - source_id: s-74dfa217ea486d1598fa364322b4911e9816640684b49c76c8ccb5634ea440c3
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: "found manually" removed (not in the archive card, whose line 11 gives only the live date,
+      publication date and author); pointers meta.yaml:11 -> :5-11, article.en.md:33 -> :3.'
 - id: press-2022-01-25-fund-lucid-dream-research.ihna-joint-project
-  revision: a86f7828bfc313357b60f367ad8773686de3e560c6d93ff8a5f8e1116c6f55b7
+  revision: 16f1866ecb4edeeed51f0edf35102688a3f455611b3f64fcc9f1b9f6957f5fba
   order:
   - id
   - claim
@@ -82,6 +90,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: The essay says a joint project of the Institute of Higher Nervous Activity and Neurophysiology (RAS) and independent
       researcher Denis Banchenko "is developing successfully" and that a new study of the author's techniques "is being launched";
@@ -94,18 +104,25 @@ statements:
       не задокументировано.
   qualifiers:
     as_of: '2022-01-25'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2022-01-25-fund-lucid-dream-research.ihna-joint-project@2022-01-25
   measurement: {}
   evidence:
     source:
-      source_id: s-3effb7ca40af28cc8128f5ac8995ee7c4466d232772bdd7ad33f58d4551b9ffc
+      source_id: s-a02fdf53db1dbdade75aa3b397d666b7004a26cf4dab8220c25b1de2d4d6bffb
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: true
+      level: LEVEL_U
+    also:
+    - source_id: s-1649616716de952d4a8b7531afb670c9e8a4cdc227671296177d276c4d124ee9
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -115,9 +132,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer article.en.md:3-17 -> :7 plus :21, because "is being launched" is on line 21; text
+      unchanged.'
 - id: press-2022-01-25-fund-lucid-dream-research.nft-investor-wording
-  revision: 4f7bc3b27cd8c88130392ffc98467cae19368ee31329b9af6afb2c0adf747b9d
+  revision: caea8992abb1173302c2eed08999c4774e651249b463cc49ae565583cdc61008
   order:
   - id
   - claim
@@ -138,16 +157,16 @@ statements:
       of the series of experiments and publication of scientific findings, the price of the token will increase significantly".
     status: stated
     external: 'no'
-    say_en: 'Risky wording: the 2022 essay promised NFT buyers a price increase. Not to be repeated; a reward campaign must
-      not promise financial return.'
-    say_ru: 'Рискованная формулировка: эссе 2022 года обещало покупателям NFT рост цены. Не повторять; кампания с наградами
-      не обещает финансовой отдачи.'
+    say_en: 'Risky wording: the 2022 essay told NFT buyers they could expect a significant rise in the token price. Not to
+      be repeated; a reward campaign must not promise financial return.'
+    say_ru: 'Рискованная формулировка: эссе 2022 года говорило покупателям NFT, что они могут рассчитывать на значительный
+      рост цены токена. Не повторять; кампания с наградами не обещает финансовой отдачи.'
   qualifiers:
     as_of: '2022-01-25'
-    checked: '2026-12-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2022-01-25-fund-lucid-dream-research.nft-investor-wording@2022-01-25
   measurement: {}
   evidence:
     source:
@@ -155,7 +174,7 @@ statements:
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -165,12 +184,11 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
-    note: 'pointer fixed 2026-12-21 (round 4): sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:17
-      -> sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/article.en.md:21.
-      Both quotations are verbatim on line 21 at 1aa6154.'
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The quotable lines were changed from "promised a price increase" to the wording of the
+      essay, "can expect that ... the price of the token will increase significantly". The warning not to repeat it is unchanged.'
 - id: press-2022-01-25-fund-lucid-dream-research.history-refs
-  revision: 8b509930e6289f95099aa116f318dafc54f0fcb2a935e56154b2f18feb27669a
+  revision: 67ac1726d8d5bc3428cc85b050fd8487610d3ab35a534d0d0ec781ee7c82d272
   order:
   - id
   - claim
@@ -186,33 +204,68 @@ statements:
   - note
   - supersedes
   - origin
+  - also
   assertion:
-    claim: 'Historical references in the essay: Hervey de Saint-Denys''s 1867 French book on dreams and how to direct them
-      (title given in translation), Freud''s "Die Traumdeutung" (1900), Frederik van Eeden''s 1913 "A Study of Dreams" (term
-      "lucid dream", 352 dreams in the original; the essay says 52), historian Jacqueline Carroy''s "Nuits savantes", and
-      links to PLOS ONE 10.1371/journal.pone.0201246 (galantamine; Crossref: LaBerge, LaMarca, Baird, 2018) and Current Biology
+    claim: 'Historical references in the essay: an 1867 French book on dreams and how to direct them (title given in translation,
+      author not named; it matches Hervey de Saint-Denys''s "Les Rêves et les moyens de les diriger"), Freud''s "Die Traumdeutung"
+      (1900), Frederik van Eeden''s 1913 "A Study of Dreams" (term "lucid dream", 352 dreams in the original; the essay says
+      52), a monograph by the historian Jacqueline Carroy (title given in translation; it matches "Nuits savantes"), and links
+      to PLOS ONE 10.1371/journal.pone.0201246 (galantamine; Crossref: LaBerge, LaMarca, Baird, 2018) and Current Biology
       10.1016/j.cub.2021.01.026 (real-time dialogue; Konkoly et al., 2021). The essay gives the two papers as links only;
       authors and years are from Crossref.'
     status: stated
     external: caveat
-    say_en: The essay leans on van Eeden 1913, Hervey de Saint-Denys 1867, LaBerge et al. 2018 (galantamine) and Konkoly et
-      al. 2021 (dialogue with dreamers).
-    say_ru: Эссе опирается на ван Эдена (1913), Эрве де Сен-Дени (1867), ЛаБержа и соавт. (2018, галантамин) и Конколи и соавт.
-      (2021, диалог со спящими).
+    say_en: 'The essay names van Eeden (1913), Freud (1900) and an 1867 French book on directing dreams (without naming its
+      author, Hervey de Saint-Denys), and cites two papers only as links, without giving their authors or years: LaBerge et
+      al. 2018 (galantamine) and Konkoly et al. 2021 (dialogue with dreamers).'
+    say_ru: 'В эссе названы ван Эден (1913), Фрейд (1900) и французская книга 1867 года об управлении снами (без имени её
+      автора, Эрве де Сен-Дени), а две статьи даны только ссылками, без указания авторов и годов: ЛаБерж и соавт. (2018, галантамин)
+      и Конколи и соавт. (2021, диалог со спящими).'
   qualifiers:
     as_of: '2022-01-25'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2022-01-25-fund-lucid-dream-research.history-refs@2022-01-25
   measurement: {}
   evidence:
     source:
-      source_id: s-de0a1feb24f44c37bbbee784fd392b4bf62276916cf40714496053a69d73354b
+      source_id: s-82c9763f161f923932f9cf2cb0739b78fb0391c0958f5103218a050cf6fa624b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-6b3dd5e1f78656eb1070408d321e05e9b381283cbbdc55dd8bfedccaea5653a3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-1471e4b0d66aa078d475d59ca48c2bdb6c5be6fb0e18cda64620d88d8a461d00
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b5e6458aa7038092a738bd403fbaec61ad45e254af437a07e890a26f165dd4fd
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-233a51c3ff54d680a953c6c53247521b60d5cf845846029aeced08999ce432a5
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-92f32e1c14db8c485154257684870a454fb37f317808ced175403a776767cf68
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -222,11 +275,14 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
     note: 'Verifier 2026-11-21: say_en named LaBerge et al. 2018 and Konkoly et al. 2021, which the essay gives only as DOI
-      links; authors and years now in the claim, checked in Crossref 2026-11-21.'
+      links; authors and years now in the claim, checked in Crossref 2026-11-21. New version 2026-12-25: The essay does not
+      name the author of the 1867 book (Hervey de Saint-Denys is an outside identification) and gives Carroy''s title only
+      in translation; say_* now separates what the essay names from what it only links; pointer article.en.md:9-17 -> :13-21;
+      references for the outside identifications added.'
 - id: press-2022-01-25-fund-lucid-dream-research.obe-claim
-  revision: ac8575271685762487bd6085d09787f7907d4c1040ca21ac2c72d5b1d9b256a2
+  revision: 859c267444ef12e696f263e2030c65796f585b5c6c339d0bed3b4bfa35b77fb4
   order:
   - id
   - claim
@@ -241,6 +297,7 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The essay says scientific articles describe subjects who after a lucid dream "recounted with remarkable accuracy"
       an adjacent room they had never entered; no reference is given.
@@ -250,18 +307,18 @@ statements:
     say_ru: Утверждение о проверенном «выходе из тела» в эссе 2022 года дано без ссылки; не повторять.
   qualifiers:
     as_of: '2022-01-25'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2022-01-25-fund-lucid-dream-research.obe-claim@2022-01-25
   measurement: {}
   evidence:
     source:
-      source_id: s-d7ea765393ef159de9f4017fed088ea68e8cb551d40f51374fbaacf011280a50
+      source_id: s-853afd59cae41657c97e2b097d51dbfb7eceebffa3c10cc90e08fc3c08ca4893
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -271,5 +328,7 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
-checksum: b011958f3bbb5c9ea1cc721433f86f0f6a73e7e5abc08ab411c83850def6149d
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer article.en.md:29 -> :33; line 29 is about mystical practices and legends; text
+      unchanged.'
+checksum: 50ac50ee8f69e1f32e4fbf18d1ddd50159b5748d24b10f989dc5262e9573569f

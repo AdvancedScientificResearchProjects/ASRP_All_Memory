@@ -17,7 +17,8 @@ sources:
   s-5ee9073af6fc012cf1ebb4584ae24e5e82f9c645f479c4f255fb0c55692c8378: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:49
   s-ab276bc7280fd798e635880d1c6fc92e3162f72cc4bf38303798c64422dc9d86: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:56
   s-5e3bff51d0d5182915440bd4cacbd3af9ddbfa87187e487e67e6fc85c4862f75: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:17
-  s-2eab4f77b74eb09eb6fe936a05e5b0048123a13b5c2977dc21c0a85addc69463: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:65-79
+  s-24750f4cf1082c281d975083e98199787f77af0b3510fdc17c849627df36c2b9: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:69-79
+  s-577863776cf351c0f97c45d59c2faf18babd9c9111a3a52c6c9dffb68c180b21: https://osf.io/a26jp/
 statements:
 - id: press-2023-06-16-tproger-ai-lucid-dreams.what
   revision: ee41bc06df8677bf7293fda64f7da83b4e84a7baaa98db3ce6a89520be6ed8ba
@@ -189,22 +190,22 @@ statements:
     source:
       source_id: s-5ee9073af6fc012cf1ebb4584ae24e5e82f9c645f479c4f255fb0c55692c8378
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-ab276bc7280fd798e635880d1c6fc92e3162f72cc4bf38303798c64422dc9d86
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-5e3bff51d0d5182915440bd4cacbd3af9ddbfa87187e487e67e6fc85c4862f75
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -218,7 +219,7 @@ statements:
     note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:45-52 -> article.en.md:49 New version 2026-12-21 (round
       4 narrowing): "not evidenced" restated as "no test in memory"; both say fields now quote the article''s wording.'
 - id: press-2023-06-16-tproger-ai-lucid-dreams.market-blockchain
-  revision: 0419318d30896196b900c8892b1dda8b3f2567cfffa61a205c4889da5f7eb758
+  revision: fbfebfd17f82a29ec1b58f790f88702cd23a49066ce0710706780e588f9f04c4
   order:
   - id
   - claim
@@ -233,6 +234,8 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: The article presents the "Banchenko Market" preprint (osf.io/a26jp) as forecasting a blockchain-based lucid-dream
       market for exchanging research, data and creative ideas.
@@ -242,18 +245,25 @@ statements:
     say_ru: Рынок осознанных снов на блокчейне — прогноз из самоизданного препринта, а не существующий рынок.
   qualifiers:
     as_of: '2023-06-16'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: press-2023-06-16-tproger-ai-lucid-dreams.market-blockchain@2023-06-16
   measurement: {}
   evidence:
     source:
-      source_id: s-2eab4f77b74eb09eb6fe936a05e5b0048123a13b5c2977dc21c0a85addc69463
+      source_id: s-24750f4cf1082c281d975083e98199787f77af0b3510fdc17c849627df36c2b9
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-577863776cf351c0f97c45d59c2faf18babd9c9111a3a52c6c9dffb68c180b21
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -263,5 +273,8 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-    verified_by: agent:memory-verify-2026-11-21
-checksum: e7224f53fc9ac9b26b56c62a1baa6174b9a93df6bf98435794f5d93b6cf36013
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Pointer article.en.md:65-79 → :69-79 (four lines were inserted at the top of the file;
+      lines 65-68 are about another topic); the OSF record added for the word "preprint", which the article itself does not
+      use.'
+checksum: 086c94ec9acd4b266a25fa23ff36d04276279a12d7c04ad5a0c7181892f8c67b

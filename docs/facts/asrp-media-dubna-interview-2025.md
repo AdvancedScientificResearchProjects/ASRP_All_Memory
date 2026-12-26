@@ -9,16 +9,17 @@ Around these facts: [chronology](../../pages/chronology.md) (2 dated events) · 
 
 ### `asrp-media-dubna-interview-2025.editorial-psycholinguistic-note`
 
-Not for outside use (status: stated): Do not reuse: the editorial note reads a pause as confirmation of secret work and contradicts the interviewee's own answer. It is an insinuation about a named institute.
+Not for outside use (status: stated): Do not reuse: the editorial note reads changes in the interviewee's speech as confirmation of involvement in reverse engineering and suggests classified work. The interviewee did not say this; the answer was only that practical application is not yet possible. It is an insinuation about a named institute.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L99-L109
-- **Say (EN):** Not for outside use (status: stated): Do not reuse: the editorial note reads a pause as confirmation of secret work and contradicts the interviewee's own answer. It is an insinuation about a named institute.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не использовать: редакционная вставка трактует паузу как подтверждение секретных работ и противоречит ответу собеседника. Это намёк в адрес названного института.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L95-L115
+- **Say (EN):** Not for outside use (status: stated): Do not reuse: the editorial note reads changes in the interviewee's speech as confirmation of involvement in reverse engineering and suggests classified work. The interviewee did not say this; the answer was only that practical application is not yet possible. It is an insinuation about a named institute.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не использовать: редакционная вставка трактует изменения в речи собеседника как подтверждение вовлечённости в реверс-инженерию и предполагает закрытые работы. Сам собеседник этого не говорил; ответ был лишь о том, что о практическом применении пока речи быть не может. Это намёк в адрес названного института.
+- **Replaces:** `asrp-media-dubna-interview-2025.editorial-psycholinguistic-note@2025-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-dubna-interview-2025.intro-errors"></a>
 <a id="asrp-media-dubna-interview-2025.intro-errors"></a>
@@ -27,62 +28,66 @@ Not for outside use (status: stated): Do not reuse: the editorial note reads a p
 
 Not for outside use (status: stated): Page correction: element 115 was first synthesised in 2003 (reported 2004), not 2010; "155th element" is a typo for 115th.
 
-- **Status:** stated · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-11-21 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L5-L33
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L9
 - **Say (EN):** Not for outside use (status: stated): Page correction: element 115 was first synthesised in 2003 (reported 2004), not 2010; "155th element" is a typo for 115th.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Правка страницы: 115-й элемент впервые синтезирован в 2003 году (публикация 2004), а не в 2010; «155-й элемент» — опечатка.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `asrp-media-dubna-interview-2025.intro-errors@2025-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-dubna-interview-2025.no-practical-use"></a>
 <a id="asrp-media-dubna-interview-2025.no-practical-use"></a>
 
 ### `asrp-media-dubna-interview-2025.no-practical-use`
 
-Asked about practical use and about the claim that element 115 could be spacecraft fuel, the interviewee answers that there will be no practical application of the superheavy elements themselves: "We obtain single atoms that live for fractions of a second" and "One gram of the substance contains about 10^23 atoms. We only obtain units ... practical application is not yet possible."
+In an interview recorded on 28 September 2021 and published by ASRP.media in December 2025, an unnamed representative of the Joint Institute for Nuclear Research (JINR) in Dubna, asked about practical use, answers that there will be no practical application for the superheavy elements themselves: "We obtain single atoms that live for fractions of a second." Asked about the claim that element 115 could be spacecraft fuel, the representative says that a gram of substance contains about 10^23 atoms, that "We only obtain units" and that "practical application is not yet possible".
 
-- **Status:** stated · **source support:** supports · **as of** 2021-09-28 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2021-09-28 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L73-L115
-- **Say (EN):** The physicist interviewed by ASRP.media said element 115 has no practical use: only single atoms are made and they live for fractions of a second.
-- **Говорить (RU):** Физик в интервью ASRP.media сказал, что у 115-го элемента нет практического применения: получают единичные атомы, живущие доли секунды.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L69-L115
+- **Say (EN):** In an interview recorded in September 2021 and published by ASRP.media in December 2025, an unnamed representative of the Joint Institute for Nuclear Research in Dubna said there will be no practical application for the superheavy elements themselves: "We obtain single atoms that live for fractions of a second." Asked about element 115 as spacecraft fuel, the representative said practical application "is not yet possible".
+- **Говорить (RU):** В интервью, записанном в сентябре 2021 года и опубликованном ASRP.media в декабре 2025 года, неназванный представитель Объединённого института ядерных исследований в Дубне сказал, что практического применения у самих сверхтяжёлых элементов не будет: «Мы получаем единичные атомы, живущие доли секунды». На вопрос о 115-м элементе как топливе для космических кораблей он ответил, что о практическом применении «пока что речи быть не может».
+- **Replaces:** `asrp-media-dubna-interview-2025.no-practical-use@2021-09-28`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-dubna-interview-2025.physics-content"></a>
 <a id="asrp-media-dubna-interview-2025.physics-content"></a>
 
 ### `asrp-media-dubna-interview-2025.physics-content`
 
-The interviewee's statements: elements 114 to 118 were discovered at JINR in experiments from the late 1990s; atoms are obtained one at a time; the Superheavy Element Factory ran its first experiment in November 2020 on moscovium, "in 40 days, with interruptions, about 70 atoms", then flerovium, "About 100 atoms"; the longest-lived known isotopes exist "for about a second"; JINR has members from 18 countries; side technologies include radiation testing of electronics, medical radioisotopes and track membranes.
+The interviewee's statements: elements 114 to 118 were discovered at JINR in experiments from the late 1990s; atoms are obtained one at a time; the Superheavy Element Factory ran its first experiment in November 2020 on moscovium, "in 40 days, with interruptions, about 70 atoms", then flerovium, "About 100 atoms"; the longest-lived known isotopes exist "for about a second, even a little less"; representatives from 18 countries work at JINR; side technologies include radiation testing of electronics, medical radioisotopes and track membranes. The publication's own summary gives 65 moscovium atoms, not about 70.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-09-28 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2021-09-28 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L21-L152
-- **Say (EN):** A JINR representative told ASRP.media in 2021 that the Superheavy Element Factory produced about 70 moscovium atoms in 40 days in its first run (his figure).
-- **Говорить (RU):** Представитель ОИЯИ сказал ASRP.media в 2021 году, что Фабрика сверхтяжёлых элементов в первом сеансе получила около 70 атомов московия за 40 дней (его цифра).
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L21-L152
+- **Say (EN):** An unnamed JINR representative told ASRP.media, in an interview the editors date to 28 September 2021, that the first experiment at the Superheavy Element Factory produced about 70 moscovium atoms in 40 days, with interruptions. This is the interviewee's figure; the publication's own summary says 65.
+- **Говорить (RU):** Неназванный представитель ОИЯИ сказал ASRP.media в интервью, которое редакция датирует 28 сентября 2021 года, что в первом эксперименте на Фабрике сверхтяжёлых элементов за 40 дней с перерывами получено около 70 атомов московия. Это цифра собеседника; в аннотации самой публикации указано 65.
+- **Replaces:** `asrp-media-dubna-interview-2025.physics-content@2021-09-28`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-dubna-interview-2025.seventy-atoms-figure"></a>
 <a id="asrp-media-dubna-interview-2025.seventy-atoms-figure"></a>
 
 ### `asrp-media-dubna-interview-2025.seventy-atoms-figure`
 
-The study repeats the interviewee's figure "approximately 70 atoms in 40 days" for the first Superheavy Element Factory run. The published paper (Phys. Rev. C 106, L031301, 2022) reports 55 decay chains of 288Mc and 6 assigned to 289Mc; the 40 days could not be checked from the abstract.
+The study repeats the JINR (Dubna) interviewee's 2021 figure "approximately 70 atoms in 40 days" of moscovium (element 115) for the first Superheavy Element Factory experiment. The published paper (Phys. Rev. C 106, L031301, 2022) reports 55 decay chains of 288Mc and 6 assigned to 289Mc; the 40 days could not be checked from the abstract.
 
-- **Status:** stated · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/superheavy-factory-2020.md#L37
-- **Say (EN):** Give the interview figure as the interviewee's, or use the published 55 plus 6 decay chains.
-- **Говорить (RU):** Приводить цифру из интервью как слова собеседника либо опубликованные 55 + 6 цепочек распада.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Say (EN):** In an interview recorded in 2021, a JINR (Dubna) interviewee said the first experiment of the Superheavy Element Factory gave about 70 atoms of moscovium (element 115) in 40 days, with interruptions. The published paper (Phys. Rev. C 106, L031301, 2022) reports 55 decay chains of 288Mc and 6 assigned to 289Mc; its abstract does not give the length of the run.
+- **Говорить (RU):** В интервью, записанном в 2021 году, собеседник из ОИЯИ (Дубна) сказал, что первый эксперимент на Фабрике сверхтяжёлых элементов дал около 70 атомов московия (115-й элемент) за 40 дней, с перерывами. В опубликованной статье (Phys. Rev. C 106, L031301, 2022) указаны 55 цепочек распада 288Mc и 6, отнесённых к 289Mc; длительность сеанса в аннотации не указана.
+- **Replaces:** `asrp-media-dubna-interview-2025.seventy-atoms-figure@2026-11-20`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-dubna-interview-2025.what"></a>
 <a id="asrp-media-dubna-interview-2025.what"></a>
@@ -91,8 +96,9 @@ The study repeats the interviewee's figure "approximately 70 atoms in 40 days" f
 
 Article with publication_date 2025-12-09, topic "UAP and Cosmology": an interview with an unnamed "representative of the Joint Institute for Nuclear Research" which the editorial note says was recorded on 2021-09-28 and held back for years; names are concealed. No byline in the English text.
 
-- **Status:** documented · **source support:** supports · **as of** 2025-12-09 · checked 2026-11-21 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L1-L13
-- **Say (EN):** In December 2025 ASRP.media published a 2021 interview with an unnamed JINR Dubna representative about superheavy elements.
-- **Говорить (RU):** В декабре 2025 года ASRP.media опубликовало интервью 2021 года с неназванным представителем ОИЯИ (Дубна) о сверхтяжёлых элементах.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Status:** documented · **source support:** supports in part · **as of** 2025-12-09 · checked 2026-12-25 · external: caveat
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L1-L13
+- **Say (EN):** In December 2025 ASRP.media published an interview about superheavy elements with an unnamed representative of the Joint Institute for Nuclear Research in Dubna; according to the editors, it was recorded on 28 September 2021.
+- **Говорить (RU):** В декабре 2025 года ASRP.media опубликовало интервью о сверхтяжёлых элементах с неназванным представителем Объединённого института ядерных исследований в Дубне; по словам редакции, оно записано 28 сентября 2021 года.
+- **Replaces:** `asrp-media-dubna-interview-2025.what@2025-12-09`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

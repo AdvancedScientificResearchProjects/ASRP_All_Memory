@@ -13,7 +13,7 @@ sources:
   s-95018ef38fb67db0d289c3563e50f179234d6269921923c31a2cbb1045ede975: https://pubmed.ncbi.nlm.nih.gov/38641327/
 statements:
 - id: ref-babcock-2024-superradiance.record
-  revision: 66d8bad6d51f35e88ad6fd77b7cd69252c5be6f8ecaf4f36141dbdce5edf5985
+  revision: 541826f3a90c52afd43281ec5d384cb9f5af08f913f58cc9d6f7bbd37694955f
   order:
   - id
   - claim
@@ -28,42 +28,45 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref and PubMed (PMID 38641327): The Journal of Physical Chemistry B 128(17):4035-4046, 19 April 2024; 94
       citing works in Crossref on 2026-11-20.'
     status: proven
     external: caveat
     say_en: 'External reference: Babcock et al. 2024, J. Phys. Chem. B 128:4035.'
-    say_ru: 'Внешняя работа: Babcock и др., 2024, J. Phys. Chem. B.'
+    say_ru: 'Внешняя работа: Babcock и др., 2024, J. Phys. Chem. B 128:4035.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-babcock-2024-superradiance.record@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-6a51ca746e449a80dc15c2dca1455f8311ea1b79e311b587ce10d70b2ffe2202
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The volume and first page (128:4035) were added to the Russian line, as in the English
+      one; checked against Crossref and PubMed.'
 - id: ref-babcock-2024-superradiance.finding
-  revision: dc8ede42d5cdeb0e49eb27f7bc7d8b8fbf77014f340d845f297a2b02570ce5f8
+  revision: 81401ad811bec4557319cabfe5abbb7d4b72e3d4a14530a6e038ae739bbef600
   order:
   - id
   - claim
@@ -78,43 +81,48 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: The abstract reports a theoretical prediction of strongly superradiant states in organised networks of more than
       10^5 tryptophan dipoles in microtubule architectures, with an enhancement of fluorescence quantum yield "confirmed by
       our experiments" on tubulin structures at thermal equilibrium. It says nothing about consciousness, crystals or fields.
     status: proven
     external: caveat
-    say_en: A 2024 experiment found a collective quantum optical effect in protein networks at body-like temperatures (Babcock
-      et al.); it shows such effects can survive in warm biology, and nothing about minds or crystals.
-    say_ru: Эксперимент 2024 года обнаружил коллективный квантово-оптический эффект в белковых сетях при обычных температурах
-      (Babcock и др.); это не говорит ничего о сознании или кристаллах.
+    say_en: A 2024 paper (Babcock et al.) predicts a collective quantum optical effect, superradiance, in large networks of
+      the amino acid tryptophan in microtubules, and reports laboratory fluorescence measurements on tubulin structures at
+      thermal equilibrium that agree with the prediction. Its abstract says nothing about consciousness or crystals.
+    say_ru: Статья 2024 года (Babcock и др.) предсказывает коллективный квантово-оптический эффект, сверхизлучение, в больших
+      сетях аминокислоты триптофана в микротрубочках и сообщает о лабораторных измерениях флуоресценции структур из тубулина
+      при тепловом равновесии, которые согласуются с предсказанием. В аннотации ничего не говорится о сознании и кристаллах.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-babcock-2024-superradiance.finding@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-6a51ca746e449a80dc15c2dca1455f8311ea1b79e311b587ce10d70b2ffe2202
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-95018ef38fb67db0d289c3563e50f179234d6269921923c31a2cbb1045ede975
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_en and say_ru rewritten: a theoretical prediction supported by fluorescence measurements,
+      not an experiment at "body-like temperatures"; the conclusion about warm biology removed; EN and RU now match.'
 - id: ref-babcock-2024-superradiance.reading
   revision: d66947406f13ac746a906330e02422aa2035360f1842b041ecb95ca960d25a62
   order:
@@ -162,4 +170,4 @@ statements:
       publisher: American Chemical Society (ACS)
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: ab95d61ade846cd2bc10e977d195e6073b7bf9bcac05a5f4c77defb74c694df2
+checksum: 1a18c3b325778299e1d68705725ae4fa0f0538f32420ca9dd0193b7221524c3e

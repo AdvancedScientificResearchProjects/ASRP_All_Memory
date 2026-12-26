@@ -9,33 +9,34 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ### `jambyl-childhood-encounter.aftermath`
 
-Afterwards he ran into the house shouting, found only broken branches in the poplars where the object left, and says he later regretted not observing and sketching it calmly.
+He says that he ran into the house shouting while the object was drifting away towards the poplars, that on running back out he found only broken branches between the poplars in the direction it had flown, and, looking back, that his reaction was foolish: it would have been better to keep observing the object and then sketch it.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L45
-- **Say (EN):** After a childhood sighting the author found only broken branches and recalls later regretting not having calmly observed and sketched the object.
-- **Говорить (RU):** После случая в детстве автор нашёл лишь сломанные ветки и говорит, что позже жалел, что спокойно не рассмотрел и не зарисовал объект.
+- **Say (EN):** In his memoir account of a childhood sighting (2021), the author says he ran into the house shouting and, on running back out, found only broken branches; looking back, he writes that it would have been better to keep observing the object and then sketch it.
+- **Говорить (RU):** В мемуарном рассказе о случае из детства (2021) автор пишет, что с криком побежал в дом, а выбежав обратно, нашёл лишь сломанные ветки; оглядываясь назад, он считает, что лучше было бы продолжать наблюдать за объектом, а потом зарисовать его.
 - **Replaces:** `jambyl-childhood-encounter.aftermath@2021-06-18`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.classification-p1"></a>
 <a id="jambyl-childhood-encounter.classification-p1"></a>
 
 ### `jambyl-childhood-encounter.classification-p1`
 
-Not for outside use (status: stated): He classifies the object as type P1 in a published UFO shape chart.
+Not for outside use (status: stated): He says the object was closest in shape to type P1 in a chart of UFO types reported by witnesses.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-11-20 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L39
-- **Say (EN):** Not for outside use (status: stated): He classifies the object as type P1 in a published UFO shape chart.
-- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он относит объект к типу P1 в опубликованной классификации форм НЛО.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L39-L43
+- **Say (EN):** Not for outside use (status: stated): He says the object was closest in shape to type P1 in a chart of UFO types reported by witnesses.
+- **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он говорит, что объект по форме был ближе всего к типу P1 на схеме типов НЛО, описанных очевидцами.
+- **Replaces:** `jambyl-childhood-encounter.classification-p1@2021-06-18`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.lazar-caption"></a>
 <a id="jambyl-childhood-encounter.lazar-caption"></a>
@@ -51,7 +52,7 @@ Not for outside use (status: stated): The article equates the childhood object w
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L3
 - **Say (EN):** Not for outside use (status: stated): The article equates the childhood object with the craft Lazar describes.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья отождествляет детский объект с аппаратом, о котором говорит Лазар.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.life-divider"></a>
 <a id="jambyl-childhood-encounter.life-divider"></a>
@@ -60,14 +61,15 @@ Not for outside use (status: stated): The article equates the childhood object w
 
 The author says the roughly 15-minute event divided his life into before and after.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-11-20 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L21
-- **Say (EN):** He says that evening split his life into before and after.
-- **Говорить (RU):** Он говорит, что тот вечер разделил его жизнь на до и после.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Say (EN):** In a 2021 memoir essay the author says that 15 minutes of one evening in his childhood, when he says he saw an aircraft of unknown shape, split his life into before and after.
+- **Говорить (RU):** В мемуарном очерке 2021 года автор говорит, что 15 минут одного вечера в детстве, когда он, по его словам, увидел летательный аппарат неизвестной формы, разделили его жизнь на до и после.
+- **Replaces:** `jambyl-childhood-encounter.life-divider@2021-06-18`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.object-description"></a>
 <a id="jambyl-childhood-encounter.object-description"></a>
@@ -84,7 +86,7 @@ Not for outside use (status: stated): He describes a silent silver disc-stack ob
 - **Say (EN):** Not for outside use (status: stated): He describes a silent silver disc-stack object seen at arm's length.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он описывает бесшумный серебристый объект из ступенчатых дисков, пролетевший на расстоянии вытянутой руки.
 - **Replaces:** `jambyl-childhood-encounter.object-description@2021-06-18`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.rational-explanation-search"></a>
 <a id="jambyl-childhood-encounter.rational-explanation-search"></a>
@@ -93,15 +95,15 @@ Not for outside use (status: stated): He describes a silent silver disc-stack ob
 
 The author says that while writing he tried to find the most rational earthly origin of the object, promising the result in the next part.
 
-- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-12-24 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2021-06-18 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L45
-- **Say (EN):** He says that while writing he also looked for the most rational earthly explanation.
-- **Говорить (RU):** Он говорит, что во время работы над текстом искал и наиболее рациональное земное объяснение.
+- **Say (EN):** In a 2021 memoir essay about a childhood sighting, the author says that while writing it he also tried to find the most rational earthly origin of the object he describes.
+- **Говорить (RU):** В мемуарном очерке 2021 года о случае из детства автор говорит, что во время работы над текстом пытался найти и наиболее рациональное земное происхождение описанного объекта.
 - **Replaces:** `jambyl-childhood-encounter.rational-explanation-search@2021-06-18`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
 
 <a id="f-jambyl-childhood-encounter.setting"></a>
 <a id="jambyl-childhood-encounter.setting"></a>
@@ -117,4 +119,4 @@ The author says the event happened on one summer evening in the city of Jambul (
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L9
 - **Say (EN):** He describes a childhood encounter in Jambul one summer evening.
 - **Говорить (RU):** Он описывает детскую встречу в Джамбуле одним летним вечером.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —

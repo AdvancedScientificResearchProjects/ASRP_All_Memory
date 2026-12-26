@@ -13,13 +13,25 @@ sources:
   s-e50ecbca9323fc091d5ee3607ceeae2704525a604fde053260620a9de580936d: sources/ecosystem-map/docs/PARTNERSHIPS_AND_TERMS.md:62
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
   s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6: https://asrp.tech/en/collaborations
+  s-4d3a419e397594ab78ea9acad2f7fa70f2f312fb37b1bc0997e7e7f6d91d2134: https://web.archive.org/web/20260807114259/https://asrp.tech/en/collaborations
+  s-b70385db0ce21b2c693a3d2f97f765cf771c2f471c14b86a2e5fadfc11d8abe3: https://web.archive.org/web/20260712081219/https://asrp.tech/en/events
+  s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3: https://asrp.tech/en/events
+  s-8d294d8d7124970a0c2a2022b872ce78de202f37ba036d0ebd91f0de286a62b5: https://www.youtube.com/watch?v=8ubUtSxpi-g
   s-22277a131b861b79b5058821b207cf7074eaaf446508f7260fbbca9a4b08dac6: https://asrp.tech/en/projects
   s-f6044b80a4deb1946b2dc4d32070ca9470acad5e61c4c35da62d517e1fbe2dcc: https://asrp.tech/en/patents
-  s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3: https://asrp.tech/en/events
+  s-c72cbaa87342561f8431b514f555cd8fdb6ef27729b3b9f1bf7b85c76fad90a7: sources/knowledge/media-documents/documents/you-have-match/content.en.md:9
+  s-6f97fc75ea990d5a14c689adc248bfe3ba3e703c409003589fc69407f72038d8: sources/knowledge/media-documents/documents/you-have-match/content.en.md:11
+  s-bb33d91d9d1b13f8546cad2a29b1161a9e26d6ede2c73daaa78059a6e335a236: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:35
+  s-949e7eeff6b7521d3290aa7b18eb337de61c4b7981999a7a16ed03ce93195d59: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:47
+  s-e05ca6b7b6576afaa2b9e2b2130fbff994fdb496458d63bb9eedce02e89533c9: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1
+  s-a6aceb6dc9e3b8032049451e9b29b6f03baa9e51d18582d9b19ed9d1686e6e95: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p8
+  s-77f6875c60d717d95a290036d0fb5cb0eb35fded9cf31e008d240815698e8c07: https://web.archive.org/web/20260712081857/https://asrp.tech/en/about
   s-a25bd9a9dcc5cf40c1f2c538b8aa776ec5e347d649e7609efc2b755e6a694e8d: https://asrp.tech/en/about
+  s-3c3a1c00ac903507ed06fb642b756f4266978b346806cea2b817117a8ffa9da4: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3
+  s-783d2e9dd10ca83bc5cf44f0b238d18a1a8cfbc9e671b9926853a598010cc5ab: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:3
 statements:
 - id: asrp-tech.contacts-address-404-2026-12-24
-  revision: b1528943d5cda680a5230d3475a22b1b1dcc67cad8a2ad00eb60ae22736b516d
+  revision: 7bf910c15e533eab85e4a4633a920ab0ec46e23fa21d25fd6d68db167375caae
   order:
   - id
   - claim
@@ -35,42 +47,46 @@ statements:
   - supersedes
   - origin
   - note
+  - verified_by
   assertion:
-    claim: 'The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and
-      again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.'
+    claim: 'The contact address asrp.tech/contacts, given in the ASRP ecosystem map, does not open: it returned error 404
+      on 17 November 2026, and the map marks the link as unavailable as of 24 December 2026. The map also names the email
+      info@asrp.tech; whether that mailbox is monitored was not tested.'
     status: stated
     external: caveat
-    say_en: 'The contact address asrp.tech/contacts, given in the ecosystem map, does not open: error 404 on 17 November and
-      again on 24 December 2026. The map also names the email info@asrp.tech; whether that mailbox is monitored was not tested.'
-    say_ru: 'Адрес для связи asrp.tech/contacts из карты экосистемы не открывается: ошибка 404 17 ноября и снова 24 декабря
-      2026 года. В карте указана и почта info@asrp.tech; читают ли этот ящик, не проверяли.'
+    say_en: 'The contact address asrp.tech/contacts, given in the ASRP ecosystem map, does not open: it returned error 404
+      on 17 November 2026, and the map marks the link as unavailable as of 24 December 2026. The map also names the email
+      info@asrp.tech; whether that mailbox is monitored was not tested.'
+    say_ru: 'Адрес для связи asrp.tech/contacts из карты экосистемы ASRP не открывается: 17 ноября 2026 года он вернул ошибку
+      404, а по состоянию на 24 декабря 2026 года карта помечает ссылку как недоступную. В карте указана и почта info@asrp.tech;
+      читают ли этот ящик, не проверяли.'
   qualifiers:
     as_of: '2026-12-24'
-    checked: '2026-12-24'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-24
-    supersedes: null
+    supersedes: asrp-tech.contacts-address-404-2026-12-24@2026-12-24
   measurement: {}
   evidence:
     source:
       source_id: s-3a161ee9683233f79e30a2130760fe5ba4a82b133163db07bf1cce851da793fb
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-397956f5857040a46decf2048e9fba12328185b92a58d85d4f9c570da6231e18
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e50ecbca9323fc091d5ee3607ceeae2704525a604fde053260620a9de580936d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -80,10 +96,12 @@ statements:
       author: ASRP
       publisher: ASRP
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-    note: 'Checked on 2026-12-24 for /contacts, /en/contacts and /ru/contacts: 404 each. The rest of the site was not tested
-      here.'
+    note: 'New version 2026-12-25: The map gives the error code 404 only for 17 November 2026; for 24 December 2026 it says
+      that the link is unavailable, without a code. A separate request on 2026-12-25 returned 404 for /contacts, /en/contacts
+      and /ru/contacts; the rest of the site was not tested.'
+    verified_by: agent:relready-2026-12-25
 - id: asrp-tech.public-partner-count
-  revision: 7401b4bc24312a949fcb77f8fe2741009e34b01e74488e5d2832fcd0c3c44c0c
+  revision: bfcb4dc747b168495439dfe29bc8bba5527cbb82ef7a319688ed274f43444429
   order:
   - id
   - claim
@@ -97,41 +115,57 @@ statements:
   - say_en
   - say_ru
   - supersedes
+  - note
   assertion:
-    claim: The collaborations page lists 9 public partners (was 7; Waverox and NeuroSputnik were added 2026-07-14 because
-      they were on the site but missing in the registry).
+    claim: 'The asrp.tech collaborations page has nine entries (read 2026-12-25; the same nine in the archived copy of 2026-08-07):
+      Neiry; Medical Center ''Strategy''; Rebis; Woolf University; OSNOVA GmbH; Tesla for Business Partner Program; DARPA;
+      Neiry / Waverox; Rebis / NeuroSputnik / Strategy. The last two repeat names listed above and add Waverox and NeuroSputnik;
+      the Tesla and DARPA entries say that ASRP is accredited in the Tesla for Business program and in the DARPA BAA system;
+      this is the page''s own statement.'
     status: proven
     external: ok
-    say_en: ASRP lists nine public partners on its collaborations page.
-    say_ru: ASRP указывает девять публичных партнёров на странице сотрудничества.
+    say_en: The ASRP collaborations page has nine entries (read on 25 December 2026), not nine separate partners. Two of them
+      repeat names already listed and add Waverox and NeuroSputnik; in the Tesla and DARPA entries the page says that ASRP
+      is accredited in a Tesla business program and in a DARPA system, which is ASRP's own statement.
+    say_ru: На странице сотрудничества ASRP девять карточек (прочитано 25 декабря 2026 года), а не девять отдельных партнёров.
+      Две из них повторяют уже названные организации и добавляют Waverox и NeuroSputnik; в карточках Tesla и DARPA страница
+      пишет, что ASRP аккредитована в программе Tesla для бизнеса и в системе DARPA, — это собственное утверждение ASRP.
   qualifiers:
-    as_of: '2026-07-14'
-    checked: 2026-11-20
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
-    supersedes: null
+    supersedes: asrp-tech.public-partner-count@2026-07-14
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4d3a419e397594ab78ea9acad2f7fa70f2f312fb37b1bc0997e7e7f6d91d2134
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: provenance-auditor
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: ''Nine public partners'' → nine entries, two of which repeat names and two of which describe
+      accreditation; the history (was 7, two added 2026-07-14) removed, it has no source; the live page is now the source.'
 - id: asrp-tech.events-page-gfs-hackathon-demonstration
-  revision: 3c9f299bee1f3db275f5a0e812ce4afce7fc7cb51cbd34dcf64ca9923e810686
+  revision: e106a571c5c2b5c8ec110a7bc25eeba8d42b97bacfd85710002bc54a1cc3e5b1
   order:
   - id
   - claim
@@ -144,16 +178,22 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - verified_by
+  - note
   assertion:
-    claim: The asrp.tech events page lists the 2025-09-11 Berlin Theta hackathon as a GFS demonstration ('Showcasing GFS at
-      the Hackathon') with six participants and no award listed.
+    claim: The asrp.tech events page lists 'Showcasing GFS at the Hackathon', Berlin, 11 September 2025. The page text does
+      not name the hackathon; the title of the recording it links to names Theta Network. The archived copy of 2026-07-12
+      shows six event members, the live page on 2026-12-25 five; neither mentions an award for this event.
     status: proven
     external: ok
-    say_en: The asrp.tech events page lists a GFS demonstration at a Berlin hackathon. The page lists no award.
-    say_ru: На странице событий asrp.tech указан показ GFS на хакатоне в Берлине. О награде на странице не сообщается.
+    say_en: The asrp.tech events page lists a GFS demonstration at a hackathon in Berlin on 11 September 2025. As of 25 December
+      2026 the page mentions no award for it.
+    say_ru: На странице событий asrp.tech указан показ GFS на хакатоне в Берлине 11 сентября 2025 года. На 25 декабря 2026
+      года о награде за него на странице не сообщается.
   qualifiers:
-    as_of: '2026-07-09'
-    checked: '2026-11-20'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: asrp-tech.events-page-gfs-hackathon-demonstration@2026-07-09
@@ -162,14 +202,37 @@ statements:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-b70385db0ce21b2c693a3d2f97f765cf771c2f471c14b86a2e5fadfc11d8abe3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-8d294d8d7124970a0c2a2022b872ce78de202f37ba036d0ebd91f0de286a62b5
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Six participants dated to the July copy (five on the live page on 2026-12-25); Theta Network
+      attributed to the linked recording, the page itself does not name it; the statement on no award is dated; public archived
+      and live pages added as sources.'
 - id: asrp-tech.site-journal-called-peer-reviewed
   revision: 2c366d7abe4e17df211c11f5a8296dc2fc22d977798a573cfa893778681541c3
   order:
@@ -278,7 +341,7 @@ statements:
   extensions:
     verified_by: agent:memory-verify-2026-11-21
 - id: asrp-tech.site-collaborations-listed
-  revision: ac912dc01da61180bf5c25552549bd6b7be3a6153d4c66d0882c104191eba4fd
+  revision: 35b6699e1e9c51767960d986d6ef9c6d2a00a2d2d1eac2f0a786080b776b81ed
   order:
   - id
   - claim
@@ -293,11 +356,15 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
     claim: 'The asrp.tech collaborations page lists as partners: a portable-EEG maker (for Arcanum12th course monitoring),
       the Tomsk centre "Strategy" (stress method), Rebis (ASRP.art, Global Mental System), Woolf University, a further company,
-      and two programme registrations (a Tesla business partner programme and the DARPA BAA system). The media interviews
-      of 2024 are the only narrative evidence for the first three in this corpus; no agreement text is in the site content.'
+      a neuroresearch laboratory (listed only in a joint entry with Rebis and "Strategy"), and two programme registrations
+      (a Tesla business partner programme and the DARPA BAA system). ASRP.media interviews of 2024 also mention the first
+      three; for "Strategy" there are also a press article of 2024-06-10 and a 2024 journal article co-authored by Irina Grivtsova.
+      The page itself shows no agreement text.'
     status: stated
     external: 'no'
     say_en: Partner list on asrp.tech is the site's own statement; a campaign page should name a partner only with a document
@@ -306,18 +373,55 @@ statements:
       документа или его согласия.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-12-20'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-tech.site-collaborations-listed@2026-07-09
   measurement: {}
   evidence:
     source:
       source_id: s-61a2309c00a7f8ccbabfca325417a8a6e21630efcce4b6a8b39df1eb8ec91be6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-c72cbaa87342561f8431b514f555cd8fdb6ef27729b3b9f1bf7b85c76fad90a7
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-6f97fc75ea990d5a14c689adc248bfe3ba3e703c409003589fc69407f72038d8
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-bb33d91d9d1b13f8546cad2a29b1161a9e26d6ede2c73daaa78059a6e335a236
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-949e7eeff6b7521d3290aa7b18eb337de61c4b7981999a7a16ed03ce93195d59
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-e05ca6b7b6576afaa2b9e2b2130fbff994fdb496458d63bb9eedce02e89533c9
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a6aceb6dc9e3b8032049451e9b29b6f03baa9e51d18582d9b19ed9d1686e6e95
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -327,9 +431,15 @@ statements:
       author: unknown
       publisher: asrp.tech
       archive: unknown
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Removed "the only narrative evidence": a press article and a journal article of 2024 also
+      describe the work with "Strategy"; "no agreement text in the site content" narrowed to the page read on 2026-12-25;
+      references added. New version 2026-12-25: Removed "the only narrative evidence": a press article and a journal article
+      of 2024 also describe the work with "Strategy"; "no agreement text in the site content" narrowed to the page read on
+      2026-12-25; references added. Also: The partner list lacked one partner: a neuroresearch laboratory that the page names
+      in a joint entry with Rebis and "Strategy" is added.'
 - id: asrp-tech.site-about-scope
-  revision: 7bcf515af5646a54e26ad2f2fa1bf316a38926c7e3b81efc2c504ede57457acb
+  revision: b35faa823c12837f93559133fe190dcac2a0f5a4309f4584212d31f303c8ef82
   order:
   - id
   - claim
@@ -344,46 +454,60 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: The asrp.tech about page says ASRP "unites alternative media, research institutes and educational institutions"
-      and lists focus areas including "xenobiology", "cryptobiology, cryptophysics", "sciences of lost civilizations" and
-      "esoteric knowledge through modern academic perspectives". Its "They talk about us" carousel (about ten press titles
-      and a "View all mentions" link) was deliberately not captured in the site content and lives in the press archive.
+    claim: The asrp.tech about page says "We unite alternative media, research institutes and educational institutions", names
+      among its areas of interest "xenobiology" and "the sciences of lost civilizations", and says that ASRP also turns to
+      "cryptobiology, cryptophysics" and "esoteric and occult knowledge, considering them through the prism of modern academic
+      views" (same wording in the archived copy of 2026-07-12 and on the live page on 2026-12-25). Its "They talk about us"
+      carousel (ten press titles and a "View all mentions" link in the copy of 2026-07-12, not found on the live page on 2026-12-25)
+      was deliberately not captured in the site content and lives in the press archive.
     status: proven
     external: caveat
-    say_en: ASRP describes itself on asrp.tech as an international research group working at the intersection of disciplines,
-      including esoteric knowledge read through an academic lens.
-    say_ru: На asrp.tech ASRP называет себя международной исследовательской группой на стыке дисциплин, включая эзотерическое
-      знание в академической оптике.
+    say_en: On its about page (read on 25 December 2026) ASRP calls itself an international research group working at the
+      intersection of disciplines, and says it also turns to esoteric and occult knowledge, "considering them through the
+      prism of modern academic views".
+    say_ru: На странице «О нас» сайта asrp.tech (прочитана 25 декабря 2026 года) ASRP называет себя международной исследовательской
+      группой на стыке дисциплин и пишет, что обращается также к эзотерическому и оккультному знанию, рассматривая его через
+      призму современных академических взглядов.
   qualifiers:
-    as_of: '2026-07-09'
-    checked: '2026-11-21'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: asrp-tech.site-about-scope@2026-07-09
   measurement: {}
   evidence:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
-    - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
+    - source_id: s-77f6875c60d717d95a290036d0fb5cb0eb35fded9cf31e008d240815698e8c07
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a25bd9a9dcc5cf40c1f2c538b8aa776ec5e347d649e7609efc2b755e6a694e8d
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Two paraphrases stood in quotation marks as the page''s words; replaced with the exact
+      words of the page; the carousel is dated (present 2026-07-12, not on the live page 2026-12-25); public archived and
+      live pages added.'
 - id: asrp-tech.site-events-2025-2026
-  revision: 05569d0d61923f7fe834c5f744d092590649f2ec9dd2ca07a28ba906a1bddd52
+  revision: ca3c399b6a70e55c3f02d56de5378530a0dc053092dd0a11b2ccd785236c971c
   order:
   - id
   - claim
@@ -397,17 +521,22 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - verified_by
+  - note
   assertion:
-    claim: 'Events page (crawl 2026-07-09): GFS shown at the Theta Network hackathon, Berlin, 2025-09-11; GITEX AI Central
-      Asia & Caucasus, Almaty, 4-5 May 2026; a Berlin session on UAP on 2026-05-21; an entrepreneurs'' camp in Moldova, 5-7
-      June 2026. The two BlockJam interviews on ASRP.media come from the Berlin hackathon.'
+    claim: 'Events page (crawl 2026-07-09): GFS shown at a hackathon in Berlin, 2025-09-11 (the page says only "the Hackathon";
+      the title of the linked recording names Theta Network); GITEX AI Central Asia & Caucasus, Almaty, 4-5 May 2026; a Berlin
+      session on UAP on 2026-05-21; an entrepreneurs'' camp in Moldova, Traktor CAMP 6, 5-7 June 2026. The two BlockJam interviews
+      on ASRP.media come from the Berlin hackathon.'
     status: proven
     external: caveat
-    say_en: The asrp.tech events page lists a GFS demonstration at the Theta Network hackathon in Berlin in September 2025.
-    say_ru: На странице событий asrp.tech указан показ GFS на хакатоне Theta Network в Берлине в сентябре 2025 года.
+    say_en: The asrp.tech events page lists a GFS demonstration at a hackathon in Berlin on 11 September 2025; the title of
+      the recording it links to names Theta Network.
+    say_ru: На странице событий asrp.tech указан показ GFS на хакатоне в Берлине 11 сентября 2025 года; Theta Network названа
+      в заголовке видеозаписи, на которую ведёт страница.
   qualifiers:
     as_of: '2026-07-09'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-12-21
     supersedes: asrp-tech.site-events-2025-2026@2026-07-09
@@ -416,23 +545,50 @@ statements:
     source:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
-      support: unknown
-      availability: pointer_off
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-4b79525dd51f1f09924635888c3c994d2dccbb8cb477857da66cd599550689c3
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-b70385db0ce21b2c693a3d2f97f765cf771c2f471c14b86a2e5fadfc11d8abe3
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-8d294d8d7124970a0c2a2022b872ce78de202f37ba036d0ebd91f0de286a62b5
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-3c3a1c00ac903507ed06fb642b756f4266978b346806cea2b817117a8ffa9da4
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-783d2e9dd10ca83bc5cf44f0b238d18a1a8cfbc9e671b9926853a598010cc5ab
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
-  extensions: {}
+  extensions:
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The page does not name Theta Network, the linked recording does; references for the recording,
+      the archived page of 2026-07-12 and the two BlockJam interviews added.'
 - id: asrp-tech.about-podcast-embed-2026-11-21
-  revision: 82f25218c7ec4c57cd2de382fb1857827a1bb0a50b84f815eeb83ef97252cdd5
+  revision: 8f455cdf56f87cc01a6f7dd4ed9129d887b67a771a9e23d94b02d227fbca60ce
   order:
   - id
   - claim
@@ -448,34 +604,38 @@ statements:
   - supersedes
   - origin
   - basis
+  - verified_by
+  - note
   assertion:
     claim: The live asrp.tech about page (2026-11-21) carries an embedded audio player titled "Podcast about ASRP" with no
       episode title, outlet or date visible; no "They talk about us" press block is rendered on the page.
     status: stated
     external: caveat
-    say_en: The about page has a podcast player about ASRP; its source and date are not shown.
-    say_ru: На странице «О нас» есть плеер подкаста об ASRP; источник и дата не указаны.
+    say_en: On 21 November 2026 the asrp.tech about page had an audio player titled "Podcast about ASRP"; the page showed
+      no episode title, outlet or date for it.
+    say_ru: На 21 ноября 2026 года на странице «О нас» сайта asrp.tech был аудиоплеер «Подкаст об ASRP»; название выпуска,
+      издание и дата на странице не указаны.
   qualifiers:
     as_of: '2026-11-21'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-21
-    supersedes: null
+    supersedes: asrp-tech.about-podcast-embed-2026-11-21@2026-11-21
   measurement: {}
   evidence:
     source:
       source_id: s-a25bd9a9dcc5cf40c1f2c538b8aa776ec5e347d649e7609efc2b755e6a694e8d
       relation: cited
-      support: partial
+      support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -486,6 +646,9 @@ statements:
       publisher: asrp.tech
       archive: unknown
     basis: web page (fetched 2026-11-21)
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_en and say_ru now carry the date of the check, 21 November 2026, and the player title;
+      the page showed the same on 2026-12-25.'
 - id: asrp-tech.current-status
   revision: 2c21da60d172184673c2db9490aca9e389e5c8a704dc0b75d32c2fa2fff027ce
   order:
@@ -530,4 +693,4 @@ statements:
       author: unknown
       publisher: asrp.tech
       archive: unknown
-checksum: 4e11bdaf00e5b286c6667b02673df7fbad397688c4aa572d96db6265fd489f11
+checksum: b6c4f8bb96f04043a4b586b4809514200e2624271f26d888ade1b483cf428388

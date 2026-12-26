@@ -10,9 +10,10 @@ metadata:
 sources:
   s-1b14ecb1e7edb5fc9014aa2c68c05261be926f591a2ba900f98cca038dc3bef6: https://doi.org/10.1016/j.cub.2021.01.026
   s-c0831547705910f60db5738d2c4d0de1577bcea36140ebb35dc1cc5b73cac5f2: https://pubmed.ncbi.nlm.nih.gov/33607035/
+  s-a798f64856182ebdd97b4c16250cfdf8b1574749bf06833a7371c68860140c83: https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/
 statements:
 - id: ref-konkoly-2021-dream-dialogue.record
-  revision: 5833aff9a654a4f5e05310417bfbd9704e6eacc7398dbc445de39b6c88309be3
+  revision: aae90f8bcfd4f2e24cfaab006fb14c246e4adca2fe845fecd5d264dd860ebe16
   order:
   - id
   - claim
@@ -26,35 +27,53 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - also
+  - note
   assertion:
-    claim: 'Crossref and PubMed (PMID 33607035): Current Biology 31(7):1417-1427.e6, April 2021, 20 authors from four laboratories
-      (USA, Germany, France, Netherlands); PubMed lists two published comments.'
+    claim: 'Crossref and PubMed (PMID 33607035): Current Biology 31(7):1417-1427.e6, April 2021, 20 authors; PubMed lists
+      two published comments. The article reports results of four independent scientific teams (USA, Germany, France, Netherlands).'
     status: proven
     external: caveat
     say_en: 'External reference: Konkoly et al. 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026.'
-    say_ru: 'Внешняя работа: Konkoly и др., 2021, Curr. Biol. 31:1417.'
+    say_ru: 'Внешняя работа: Konkoly и др., 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-konkoly-2021-dream-dialogue.record@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-1b14ecb1e7edb5fc9014aa2c68c05261be926f591a2ba900f98cca038dc3bef6
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    also:
+    - source_id: s-c0831547705910f60db5738d2c4d0de1577bcea36140ebb35dc1cc5b73cac5f2
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a798f64856182ebdd97b4c16250cfdf8b1574749bf06833a7371c68860140c83
+      relation: cited
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: The Russian line now gives the DOI like the English one; "20 authors from four laboratories"
+      -> 20 authors, results of four independent teams, because the author list also has other affiliations; PubMed and the
+      open full text added as references.'
 - id: ref-konkoly-2021-dream-dialogue.finding
-  revision: 8c4c2e29f00821262cfec918c67eab2587f3387b1c499ae1371ad594be8cf718
+  revision: 9781d65c81c31faffa16821d9ab6c38a9b9d7cfe5d3b5f8066c92030519a13f5
   order:
   - id
   - claim
@@ -69,19 +88,24 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
-    claim: 'The abstract reports two-way communication during polysomnographically verified REM sleep in 36 individuals across
-      the laboratories: lucid dreamers perceived questions and answered with electrophysiological signals. Per-trial success
-      rates are in the full text, which was not opened in this check.'
+    claim: The abstract reports that procedures for two-way communication were used during polysomnographically verified REM
+      sleep in 36 individuals, across four independent laboratory groups; lucid dreamers perceived questions and answered
+      with electrophysiological signals, with correctly answered questions on 29 occasions across 6 of the individuals tested.
+      The full text (read in PMC on 2026-12-25) gives 158 communication attempts during signal-verified lucid dreams, with
+      a correct response on 18.4% of them; the most common outcome was no response.
     status: proven
     external: caveat
-    say_en: The abstract of Konkoly et al. (2021) reports that in a study of 36 people lucid dreamers answered questions with
-      electrophysiological signals during verified REM sleep. The full text was not checked.
-    say_ru: По аннотации Konkoly и др. (2021), в исследовании с 36 участниками во время подтверждённого полисомнографией REM-сна
-      осознанно сновидящие отвечали на вопросы электрофизиологическими сигналами. Полный текст при проверке не читали.
+    say_en: Konkoly et al. (2021) tried two-way communication during verified REM sleep with 36 people. Six of them answered
+      questions correctly from a lucid dream with eye or facial-muscle signals, 29 times in all; of 158 attempts made during
+      signal-verified lucid dreams, 18.4% got a correct answer and most got no response.
+    say_ru: Konkoly и др. (2021) пробовали двустороннее общение во время подтверждённого REM-сна с 36 людьми. Шестеро из них
+      в осознанном сне правильно ответили на вопросы сигналами глаз или мышц лица, всего 29 раз; из 158 попыток во время осознанных
+      снов, подтверждённых сигналом, правильный ответ получен в 18,4 %, а чаще всего ответа не было.
   qualifiers:
-    as_of: '2026-11-20'
-    checked: '2026-12-24'
+    as_of: '2026-12-25'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
     supersedes: ref-konkoly-2021-dream-dialogue.finding@2026-11-20
@@ -90,24 +114,33 @@ statements:
     source:
       source_id: s-1b14ecb1e7edb5fc9014aa2c68c05261be926f591a2ba900f98cca038dc3bef6
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-c0831547705910f60db5738d2c4d0de1577bcea36140ebb35dc1cc5b73cac5f2
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
+      level: LEVEL_U
+    - source_id: s-a798f64856182ebdd97b4c16250cfdf8b1574749bf06833a7371c68860140c83
+      relation: cited
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: 36 is the number of people in whom the procedure was used; correct answers came from 6
+      of them on 29 occasions; the per-trial rate (18.4% of 158) added from the PMC full text, and "full text not opened"
+      removed.'
 - id: ref-konkoly-2021-dream-dialogue.asrp-use
-  revision: 78ecfb96f9d9b627ae49fb5a3e6587751645c026e05d303acd53263a84c1392c
+  revision: b1e856d5ff675c49a0a0d645b835d9f269429b074ff60592ce84f3969c9763c3
   order:
   - id
   - claim
@@ -122,28 +155,31 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: Listed in the course reading list per the dreams dossier (dreams-A-science.md:101). It is the best outside source
       for "dream content can be checked from outside in real time"; it concerns a sleeper and an experimenter, and gives no
       support to two sleepers sharing a dream.
     status: stated
     external: caveat
-    say_en: It shows dreamer-to-experimenter signalling, not dreamer-to-dreamer contact.
-    say_ru: Показана связь спящего с экспериментатором, а не двух спящих между собой.
+    say_en: The study by Konkoly et al. (2021) showed two-way communication between experimenters and people who were asleep
+      and having a lucid dream. It does not show communication between two sleeping people.
+    say_ru: Исследование Konkoly и соавторов (2021) показало двустороннюю связь между экспериментаторами и людьми, которые
+      спали и видели осознанный сон. Связи между двумя спящими оно не показывает.
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-konkoly-2021-dream-dialogue.asrp-use@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-c0831547705910f60db5738d2c4d0de1577bcea36140ebb35dc1cc5b73cac5f2
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -153,5 +189,7 @@ statements:
       author: unknown
       publisher: unknown
       archive: unknown
-    verified_by: agent:memory-verify-2026-11-21
-checksum: bb8217ad1ce4f7fec89b33f0888399eccd7963bef236f0f4bcf7790d0c23b959
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_en and say_ru now name the study and say who communicated with whom; before, the line
+      had no subject.'
+checksum: f13b38441d3cef2ce36a976c34d81f3a884090832930f2825e6109349bec0bda

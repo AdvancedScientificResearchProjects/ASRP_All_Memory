@@ -2,19 +2,24 @@ entity: asrp-media-interview-2023-blokhin
 visibility: public
 facts:
 - id: asrp-media-interview-2023-blokhin.what
-  claim: 'Long interview (8 questions) with Ilya Blokhin on lucid-dream research, the "dreaming cell" model, weak electromagnetic
-    fields and the "Dream Cube" / "Sleep Cube" device, publication_date 2023-04-26; byline: authors Denis Banchenko and an
-    ASRP.media author, translation and editing Mykhailo Kapustin.'
+  claim: 'Long interview (8 questions) with Ilya Blokhin on lucid-dream research, his hypothetical model of the structure
+    of dreams (after a question on the "concept of cells"), weak electromagnetic fields and the "Dream Cube" / "Sleep Cube"
+    device, publication_date 2023-04-26; byline: authors Denis Banchenko and an ASRP.media author, translation and editing
+    Mykhailo Kapustin.'
   status: proven
-  source: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:89-91
+  source: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:1-91
   as_of: '2023-04-26'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: In April 2023 ASRP.media published an interview with Ilya Blokhin about dream research and his sleep device.
   say_ru: В апреле 2023 года ASRP.media опубликовало интервью с Ильёй Блохиным об исследовании снов и его устройстве для сна.
-  supersedes: null
+  supersedes: asrp-media-interview-2023-blokhin.what@2023-04-26
   origin: agent:2026-11-20
+  also:
+  - sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/metadata.yaml:11
+  note: 'New version 2026-12-25: Pointer content.en.md:89-91 (byline only) → 1-91, and metadata.yaml:11 added for the date;
+    the quoted words "dreaming cell" are not in the interview text and are replaced with its own words.'
 - id: asrp-media-interview-2023-blokhin.publication-growth
   claim: Blokhin says the annual growth in scientific publications on lucid dreaming exceeds 5% and that experiments still
     rest mainly on the eye-movement work of Keith Hearne and Alan Worsley, which he dates to 1972 (the commonly cited date
@@ -35,37 +40,45 @@ facts:
 - id: asrp-media-interview-2023-blokhin.reports-not-data
   claim: 'Blokhin says dream reports "cannot be considered scientific data" because they do not meet Popper''s falsifiability
     criterion, and that his own model (several sleepers pooling perception, "cells" with "sprite" and "adept" roles) is a
-    hypothetical working model that cannot yet be tested: "we lack knowledge of how and by what mechanisms people could unite".'
+    hypothetical model that cannot yet be tested: "we lack knowledge of how and by what mechanisms people could ''unite''".
+    He adds that in practice, in his view, its principles work and help the dreamer.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:33
   as_of: '2023-04-26'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: Blokhin himself calls his dreaming-cell idea a hypothetical working model that cannot yet be tested, and says dream
-    reports are not scientific data. Reuse of the interviewee's words on a campaign page needs the interviewee's permission;
-    cite as an ASRP.media interview, never as an endorsement.
-  say_ru: Сам Блохин называет идею «ячейки сновидящих» гипотетической рабочей моделью, которую пока нельзя проверить, а отчёты
-    о снах — не научными данными. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media,
+  say_en: Blokhin himself calls his dreaming-cell idea a hypothetical model and says the knowledge needed to test it is still
+    lacking, although in his view its principles work in practice; he also says dream reports cannot be considered scientific
+    data. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview,
+    never as an endorsement.
+  say_ru: Сам Блохин называет свою идею «сот», в которые объединяются сновидцы, гипотетической моделью и говорит, что знаний
+    для её проверки пока недостаточно, хотя на практике, по его мнению, её принципы работают; отчёты сновидцев, по его словам,
+    нельзя считать научными данными. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media,
     а не поддержка проекта.
-  supersedes: null
+  supersedes: asrp-media-interview-2023-blokhin.reports-not-data@2023-04-26
   origin: agent:2026-11-20
+  also:
+  - sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.ru.md:33
+  note: 'New version 2026-12-25: ''hypothetical working model'' → ''hypothetical model'' (his words); added his own qualification
+    that the principles work in practice; say_ru uses his word «соты» instead of «ячейка сновидящих».'
 - id: asrp-media-interview-2023-blokhin.not-dual-use
   claim: Asked whether lucid dreams can be a dual-use technology, Blokhin answers "More likely no than yes".
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
-  source: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:19
-  also:
-  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:111
+  source: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:15-19
   as_of: '2023-04-26'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: Blokhin told ASRP.media that lucid dreaming is more likely not a dual-use technology.
   say_ru: Блохин сказал ASRP.media, что осознанные сны скорее не являются технологией двойного назначения.
-  supersedes: null
+  supersedes: asrp-media-interview-2023-blokhin.not-dual-use@2023-04-26
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Removed the reference to the "economy of dreams" article (article.en.md:111): the line is
+    a photo caption, and the dual-use passage at line 115 is the opinion of Denis Banchenko, not of Blokhin; source line 19
+    → 15-19 to include the question.'
 - id: asrp-media-interview-2023-blokhin.sleep-cube
   claim: 'Blokhin says he has studied weak electromagnetic fields and sleep since 2015 and built the "Sleep Cube": weak electromagnetic
     pulses of 1-40 Hz, 1-2 Hz for deep sleep and 32-40 Hz said to be able to stimulate lucid dreaming (he cites Voss et al.,
@@ -113,17 +126,21 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:87
   as_of: '2023-04-26'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: Blokhin describes a simple dream afterimage observation and retells Augustine's 415 AD account of Gennadius, an
-    early written lucid dream. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite
-    as an ASRP.media interview, never as an endorsement.
-  say_ru: Блохин описывает простое наблюдение послеобраза после сна и пересказывает письмо Августина (415 г.) о сне врача
-    Геннадия — раннее описание осознанного сна. Цитировать на странице кампании только с разрешения собеседника; это интервью
-    ASRP.media, а не поддержка проекта.
-  supersedes: null
+  say_en: Blokhin proposes a simple home observation of an afterimage on waking from a dream and retells, after LaBerge, Augustine's
+    letter of 415 AD about the dream of the physician Gennadius, which Blokhin reads as evidence that the study of lucid dreams
+    is an ancient question. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as
+    an ASRP.media interview, never as an endorsement.
+  say_ru: Блохин предлагает простое домашнее наблюдение послеобраза при пробуждении от сна и пересказывает, по Лабержу, письмо
+    Августина (415 г.) о сне врача Геннадия; сам Блохин видит в нём свидетельство того, что вопрос изучения осознанных снов
+    — древний. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
+  supersedes: asrp-media-interview-2023-blokhin.afterimage-experiment@2023-04-26
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Say_en and say_ru: the unattributed "early written lucid dream" replaced by Blokhin''s own
+    reading of the letter, and "after LaBerge" added; the permission sentence is an ASRP handling rule, not words of the interview,
+    and is kept.'
 - id: asrp-media-interview-2023-blokhin.raduga-ufo-rem
   claim: Blokhin cites Raduga, Shashkov, Zhunusova, "Emulating alien and UFO encounters in REM sleep" (International Journal
     of Dream Research, 2021, DOI 10.11588/ijodr.2021.2.78599) for the view that UFO-contact experiences occur in lucid dreams,
@@ -133,12 +150,17 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:53-67
   as_of: '2023-04-26'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: The interview cites Raduga et al. 2021 on UFO-encounter experiences reproduced in REM sleep; Blokhin frames such
     topics as questions for research, not established facts.
-  say_ru: Интервью ссылается на работу Радуги и соавт. (2021) о переживаниях «контакта с НЛО» в REM-сне; Блохин называет такие
-    темы вопросами для исследования, а не фактами.
-  supersedes: null
+  say_ru: Интервью ссылается на работу Радуги и соавт. (2021) о воспроизведении переживаний «контакта с НЛО» в REM-сне; Блохин
+    называет такие темы вопросами для исследования, а не фактами.
+  supersedes: asrp-media-interview-2023-blokhin.raduga-ufo-rem@2023-04-26
   origin: agent:2026-11-20
+  also:
+  - https://api.datacite.org/dois/10.11588/ijodr.2021.2.78599
+  note: 'New version 2026-12-25: Reference added: the journal name is not in the interview (it gives authors, title, date
+    and DOI); it is in the DOI record, International Journal of Dream Research, 2021. Also: Edited 2026-12-25: say_ru left
+    out that the experiences were reproduced; it now says the same as say_en and the paper ("Emulating").'

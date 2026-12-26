@@ -9,40 +9,44 @@ Around these facts: research context: [Global Mental System and Mental Object co
 
 ### `mental-object.definition`
 
-Mental Object: a stable neural pattern extracted from a state of consciousness, classified by AI and tokenised on a quantum-resistant ledger (QRL); substrate of ASRP.exchange / stock.asrp. [design] - not implemented in code (claims-ledger C14).
+Mental Object: a stable neural pattern extracted from a state of consciousness, classified by AI and tokenised on a quantum-resistant ledger (QRL); by design, the asset to be traded on ASRP.exchange / stock.asrp. [design] - not implemented in code.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-11-19 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Mental Object is a design concept (a neural pattern tokenised on a ledger); it is not implemented.
 - **Говорить (RU):** Mental Object — проектная концепция (нейропаттерн, токенизируемый в реестре); не реализована.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Replaces:** `mental-object.definition@2026-11-19`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-mental-object.first-appearance"></a>
 <a id="mental-object.first-appearance"></a>
 
 ### `mental-object.first-appearance`
 
-Earliest located use of the term in the corpus: ASRPART interview dated 2024-12-18, describing a mental object attached to a physical carrier (a mandala, a canvas); the same interview cites the GMS/GFS whitepaper (dated 2025-01 elsewhere), so their order is open. Earlier 2023 texts are not in the pinned sources.
+Earliest use of the term located in ASRP's public sources as of 2026-12-25: the OSF preprint of the GMS/GFS paper (published 2024-10-07), which says "A mental object is a form-stable and content-stable creation that can be perceived by other subjects" (PDF p. 16). The ASRPART interview dated 2024-12-18 comes later: it describes a mental object attached to a physical carrier (a mandala, a canvas) and names a preprint of the same title.
 
-- **Status:** documented · **source support:** supports in part · **as of** 2024-12-18 · checked 2026-12-24 · external: caveat
-- **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L25
-- **Say (EN):** The earliest located use of Mental Object is in the interview dated 18 December 2024. Its order relative to the cited white paper is unresolved. Earlier 2023 texts are outside the sample.
-- **Говорить (RU):** Самое раннее найденное употребление Mental Object — в интервью от 18.12.2024. Порядок относительно цитируемого whitepaper не установлен, ранние тексты 2023 года в выборке отсутствуют.
+- **Status:** documented · **source support:** supports in part · **as of** 2024-10-07 · checked 2026-12-25 · external: caveat
+- **Source:** https://osf.io/yq5wt
+- **State of the source** https://osf.io/download/f7xyc/: not checked automatically
+- **Say (EN):** The earliest use of "mental object" located in ASRP's public sources as of 25 December 2026 is in the GMS/GFS preprint published on OSF on 7 October 2024. The ASRP.art interview of 18 December 2024 uses the term later and names a preprint of the same title. Earlier texts that were not located may exist.
+- **Говорить (RU):** Самое раннее употребление термина «ментальный объект» (mental object), найденное в открытых источниках ASRP на 25 декабря 2026 года, — в препринте GMS/GFS, опубликованном на OSF 7 октября 2024 года. Интервью об ASRP.art от 18 декабря 2024 года использует термин позже и называет препринт с тем же названием. Возможны и более ранние тексты, которые не найдены.
 - **Replaces:** `mental-object.first-appearance@2024-12-18`
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-mental-object.first-in-papers"></a>
 <a id="mental-object.first-in-papers"></a>
 
 ### `mental-object.first-in-papers`
 
-The term Mental Objects first appears in the GMS/GFS whitepaper (keywords, p2), published 2025-01-23; the three earlier papers (2023 market, 2024 forecasting, 2024 dream synchronisation) and the 2024 stress paper contain no occurrence of "mental object" or QRL.
+Among the ASRP papers checked, the term Mental Objects first appears in the GMS/GFS whitepaper: OSF preprint published 2024-10-07 (tag; described on p16), journal version published 2025-01-23 (keywords, p2). A full-text search on 2026-12-25 found no occurrence of "mental object" or QRL in the other five papers checked: 2023 lucid dreaming induction, 2023 market, 2024 dream synchronisation, 2024 forecasting and 2024 stress.
 
-- **Status:** documented · **source support:** not checked · **as of** 2025-01-23 · checked 2026-11-20 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf
-- **Say (EN):** Mental Object is a 2025 whitepaper concept.
-- **Говорить (RU):** Mental Object - понятие white paper 2025 года.
-- **Review schedule** (snapshot 2026-12-24; not a date of the fact): unverifiable · next —
+- **State of the source** https://osf.io/download/f7xyc/: not checked automatically
+- **Say (EN):** Among the ASRP papers checked on 25 December 2026, the term "Mental Objects" first appears in the GMS/GFS whitepaper (preprint October 2024, journal version January 2025).
+- **Говорить (RU):** Среди статей ASRP, проверенных 25 декабря 2026 года, термин «ментальные объекты» (Mental Objects) впервые появляется в whitepaper GMS/GFS (препринт — октябрь 2024 года, журнальная версия — январь 2025 года).
+- **Replaces:** `mental-object.first-in-papers@2025-01-23`
+- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

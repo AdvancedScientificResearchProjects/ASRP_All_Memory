@@ -12,7 +12,7 @@ sources:
   s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c: closed ASRP materials
 statements:
 - id: ref-button-2013-power-failure.record
-  revision: e52b81a0c51a52c2a229f26397ed0c35dc301003c58d8dee89d7f78b08c8c580
+  revision: f95711a5a0492f041f3e69e5d0b1959b060e493fb78f45ffa3126927bcb0081d
   order:
   - id
   - claim
@@ -27,39 +27,41 @@ statements:
   - say_ru
   - supersedes
   - origin
+  - note
   assertion:
     claim: 'Crossref: Nature Reviews Neuroscience 14(5):365-376, 10 April 2013; 6 611 citing works in Crossref on 2026-11-20.'
     status: proven
     external: caveat
     say_en: 'External reference: Button et al. 2013, Nat. Rev. Neurosci. 14:365.'
-    say_ru: 'Внешняя работа: Button и др., 2013, Nat. Rev. Neurosci.'
+    say_ru: 'Внешняя работа: Button и др., 2013, Nat. Rev. Neurosci. 14:365.'
   qualifiers:
     as_of: '2026-11-20'
-    checked: '2026-11-21'
+    checked: '2026-12-25'
   provenance:
     origin: agent:2026-11-20
-    supersedes: null
+    supersedes: ref-button-2013-power-failure.record@2026-11-20
   measurement: {}
   evidence:
     source:
       source_id: s-b5c7af63a4997aa085565bbeddd3688ce9e686850f622f950581ddeefaf43cc8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unavailable
       inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions:
-    verified_by: agent:memory-verify-2026-11-21
+    verified_by: agent:relready-2026-12-25
+    note: 'New version 2026-12-25: Say_ru: volume and first page added (14:365), as in say_en; checked in Crossref on 2026-12-25.'
 - id: ref-button-2013-power-failure.reading
   revision: 04c1ecc3ecbb627392af59c180e005166bae0f1b5c300d2045fef1d669d0fc21
   order:
@@ -111,4 +113,4 @@ statements:
       publisher: Springer Science and Business Media LLC
       archive: unknown
     note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
-checksum: 719092153c1f65f9d826fa08e1de8a705f4802734831c9fe99559c02021a5a58
+checksum: c7538633df1fd73fabdd20fcbf99b35a2f3ab46efe90e500091b98d2b3481e60
