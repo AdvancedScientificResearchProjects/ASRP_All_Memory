@@ -319,7 +319,7 @@ On 2026-11-20 the live GitHub repository is public and its main branch is 3 comm
 
 В пилоте по микросъёмке от 2 июля учтены восемь уникальных кадров. В описи прямо указан дубликат. По метрике округлости различий не обнаружено. Без калибровки масштаба и надёжной сегментации размер клеток по этим кадрам измерить не удалось.
 
-- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 2 июля 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 2 июля 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-02_microscopy-cell-structure/report_en.md#L38-L41
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-02_microscopy-cell-structure/report_en.md#L5-L6> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-02_microscopy-cell-structure/report_en.md#L55-L58>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
@@ -536,7 +536,7 @@ The radish blind panel used one top-down tray frame captured 2026-05-11 with tre
 
 Скрипт пилота с редисом готовит исходный и зеркальный кадры и суммирует записанные вердикты модели по сохранённым признакам правильности. Модель запускается отдельно.
 
-- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 16 июня 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 16 июня 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/scripts/llm_analysis/run_blind_panel.py#L5-L19
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/scripts/llm_analysis/run_blind_panel.py#L43-L57> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L63>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
@@ -722,7 +722,7 @@ Radish: in 10 of 10 runs a blind LLM chose the treated side; pixel metrics did n
 
 На 52 кадрах микроскопии листьев брокколи (аграрное исследование) классификатор «обработка или контроль» дал сбалансированную точность 0,921; это число завышено из-за утечки данных между кадрами. Слепая панель ИИ-моделей, которой показали 16 кадров, дала 51% (уровень случайности). Псевдорепликация не позволяет судить об эффекте обработки. Разница по зелёному цвету из набора от 2 июля не воспроизвелась.
 
-- **Статус:** задокументировано · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
+- **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L27-L31> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L24> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L49> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L67-L68> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L71>
 
@@ -771,7 +771,7 @@ Claim: RCT on 6 crops and 8 substrates (protocol v8.3); 15,600 seeds (13 groups 
 
 В аграрном исследовании канал 14 (новые сорта), выживаемость свыше 80% в имитаторах реголита и группа с кристаллом — это планы и цели. На 25 декабря 2026 года в его репозитории нет данных по каналу 14 и реголиту, а группы с кристаллом в запланированном испытании пусты. Видео и два фото, добавленные в ноябре 2026 года, описаны как опыт с кристаллами и катушками; эффекта они не устанавливают.
 
-- **Статус:** заявлено · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 25 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** заявлено · **поддержка источников:** подтверждает частично · **дата факта:** 25 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Автор:** не указан
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study

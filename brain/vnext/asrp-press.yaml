@@ -2972,19 +2972,19 @@ statements:
     source:
       source_id: s-89e479e0a56c28ad11a5317edeb3c5fcc52d369a77b1fe0e7688c5c5f044d1e4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-18f0bcec1f4cd6975e5abb205514096f95e0c2d5b5622783d94290acd15b8599
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 89a2b3719337defe70cc35805faefcb5975ffd77ecdc0d26c7378b44bbdb7e7c
+checksum: 81e415b3657ab614ccd99021ddb4e7eceac46d6bce09c32829574f70473e9ea3

@@ -1604,25 +1604,25 @@ statements:
     source:
       source_id: s-f445d00c9a3c084a85d043e11c27f760f0cd43d275fb30ef3e6ca80aadaea087
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-221cd1398c94bea87a3857599f5f255e2538ec1fc20947270afb9bffe38da4c1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-1e25516d5806549e5eee47444cb262f6c29b6683d33c9072b5a663a8d017b9ea
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 26bab2a7fecdddcfc1a7b6aa4d83d80100886eb6807ee30598ac4bcd25ba73dd
+checksum: 5c92fb966fe5bec85387698b51ae742cb877a5428280f57ca5297b1b3871fc1f
