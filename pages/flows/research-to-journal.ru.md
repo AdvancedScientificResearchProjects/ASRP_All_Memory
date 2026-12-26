@@ -38,12 +38,12 @@ visibility: public
 
 ## Что из этого следует
 
-- Формулировка о патентной заявке в статье 003 [f:asrp-science.003-patent-holder-wording](../../docs/facts/asrp-science.ru.md#asrp-science.003-patent-holder-wording).
+- [Патентные заявки](../company.ru.md#патентные-заявки).
 
 ## Что известно
 
-В статье 001 пять из двенадцати процентов не пересчитываются по приведённым значениям «до» и «после» [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-3). В статье 003 говорится о «подтверждённой, хотя и предварительной, эмпирической линии» и уточняется, что это не доказательство. Результат одного слепого прогона ИИ-модели не сохраняется после поправки на множественные сравнения [f:asrp-science.s-jrn-4](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-4).
+В статье 001 пять из двенадцати процентов не пересчитываются по приведённым значениям «до» и «после» [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-3). В статье 003 говорится о «подтверждённой, хотя и предварительной, эмпирической линии» и сама статья уточняет, что это не доказательство. Заявленный результат одного слепого прогона ИИ-модели не сохраняется после поправки на множественные сравнения [f:asrp-science.s-jrn-4](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-4).
 
 ## Как говорить публично
 
-«ASRP публикует предварительные результаты в журнале собственного издания. Статьи получают DOI с её собственным префиксом» [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.ru.md#asrp-science.self-published-journal).
+«ASRP публикует предварительные результаты в журнале, который издаёт сама. Статьи получают DOI с её собственным префиксом» [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.ru.md#asrp-science.self-published-journal).

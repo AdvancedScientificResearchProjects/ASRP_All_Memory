@@ -31,7 +31,7 @@ visibility: public
 
 ## Основания
 
-- Исследование сновидений основателями в 2023 году [f:banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.ru.md#banchenko-dream-research.dream-sync-experiment-2023). [Страница компании](../company.ru.md), блоки 1 и 3.
+- Исследование сновидений основателями в 2023 году [f:banchenko-dream-research.dream-sync-experiment-2023](../../docs/facts/banchenko-dream-research.ru.md#banchenko-dream-research.dream-sync-experiment-2023). [Страница компании](../company.ru.md), раздел «Три основные идеи», пункты 1 и 3.
 
 ## Что из этого следует
 
@@ -40,7 +40,7 @@ visibility: public
 ## Что известно
 
 - Задокументирована запись ORCID [f:mykhailo-kapustin.orcid](../../docs/facts/mykhailo-kapustin.ru.md#mykhailo-kapustin.orcid).
-- Авторство алгоритма и должность со страницы команды заявлены [f:asrp.team-roles-stated](../../docs/facts/asrp.ru.md#asrp.team-roles-stated).
+- См. [публичные роли в команде](../company.ru.md#люди-только-публичные-профессиональные-роли). Авторство алгоритма приписывается Капустину.
 - Открытый вопрос: используется ли тот же алгоритм в GFS.
 
 ## Как говорить публично

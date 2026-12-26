@@ -26,7 +26,7 @@ lang: ru
 # Исследование кристалла DAAT
 
 ## Что это
-ASRP изучает кристалл DAAT. Что именно измеряют в этом исследовании, в публичных фактах не указано. Среди своих статей ASRP исследование перечисляет датированные тексты: статью курса о кристаллах и чакрах 2025 года и текст-гипотезу в двух частях о биологии кристаллов 2026 года. Название DAAT встречается ещё раньше [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.ru.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras).
+Исследование кристалла DAAT ведёт ASRP. Что именно в нём измеряют, в открытых фактах не указано. В списке статей ASRP по исследованию названы датированные тексты: статью курса о кристаллах и чакрах 2025 года и текст-гипотезу в двух частях о биологии кристаллов 2026 года. Название DAAT встречается ещё раньше [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.ru.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras).
 
 ## Карточка исследования
 | Поле | Сведения |
@@ -41,7 +41,7 @@ ASRP изучает кристалл DAAT. Что именно измеряют 
 | Открытый код | Не указан. Research Hub отмечает, что репозиторий не опубликован [f:hyperbolic-daat-crystal.current-status](../../docs/facts/hyperbolic-daat-crystal.ru.md#hyperbolic-daat-crystal.current-status). |
 | Независимое воспроизведение | Не задокументировано [f:hyperbolic-field.no-independent-replication](../../docs/facts/hyperbolic-field.ru.md#hyperbolic-field.no-independent-replication). |
 | Публикация | В публичных фактах не задокументирована. Связанные датированные материалы: статья от 29 сентября 2025 года, текст-гипотеза от 11 января 2026 года. Название DAAT встречается с 9 октября 2020 года [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.ru.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras). |
-| Состояние | Стадия не задокументирована. На сайте ASRP стоит метка «Active». Research Hub указывает только название и семейство, отмечает, что репозиторий не опубликован, и не заявляет результатов [f:hyperbolic-daat-crystal.current-status](../../docs/facts/hyperbolic-daat-crystal.ru.md#hyperbolic-daat-crystal.current-status). |
+| Состояние | Стадия не задокументирована. На сайте ASRP стоит метка «Active». Research Hub указывает только название и семейство, отмечает, что репозиторий не опубликован, и не фиксирует заявленных результатов [f:hyperbolic-daat-crystal.current-status](../../docs/facts/hyperbolic-daat-crystal.ru.md#hyperbolic-daat-crystal.current-status). |
 
 ## Приведённые числа
 | Число | Что оно означает | Объём выборки n | Оговорка |
@@ -50,7 +50,7 @@ ASRP изучает кристалл DAAT. Что именно измеряют 
 
 ## Известные проблемы, зафиксированные в памяти
 - По указанному идентификатору OSF нельзя установить версию протокола или его дату.
-- Среди своих статей ASRP исследование перечисляет статью о кристаллах и чакрах и текст-гипотезу [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.ru.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras). Методы самого исследования в публичных фактах не задокументированы.
+- В списке статей ASRP по исследованию названы статья о кристаллах и чакрах и текст-гипотеза [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.ru.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras). Методы самого исследования в публичных фактах не задокументированы.
 
 ## Чего материалы не показывают
 - Результатов исследования: в публичных фактах они не задокументированы.

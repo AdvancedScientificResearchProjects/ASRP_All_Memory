@@ -26,13 +26,13 @@ visibility: public
 ## Что показывают источники
 
 - **По документам.** У интервью с Банченко и статьи о Дубне указаны даты публикации [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.ru.md#asrp-media.ot-temnoj-2025-08-10) [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.ru.md#asrp-media.dubna-2025-12-09). Сессия расширенного когнитивного восприятия (ECP) в исследовании дала только совпадения в описаниях [f:uap-reverse-engineering.s-uap-1](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.s-uap-1).
-- **Со слов авторов.** Утверждения о работе с аудиторией и о целях финансирования исследования есть в графе, но у этих узлов нет источника [f:uap-reverse-engineering.s-uap-5](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.s-uap-5).
+- **Со слов авторов.** В графе исследования государственные лаборатории и университеты указаны как возможные адресаты обращений, в том числе за финансированием. Переписка не задокументирована, у этих узлов нет источника [f:uap-reverse-engineering.s-uap-5](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.s-uap-5).
 - **По документам, исследование использует медиа.** Интервью ASRP.media о Дубне хранится среди материалов одного из 11 направлений исследования [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.tracks-eleven).
-- **Только заявлено.** Ссылка из исследования на интервью с Банченко не задокументирована.
+- **Только заявлено.** Ни одна ссылка из исследования на интервью с Банченко не задокументирована.
 
 ## Как это возникло
 
-Интервью с Банченко затрагивает среди прочего UAP и датировано 10 августа 2025 года. Метка темы «UAP и космология» стоит на интервью от 12 марта 2025 года [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.ru.md#asrp-media.ot-temnoj-2025-08-10). Контрольный тест с ИИ датирован 9 апреля 2026 года [f:uap-reverse-engineering.ai-control-2026-04-09](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.ai-control-2026-04-09). Общая тема — EG&G. Статья о Дубне рассказывает об EG&G и её преемниках [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.ru.md#asrp-media.dubna-2025-12-09), а в исследовании есть раздел об истории компаний от EG&G до Amentum [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.tracks-eleven).
+Интервью с Банченко затрагивает среди прочего UAP и датировано 10 августа 2025 года. Метка темы «UAP и космология» стоит на интервью от 12 марта 2025 года [f:asrp-media.ot-temnoj-2025-08-10](../../docs/facts/asrp-media.ru.md#asrp-media.ot-temnoj-2025-08-10). Контрольный тест с ИИ в исследовании датирован 9 апреля 2026 года [f:uap-reverse-engineering.ai-control-2026-04-09](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.ai-control-2026-04-09). Общая тема — EG&G. Статья о Дубне рассказывает об EG&G и её преемниках [f:asrp-media.dubna-2025-12-09](../../docs/facts/asrp-media.ru.md#asrp-media.dubna-2025-12-09), а в исследовании есть раздел об истории компаний от EG&G до Amentum [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.ru.md#uap-reverse-engineering.tracks-eleven).
 
 ## Основания
 

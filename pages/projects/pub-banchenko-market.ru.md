@@ -31,9 +31,9 @@ visibility: public
 
 | Поле | Сведения |
 |---|---|
-| Вопрос авторов | Можно ли финансировать исследования осознанных сновидений продажей собственных NFT-токенов авторов? Названы четыре модели бизнеса на NFT. «Рынок Банченко» определён как сумма смежных рынков [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.ru.md#pub-banchenko-market.what-it-is) |
-| Вид | Концептуальный очерк о рынке. Авторы указывают, что это не эмпирическое исследование [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.ru.md#pub-banchenko-market.what-it-is) |
-| План исследования | Эмпирического исследования нет. Сравнительная таблица тринадцати устройств для вызова осознанных снов помечена как составленная автором. Десять устройств взяты из обзора 2022 года [f:pub-banchenko-market.device-comparison-table](../../docs/facts/pub-banchenko-market.ru.md#pub-banchenko-market.device-comparison-table) |
+| Вопрос в формулировке авторов | Можно ли финансировать исследования осознанных сновидений продажей собственных NFT-токенов авторов? Названы четыре модели бизнеса на NFT. «Рынок Банченко» определён как сумма смежных рынков [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.ru.md#pub-banchenko-market.what-it-is) |
+| Вид | Концептуальный очерк о рынке, «не эмпирическое исследование» [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.ru.md#pub-banchenko-market.what-it-is) |
+| План исследования | Эмпирического исследования нет. Сравнительная таблица тринадцати устройств для вызова осознанных снов помечена как составленная автором. В тексте источником сведений о десяти устройствах указан обзор 2022 года [f:pub-banchenko-market.device-comparison-table](../../docs/facts/pub-banchenko-market.ru.md#pub-banchenko-market.device-comparison-table) |
 | Выборка | Неприменимо. Пересказан пилотный опыт 2023 года с 18 участниками [f:pub-banchenko-market.induction-result-as-restated](../../docs/facts/pub-banchenko-market.ru.md#pub-banchenko-market.induction-result-as-restated) |
 | Воздействие | Нет [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.ru.md#pub-banchenko-market.what-it-is) |
 | Показатели результата | Нет. О продаже, токене и собранных средствах не сообщается [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.ru.md#pub-banchenko-market.what-it-is) |
@@ -61,8 +61,8 @@ visibility: public
 
 ## Чего работа не показывает
 
-- Сбора средств, продажи или выпуска токена: в статье об этом не сообщается [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.ru.md#pub-banchenko-market.what-it-is).
-- Результатов воплощения идеи [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.ru.md#pub-banchenko-market.what-it-is).
+- Сбора средств, продажи или токена: в статье об этом не сообщается [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.ru.md#pub-banchenko-market.what-it-is).
+- Это предложение, результатов его применения не приведено [f:pub-banchenko-market.what-it-is](../../docs/facts/pub-banchenko-market.ru.md#pub-banchenko-market.what-it-is).
 
 ## Что не задокументировано
 

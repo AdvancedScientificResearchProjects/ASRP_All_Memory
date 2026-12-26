@@ -25,7 +25,7 @@ visibility: public
 
 ## О чём речь
 
-Статья 2024 года о методе диагностики и управления стрессом. DOI статьи 10.58372/2835-6276.1206, DOI регистрации в OSF 10.17605/OSF.IO/JGUBD [f:pub-grivtsova-stress.doi](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.doi). Вышла 5 сентября 2024 года в American Journal of Medical and Clinical Research & Reviews, том 3, выпуск 9 [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.dates-and-pages). В интервью ASRP.media от 26 декабря 2024 года руководитель томского центра описывает «нейротренировки с альфа-ритмом»: после ЭЭГ индивидуально подбирают записи с бинауральными биениями [f:asrp-media-grivtsova-stress-interview-2024.what](../../docs/facts/asrp-media-grivtsova-stress-interview-2024.ru.md#asrp-media-grivtsova-stress-interview-2024.what).
+Статья 2024 года о методе диагностики и управления стрессом. DOI статьи 10.58372/2835-6276.1206, DOI регистрации в OSF 10.17605/OSF.IO/JGUBD [f:pub-grivtsova-stress.doi](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.doi). Статья вышла в American Journal of Medical and Clinical Research & Reviews, том 3, выпуск 9. В PDF указано 5 сентября 2024 года, на странице журнала — 26 августа 2024 года [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.dates-and-pages). В интервью ASRP.media от 26 декабря 2024 года руководитель томского центра описывает «нейротренировки с альфа-ритмом»: после ЭЭГ индивидуально подбирают записи с бинауральными биениями [f:asrp-media-grivtsova-stress-interview-2024.what](../../docs/facts/asrp-media-grivtsova-stress-interview-2024.ru.md#asrp-media-grivtsova-stress-interview-2024.what).
 
 ## Карточка исследования
 
@@ -41,7 +41,7 @@ visibility: public
 | Открытые исходные данные | В открытых фактах не задокументированы |
 | Открытый код | В открытых фактах не задокументирован |
 | Независимое воспроизведение | На момент онлайн-проверки в Crossref 0 цитирований [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.venue-status-2026-11-20). Воспроизведение в открытых фактах не задокументировано |
-| Публикация | DOI 10.58372/2835-6276.1206. American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 2024, том 3, выпуск 9. Получена 15 августа 2024 года, принята 25 августа, опубликована 5 сентября. В библиографической записи страницы 1–11, в PDF 15 страниц. Пять авторов [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.dates-and-pages). В Crossref издателем указан сам журнал. На 20 ноября 2026 года журнал не найден в DOAJ, записи в каталоге NLM нет [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.venue-status-2026-11-20). Сведения о рецензировании не задокументированы |
+| Публикация | DOI 10.58372/2835-6276.1206. American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 2024, том 3, выпуск 9. Получена 15 августа 2024 года, принята 25 августа. В PDF указана дата публикации 5 сентября 2024 года и страницы 1–11. На странице журнала указано 26 августа 2024 года. Страница журнала и Crossref указывают страницы 1–15. Пять авторов [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.dates-and-pages). В Crossref издателем указан сам журнал. На 20 ноября 2026 года журнал не найден в DOAJ, записи в каталоге NLM нет [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.venue-status-2026-11-20). Сведения о рецензировании не задокументированы |
 | Состояние | Статья опубликована [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.dates-and-pages) |
 
 ## Опубликованные числа
@@ -55,7 +55,7 @@ visibility: public
 ## Известные проблемы, зафиксированные в памяти
 
 - На 20 ноября 2026 года журнал не найден в PubMed или DOAJ. Сведения о размере платы не нашли [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.venue-status-2026-11-20).
-- В библиографической записи указаны страницы 1–11. В PDF 15 страниц [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.dates-and-pages).
+- В PDF указаны страницы 1–11, а на странице журнала и в Crossref — 1–15 [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.ru.md#pub-grivtsova-stress.dates-and-pages).
 
 ## Чего работа не показывает
 

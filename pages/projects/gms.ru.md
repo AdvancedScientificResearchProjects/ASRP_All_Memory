@@ -27,15 +27,15 @@ lang: ru
 
 ## Что это
 
-GMS (Глобальная ментальная система) — концепция ASRP по синхронизации когнитивных процессов между людьми [f:gms.definition](../../docs/facts/gms.ru.md#gms.definition). Карта экосистемы ASRP описывает GMS как объединение пяти проектов: GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money. В ней также указана база ментальных объектов, для которой запланирован подраздел /stock [f:asrp-ecosystem-map.gms-meta-cluster](../../docs/facts/asrp-ecosystem-map.ru.md#asrp-ecosystem-map.gms-meta-cluster). Опубликована концептуальная статья GMS/GFS 2025 года [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.ru.md#pub-gms-gfs-whitepaper.published-2025-01).
+GMS (Глобальная ментальная система) — концепция ASRP по синхронизации когнитивных процессов между людьми [f:gms.definition](../../docs/facts/gms.ru.md#gms.definition). Карта экосистемы ASRP описывает GMS как общую группу из пяти проектов: GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money. В ней также указана база ментальных объектов, для которой запланирован подраздел /stock [f:asrp-ecosystem-map.gms-meta-cluster](../../docs/facts/asrp-ecosystem-map.ru.md#asrp-ecosystem-map.gms-meta-cluster). Опубликована концептуальная статья GMS/GFS 2025 года [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.ru.md#pub-gms-gfs-whitepaper.published-2025-01).
 
 ## Карточка исследования
 
 | Поле | Сведения |
 |---|---|
-| Вопрос исследования | Синхронизация когнитивных процессов. В аннотации концептуальная статья названа «логическим продолжением» статьи о «Рынке-Банченко» 2023 года [f:gms.definition](../../docs/facts/gms.ru.md#gms.definition) [f:gfs.publication-chain-cites](../../docs/facts/gfs.ru.md#gfs.publication-chain-cites) |
+| Вопрос в формулировке авторов | Синхронизация когнитивных процессов. В аннотации концептуальная статья названа «логическим продолжением» статьи о «Рынке-Банченко» 2023 года [f:gms.definition](../../docs/facts/gms.ru.md#gms.definition) [f:gfs.publication-chain-cites](../../docs/facts/gfs.ru.md#gfs.publication-chain-cites) |
 | Тип | Концептуальная статья, январь 2025 года [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.ru.md#pub-gms-gfs-whitepaper.published-2025-01). Тип исследования не задокументирован в публичных фактах |
-| План исследования | Не задокументирован в публичных фактах. Группы, контроль, случайное распределение по группам и ослепление не описаны |
+| План исследования | Не задокументирован в публичных фактах. Группы, контроль, случайное распределение по группам и ослепление не задокументированы |
 | Выборка | Не задокументирована в публичных фактах |
 | Вмешательство | Не задокументировано в публичных фактах |
 | Измеряемые показатели | Не задокументированы в публичных фактах |

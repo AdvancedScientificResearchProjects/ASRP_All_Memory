@@ -54,7 +54,7 @@ ASRP, школа, сновидения и DAAT в серии ни разу не 
 ## Что известно
 
 - Задокументирована запись ORCID [f:denis-banchenko.orcid](../../docs/facts/denis-banchenko.ru.md#denis-banchenko.orcid).
-- Роль «CEO, основатель» заявлена на странице команды [f:asrp.team-roles-stated](../../docs/facts/asrp.ru.md#asrp.team-roles-stated).
+- [Публичные роли в команде](../company.ru.md#люди-только-публичные-профессиональные-роли).
 
 ## Как говорить публично
 

@@ -24,7 +24,7 @@ lang: ru
 # Исследование гиперболического поля на растениях
 
 ## Что это
-Исследование растений входит в семейство исследований гиперболического поля ASRP. Фотографии и микроскопия растений, найденные на 20 ноября 2026 года, лежат в репозитории аграрного исследования. Ни один файл там не отнесён к отдельному исследованию растений. Биомасса урожая кейла и редиса приведена отдельно, в статье 10.66082/asrp-2026-003 [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.ru.md#hyperbolic-plants.pilot-data-lives-in-agricultural). Означают ли два названия одно исследование, в памяти указано как открытый вопрос [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.ru.md#hyperbolic-plants.pilot-data-lives-in-agricultural).
+Исследование растений входит в семейство исследований гиперболического поля ASRP. Фотографии и микроскопия растений, найденные на 20 ноября 2026 года, лежат в репозитории аграрного исследования. Ни один файл там не отнесён к отдельному исследованию растений. Биомасса урожая кейла и редиса приведена отдельно, в статье 10.66082/asrp-2026-003 [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.ru.md#hyperbolic-plants.pilot-data-lives-in-agricultural). Означают ли два названия одно исследование, остаётся открытым вопросом, отмеченным в другой части памяти [f:hyperbolic-plants.pilot-data-lives-in-agricultural](../../docs/facts/hyperbolic-plants.ru.md#hyperbolic-plants.pilot-data-lives-in-agricultural).
 
 ## Карточка исследования
 | Поле | Сведения |

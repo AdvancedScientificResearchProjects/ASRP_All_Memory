@@ -25,6 +25,8 @@ lang: ru
 
 # Inspira-X
 
+[Регистрация в качестве медицинского изделия и регуляторный допуск](../context/inspira-x-breathing-training.ru.md#ограничения-страницы)
+
 ## Что это
 Inspira-X — проект ASRP. В названии нейрона он описан как пневмограф с ЭКГ. На карте экосистемы ASRP он указан как дыхательный биосенсор запланированного комплекта DAAT Crystal и модуль ASRP.drift. Исследование DAAT их не объединяет [f:asrp-ecosystem-map.inspira-in-daat-stack](../../docs/facts/asrp-ecosystem-map.ru.md#asrp-ecosystem-map.inspira-in-daat-stack). Из материалов исследования в публичных фактах есть одна статья (DOI 10.66082/asrp-2026-001), которую ASRP опубликовала самостоятельно. В ней приведены результаты до и после четырёхнедельного пилотного исследования с 77 участниками. Группа сравнения не описана [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.ru.md#pub-inspira-x-validation.c18-design). В названии статьи есть слова «клиническая валидация» (Clinical Validation). Материалы исследования такого вывода не подтверждают (см. ниже) [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.ru.md#pub-inspira-x-validation.doi).
 
@@ -42,7 +44,7 @@ Inspira-X — проект ASRP. В названии нейрона он опи�
 | Открытый код | Не задокументирован в публичных фактах. |
 | Независимое воспроизведение | Не задокументировано в публичных фактах. |
 | Публикация | Статья (DOI 10.66082/asrp-2026-001) опубликована самой ASRP. Независимой клинической валидации она не даёт [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.ru.md#pub-inspira-x-validation.doi). ASRP.science — собственный журнал ASRP. Рецензирование не задокументировано. В репозитории журнала нет имён рецензентов, дат рецензирования и ISSN [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.ru.md#asrp-science.self-published-journal). Записи о рецензировании нет. |
-| Состояние | Research Hub ASRP числит исследование запланированным, а карта экосистемы ASRP относит продукт к активной разработке [f:inspira-x.current-status](../../docs/facts/inspira-x.ru.md#inspira-x.current-status). Одна статья о пилотном опыте опубликована самой ASRP [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.ru.md#pub-inspira-x-validation.doi). Казахстанская патентная заявка KZ 2025/0914.1 подана 20 сентября 2025 года. Формальная экспертиза пройдена 11 декабря 2025 года. Дальнейшие стадии не подтверждены. Это заявка. Патент по ней не выдан [f:inspira-x.kz-2025-0914-1-filing-open](../../docs/facts/inspira-x.ru.md#inspira-x.kz-2025-0914-1-filing-open). |
+| Состояние | Research Hub ASRP числит исследование запланированным, а карта экосистемы ASRP относит продукт к активной разработке [f:inspira-x.current-status](../../docs/facts/inspira-x.ru.md#inspira-x.current-status). Одна статья о пилотном опыте опубликована самой ASRP [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.ru.md#pub-inspira-x-validation.doi). Казахстанская патентная заявка KZ 2025/0914.1 подана 20 сентября 2025 года. Формальная экспертиза пройдена 11 декабря 2025 года. На дату документов ведомства, 17 декабря 2025 года, начало экспертизы по существу и выдача патента не задокументированы. Более поздние стадии не подтверждены [f:inspira-x.kz-2025-0914-1-filing-open](../../docs/facts/inspira-x.ru.md#inspira-x.kz-2025-0914-1-filing-open). |
 
 ## Приведённые числа
 | Число | Что оно означает | Объём выборки n | Оговорка |
