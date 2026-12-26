@@ -47,6 +47,7 @@ Not for outside use (status: documented): The BCI review is a technology overvie
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf>
 - **Say (EN):** Not for outside use (status: documented): The BCI review is a technology overview; it contains no ASRP experiment.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Обзор BCI — это технологический обзор; экспериментов ASRP в нём нет.
 - **Replaces:** `pub-bci-neural-review.no-own-experiment@2026-11-20`
@@ -61,6 +62,7 @@ The document is a 184-page Russian-language slide report titled 'Technological r
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf>
 - **Say (EN):** A 184-page ASRP overview, in Russian, of brain-computer interface devices made by other companies.
 - **Говорить (RU):** Обзор ASRP на 184 страницах, на русском языке, об устройствах «мозг-компьютер» других производителей.
 - **Replaces:** `pub-bci-neural-review.what-it-is@2026-11-20`

@@ -16,6 +16,7 @@ Erlacher on the Japan comparison: Japanese respondents reported fewer lucid drea
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md#L45
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.ru.md#L45>
 - **Say (EN):** Erlacher: talking about dreams, for example at breakfast, is common ground for everyone, "because everyone has dreams". Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Эрлахер: разговор о снах, например за завтраком, — общая почва для всех, «потому что все видят сны». Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 - **Replaces:** `asrp-media-interview-2023-erlacher.dreams-common-ground@2023-11-06`
@@ -82,6 +83,7 @@ Erlacher: cue devices face the threshold problem (strong enough to enter the dre
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md#L55
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md#L101>
 - **Say (EN):** Erlacher told ASRP.media in 2023 that no cue device guarantees a lucid dream and that there is still no easy way in. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Эрлахер сказал ASRP.media в 2023 году, что ни одно устройство с сигналами-подсказками не гарантирует осознанный сон и простого способа попасть в него пока нет. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 - **Replaces:** `asrp-media-interview-2023-erlacher.no-perfect-device@2023-11-06`
@@ -130,6 +132,7 @@ Long spoken interview (transcribed, 15 exchanges) with sport scientist Daniel Er
 
 - **Status:** documented · **source support:** supports in part · **as of** 2023-11-06 · checked 2026-11-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md#L7-L139
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md#L35>
 - **Say (EN):** In November 2023 ASRP.media published an interview with sport scientist Daniel Erlacher on practising motor skills in lucid dreams.
 - **Говорить (RU):** В ноябре 2023 года ASRP.media опубликовало интервью со спортивным учёным Даниэлем Эрлахером о тренировке движений в осознанных снах.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

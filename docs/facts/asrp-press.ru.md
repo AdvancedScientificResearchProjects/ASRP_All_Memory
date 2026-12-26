@@ -15,6 +15,7 @@
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 19 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/README.md#L94
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/guide/CATALOG.md#L15-L109>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -35,6 +36,7 @@ On 19 December 2026 the press archive reported that 39 of 61 entries linked to a
 - **Издатель:** ASRP
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/frequent-interior-design-mistakes/meta.yaml#L14
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/frequent-interior-design-mistakes/meta.yaml#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house/meta.yaml#L14> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-to-arrange-a-veranda-or-terrace-in-a-private-house/meta.yaml#L5>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -55,6 +57,7 @@ Not for outside use (status: stated): Two interior-design pages, DecorNews (25 J
 - **Издатель:** dzen.ru
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-lucid-dream-research-shapes-ideas-of-consciousness/meta.yaml#L5
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-lucid-dream-research-shapes-ideas-of-consciousness/meta.yaml#L13>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -72,6 +75,7 @@ Denis Banchenko published a column on lucid-dream research and ideas of consciou
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 19 декабря 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/metadata.yaml#L43
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/metadata.yaml#L44> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/metadata.yaml#L50> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/metadata.yaml#L51> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/metadata.yaml#L39> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/metadata.yaml#L49>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -92,6 +96,7 @@ Of the 61 entries in the press archive, 28 hold a full Russian text and 33 only 
 - **Издатель:** forbes.ru
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/README.md#L16
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/overcoming-social-jetlag-what-formula-1-teaches-us-about-sleep/meta.yaml#L13> · <https://web.archive.org/web/20260228154640/https://www.forbes.ru/forbeslife/556132-preodolet-social-nyj-dzetlag-kak-opyt-formuly-1-mozet-naucit-nas-upravlat-snom>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -112,6 +117,7 @@ A guest column on social jet lag on forbes.ru (26 February 2026) refers to ASRP 
 - **Издатель:** habr.com
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/building-ai-agent-infrastructure-three-paths-from-chaos-to-scalable-systems/meta.yaml#L5
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-to-integrate-google-adk-with-custom-interface/meta.yaml#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/docling-in-working-with-texts-languages-and-knowledge/meta.yaml#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/meta.yaml#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/voice-ai-systems-powered-by-jambonz-from-telephony-to-human-machine-dialogue/meta.yaml#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/meta.yaml#L5>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -132,6 +138,7 @@ The press archive dates six Habr articles by ASRP&#x27;s CTO: Google ADK interfa
 - **Издатель:** Izvestia
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml#L14
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/magnetic-storms-september-2024-izvestia/meta.yaml#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/magnetic-storms-september-2024-izvestia/README.md#L18> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md#L57>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -152,6 +159,7 @@ On 4 September 2024 Izvestia quoted Denis Banchenko on geomagnetic activity as a
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a170b6561a0ded71593f3697ac75309aa8873d49/knowledge/documents
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/4c0ae33a28c6fa9d5fdf042672dd4c6d2a6223ad/knowledge/documents>
 - **Заменяет:** `asrp-press.k-bridges@2026-12-14`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -194,6 +202,7 @@ Not for outside use (status: stated): Document records of press hold 45 links to
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/7bfc845dceb9ae0836f20b8b7b178e04a597dab3/knowledge/documents
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/1aa61544d2181ec407008081e7dbb4c769d4b545/knowledge/documents>
 - **Заменяет:** `asrp-press.k-bridges-2026-12-19@2026-12-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -215,6 +224,7 @@ Not for outside use (status: stated): At press corner snapshot 7bfc845 (2026-12-
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a170b6561a0ded71593f3697ac75309aa8873d49/knowledge/findings
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/runs/run-press-1001.yaml#L46-L60> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/README.md#L39>
 - **Заменяет:** `asrp-press.k-checks@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -236,6 +246,7 @@ Not for outside use (status: stated): Snapshot of the press knowledge corner at 
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/findings
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/runs/run-press-1001.yaml#L46-L60> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/README.md#L39>
 - **Заменяет:** `asrp-press.k-checks-2026-12-13@2026-12-13`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -257,6 +268,7 @@ Not for outside use (status: stated): Snapshot of the press knowledge corner at 
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/hub.md#L189-L190
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/hub.md#L205> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/findings/will-brainwave-synchronization-allow-for-shared-dreaming.yaml#L128-L131> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/README.md#L7> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/README.md#L39>
 - **Заменяет:** `asrp-press.k-checks-2026-12-19@2026-12-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -278,6 +290,7 @@ Not for outside use (status: stated): The press knowledge corner holds 16 source
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/hub.md#L8
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/claims.yaml#L1>
 - **Заменяет:** `asrp-press.k-claims@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -299,6 +312,7 @@ Not for outside use (status: stated): Hub claim registry of press, as of 2026-12
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/a170b6561a0ded71593f3697ac75309aa8873d49/knowledge/manifest.yaml
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a170b6561a0ded71593f3697ac75309aa8873d49/knowledge>
 - **Заменяет:** `asrp-press.k-corpus@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -320,6 +334,7 @@ Not for outside use (status: stated): Snapshot of 14 December 2026 (commit a170b
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/manifest.yaml#L4-L15
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/findings> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/sources.yaml>
 - **Заменяет:** `asrp-press.k-corpus-2026-12-12@2026-12-12`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -341,6 +356,7 @@ Not for outside use (status: stated): Knowledge corner press (standard 1.2, cont
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/7bfc845dceb9ae0836f20b8b7b178e04a597dab3/knowledge/manifest.yaml#L4-L15
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/7bfc845dceb9ae0836f20b8b7b178e04a597dab3/knowledge/README.md#L11-L16>
 - **Заменяет:** `asrp-press.k-corpus-2026-12-19@2026-12-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -362,6 +378,7 @@ Not for outside use (status: stated): Snapshot of 19 December 2026 (commit 7bfc8
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a170b6561a0ded71593f3697ac75309aa8873d49/knowledge/findings
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/README.md#L32> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/runs/run-press-spot-1219.yaml#L71-L80>
 - **Заменяет:** `asrp-press.k-evidence@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -383,6 +400,7 @@ Not for outside use (status: stated): Findings of press by evidence level on 202
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/findings
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/a767ced51c107e737914acd56d420e93ecffcec5/knowledge/README.md#L28>
 - **Заменяет:** `asrp-press.k-evidence-2026-12-12@2026-12-12`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -404,6 +422,7 @@ Not for outside use (status: stated): Findings of press by evidence level, as of
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/tree/7bfc845dceb9ae0836f20b8b7b178e04a597dab3/knowledge/findings
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/README.md#L32> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/README.md#L14>
 - **Заменяет:** `asrp-press.k-evidence-2026-12-19@2026-12-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -425,6 +444,17 @@ Not for outside use (status: stated): Findings of press by evidence level: E0 68
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/claims.yaml#L1245
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/sources.yaml#L232-L253> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md#L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/meta.yaml#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/meta.yaml#L5>
+
+  <details>
+  <summary>Ещё 3</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L31>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-sleep-quality-affect-health/meta.yaml#L5>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/sources.yaml#L101-L116>
+
+  </details>
+
 - **Заменяет:** `asrp-press.kc-banchenko-algorithm-paper-cited-for-different-things@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -446,6 +476,7 @@ Not for outside use (status: stated): One ASRP paper, the Banchenko Algorithm st
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L41
+- **Также:** <https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L9> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md#L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L113> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/knowledge/findings/whitepaper-readme.yaml#L1277>
 - **Заменяет:** `asrp-press.kc-dream-ai-model-accuracy-claimed@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -467,6 +498,7 @@ Not for outside use (status: stated): Press texts by ASRP and an interview prais
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/claims.yaml#L1051
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -548,6 +580,7 @@ Not for outside use (status: stated): As of 9 December 2026 &#x27;Scientists say
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L25
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L27>
 - **Заменяет:** `asrp-press.kc-incandescent-lamp-basis-shifts@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -609,6 +642,7 @@ Not for outside use (status: stated): The corpus defines a lucid dream in differ
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/claims.yaml#L520
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L49> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L63> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-to-learn-lucid-dreaming/article.en.md#L42> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-to-learn-lucid-dreaming/article.en.md#L48> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md#L21>
 - **Заменяет:** `asrp-press.kc-lucid-dream-risk-stances@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -650,6 +684,16 @@ Not for outside use (status: stated): Lucid dreaming is taught as a learnable sk
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L15
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L27> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L31> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.en.md#L35> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L47> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L69>
+
+  <details>
+  <summary>Ещё 2</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L113>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L115>
+
+  </details>
+
 - **Заменяет:** `asrp-press.kc-own-team-studies-unnamed@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -731,6 +775,7 @@ Not for outside use (status: stated): Sleep is presented as a lever of general h
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/claims.yaml#L1744
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md#L52-L54> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md#L113>
 - **Заменяет:** `asrp-press.kc-soviet-psi-tradition-as-basis@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -752,6 +797,7 @@ Not for outside use (status: stated): Banchenko&#x27;s psi and neurointerface st
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/knowledge/claims.yaml#L683
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md#L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.ru.md#L35> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/who-will-lead-the-neural-revolution-dmitry-panshinco-talks-about-space-and-mental-movement/article.ru.md#L52>
 - **Заменяет:** `asrp-press.kc-who-leads-the-field@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -773,6 +819,7 @@ Not for outside use (status: stated): Where the field is led differs by topic, w
 - **Издатель:** braintools.ru
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/meta.yaml#L12
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/meta.yaml#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-to-run-llms-locally-with-lm-studio-complete-guide-2026-reprint/meta.yaml#L13>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -793,6 +840,7 @@ The LM Studio guide on braintools.ru (28 February 2026) is an aggregator reprint
 - **Издатель:** Moskovskaya Pravda
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/mospravda-chatgpt-2023-02-08/article.ru.md#L57
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/mospravda-chatgpt-2023-02-08/meta.yaml#L6> · <https://web.archive.org/web/20260817134332/https://mospravda.ru/2023/02/08/673220/>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -810,6 +858,7 @@ Moskovskaya Pravda quoted Denis Banchenko on ChatGPT on 8 February 2023, next to
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 19 декабря 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/CHANGELOG.md#L6
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/metadata.yaml#L77> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/metadata.yaml#L78> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/metadata.yaml#L79>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -830,6 +879,7 @@ The press archive was released publicly as version 1.0.0 on 19 December 2026. AS
 - **Издатель:** RIA Novosti
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/ria-fazy-luny-2025-06-20/article.ru.md#L75
+- **Также:** <https://web.archive.org/web/20261103131948/https://ria.ru/20250620/luna-2020740324.html>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -850,6 +900,7 @@ A RIA Novosti explainer on moon phases (20 June 2025) quotes Denis Banchenko and
 - **Издатель:** tproger.ru
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/tproger-pet-projects-2024-03-25/article.ru.md#L27
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/tproger-pet-projects-2024-03-25/article.ru.md#L29> · <https://web.archive.org/web/20260711171650/https://tproger.ru/articles/pet-proekty--kotorye-vystrelyat-v-2024-godu--i-gde-iskat-idei>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>

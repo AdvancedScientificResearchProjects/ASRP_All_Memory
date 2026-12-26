@@ -18,6 +18,7 @@
 - **Издатель:** asrp.art
 - **Архив:** не указан
 - **Источник:** https://asrp.art/en
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/axionetic-art.md#L34>
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -38,6 +39,7 @@ A public site is online with a catalogue of three works and no creation records;
 - **Издатель:** не указан
 - **Архив:** не указан
 - **Источник:** источник хранится в закрытом репозитории ASRP
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/README.md#L3-L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en/README.md#L12>
 - **Заменяет:** `asrp-art.printed-mention-2024@2024`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -59,6 +61,7 @@ ASRP заявляет, что у ASRP.art есть прототип платфо
 - **Издатель:** ASRP
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L183
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L179>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>

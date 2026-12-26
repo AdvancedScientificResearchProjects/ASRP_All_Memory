@@ -16,6 +16,7 @@ Not for outside use (status: stated): Risky 2021 wording (rejuvenation, memory r
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L17
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L21> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L25> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L41>
 - **Say (EN):** Not for outside use (status: stated): Risky 2021 wording (rejuvenation, memory recovery, all dreams prophetic) is Banchenko's own statement; no evidence for it is in memory; do not repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованные формулировки 2021 года (омоложение, восстановление памяти, все сны вещие) - собственные высказывания Банченко; подтверждений в памяти нет; не повторять.
 - **Replaces:** `press-2021-11-17-aif-keys-to-subconscious.banchenko-claims@2021-11-17`
@@ -33,6 +34,7 @@ The RAS laboratory head's comment retells Salvador Dalí's spoon-and-basin nap m
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L51-L53
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L47>
 - **Say (EN):** The article retells the Dalí spoon-and-basin nap anecdote as an example of dreams feeding art.
 - **Говорить (RU):** Статья пересказывает историю о Дали, ложке и медном тазе как пример того, что сны питают искусство.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -63,6 +65,7 @@ AiF Samara article of 2021-11-17 by Marina Kutsina: an interview with Denis Banc
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/meta.yaml#L11
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L47> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md#L59> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/study-of-clear-dreams-in-russia/article.en.md#L7> · <https://samara.aif.ru/society/details/budushchee_za_snami_zachem_specsluzhby_mira_izuchayut_osoznannye_snovideniya>
 - **Say (EN):** In November 2021 AiF Samara published an article on lucid dreams: an interview with Denis Banchenko and comments by two sleep specialists.
 - **Говорить (RU):** В ноябре 2021 года «АиФ-Самара» опубликовала статью об осознанных снах: интервью с Денисом Банченко и комментарии двух специалистов по сну.
 - **Replaces:** `press-2021-11-17-aif-keys-to-subconscious.what@2026-07-10`

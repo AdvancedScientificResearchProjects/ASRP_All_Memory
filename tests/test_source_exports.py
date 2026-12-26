@@ -44,6 +44,10 @@ class SourceExports(unittest.TestCase):
                     self.assertTrue(link.startswith(f"<{address}"), link)
                 self.assertEqual(len(set(sources)), len(expected))
                 self.assertLess(card.index("- **Source:**"), card.index(label))
+                card_ru = cards[build_public.ROOT / "docs" / "facts" / f"{entity}.ru.md"]
+                label_ru = "- **Также:** "
+                self.assertIn(label_ru + " · ".join(sources), card_ru)
+                self.assertLess(card_ru.index("- **Источник:**"), card_ru.index(label_ru))
 
     def test_additional_sources_hide_closed_addresses_and_fold_after_five(self):
         closed = "https://raw.githubusercontent.com/AdvancedScientificResearchProjects/private-example/main/notes.md"
@@ -54,6 +58,11 @@ class SourceExports(unittest.TestCase):
         self.assertIn("  <summary>Show 1 more / Ещё 1</summary>", rows)
         self.assertIn(f"  - <{public[5]}>", rows)
         self.assertEqual(build_public.also_source_rows({"also": [closed, "private/demo.md:7"]}), [])
+        rows_ru = build_public.also_source_rows({"also": [closed, *public, "closed ASRP materials"]}, ru=True)
+        self.assertEqual(rows_ru[0], "- **Также:** " + " · ".join(f"<{url}>" for url in public[:5]))
+        self.assertIn("  <summary>Ещё 1</summary>", rows_ru)
+        self.assertIn(f"  - <{public[5]}>", rows_ru)
+        self.assertNotIn(closed, "\n".join(rows_ru))
 
     def test_pinned_source_in_three_exports(self):
         link = "https://example.org/blob/committed/source.md#L2"

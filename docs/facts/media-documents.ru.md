@@ -18,6 +18,7 @@
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/hub.md#L120
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/tree/163947b/knowledge/documents>
 - **Заменяет:** `media-documents.k-bridges@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -60,6 +61,7 @@ Not for outside use (status: stated): As of 13 December 2026: Document records o
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/hub.md#L256-L262
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/tree/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge/findings> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/README.md#L35>
 - **Заменяет:** `media-documents.k-checks@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -81,6 +83,7 @@ Not for outside use (status: stated): As of 2026-12-24 (commit 163947b) the know
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/commit/50b2a8185dccad4a0f0fee0e4e604a8ba6342252
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/commit/cd0bacdc65431daff8b4f0a88c8319ee3bdace84> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/hub.md#L256-L262> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/README.md#L35>
 - **Заменяет:** `media-documents.k-checks-2026-12-13@2026-12-13`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -102,6 +105,7 @@ Not for outside use (status: stated): At commit 50b2a81 (2026-12-12) the knowled
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/hub.md#L4
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/claims.yaml#L2>
 - **Заменяет:** `media-documents.k-claims@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -123,6 +127,7 @@ Not for outside use (status: stated): Hub claim registry of media-documents: 46 
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/tree/163947b4fdf335c64b7a57ff8c1b5763fbf8af8c/knowledge
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/manifest.yaml#L1> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/manifest.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/README.md#L36>
 - **Заменяет:** `media-documents.k-corpus@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -144,6 +149,7 @@ Not for outside use (status: stated): Knowledge corner media-documents (standard
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/manifest.yaml#L4-L14
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/50b2a81/knowledge/manifest.yaml> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/50b2a81/knowledge/sources.yaml> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/tree/50b2a81/knowledge/findings>
 - **Заменяет:** `media-documents.k-corpus-2026-12-12@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -165,6 +171,7 @@ Not for outside use (status: stated): As of 12 December 2026: Knowledge corner m
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/README.md#L28
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/tree/163947b/knowledge/findings>
 - **Заменяет:** `media-documents.k-evidence@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -186,6 +193,7 @@ Not for outside use (status: stated): Findings of media-documents by evidence le
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/README.md#L28
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/50b2a81/knowledge/manifest.yaml>
 - **Заменяет:** `media-documents.k-evidence-2026-12-12@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -207,6 +215,15 @@ Not for outside use (status: stated): As of 12 December 2026: Findings of media-
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/claims.yaml#L98
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L135> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md#L88> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md#L35>
+
+  <details>
+  <summary>Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md#L55>
+
+  </details>
+
 - **Заменяет:** `media-documents.kc-accessible-to-anyone-vs-hard-and-rare@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -228,6 +245,16 @@ Not for outside use (status: stated): The corpus holds two stances on who can re
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/claims.yaml#L562
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf>
+
+  <details>
+  <summary>Ещё 2</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md#L62>
+
+  </details>
+
 - **Заменяет:** `media-documents.kc-algorithm-articles-stronger-than-study@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -389,6 +416,18 @@ Not for outside use (status: stated): ASRP&#x27;s dream-synchronisation research
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/claims.yaml#L1654
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md#L9> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md#L7> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md#L11>
+
+  <details>
+  <summary>Ещё 4</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md#L26>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md#L23>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/content.en.md#L24>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md#L69>
+
+  </details>
+
 - **Заменяет:** `media-documents.kc-explainer-cluster-cites-itself@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -450,6 +489,16 @@ Not for outside use (status: stated): ASRP materials state this; it is not suppo
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/claims.yaml#L1474
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md#L15> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/cybernetics-space-and-microflora-professor-samuel-gorelik-on-studying-sleep-physiology-using-mathematical-models/content.en.md#L23> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md#L35> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md#L15> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md#L43>
+
+  <details>
+  <summary>Ещё 2</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L115>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L131>
+
+  </details>
+
 - **Заменяет:** `media-documents.kc-guests-decline-the-questions-premises@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -471,6 +520,7 @@ Not for outside use (status: stated): A pattern across seven interviews: the edi
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/claims.yaml#L1800
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md#L69> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L77> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md#L15>
 - **Заменяет:** `media-documents.kc-health-claims-without-evidence@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -533,6 +583,7 @@ Not for outside use (status: stated): The gadget survey presents masks, EEG head
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/claims.yaml#L1279
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L109> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dubna-against-or-together-with-area-s4-eg-g-and-its-successors-as-one-of-the-elements-of-the-global-project-on-reverse-e/content.en.md#L75> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L258> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/knowledge/argument.yaml#L176>
 - **Заменяет:** `media-documents.kc-lazar-element-115-shared-frame@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -554,6 +605,7 @@ Not for outside use (status: stated): Bob Lazar is cited in two 2025 pieces in d
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/claims.yaml#L446
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md#L25> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md#L72>
 - **Заменяет:** `media-documents.kc-lucid-rehearsal-improves-skills@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -688,15 +740,16 @@ Not for outside use (status: stated): Interviewees in ASRP.media describe dreams
 
 ### `media-documents.public-archive-inventory`
 
-Хаб публикует английский и русский тексты всех 29 записей по девяти темам. Он относит 18 записей к интервью, девять к статьям и две к исследовательским материалам. Статусы перенесены отдельно из исходной платформы без интерпретации: четыре published и 25 todo.
+В каталоге перенесённых материалов 29 двуязычных документов по девяти темам, в том числе 18 интервью, девять статей и два исследовательских материала. Из исходной платформы перенесены статусы четырёх записей published и 25 записей todo. Отдельный манифест раздела знаний насчитывает 31 запись о документах.
 
-- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 19 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 25 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/README.md#L36-L39
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/manifest.yaml#L4-L5>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-The hub provides English and Russian texts for all 29 records across nine topics and classifies them as 18 interviews, nine articles and two research pieces. Separately, the hub copies the source platform&#x27;s status labels as recorded: four published and 25 todo.
+The migration catalogue lists 29 bilingual documents across nine topics, comprising 18 interviews, nine articles and two research pieces. Its copied source-platform labels are four published and 25 todo. The separate knowledge manifest counts 31 document records.
 
 </details>
 
@@ -707,7 +760,7 @@ The hub provides English and Russian texts for all 29 records across nine topics
 
 По описанию хаба, другой агент сверял каждое утверждение с дословной цитатой. Если проверка не проходила, у записи оставались метки open и raw. Если работу не удавалось идентифицировать, идентификатор не угадывали. Отклонённые записи сохранены для проверки. Достоверность большинства источников основных утверждений не оценивалась.
 
-- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 19 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 25 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/knowledge/README.md#L21-L34
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

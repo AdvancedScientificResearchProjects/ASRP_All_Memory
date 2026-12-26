@@ -32,6 +32,17 @@ Not for outside use (status: documented): The course has a card in the school ca
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 21 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/ai-agents.yaml#L6
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/ai-agents.yaml#L10> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/ai-agents.yaml#L46> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/ai-agents.yaml#L49> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/ai-agents.yaml#L28> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/ai-agents.yaml#L173>
+
+  <details>
+  <summary>Ещё 3</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/ai-agents.yaml#L7>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/ai-agents.yaml#L8>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/ai-agents.yaml#L12>
+
+  </details>
+
 - **Заменяет:** `ai-agents.public-catalog-entry-2026-12-21@2026-12-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

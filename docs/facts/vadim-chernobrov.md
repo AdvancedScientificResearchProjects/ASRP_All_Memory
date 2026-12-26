@@ -13,6 +13,7 @@ RU patent application 2003110067, which names A. V. Frolov and V. A. Chernobrov 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/chernobrov-archive/README.md#L224
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/chernobrov-archive/analysis/articles/articles_and_patent.md#L345> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/chernobrov-archive/analysis/articles/articles_and_patent.md#L350>
 - **Say (EN):** According to the archive, proceedings on RU application 2003110067, which names Frolov and Chernobrov as inventors, ended in 2005 without a grant.
 - **Говорить (RU):** По архиву, делопроизводство по заявке RU 2003110067, где изобретателями указаны Фролов и Чернобров, прекращено в 2005 году, патент не выдан.
 - **Replaces:** `vadim-chernobrov.ru-patent-2003110067@2026-11-20`

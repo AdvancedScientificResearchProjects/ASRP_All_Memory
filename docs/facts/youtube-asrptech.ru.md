@@ -18,6 +18,7 @@
 - **Издатель:** youtube.com
 - **Архив:** не указан
 - **Источник:** https://www.youtube.com/@ASRPtech
+- **Также:** <https://www.youtube.com/feeds/videos.xml?channel_id=UCw0b4VUpT1hUwrPq0iinuug>
 - **Состояние источника** https://www.youtube.com/feeds/videos.xml?channel_id=UCw0b4VUpT1hUwrPq0iinuug: Автоматическая проверка не выполнена
 - **Заменяет:** `youtube-asrptech.current-status@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
@@ -40,6 +41,7 @@ The YouTube channel @ASRPtech has published videos; at the check on 2026-12-24 t
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L174
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L215>
 - **Заменяет:** `youtube-asrptech.main-reach@2026-06-30`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

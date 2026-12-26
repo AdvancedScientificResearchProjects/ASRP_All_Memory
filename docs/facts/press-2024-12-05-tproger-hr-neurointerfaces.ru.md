@@ -39,6 +39,7 @@ Not for outside use (status: stated): Not for citing: unvalidated HR-matching an
 - **Издатель:** tproger.ru
 - **Архив:** не указан
 - **Источник:** https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/metadata.yaml#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.ru.md#L35>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>

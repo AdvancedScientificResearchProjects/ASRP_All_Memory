@@ -15,6 +15,7 @@
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 20 декабря 2026 г. · **проверено:** 20 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/you-have-the-right/index.md#L39
+- **Также:** <https://publicrecords.copyright.gov/detailed-record/30533452>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>

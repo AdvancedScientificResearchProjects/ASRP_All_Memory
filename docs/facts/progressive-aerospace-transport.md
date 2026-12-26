@@ -16,6 +16,7 @@ Not for outside use (status: stated): The article attributes PAT/AVF terms to th
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L66
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L60>
 - **Say (EN):** Not for outside use (status: stated): The article attributes PAT/AVF terms to the DoD; the quoted DoD text only contains UAP.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья приписывает термины ПАТ/АВФ Минобороны США; в приведённой цитате только НВЯ.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -32,6 +33,15 @@ In a 2021 article series the author uses 'progressive aerospace transport' (PAT,
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L3
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L33> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L66> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.ru.md#L21> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L37> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/metadata.yaml#L8>
+
+  <details>
+  <summary>Show 1 more / Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L64>
+
+  </details>
+
 - **Say (EN):** In a 2021 article series Denis Banchenko uses the term 'progressive aerospace transport' (PAT) for reported UFOs/UAP and for the vimanas of ancient times, which he calls the same thing.
 - **Говорить (RU):** В серии статей 2021 года Денис Банченко называет «прогрессивным аэрокосмическим транспортом» (ПАТ) НЛО/НВЯ, о которых сообщают очевидцы, и древние виманы, которые, по его словам, и есть ПАТ.
 - **Replaces:** `progressive-aerospace-transport.term-usage@2021-06-23`
@@ -49,6 +59,7 @@ In part four of a 2021 article series the author argues that the change of the o
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md#L66
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L64>
 - **Say (EN):** In a June 2021 article Denis Banchenko argued that the change of the official names for UFOs matters, because in his view searching with the old terms will not find current, objective information.
 - **Говорить (RU):** В статье от июня 2021 года Денис Банченко утверждал, что смена официальных названий НЛО важна: по его мнению, по старым терминам в поисковых системах не найти актуальной и объективной информации.
 - **Replaces:** `progressive-aerospace-transport.terminology-matters@2021-06-10`
@@ -66,6 +77,7 @@ Not for outside use (status: stated): He treats such craft as ancient artifacts.
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L3
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L23>
 - **Say (EN):** Not for outside use (status: stated): He treats such craft as ancient artifacts.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он считает такие аппараты древними артефактами.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

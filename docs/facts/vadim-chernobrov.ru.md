@@ -15,6 +15,7 @@
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 20 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/chernobrov-archive/README.md#L224
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/chernobrov-archive/analysis/articles/articles_and_patent.md#L345> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/chernobrov-archive/analysis/articles/articles_and_patent.md#L350>
 - **Заменяет:** `vadim-chernobrov.ru-patent-2003110067@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

@@ -18,6 +18,7 @@
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L286
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L284>
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -35,6 +36,7 @@ The ecosystem map lists the bot among services that are live, and its Telegram p
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 2023 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L27
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md#L8>
 - **Заменяет:** `arcanum12th-bot.media-chain@2023`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

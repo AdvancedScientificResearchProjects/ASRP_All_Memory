@@ -11,15 +11,16 @@
 
 ### `pub-grivtsova-stress.article-sample-and-follow-up`
 
-В статье описаны 25 участников центра «Стратегия» в возрасте от 7 до 60 лет и ежедневное прослушивание записей, созданных на основе ЭЭГ. Авторы планировали визиты в начале, через месяц и примерно через два месяца, привели графики альфа-диапазона для отдельных участников и сообщили, что на заключительном этапе часть участников не вернулась и не предоставила отчёты. Отдельная контрольная группа, размеры подгрупп, показатели разброса и статистические тесты не описаны. Исследование не устанавливает клиническую эффективность.
+В статье описаны 25 участников центра «Стратегия» в возрасте от 7 до 60 лет и ежедневное прослушивание записей, созданных на основе ЭЭГ. Авторы планировали визиты в начале, через месяц и примерно через два месяца, привели графики альфа-диапазона для отдельных участников и сообщили, что на заключительном этапе часть участников не вернулась и не предоставила отчёты. Отдельная контрольная группа, размеры подгрупп, показатели разброса и статистические тесты не описаны. Авторы считают гипотезы подтверждёнными и призывают увеличить выборку и провести более строгие лабораторные исследования. По оценке проверяющего ASRP Memory, исследование не устанавливает клиническую эффективность.
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 5 сентября 2024 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://doi.org/10.58372/2835-6276.1206
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L364-L384> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L480-L485> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L528-L540> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L565-L568> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L749-L754>
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 26 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
-The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings for selected participants, and say that some participants did not return and provide reports at the final stage. The paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The study does not establish clinical efficacy.
+The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings for selected participants, and say that some participants did not return and provide reports at the final stage. The paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The authors conclude that their hypotheses were confirmed and call for a larger group and more rigorous laboratory studies.
 
 </details>
 
@@ -32,6 +33,7 @@ The article reports 25 participants aged 7 to 60 at the Strategy centre and dail
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 25 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Также:** <https://ajmcrr.com/index.php/pub/article/view/229> · <https://api.crossref.org/works/10.58372/2835-6276.1206>
 - **Заменяет:** `pub-grivtsova-stress.dates-and-pages@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
@@ -53,6 +55,7 @@ American Journal of Medical and Clinical Research &amp; Reviews (ISSN 2835-6276)
 - **Издатель:** American Journal of Medical and Clinical Research & Reviews
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.58372/2835-6276.1206
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://api.osf.io/v2/registrations/jgubd/> · <https://api.datacite.org/dois/10.17605/osf.io/jgubd> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L531> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L533>
 - **Заменяет:** `pub-grivtsova-stress.doi@2026-07-14`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
@@ -71,6 +74,7 @@ Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 20 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf>
 - **Заменяет:** `pub-grivtsova-stress.no-group-statistics@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
@@ -89,6 +93,7 @@ Not for outside use (status: documented): The paper charts EEG readings of selec
 
 - **Статус:** опровергнуто · **поддержка источников:** подтверждает · **дата факта:** 24 декабря 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://api.crossref.org/works/10.31219/osf.io/trbq5_v1
+- **Также:** <https://api.osf.io/v2/preprints/trbq5/> · <https://doi.org/10.31219/osf.io/trbq5_v1> · <https://doi.org/10.31219/osf.io/trbq5>
 - **Состояние источника** https://doi.org/10.31219/osf.io/trbq5: Источник больше не открывается (проверено 2026-12-24)
 - **Заменяет:** `pub-grivtsova-stress.osf-trbq5-dead@2026-12-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 24 декабря 2027 г.
@@ -111,6 +116,7 @@ Original claim refuted. Correction — The preprint is online at https://osf.io/
 - **Издатель:** American Journal of Medical and Clinical Research & Reviews
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.58372/2835-6276.1206
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/metadata.yaml#L35>
 - **Заменяет:** `pub-grivtsova-stress.published-2024@2024`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
@@ -129,6 +135,7 @@ Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 20 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf>
 - **Заменяет:** `pub-grivtsova-stress.state-transfer-not-tested@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
@@ -147,6 +154,7 @@ Not for outside use (status: documented): The paper proposes, but does not test,
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 20 ноября 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://doi.org/10.58372/2835-6276.1206
+- **Также:** <https://api.crossref.org/works/10.58372/2835-6276.1206> · <https://ajmcrr.com/> · <https://portal.issn.org/resource/ISSN/2835-6276> · <https://api.openalex.org/sources/issn:2835-6276>
 - **Заменяет:** `pub-grivtsova-stress.venue-status-2026-11-20@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
 

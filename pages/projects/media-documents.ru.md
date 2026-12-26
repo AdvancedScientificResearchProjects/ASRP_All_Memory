@@ -29,8 +29,8 @@ visibility: public
 
 ## Собрание в цифрах
 
-- Размер. На 21 ноября 2026 года в перенесённом архиве было 29 документов. На сайте ASRP.media насчитали 31 статью 12 авторов [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.ru.md#asrp-media.site-live-2026-11-21). Последняя статья на сайте датирована 9 декабря 2025 года (проверено 24 декабря 2026 года) [f:asrp-media.current-status](../../docs/facts/asrp-media.ru.md#asrp-media.current-status).
-- Состав архива. Для всех 29 записей по девяти темам в базе есть русский и английский тексты. В ней 18 интервью, девять статей и два исследовательских материала. Отдельно база переносит метки статуса с исходной площадки без изменений: `published` у четырёх записей и `todo` у 25 [f:media-documents.public-archive-inventory](../../docs/facts/media-documents.ru.md#media-documents.public-archive-inventory).
+- Сайт. На 21 ноября 2026 года на сайте ASRP.media насчитали 31 статью 12 авторов [f:asrp-media.site-live-2026-11-21](../../docs/facts/asrp-media.ru.md#asrp-media.site-live-2026-11-21). Последняя статья на сайте датирована 9 декабря 2025 года (проверено 24 декабря 2026 года) [f:asrp-media.current-status](../../docs/facts/asrp-media.ru.md#asrp-media.current-status).
+- Каталог переноса. В нём 29 документов на двух языках по девяти темам: 18 интервью, девять статей и два исследовательских материала. С исходной площадки перенесены метки `published` у четырёх записей и `todo` у 25. В отдельном перечне базы знаний 31 запись о документах [f:media-documents.public-archive-inventory](../../docs/facts/media-documents.ru.md#media-documents.public-archive-inventory).
 - Даты. Из 29 папок статей с датой публикации 20 датированы 2023 годом, три — 2024-м и шесть — 2025-м [f:asrp-media.articles-2023-cluster](../../docs/facts/asrp-media.ru.md#asrp-media.articles-2023-cluster).
 - Серия 2023 года. Двадцать материалов об осознанных сновидениях: десять интервью, из которых семь со сторонними исследователями, и десять коротких объяснительных текстов [f:asrp-media-2023-lucid-wave.composition](../../docs/facts/asrp-media-2023-lucid-wave.ru.md#asrp-media-2023-lucid-wave.composition).
 

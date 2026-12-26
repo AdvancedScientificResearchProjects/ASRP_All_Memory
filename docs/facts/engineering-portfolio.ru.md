@@ -18,6 +18,15 @@
 - **Издатель:** ASRP
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L83
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L84> · <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L79> · <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L80> · <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L76> · <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L81>
+
+  <details>
+  <summary>Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/README.md#L9>
+
+  </details>
+
 - **Заменяет:** `engineering-portfolio.ai-agent-platform-functions@2026-08-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -39,6 +48,7 @@ By the portfolio description, the platform builds an agent configuration from a 
 - **Издатель:** ASRP
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/metadata.yaml#L28
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/metadata.yaml#L29> · <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/metadata.yaml#L26>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -56,6 +66,7 @@ ASRP&#x27;s portfolio dates the AI-agent platform case from 2025 and marks it as
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 24 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L89-L90
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L22-L27>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -76,6 +87,7 @@ ASRP сообщает, что работала над мультитенантн
 - **Издатель:** ASRP
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L95-L97
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L24> · <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L31> · <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/README.md#L40>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -96,6 +108,7 @@ ASRP states that it worked on the multi-tenant backend, the operator dashboard a
 - **Издатель:** ASRP
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L243
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L247>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -116,6 +129,7 @@ The cloud-telephony case gives no adoption, latency or utilization figures, beca
 - **Издатель:** ASRP
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L22
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/metadata.yaml#L44> · <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/metadata.yaml#L43>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -136,6 +150,7 @@ The portfolio gives November 2025 to July 2026 as the period of the cloud-teleph
 - **Издатель:** ASRP
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L179
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L181> · <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L183> · <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L177>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -156,6 +171,7 @@ ASRP сообщает, что поставила три подсистемы п�
 - **Издатель:** ASRP
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L41
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L24> · <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/README.md#L41>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -176,6 +192,7 @@ ASRP states that it delivered three subsystems for a client&#x27;s cloud-telepho
 - **Издатель:** ASRP
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L236
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L243> · <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L276>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -196,6 +213,7 @@ The telephony delivery included a self-testing framework for the voice agent, ba
 - **Издатель:** ASRP
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/README.md#L7
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/README.md#L9> · <https://asrp.tech/en/projects>
 - **Заменяет:** `engineering-portfolio.two-anonymized-cases@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -214,6 +232,7 @@ The public ASRP Engineering Portfolio holds 2 anonymized cases; the texts are AS
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 24 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L214-L216
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L193>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>

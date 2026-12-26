@@ -18,6 +18,7 @@
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/FIGURES.md#L48-L52
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/FIGURES.md#L38-L42> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L6> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/FIGURES.md#L29> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L81>
 - **Заменяет:** `hyperbolic-saccharomyces.asset-inventory-2026-11-20@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -36,6 +37,7 @@ Visual files in the repository snapshot of 2026-11-19 include: 972 eyepiece phot
 
 - **Статус:** опровергнуто · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 21 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L378-L388
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L23>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -71,6 +73,7 @@ Cycle 1 flips the order: by image occupancy (share of the image covered by cells
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L111
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L81> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L44> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L113>
 - **Заменяет:** `hyperbolic-saccharomyces.c20-n2@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -89,6 +92,7 @@ The CH17 +83 % against the control is a difference in mean cell count per static
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L31
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L48> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L28> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L32> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L33>
 - **Заменяет:** `hyperbolic-saccharomyces.c20-prereg@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
@@ -107,6 +111,7 @@ OSF_PREREGISTRATION.md was first committed 2026-06-10, after the data (dated pho
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 9 июня 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L104-L111
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L113> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L2-L399> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/photos/journal-mapping.csv#L19-L82>
 - **Заменяет:** `hyperbolic-saccharomyces.counts-per-cycle@2026-06-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -125,6 +130,7 @@ Mean cyto2 cell count per 100x field by cycle: cycle 2 CH0 95, CH17 226, CH19 94
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/README.md#L19
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-saccharomyces.md#L34> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L205> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/README.md#L497>
 - **Заменяет:** `hyperbolic-saccharomyces.current-status@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
@@ -146,6 +152,7 @@ The study labels itself preliminary results and states that its irradiation and 
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/occupancy_full.csv#L2-L183
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/photos/journal-mapping.csv#L2-L18> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L113>
 - **Заменяет:** `hyperbolic-saccharomyces.cycle1-occupancy-recomputed@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -164,6 +171,7 @@ Cycle 1 mean texture occupancy recomputed by the agent (2026-11-20) from occupan
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 9 июня 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L78-L81
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L111> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L113> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L165> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L25>
 - **Заменяет:** `hyperbolic-saccharomyces.density-analysis-2026-06-09@2026-06-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -185,6 +193,7 @@ Cycle 1 mean texture occupancy recomputed by the agent (2026-11-20) from occupan
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/photos/journal-mapping.csv#L2-L82
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L106> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L17>
 - **Заменяет:** `hyperbolic-saccharomyces.dishes-48@2026-06-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -203,6 +212,7 @@ The journal mapping (81 data rows) resolves to 48 distinct dishes: 3 cycles x 4 
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 9 июня 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L36-L46
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L76-L81> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/photos/journal-mapping.csv#L2-L18>
 - **Заменяет:** `hyperbolic-saccharomyces.field-counts-by-measure@2026-06-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -224,6 +234,7 @@ Of 972 eyepiece photos, software (Cellpose cyto2) counted cells in 398 fields at
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L2-L399
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/photos/journal-mapping.csv#L19-L82> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/llm_blind/KEY.json#L1-L217>
 - **Заменяет:** `hyperbolic-saccharomyces.focus-covaries-recomputed@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -242,6 +253,7 @@ Not for outside use (status: stated): Photos of the channel-17 dishes are on ave
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L106
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L111> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L113> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/graph/fragments/study.py#L177>
 - **Заменяет:** `hyperbolic-saccharomyces.group2-correction@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -302,6 +314,7 @@ Not for outside use (status: stated): The yeast study record reports that this s
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L77-L82
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L50-L76>
 - **Заменяет:** `hyperbolic-saccharomyces.k-context@2026-12-07`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -344,6 +357,7 @@ Not for outside use (status: stated): The yeast study record reports that across
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/findings.yaml#L3-L12553
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L91-L276>
 - **Заменяет:** `hyperbolic-saccharomyces.k-evidence@2026-12-07`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -365,6 +379,7 @@ Not for outside use (status: stated): Knowledge corner hyperbolic-saccharomyces:
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L145
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L188> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L185> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L113>
 - **Заменяет:** `hyperbolic-saccharomyces.k-order-reflects-channel@2026-12-07`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -386,6 +401,7 @@ Not for outside use (status: stated): The yeast study record treats exposure as 
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/sources.yaml#L158-L2026
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/findings.yaml#L171-L6749>
 - **Заменяет:** `hyperbolic-saccharomyces.k-sources@2026-12-07`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -407,6 +423,7 @@ Not for outside use (status: stated): Core of hyperbolic-saccharomyces rests on 
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/knowledge/argument.yaml#L233
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/STUDY.md#L31> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L23> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L205>
 - **Заменяет:** `hyperbolic-saccharomyces.k-status-preliminary@2026-12-07`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
@@ -445,6 +462,17 @@ Not for outside use (status: stated): Exposure to the ASRP hyperbolic field emit
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 21 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/references/sources.json#L17-L18
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/reports/2026-06-09_density-analysis/report_en.md#L203> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/references/README.md#L14> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/references/README.md#L29> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/references/README.md#L41-L44> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/references/sources.json#L730>
+
+  <details>
+  <summary>Ещё 3</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/references/sources.json#L867>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/references/sources.json#L980>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/85a99ae2971a5040c9efd394d12e5ebb974fde5f/references/sources.json#L1015>
+
+  </details>
+
 - **Заменяет:** `hyperbolic-saccharomyces.literature-base-40@2026-11-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -466,6 +494,7 @@ The yeast study&#x27;s literature base (references/sources.json, 2026-11-20) has
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/compare/8230757...58bd4cdf8bb6ac91b9c4fe3e48047f996884e85b
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/pull/3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study>
 - **Заменяет:** `hyperbolic-saccharomyces.live-repo-2026-11-20@2026-11-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -484,6 +513,7 @@ At the merge of pull request 3 on 2026-11-20 the main branch was 2 commits ahead
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 9 июня 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L121-L126
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L138-L141> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L205>
 - **Заменяет:** `hyperbolic-saccharomyces.llm-median-crosscheck@2026-06-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -505,6 +535,7 @@ Blind LLM median cell estimate per field: CH0 310 (n=180), CH17 500 (n=268, +61 
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L2-L399
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/photos/journal-mapping.csv#L19-L82> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L36-L44> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/graph/hyperbolic-saccharomyces_kumu.json#L522-L528>
 - **Заменяет:** `hyperbolic-saccharomyces.medium-split-recomputed@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -523,6 +554,7 @@ Not for outside use (status: stated): At 100x in cycles 2-3 the mean per field o
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 9 июня 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L201
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L203> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L40>
 - **Заменяет:** `hyperbolic-saccharomyces.morphometry-area@2026-06-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -541,6 +573,7 @@ Per-cell morphometry at 100x (cycles 2-3): mean cell area is smaller than contro
 
 - **Статус:** открыто · **поддержка источников:** подтверждает · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/OPEN.md#L17
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L33> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L85-L89>
 - **Заменяет:** `hyperbolic-saccharomyces.oq-sac-1@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -559,6 +592,15 @@ Not for outside use (status: open): The yeast preregistration file already conta
 
 - **Статус:** открыто · **поддержка источников:** подтверждает · **дата факта:** 19 ноября 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/OPEN.md#L18-L20
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L205> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L100> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L231> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L402> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L681>
+
+  <details>
+  <summary>Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/photos/journal-note.txt#L4-L5>
+
+  </details>
+
 - **Заменяет:** `hyperbolic-saccharomyces.oq-sac-2@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -577,6 +619,18 @@ Not for outside use (status: open): The earlier yeast README (kept in the archiv
 
 - **Статус:** открыто · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/OPEN.md#L21-L24
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/OPEN.md#L26> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L188> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L205> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L60> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/README.md#L44-L45>
+
+  <details>
+  <summary>Ещё 4</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/README.md#L95>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/photos/README.md#L13>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/llm_blind/blind_run_2.json#L13>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L15>
+
+  </details>
+
 - **Заменяет:** `hyperbolic-saccharomyces.oq-sac-3@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -595,6 +649,15 @@ Not for outside use (status: open): In the yeast study the CH17+CH19 group is in
 
 - **Статус:** открыто · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/OPEN.md#L30
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/OPEN.md#L32> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/OPEN.md#L20> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/OPEN.md#L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/OPEN.md#L26> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/OPEN.md#L25>
+
+  <details>
+  <summary>Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L13-L14>
+
+  </details>
+
 - **Заменяет:** `hyperbolic-saccharomyces.oq-sac-5@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
@@ -613,6 +676,7 @@ Not for outside use (status: open): Checking the yeast study needs material outs
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 10 июня 2026 г. · **проверено:** 20 ноября 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L365
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L33>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -633,6 +697,7 @@ OSF_PREREGISTRATION.md of the yeast repo was first committed on 2026-06-10, afte
 - **Издатель:** osf.io
 - **Архив:** не указан
 - **Источник:** https://osf.io/vxkum
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L112>
 - **Состояние источника** https://osf.io/vxkum: Автоматическая проверка не выполнена (последняя проверка 2026-12-24)
 - **Заменяет:** `hyperbolic-saccharomyces.osf-registration-2026-04-04@2026-04-04`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
@@ -652,6 +717,7 @@ By the study&#x27;s own protocol, the yeast OSF registration osf.io/vxkum was fi
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 7 апреля 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L12
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L13-L14> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L112> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/references/notes/asrp2026yeast_osf.md#L6> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/references/notes/asrp2026yeast_osf.md#L27>
 - **Заменяет:** `hyperbolic-saccharomyces.osf-vxkum@2026-04-07`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -670,6 +736,7 @@ The study&#x27;s documents give osf.io/vxkum as the OSF registration of the yeas
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 21 ноября 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://doi.org/10.17605/OSF.IO/GWA9E
+- **Также:** <https://api.osf.io/v2/registrations/gwa9e/> · <https://api.datacite.org/dois/10.17605/osf.io/gwa9e> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/DESIGN.md#L46>
 - **Заменяет:** `hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e@2026-11-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -688,6 +755,7 @@ The yeast texts attribute &#x27;CH19 = time acceleration (fast clot and lysis), 
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 9 июня 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L87
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L91> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/README.md#L25>
 - **Заменяет:** `hyperbolic-saccharomyces.protocol-emitter-observable@2026-06-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -723,6 +791,7 @@ Protocol exposure conditions: 80 minutes per session, Petri dishes, basement (-1
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 9 июня 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L7-L10
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/FIGURES.md#L48>
 - **Заменяет:** `hyperbolic-saccharomyces.protocol-organism-batch@2026-06-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -741,6 +810,7 @@ The protocol names the organism as Saccharomyces cerevisiae from Dr. Oetker dry 
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 9 июня 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L45-L53
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L59> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L81> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/RESULTS.md#L37> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/photos/README.md#L25-L36>
 - **Заменяет:** `hyperbolic-saccharomyces.protocol-schedule-vs-data@2026-06-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -763,6 +833,7 @@ The protocol&#x27;s observation schedule has seven time points (before, right af
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Воспроизведение расчёта:** да · [код](../../tools/reproductions/yeast/reproduce.py) · [результат](../../tools/reproductions/yeast/dependence.tsv#L3)
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L138
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L1-L399> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts_morpho.csv#L1-L399> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/occupancy_full.csv#L1-L973> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L40-L48>
 - **Заменяет:** `hyperbolic-saccharomyces.reanalysis-correlation@2026-12-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -785,6 +856,7 @@ The reported rank correlation of 0.88 between the cyto2 cell count and image occ
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Воспроизведение расчёта:** зависит от расчёта · [код](../../tools/reproductions/yeast/reproduce.py) · [результат](../../tools/reproductions/yeast/results.tsv#L19)
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L79
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/photos/journal-mapping.csv#L1> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L219> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/cv_analysis/white_counts.csv#L1> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/llm_full/llm_full.json#L7>
 - **Заменяет:** `hyperbolic-saccharomyces.reanalysis-count@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -807,6 +879,7 @@ The reported +83% image count contrast (CH17 against control) reproduces: with t
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Воспроизведение расчёта:** зависит от расчёта · [код](../../tools/reproductions/yeast/reproduce.py) · [результат](../../tools/reproductions/yeast/mix.tsv#L2-L4)
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L123-L125
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/results/llm_full/llm_full.json#L11-L10132> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L36>
 - **Заменяет:** `hyperbolic-saccharomyces.reanalysis-mix@2026-12-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -825,6 +898,7 @@ In the blind AI scoring of the yeast images, the median cell-number estimate for
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L74-L81
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L111> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L113> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L25>
 - **Заменяет:** `hyperbolic-saccharomyces.s-sac-1@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -864,6 +938,7 @@ Cycle 1 flips the order: on occupancy CH21 is 0.246 vs control 0.141; the report
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L23-L24
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L81> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L66> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L256-L258> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L308-L311>
 - **Заменяет:** `hyperbolic-saccharomyces.s-sac-3@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -885,6 +960,7 @@ Claim: primary outcome is fermentation rate, gas, FAI/FDI/FPI; LME on OD600. No 
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L205
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L201> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L402> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L204> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L33>
 - **Заменяет:** `hyperbolic-saccharomyces.s-sac-4@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -906,6 +982,16 @@ The study&#x27;s earlier README claims a &#x27;reproducible directional effect&#
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L31
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L32> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L36> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L48> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L12-L14> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/OSF_PREREGISTRATION.md#L33>
+
+  <details>
+  <summary>Ещё 2</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L109>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/archive/README_2026-11-19_pre-showcase.md#L187-L190>
+
+  </details>
+
 - **Заменяет:** `hyperbolic-saccharomyces.s-sac-5@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
@@ -927,6 +1013,7 @@ Claim: 11 hypotheses preregistered before data collection; RCT, double-blind, N=
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L81
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L21> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L68-L72>
 - **Заменяет:** `hyperbolic-saccharomyces.s-sac-6@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -945,6 +1032,7 @@ Claim: methylene-blue protocol registered. The analysed batch was unstained (con
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L36
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L6> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L34> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/experiment_protocol_en.md#L106> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L153-L159> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/data/photos/manifest.json>
 - **Заменяет:** `hyperbolic-saccharomyces.s-sac-7@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

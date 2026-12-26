@@ -40,6 +40,7 @@ Not for outside use (status: stated): The owner reports DAAT crystal orders on c
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Значение:** 10 count
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L46
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L644>
 - **Заменяет:** `direct-sales-daat.stated-10-units-prepaid@2026-12-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

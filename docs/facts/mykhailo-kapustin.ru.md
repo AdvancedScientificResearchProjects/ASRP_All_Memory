@@ -36,6 +36,7 @@ Kapustin (CTO)&#x27;s ORCID iD is 0009-0004-6680-7349. name-on-record &#x27;Mykh
 - **Издатель:** не указан
 - **Архив:** не указан
 - **Источник:** источник хранится в закрытом репозитории ASRP
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/tproger-vr-lucid-dreams-2024-12-09/article.ru.md#L86> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md#L111> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/meta.yaml#L5-L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/meta.yaml#L5-L11>
 - **Заменяет:** `mykhailo-kapustin.press-titles@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

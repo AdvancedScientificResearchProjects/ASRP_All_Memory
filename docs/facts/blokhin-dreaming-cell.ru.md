@@ -18,6 +18,7 @@
 - **Издатель:** не указан
 - **Архив:** не указан
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
+- **Также:** <https://doi.org/10.33140/iimj.02.01.06> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/whitepaper/README.md#L66> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-to-learn-lucid-dreaming/article.en.md#L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/archive/whitepaper_README_2026-11-17.md#L33>
 - **Заменяет:** `blokhin-dreaming-cell.definition@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

@@ -16,6 +16,7 @@ Grivtsova stress diagnostics: stress diagnosis and management method (publicatio
 - **Publisher:** American Journal of Medical and Clinical Research & Reviews
 - **Archive:** unknown
 - **Source:** https://doi.org/10.58372/2835-6276.1206
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/archive/whitepaper_README_2026-11-17.md#L54>
 - **Say (EN):** The methodology for diagnosing and managing stress developed by I. Grivtsova is the subject of a 2024 article in the American Journal of Medical and Clinical Research & Reviews.
 - **Говорить (RU):** Методике диагностики и управления стрессом, разработанной И. Гривцовой, посвящена статья 2024 года в American Journal of Medical and Clinical Research & Reviews.
 - **Replaces:** `grivtsova-method.definition@2026-11-19`

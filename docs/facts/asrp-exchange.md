@@ -16,6 +16,15 @@ ASRP.exchange: the project's own component list, dated 2026-Q2, has the exchange
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L315
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L308> · <https://asrp.tech/en/projects/asrp.exchange> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/VALUATION.md#L363> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L312> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L293>
+
+  <details>
+  <summary>Show 1 more / Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L278-L279>
+
+  </details>
+
 - **Say (EN):** In the project's own component list (dated Q2 2026) ASRP.exchange is under active development and its /stock database is planned, technical launch pending; the project's valuation page (as of 24 December 2026) says that no exchange is live.
 - **Говорить (RU):** В собственном списке компонентов проекта (II квартал 2026 года) ASRP.exchange стоит в активной разработке, а её база /stock — в планах, технический запуск впереди; на странице оценки проекта (на 24 декабря 2026 года) сказано, что действующей биржи нет.
 - **Replaces:** `asrp-exchange.current-status@2026-12-24`

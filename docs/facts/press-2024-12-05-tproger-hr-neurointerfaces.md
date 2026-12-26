@@ -33,6 +33,7 @@ tproger.ru article "Нейроинтерфейсы в HR: как техноло�
 - **Publisher:** tproger.ru
 - **Archive:** unknown
 - **Source:** https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/metadata.yaml#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.ru.md#L35>
 - **Say (EN):** A December 2024 tproger.ru article by ASRP's CTO and an outside co-author discusses neurointerfaces in recruitment.
 - **Говорить (RU):** Статья на tproger.ru (декабрь 2024) CTO ASRP с внешним соавтором о нейроинтерфейсах в найме.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

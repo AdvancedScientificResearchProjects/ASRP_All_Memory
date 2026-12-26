@@ -15,6 +15,7 @@
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 9 июля 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** источник хранится в закрытом репозитории ASRP
+- **Также:** <https://arcanum12th.education/api/public/courses>
 - **Заменяет:** `breathing-practices.catalogue-card-2026-07-09@2026-07-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -33,6 +34,20 @@ Not for outside use (status: documented): The course has a card in the school ca
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 21 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/breathing-practices.yaml#L7
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/breathing-practices.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/breathing-practices.yaml#L9> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/breathing-practices.yaml#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/breathing-practices.yaml#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/breathing-practices.yaml#L32>
+
+  <details>
+  <summary>Ещё 6</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/breathing-practices.yaml#L35>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/breathing-practices.yaml#L26>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L24>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L31>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/breathing-practices.yaml#L149>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/breathing-practices.yaml#L4>
+
+  </details>
+
 - **Заменяет:** `breathing-practices.public-catalog-entry-2026-12-21@2026-12-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

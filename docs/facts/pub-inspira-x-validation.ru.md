@@ -15,6 +15,7 @@
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 19 ноября 2026 г. · **проверено:** 20 ноября 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L490>
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 20 ноября 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -32,6 +33,15 @@ Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks,
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/EVIDENCE.md#L52-L62> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/OPEN.md#L15-L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L61-L68> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L80-L83> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L95-L101>
+
+  <details>
+  <summary>Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L111-L113>
+
+  </details>
+
 - **Заменяет:** `pub-inspira-x-validation.c18-percent@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
@@ -50,6 +60,7 @@ Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks,
 
 - **Статус:** опровергнуто · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L490-L502> · <https://api.crossref.org/works/10.66082/asrp-2026-001> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L27>
 - **Заменяет:** `pub-inspira-x-validation.c18-validated@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
@@ -71,6 +82,7 @@ Original claim refuted. Correction — The ASRP Science article on Inspira-X des
 - **Издатель:** ASRP.science
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L490-L499> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/metadata.yaml#L6-L7> · <https://api.crossref.org/works/10.66082/asrp-2026-001>
 - **Заменяет:** `pub-inspira-x-validation.doi@2026-04-11`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
@@ -92,6 +104,7 @@ Original claim refuted. Correction — The ASRP Science article on Inspira-X des
 - **Издатель:** ASRP.science
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L5>
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -109,6 +122,7 @@ The header of article 001 (Inspira-X) is dated 13 September 2025, while its DOI 
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 13 сентября 2025 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L37-L119> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/OPEN.md#L24>
 - **Заменяет:** `pub-inspira-x-validation.no-device-signal-in-article@2025-09-13`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
@@ -127,6 +141,7 @@ The article reports no output identified as coming from the Inspira-X device its
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 12 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L490> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L63> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L97> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L98> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L101>
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -147,6 +162,7 @@ Not for outside use (status: documented): The article computes its percent chang
 - **Издатель:** www.researchgate.net
 - **Архив:** не указан
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/whitepaper/README.md#L61
+- **Также:** <https://www.researchgate.net/publication/404163473>
 - **Состояние источника** https://www.researchgate.net/publication/404163473: Автоматическая проверка не выполнена
 - **Заменяет:** `pub-inspira-x-validation.rg-id@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
@@ -166,6 +182,7 @@ ASRP&#x27;s public publication list gives ResearchGate publication id 404163473 
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 13 сентября 2025 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L27-L33> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/pdf/inspira-x.en.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L490>
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -183,6 +200,7 @@ Not for outside use (status: documented): The pilot sample was 77 people of mixe
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 13 сентября 2025 г. · **проверено:** 20 ноября 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L490>
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 20 ноября 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -200,6 +218,7 @@ Not for outside use (status: documented): The pilot article contradicts itself i
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 13 сентября 2025 г. · **проверено:** 20 ноября 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L490>
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 20 ноября 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>

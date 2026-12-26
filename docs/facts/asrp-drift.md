@@ -13,6 +13,7 @@ The Research Hub lists ASRP.drift as planned and holds no data on it; the site l
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/asrp-drift.md#L34
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/asrp-drift.md#L26> · <https://asrp.tech/en/researches>
 - **Say (EN):** The Research Hub lists ASRP.drift as planned and holds no data on it; the site labels it Development.
 - **Говорить (RU):** Research Hub числит ASRP.drift запланированным, данных в нём нет; сайт ставит метку Development.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22
@@ -22,10 +23,11 @@ The Research Hub lists ASRP.drift as planned and holds no data on it; the site l
 
 ### `asrp-drift.ecosystem-map-intended-use`
 
-ASRP describes the intended use of PlayOne as team synchronisation through neurointegration.
+ASRP’s Q2 2026 ecosystem map states that the intended use of PlayOne is team synchronisation through neurointegration.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-26 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** not checked · **as of** 2026-06-30 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L300
-- **Say (EN):** ASRP describes the intended use of PlayOne as team synchronisation through neurointegration.
-- **Говорить (RU):** ASRP описывает цель PlayOne как синхронизацию команды с помощью нейроинтеграции.
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L278-L281>
+- **Say (EN):** ASRP’s Q2 2026 ecosystem map states that the intended use of PlayOne is team synchronisation through neurointegration.
+- **Говорить (RU):** В карте экосистемы за II квартал 2026 года ASRP называет целью PlayOne синхронизацию команды с помощью нейроинтеграции.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

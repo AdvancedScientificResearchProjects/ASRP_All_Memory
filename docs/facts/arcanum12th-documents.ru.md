@@ -38,6 +38,7 @@ Not for outside use (status: stated): The cited paper&#x27;s abstract does not s
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md#L47
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/hub.md#L279> · <https://doi.org/10.1073/pnas.1322174111>
 - **Заменяет:** `arcanum12th-documents.autonomic-text-kox-study-place@2026-12-12`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -59,6 +60,7 @@ Not for outside use (status: stated): The 2014 study the text relies on was done
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md#L9
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.ru.md#L17> · <https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D0%B7%D0%B0_%D0%93%D0%B5%D0%B8>
 - **Заменяет:** `arcanum12th-documents.gaia-proven-vs-cited-page@2026-12-12`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -100,6 +102,7 @@ Not for outside use (status: stated): Document records of arcanum12th-documents 
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/hub.md#L272
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L37> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/hub.md#L254> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/findings>
 - **Заменяет:** `arcanum12th-documents.k-checks@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -121,6 +124,7 @@ Not for outside use (status: stated): As of 2026-12-24 the knowledge corner of a
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/hub.md#L271
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/findings> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/c06febd5098d7914817e28685ab52ca3cf29c636/knowledge/findings> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/README.md#L35> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/hub.md#L253>
 - **Заменяет:** `arcanum12th-documents.k-checks-2026-12-13@2026-12-13`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -142,6 +146,7 @@ Not for outside use (status: stated): At commit 98a3b14 of 2026-12-13 the knowle
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L1
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/hub.md#L5-L10>
 - **Заменяет:** `arcanum12th-documents.k-claims@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -163,6 +168,7 @@ Not for outside use (status: stated): The Arcanum12th documents corpus carries a
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/manifest.yaml#L4
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L10> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L12> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L13>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -183,6 +189,7 @@ Not for outside use (status: stated): Knowledge corner arcanum12th-documents (st
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/751a88c96ff810ee0b7978e53963b4741b40c9ed/knowledge/manifest.yaml#L6
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/751a88c96ff810ee0b7978e53963b4741b40c9ed/knowledge/README.md#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/751a88c96ff810ee0b7978e53963b4741b40c9ed/knowledge/findings>
 - **Заменяет:** `arcanum12th-documents.k-corpus-2026-12-12@2026-12-12`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -204,6 +211,7 @@ Not for outside use (status: stated): Knowledge corner arcanum12th-documents (st
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/manifest.yaml#L6
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/README.md#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/findings>
 - **Заменяет:** `arcanum12th-documents.k-corpus-2026-12-13@2026-12-13`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -225,6 +233,7 @@ Not for outside use (status: stated): Knowledge corner arcanum12th-documents (st
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/manifest.yaml#L4
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L10> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L12> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L13>
 - **Заменяет:** `arcanum12th-documents.k-corpus-2026-12-13@2026-12-13`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -246,6 +255,7 @@ Not for outside use (status: stated): Knowledge corner arcanum12th-documents (st
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/4aaac52626d82cdba4216557f8e1671e05e163ef/knowledge/hub.md#L26
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/4aaac52626d82cdba4216557f8e1671e05e163ef/knowledge/hub.md#L24> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/4aaac52626d82cdba4216557f8e1671e05e163ef/knowledge/findings> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L28>
 - **Заменяет:** `arcanum12th-documents.k-evidence@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -267,6 +277,7 @@ Not for outside use (status: stated): Findings of arcanum12th-documents by evide
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/751a88c96ff810ee0b7978e53963b4741b40c9ed/knowledge/findings
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/751a88c96ff810ee0b7978e53963b4741b40c9ed/knowledge/hub.md#L26> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/751a88c96ff810ee0b7978e53963b4741b40c9ed/knowledge/hub.md#L24> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L28>
 - **Заменяет:** `arcanum12th-documents.k-evidence-2026-12-12@2026-12-12`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -288,6 +299,7 @@ Not for outside use (status: stated): Findings of arcanum12th-documents by evide
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/findings
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/hub.md#L26> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/98a3b143842f32ee389c395260e4518c32f24faa/knowledge/hub.md#L24> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L28>
 - **Заменяет:** `arcanum12th-documents.k-evidence-2026-12-13@2026-12-13`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -309,6 +321,7 @@ Not for outside use (status: stated): Findings of arcanum12th-documents by evide
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/hub.md#L28
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/hub.md#L26> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/README.md#L28> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/c7f83ad44d1a2bae9d538725aed83f54b57e2373/knowledge/findings>
 - **Заменяет:** `arcanum12th-documents.k-evidence-2026-12-19@2026-12-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -350,6 +363,7 @@ Not for outside use (status: stated): When ASRP is named, it is described differ
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L324
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L373-L376> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/sources.yaml#L8909-L8910> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L89> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/know-your-caste/content.ru.md#L49> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md#L107>
 - **Заменяет:** `arcanum12th-documents.kc-assembly-point-castaneda-plus-chakras@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -391,6 +405,7 @@ Not for outside use (status: stated): Seven documents make the position of the a
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L379
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.ru.md#L195> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/when-everything-fell-into-place/content.ru.md#L29> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md#L101>
 - **Заменяет:** `arcanum12th-documents.kc-assembly-point-gradual-vs-sudden@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -473,6 +488,7 @@ Not for outside use (status: stated): The chakra-to-plexus-and-gland map is stat
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L1056
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md#L28>
 - **Заменяет:** `arcanum12th-documents.kc-critics-explained-by-suppression@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -494,6 +510,7 @@ Not for outside use (status: stated): Eight documents explain the lack of public
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md#L66
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-voice-ai-agent-that-doesnt-own-the-call/content.en.md#L77> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L63> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L2346>
 - **Заменяет:** `arcanum12th-documents.kc-decomposition-without-metric@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -555,6 +572,7 @@ Not for outside use (status: stated): Eight documents present Earth as a conscio
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L206
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.ru.md#L39> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.ru.md#L133>
 - **Заменяет:** `arcanum12th-documents.kc-gaia-peer-review-deferred@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -596,6 +614,7 @@ Not for outside use (status: stated): Bob Lazar&#x27;s account is the reference 
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L2492
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md#L6> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/kak-zapuskat-llm-lokalno-s-lm-studio-polnoe-rukovodstvo-2026/content.ru.md#L6>
 - **Заменяет:** `arcanum12th-documents.kc-lm-studio-guide-twice@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -617,6 +636,7 @@ Not for outside use (status: stated): The LM Studio guide exists as two document
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L1015
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L1050-L1053> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L91> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md#L145>
 - **Заменяет:** `arcanum12th-documents.kc-magic-lead-2000-vs-8000-years@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -638,6 +658,7 @@ Not for outside use (status: stated): The corpus gives two different figures for
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L1392
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md#L173-L179> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/sources.yaml#L4527-L4528>
 - **Заменяет:** `arcanum12th-documents.kc-mechanisms-deferred-to-own-articles@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -679,6 +700,15 @@ Not for outside use (status: stated): Four documents state that human brains are
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L97
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L91> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L61> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L79> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md#L371> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/content.en.md#L125>
+
+  <details>
+  <summary>Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L426>
+
+  </details>
+
 - **Заменяет:** `arcanum12th-documents.kc-seven-bodies@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -700,6 +730,7 @@ Not for outside use (status: stated): Three documents teach that a person is a c
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/claims.yaml#L2598
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L91> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/content.en.md#L121>
 - **Заменяет:** `arcanum12th-documents.kc-totem-earthquake-consistent@2026-12-09`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -735,6 +766,7 @@ Nine texts carry the archive’s health warning. It cautions against replacing o
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 19 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/README.md#L29-L32
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/guide/NOTICES.md#L26-L27> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/guide/NOTICES.md#L37-L38>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -752,6 +784,7 @@ The archive labels all 68 texts by genre. For 32 it also places a notice above t
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 19 декабря 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/CHANGELOG.md#L20
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/CHANGELOG.md#L24> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/CHANGELOG.md#L27> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/CHANGELOG.md#L28>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>

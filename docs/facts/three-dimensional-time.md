@@ -16,6 +16,7 @@ Around these facts: research context: [QTDSA oscillator-array concept](../../pag
 - **Publisher:** World Scientific Pub Co Pte Ltd
 - **Archive:** unknown
 - **Source:** https://doi.org/10.1142/S2424942425500045
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_RESEARCH.md#L72>
 - **Say (EN):** Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result.
 - **Говорить (RU):** Трёхмерное время — внешняя теория Клетечки (World Scientific, 2025), не результат ASRP.
 - **Replaces:** `three-dimensional-time.definition@2026-11-19`

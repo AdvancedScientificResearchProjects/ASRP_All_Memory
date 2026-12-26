@@ -16,6 +16,7 @@ The ecosystem map draws the path from GMS to the planned Banchenko-Market as eig
 - **Publisher:** ASRP
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L166
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L172> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L200>
 - **Say (EN):** The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second quarter of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through the bot is stated by the project; the later steps are marked as concept, in development, planned or target. The same document elsewhere says that all five GMS components are live or in active development, which was not re-checked.
 - **Говорить (RU):** Карта экосистемы рисует путь от GMS к планируемому Banchenko-Market как восемь шагов (на второй квартал 2026 года) и пишет, что сегодня работает только вход — пользователь в боте Arcanum12th. Сбор снов через бота заявлен проектом; дальнейшие шаги помечены как концепция, разработка, план или цель. В другом месте тот же документ говорит, что все пять компонентов GMS работают или активно разрабатываются; это не перепроверяли.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -29,6 +30,7 @@ The Research Hub lists GMS as proposed and conceptual, not deployed, with no res
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/gms.md#L34
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/gms.md#L26> · <https://asrp.tech/en/researches>
 - **Say (EN):** The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it Development.
 - **Говорить (RU):** Research Hub описывает GMS как предложенную концепцию, не развёрнутую и без заявленных результатов; сайт ставит метку Development.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22
@@ -45,6 +47,7 @@ GMS - Global Mental System: synchronisation of cognitive processes (the focus gi
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L109-L110>
 - **Say (EN):** GMS (Global Mental System) is an ASRP project; ASRP's public ecosystem map gives its focus as cognitive process synchronisation.
 - **Говорить (RU):** GMS (Global Mental System) — проект ASRP; публичная карта экосистемы ASRP называет его фокусом синхронизацию когнитивных процессов.
 - **Replaces:** `gms.definition@2026-11-19`
@@ -62,6 +65,7 @@ Not for outside use (status: stated): The GMS/GFS white paper proposes assigning
 - **Publisher:** Opast Group LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33140/JIBF.03.01.03
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L518>
 - **Say (EN):** Not for outside use (status: stated): The GMS/GFS white paper proposes assigning a Mental Object an identifier and letting the user store it or offer a rights transfer or licence through a token. Its diagrams describe tracking rights in the creator’s account and fulfilling buyer requests through ASRP.exchange. The diagrams outline a proposed workflow and leave pricing and the legal effect of the tokens unspecified.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Белая книга (white paper) GMS/GFS предлагает присваивать ментальному объекту (Mental Object) идентификатор и давать пользователю возможность сохранить его либо предложить передачу прав или выдачу лицензии через токен. Схемы описывают учёт прав в аккаунте создателя и обработку запросов покупателей через ASRP.exchange. Схемы показывают предлагаемый порядок работы и не определяют ценообразование или юридическую силу токенов.
 - **Replaces:** `gms.k-3-whitepaper-mechanism@2026-12-07`

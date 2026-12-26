@@ -15,6 +15,7 @@
 
 - **Статус:** опровергнуто · **поддержка источников:** подтверждает · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L60-L76
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PATHS_TO_MONEY_RESEARCH.md#L91-L92> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/TRACK_RECORD.md#L32> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/ROADMAP.md#L29-L30> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TRACK_RECORD.md#L32>
 - **Заменяет:** `hyperbolic-agricultural.c21-claim@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -33,6 +34,7 @@ Original claim refuted. Correction — There are no field-trial results; the agr
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L60
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L362> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L241> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/OPEN.md#L17>
 - **Заменяет:** `hyperbolic-agricultural.c21-no-results@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
@@ -51,6 +53,15 @@ The study README (version archived on 2026-11-19) says &#x27;no quantitative res
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L8
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L82> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L91> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L68> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L117> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/DESIGN.md#L17>
+
+  <details>
+  <summary>Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/OPEN.md#L17>
+
+  </details>
+
 - **Заменяет:** `hyperbolic-agricultural.c21-pilot@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -69,6 +80,7 @@ Pilot reports are proxies, not an RCT: the 03.07 report is a &#x27;Preliminary s
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-agricultural.md#L34
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-agricultural.md#L26> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L8>
 - **Заменяет:** `hyperbolic-agricultural.current-status@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
@@ -87,6 +99,7 @@ ASRP study Hyperbolic Field — Agricultural: the randomised trial is planned an
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 19 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/protocols/2026-06-29_exp29-irradiated-germination.md#L10-L26
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L33> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L221> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-29_exp29-setup-observation/report_ru.md#L10-L27>
 - **Заменяет:** `hyperbolic-agricultural.exp29-design@2026-06-29`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -145,6 +158,7 @@ Not for outside use (status: stated): Independent literature on a &quot;hyperbol
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L107
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L127> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/STUDY.md#L58-L59> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/DESIGN.md#L57> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L240>
 - **Заменяет:** `hyperbolic-agricultural.k-design@2026-12-07`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -166,6 +180,7 @@ Not for outside use (status: stated): The agricultural study record outlines the
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/findings.yaml#L3
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L106>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -228,6 +243,7 @@ Not for outside use (status: stated): The agricultural study record treats the p
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/sources.yaml#L494-L1267
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/runs/run-hyperbolic-agricultural-0801.yaml#L55-L67>
 - **Заменяет:** `hyperbolic-agricultural.k-sources@2026-12-07`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -269,6 +285,7 @@ Not for outside use (status: stated): The study is the design of a planned, stil
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/12be42c3b5a4eb26778757d0af58c2113c9732fc/guide/STUDY.md#L15
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/compare/895b26d...12be42c> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/pull/32> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/12be42c3b5a4eb26778757d0af58c2113c9732fc/guide/ETHICS.md#L32>
 - **Заменяет:** `hyperbolic-agricultural.live-repo-2026-11-20@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -304,6 +321,7 @@ On 2026-11-20 the live GitHub repository is public and its main branch is 3 comm
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 2 июля 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-02_microscopy-cell-structure/report_en.md#L38-L41
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-02_microscopy-cell-structure/report_en.md#L5-L6> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-02_microscopy-cell-structure/report_en.md#L55-L58>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -321,6 +339,7 @@ The 2 July microscopy pilot records eight unique eyepiece frames, with one dupli
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 3 июля 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42-L55
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L6-L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L65> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/incoming/2026-07-08_earlier-samples/MANIFEST.md#L26-L35>
 - **Заменяет:** `hyperbolic-agricultural.microscopy-07-03-details@2026-07-03`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -342,6 +361,7 @@ In the 2026-07-03 broccoli-microgreen analysis a classifier on image embeddings 
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L23
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L37> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L6> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/STUDY.md#L59>
 - **Заменяет:** `hyperbolic-agricultural.no-backer-object@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -360,6 +380,7 @@ Not for outside use (status: stated): Nothing in the plant study is packaged for
 
 - **Статус:** открыто · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/OPEN.md#L15
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/OPEN.md#L21> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/OPEN.md#L24> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L240> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L255>
 - **Заменяет:** `hyperbolic-agricultural.oq-agr-1@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -378,6 +399,7 @@ Not for outside use (status: open): The protocol v8.3 text is absent from the re
 
 - **Статус:** открыто · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L285
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L240> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/OPEN.md#L16> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/OPEN.md#L23-L25>
 - **Заменяет:** `hyperbolic-agricultural.oq-agr-2@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
@@ -396,6 +418,16 @@ Not for outside use (status: open): The agricultural README still carries the pr
 
 - **Статус:** открыто · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-02_microscopy-cell-structure/blind_key.tsv
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-02_microscopy-cell-structure/report_en.md#L57> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-02_microscopy-cell-structure/report_en.md#L64> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/OPEN.md#L17-L20> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L60> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L72>
+
+  <details>
+  <summary>Ещё 2</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-29_exp29-setup-observation/report_ru.md#L25>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/incoming/2026-07-08_earlier-samples/MANIFEST.md#L37-L41>
+
+  </details>
+
 - **Заменяет:** `hyperbolic-agricultural.oq-agr-3@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -414,6 +446,7 @@ Not for outside use (status: open): The agricultural README is recorded as sayin
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 12 декабря 2026 г. · **проверено:** 12 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/findings.yaml#L1438
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/argument.yaml#L308> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/knowledge/sources.yaml#L328>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -431,6 +464,7 @@ Not for outside use (status: documented): The ASRP article about these plant exp
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 3 июля 2026 г. · **проверено:** 20 ноября 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L85>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -448,6 +482,7 @@ Not for outside use (status: documented): The ASRP article about these plant exp
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 10 июня 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L23-L27
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/photos/README.md#L13-L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/photos/README.md#L67-L68> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/photos/README.md#L79-L80>
 - **Заменяет:** `hyperbolic-agricultural.photo-set-labelled-pair@2026-06-10`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -466,6 +501,7 @@ The tray photo set is 23 photos (18 JPEG + 5 HEIC, 2026-05-02 to 2026-06-10) of 
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 20 ноября 2026 г. · **проверено:** 20 ноября 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/README.md#L47
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md#L1> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/data/incoming/2026-07-08_earlier-samples/MANIFEST.md#L3>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -483,6 +519,7 @@ Preliminary photos span 2026-05-02..2026-06-10; 2026-07-07 working summary on &#
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 16 июня 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L29-L46
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L62> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L74-L84> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L104> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L37> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L125>
 - **Заменяет:** `hyperbolic-agricultural.radish-frame-design@2026-06-16`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -501,6 +538,7 @@ The radish blind panel used one top-down tray frame captured 2026-05-11 with tre
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 16 июня 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/scripts/llm_analysis/run_blind_panel.py#L5-L19
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/scripts/llm_analysis/run_blind_panel.py#L43-L57> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L63>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -522,6 +560,7 @@ The radish pilot script prepares the original and mirrored views and tallies rec
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Воспроизведение расчёта:** зависит от расчёта · [код](../../tools/reproductions/agro/reproduce.py) · [результат](../../tools/reproductions/agro/sensitivity.tsv#L2)
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L55
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L65> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/data/per_frame_metrics.json#L3-L318> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/scripts/nuclei_test.py#L51>
 - **Заменяет:** `hyperbolic-agricultural.reanalysis-area@2026-12-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -607,6 +646,7 @@ The reported frame-level density p-value of 0.002 reproduces after rounding (0.0
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Воспроизведение расчёта:** да · [код](../../tools/reproductions/agro/reproduce.py) · [результат](../../tools/reproductions/agro/results.tsv#L4)
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L82
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L31> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L41-L46> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/results/llm_blind/runs.json#L32>
 - **Заменяет:** `hyperbolic-agricultural.reanalysis-panel@2026-12-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -625,6 +665,7 @@ The 10/10 tally reproduces for ten repeated judgements by one model of one photo
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 3 июля 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L94
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L68> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L101> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L102>
 - **Заменяет:** `hyperbolic-agricultural.report-own-limits-and-fix@2026-07-03`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -646,6 +687,7 @@ Not for outside use (status: documented): The agricultural study&#x27;s report o
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L72
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L106-L107> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L146-L150> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L60>
 - **Заменяет:** `hyperbolic-agricultural.s-agr-1@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -682,6 +724,15 @@ Radish: in 10 of 10 runs a blind LLM chose the treated side; pixel metrics did n
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L27-L31> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L24> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L49> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L67-L68> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L71>
+
+  <details>
+  <summary>Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L91>
+
+  </details>
+
 - **Заменяет:** `hyperbolic-agricultural.s-agr-3@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -703,6 +754,7 @@ Pattern analysis of 52 frames (34 control / 18 treated): balanced accuracy 0.921
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L127
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L72> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/EVIDENCE.md#L41-L42>
 - **Заменяет:** `hyperbolic-agricultural.s-agr-4@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -724,6 +776,18 @@ Claim: RCT on 6 crops and 8 substrates (protocol v8.3); 15,600 seeds (13 groups 
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L109
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/studies/2026-11-28-channel17/README.md#L9> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/studies/2026-11-28-channel17/README.md#L92-L97> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/studies/2026-11-28-channel17/README.md#L123> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/DESIGN.md#L29> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/EVIDENCE.md#L43-L45>
+
+  <details>
+  <summary>Ещё 4</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/README.md#L72>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/studies/2026-11-28-channel17/README.md#L5>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/studies/2026-11-28-channel17/README.md#L13>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/studies/README.md#L9>
+
+  </details>
+
 - **Заменяет:** `hyperbolic-agricultural.s-agr-5@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -745,6 +809,7 @@ Plan only: channel 14 (new cultivars), a target of &gt;80 % survival in Mars/Moo
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md#L17
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md#L4-L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md#L27> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md#L47-L49>
 - **Заменяет:** `hyperbolic-agricultural.s-agr-6@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -763,6 +828,7 @@ Claim: one percipient session on plant trays (n=3), blind to the percipient. The
 
 - **Статус:** открыто · **поддержка источников:** подтверждает · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/protocols/2026-06-29_exp29-irradiated-germination.md#L3-L4
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L33> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/EVIDENCE.md#L50-L51> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L100> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/archive/README_2026-11-19_pre-showcase.md#L279-L283>
 - **Заменяет:** `hyperbolic-agricultural.s-agr-7@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -781,6 +847,7 @@ Not done: exp29 (set up 2026-06-29) growth-stage result; ~7-month schedule; issu
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/DESIGN.md#L17
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/DESIGN.md#L35-L42> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/guide/PILOT.md#L19>
 - **Заменяет:** `hyperbolic-agricultural.substrate-matrix@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

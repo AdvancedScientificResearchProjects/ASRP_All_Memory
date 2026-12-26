@@ -36,6 +36,7 @@ The ASRP Patents Hub states that the applications are filed by ASRP researchers 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 14 июля 2026 г. · **проверено:** 21 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Значение:** 7 applications
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L7
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/pct-kz2026-000010.md#L34>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -54,6 +55,7 @@ The ASRP Patents Hub lists 7 patent applications in 6 families filed with Kazpat
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 14 июля 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Значение:** 0 grants
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L22
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L7> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L73>
 - **Заменяет:** `kazpatent.no-grant-documented@2026-07-14`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

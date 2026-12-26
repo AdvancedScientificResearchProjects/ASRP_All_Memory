@@ -18,6 +18,7 @@
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/study-of-clear-dreams-in-russia/article.en.md#L9-L13
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/study-of-clear-dreams-in-russia/meta.yaml#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/study-of-clear-dreams-in-russia/meta.yaml#L15> · <https://samara.aif.ru/society/v_rossii_budut_izuchat_osoznannye_sny>
 - **Заменяет:** `press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18@2022-01-18`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

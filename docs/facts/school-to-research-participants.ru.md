@@ -36,6 +36,7 @@ Not for outside use (status: open): Not confirmed: the ecosystem map says that A
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_RESEARCH.md#L112
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_RESEARCH.md#L104>
 - **Заменяет:** `school-to-research-participants.user-funnel-claim@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -57,6 +58,7 @@ Not for outside use (status: stated): This is the page&#x27;s own statement of t
 - **Издатель:** ASRP.science
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.66082/asrp-2026-003
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L67> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.ru.md#L67>
 - **Заменяет:** `school-to-research-participants.yeast-cohort-at-school@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

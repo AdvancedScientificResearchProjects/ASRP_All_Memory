@@ -13,6 +13,7 @@ The About page describes Arcanum12th as integrating "cutting-edge scientific res
 
 - **Status:** documented · **source support:** supports · **as of** 2026-07-09 · checked 2026-11-21 · external: caveat
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://arcanum12th.education/en/about> · <https://arcanum12th.education/en>
 - **Say (EN):** The school describes itself as presenting practices once considered mystical in the light of scientific data.
 - **Говорить (RU):** Школа описывает себя как подачу практик, прежде считавшихся мистическими, в свете научных данных.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -63,12 +64,13 @@ The 14 public catalogue cards (crawl 2026-07-09) showed 62 lessons in total: luc
 
 ### `arcanum12th-education.catalogue-programme-revisions`
 
-Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both programmes as in development. The single listed module does not establish the scope of the full planned course. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses.
+Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both published programmes as in development. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses.
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L21-L24
-- **Say (EN):** Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both programmes as in development. The single listed module does not establish the scope of the full planned course. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses.
-- **Говорить (RU):** В версии каталога 1.1.1 от 21 декабря 2026 года черновые темы «Артефактов» и «Дыхательных практик» заменили опубликованными школой списками. Для каждой программы указан один вводный модуль и статус «в разработке». Объём полного планируемого курса по этому списку неизвестен. В тот же день каталог зафиксировал замену черновых программ семи курсов опубликованными школой списками модулей.
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L31-L34>
+- **Say (EN):** Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both published programmes as in development. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses.
+- **Говорить (RU):** В версии каталога 1.1.1 от 21 декабря 2026 года черновые темы «Артефактов» и «Дыхательных практик» заменили опубликованными школой списками. В опубликованной программе каждой карточки указан один вводный модуль. Обе карточки помечены «в разработке». В тот же день каталог зафиксировал замену черновых программ семи курсов опубликованными школой списками модулей.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.catalogue-technical-course-details"></a>
@@ -80,6 +82,7 @@ In the 21 December 2026 check, the course catalogue recorded 52 advertised lesso
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/README.md#L94-L102
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/docs/courses/robotics.md#L40-L61>
 - **Say (EN):** In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded Systems and 26 for AI Agents. The Robotics page's lesson counter showed zero, while its published syllabus named four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The catalogue did not list individual lessons for Robotics.
 - **Говорить (RU):** При сверке 21 декабря 2026 года каталог указал 52 заявленных урока в курсе «Программирование встраиваемых систем» и 26 в курсе «ИИ-агенты». На странице курса «Робототехника» счётчик показывал ноль уроков, а опубликованная программа называла четыре модуля: механика и приводы, навигация и датчики, связь и координация, интерфейсы взаимодействия с человеком. Отдельные уроки по робототехнике в каталоге не перечислены.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -94,6 +97,7 @@ ASRP_Courses_Catalog describes 15 courses: 14 on sale on the Arcanum12th school 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Value:** 15 courses
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L20
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L21> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L22> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L31-L36> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/uap-reverse-engineering.yaml#L6> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/uap-reverse-engineering.yaml#L14>
 - **Say (EN):** As of 21 Dec 2026 the Arcanum12th school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale.
 - **Говорить (RU):** На 21.12.2026 школа Arcanum12th продаёт 14 курсов; 15-й (реверс-инжиниринг UAP) в разработке и не продаётся.
 - **Replaces:** `arcanum12th-education.courses-catalog-15-courses-2026-12-21@2026-12-21`
@@ -108,6 +112,16 @@ The catalog's rules: no prices, currency, student counts, reviews, ratings or in
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/AGENTS.md#L40
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/AGENTS.md#L35> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/AGENTS.md#L41> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/AGENTS.md#L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/README.md#L114> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/tests/test_typography.py#L104-L108>
+
+  <details>
+  <summary>Show 2 more / Ещё 2</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/tests/test_catalog.py#L134-L135>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/tests/test_catalog.py#L26-L30>
+
+  </details>
+
 - **Say (EN):** The ASRP course catalog's own rule is to show no prices or student counts, and an ASRP study linked there does not confirm a course's claims.
 - **Говорить (RU):** По собственным правилам каталога курсов ASRP в нём нет цен и числа студентов, а ссылка в нём на исследование ASRP не подтверждает утверждений курса.
 - **Replaces:** `arcanum12th-education.courses-catalog-editorial-rules@2026-12-21`
@@ -122,6 +136,7 @@ Every catalog card carries a frame under its title: esoteric = practice, traditi
 
 - **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L77
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L82> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L86> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L92> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/AGENTS.md#L36>
 - **Say (EN):** Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice; research courses treat the claims they study as hypotheses to be tested.
 - **Говорить (RU):** Эзотерические курсы подаются как практика и традиция, а не научно подтверждённый метод; курсы о здоровье — образовательные, не медицинская рекомендация; исследовательские курсы разбирают утверждения как гипотезы для проверки.
 - **Replaces:** `arcanum12th-education.courses-catalog-frames@2026-12-21`
@@ -136,6 +151,15 @@ Release 1.0.0 of ASRP_Courses_Catalog (2026-12-19) turned the internal course hu
 
 - **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L44
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L41> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L45> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L27> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L30> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/.gitmodules#L3>
+
+  <details>
+  <summary>Show 1 more / Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/AGENTS.md#L11>
+
+  </details>
+
 - **Say (EN):** The public course catalog grew out of ASRP's internal course hub in December 2026; course materials stay closed.
 - **Говорить (RU):** Открытый каталог курсов вырос из внутреннего хаба курсов ASRP в декабре 2026 года; материалы курсов остаются закрытыми.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -150,6 +174,15 @@ The catalog groups the 15 courses into six groups: engineering stack 6 (microele
 - **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-21 · external: caveat
 - **Value:** 6 groups
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L96
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L100> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L109> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L114> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L119> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L125>
+
+  <details>
+  <summary>Show 1 more / Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L133>
+
+  </details>
+
 - **Say (EN):** The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice and UAP studies.
 - **Говорить (RU):** Курсы школы делятся на шесть групп: от инженерного стека и ИИ до телесных практик, практик сознания и исследований UAP.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -163,6 +196,7 @@ ASRP_Courses_Catalog licenses its own text, data and figures under CC BY 4.0 and
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/NOTICE#L8
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/NOTICE#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/NOTICE#L10> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/NOTICE#L17-L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L41> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L46-L47>
 - **Say (EN):** In the public ASRP_Courses_Catalog repository the text, data and figures are under CC BY 4.0 and the code in tools/ and tests/ is under MIT. These licences do not cover the courses themselves, which are a commercial product of the Arcanum12th school.
 - **Говорить (RU):** В открытом репозитории ASRP_Courses_Catalog тексты, данные и рисунки — под CC BY 4.0, код в tools/ и tests/ — под MIT. На сами курсы эти лицензии не распространяются: курсы — коммерческий продукт школы Arcanum12th.
 - **Replaces:** `arcanum12th-education.courses-catalog-licence@2026-12-21`
@@ -178,6 +212,7 @@ Not for outside use (status: documented): Internal: the catalog's checks are run
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: no
 - **Value:** 4 gaps
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L24
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L25> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L28> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L26> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L27>
 - **Say (EN):** Not for outside use (status: documented): Internal: the catalog's checks are run by hand; no CI.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Внутреннее: проверки каталога запускаются вручную; CI нет.
 - **Replaces:** `arcanum12th-education.courses-catalog-open-gaps@2026-12-21`
@@ -192,6 +227,18 @@ The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L11
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L6> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L12> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L14> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L37> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L30>
+
+  <details>
+  <summary>Show 4 more / Ещё 4</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L13>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L38>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L13>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/NOTICE#L13>
+
+  </details>
+
 - **Say (EN):** ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website.
 - **Говорить (RU):** ASRP публикует на GitHub открытый каталог курсов школы Arcanum12th (ASRP_Courses_Catalog); он описывает курсы и ведёт на сайт школы.
 - **Replaces:** `arcanum12th-education.courses-catalog-repo-public@2026-12-21`
@@ -209,6 +256,7 @@ In an article of 1 September 2025 ASRP's CTO says that LLM agents already help A
 - **Publisher:** habr.com
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.ru.md#L51
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/meta.yaml#L5>
 - **Say (EN):** In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments, tests and dialogues. The article gives no launch date, number of students or evaluation.
 - **Говорить (RU):** В статье от 1 сентября 2025 года технический директор ASRP пишет, что LLM-агенты уже помогают студентам Arcanum12th с заданиями, тестами и диалогами. Даты запуска, числа студентов и оценки результата в статье нет.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -238,6 +286,15 @@ The school archive metadata dated 2026-12-19 lists 68 articles. The summary in d
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/metadata.yaml#L31-L34
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/metadata.yaml#L98> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/README.md#L19-L22> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/README.md#L46-L113> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/tools/showcase/showcase_facts.py#L52-L56> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/tools/showcase/showcase_facts.py#L152-L154>
+
+  <details>
+  <summary>Show 1 more / Ещё 1</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml#L72-L73>
+
+  </details>
+
 - **Say (EN):** As of 19 December 2026 the public document archive of the Arcanum12th school lists 68 articles in its metadata and article table. The summary above the table still says 67.
 - **Говорить (RU):** На 19.12.2026 в метаданных и таблице открытого архива документов школы Arcanum12th 68 статей. В сводке над таблицей по-прежнему указано 67.
 - **Replaces:** `arcanum12th-education.hub-article-counts-disagree@2026-12-19`
@@ -252,6 +309,7 @@ By content the 68 hub articles fall into five layers: course lessons and fragmen
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/README.md#L37
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/topics/README.md#L7-L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/hub.md#L35-L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/metadata.yaml#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/magical-technologies-part-one/metadata.yaml#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L21>
 - **Say (EN):** The 68 texts of the school archive are, roughly: fragments of its esoteric courses (mostly 2020-2021), personal and worldview essays, an 11-part memoir series that also deals with UFOs, two texts of a hypothesis about crystals (no data), and technical articles with one or two research-style essays, most of this group undated.
 - **Говорить (RU):** 68 текстов архива школы — это примерно: фрагменты её эзотерических курсов (в основном 2020-2021 годов), личные и мировоззренческие эссе, мемуарная серия из 11 частей, где речь идёт и об НЛО, два текста гипотезы о кристаллах (без данных) и технические статьи с одним-двумя эссе в исследовательском стиле, большей частью без даты.
 - **Replaces:** `arcanum12th-education.hub-layers@2026-11-20`
@@ -266,6 +324,7 @@ The school landing links to ASRP.media ('experts worldwide', 'read in 13 languag
 
 - **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-11-20 · external: ok
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://arcanum12th.education/en>
 - **Say (EN):** The school landing promotes ASRP.media.
 - **Говорить (RU):** Лендинг школы продвигает ASRP.media.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -293,6 +352,7 @@ At the 2026-07-09 crawl the site showed for the lucid-dreams course 33 lessons (
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-07-09 · checked 2026-12-25 · external: caveat
 - **Source:** source held in a closed ASRP repository
+- **Also / Также:** <https://arcanum12th.education/en/courses/aac1c47f-fa92-4661-9a78-009bde2cb3ba> · <https://arcanum12th.education/en/courses/a20f38d9-61b8-44ea-a06f-b767384d1cba> · <https://arcanum12th.education/en/courses/c5273db3-e078-4485-8e0d-6795bf8dab1f>
 - **Say (EN):** On 9 July 2026 the site listed 33 lucid dreaming lessons and 25 tarot lessons; on 25 December 2026 the lucid dreaming page gave 33 lessons in its programme but 56 in its header.
 - **Говорить (RU):** 09.07.2026 сайт показывал 33 урока по осознанным снам и 25 по таро; 25.12.2026 на странице курса о снах в программе стояло 33 урока, а в шапке — 56.
 - **Replaces:** `arcanum12th-education.site-course-cards-dream-tarot-artifacts@2026-07-09`

@@ -13,6 +13,7 @@ The density-analysis report of the yeast study (2026-06-09) calls its CH19 predi
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L203
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L201> · <https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=15589139,17713537&rettype=abstract&retmode=text>
 - **State of the source** https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=15589139,17713537&rettype=abstract&retmode=text: not checked automatically
 - **Say (EN):** The ASRP yeast report of June 2026 calls faster division giving smaller cells "biologically coherent" in budding yeast, citing Jorgensen & Tyers (2004) and Di Talia et al. (2007). This is a prediction, not a result: the report says its own data do not support accelerated division and that a proper test is still needed.
 - **Говорить (RU):** Отчёт ASRP по дрожжам (июнь 2026) называет ускоренное деление с более мелкими клетками биологически связным предположением для почкующихся дрожжей и ссылается на Jorgensen & Tyers (2004) и Di Talia et al. (2007). Это предсказание, а не результат: по словам отчёта, его собственные данные не подтверждают ускоренного деления и нужна надлежащая проверка.
@@ -28,6 +29,7 @@ Crossref: Current Biology 14(23):R1014-R1027, Dec 2004; PubMed (PMID 15589139) l
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.cub.2004.11.027
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/reports/2026-06-09_density-analysis/report_en.md#L203> · <https://pubmed.ncbi.nlm.nih.gov/15589139/>
 - **Say (EN):** External reference: Jorgensen & Tyers 2004, Curr. Biol. 14:R1014.
 - **Говорить (RU):** Внешняя работа: Jorgensen & Tyers, 2004, Curr. Biol. 14:R1014.
 - **Replaces:** `ref-jorgensen-tyers-2004-growth-division.record@2026-11-20`

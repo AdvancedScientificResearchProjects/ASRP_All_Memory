@@ -18,6 +18,7 @@
 - **Издатель:** publicrecords.copyright.gov
 - **Архив:** не указан
 - **Источник:** https://publicrecords.copyright.gov/detailed-record/30445851
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/README.md#L201> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alimentation-based-on-genetic-code/article.en.md#L25>
 - **Заменяет:** `copyright-txu002116250.public-record@2026-12-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

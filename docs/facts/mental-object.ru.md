@@ -18,6 +18,7 @@ Mental Object — проектная концепция (нейропаттер�
 - **Издатель:** не указан
 - **Архив:** не указан
 - **Источник:** источник хранится в закрытом репозитории ASRP
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L160> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L166>
 - **Заменяет:** `mental-object.definition@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -36,6 +37,7 @@ Mental Object: a stable neural pattern extracted from a state of consciousness, 
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 7 октября 2024 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://osf.io/yq5wt
+- **Также:** <https://osf.io/download/f7xyc/> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L25> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L29> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L63> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml#L11>
 - **Состояние источника** https://osf.io/download/f7xyc/: Автоматическая проверка не выполнена
 - **Заменяет:** `mental-object.first-appearance@2024-12-18`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
@@ -55,6 +57,16 @@ Earliest use of the term located in ASRP&#x27;s public sources as of 2026-12-25:
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 25 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf
+- **Также:** <https://api.osf.io/v2/preprints/yq5wt/> · <https://osf.io/download/f7xyc/> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf> · <https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf>
+
+  <details>
+  <summary>Ещё 2</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf>
+
+  </details>
+
 - **Состояние источника** https://osf.io/download/f7xyc/: Автоматическая проверка не выполнена
 - **Заменяет:** `mental-object.first-in-papers@2025-01-23`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —

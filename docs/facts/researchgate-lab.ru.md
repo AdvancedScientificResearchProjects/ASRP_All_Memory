@@ -15,6 +15,7 @@
 
 - **Статус:** открыто · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 25 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L218
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L211> · <https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko> · <https://web.archive.org/web/20260504152752/https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko>
 - **Состояние источника** https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko: Автоматическая проверка не выполнена
 - **Заменяет:** `researchgate-lab.current-status@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
@@ -37,6 +38,7 @@ ASRP указывает профиль лаборатории на ResearchGate;
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L218
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L181> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L211-L213> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/whitepaper/README.md#L70> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/README.md#L119>
 - **Заменяет:** `researchgate-lab.profiles@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

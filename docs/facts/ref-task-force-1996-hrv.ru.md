@@ -18,6 +18,7 @@
 - **Издатель:** Ovid Technologies (Wolters Kluwer Health)
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.1161/01.CIR.93.5.1043
+- **Также:** <http://web.archive.org/web/20180625092848/http://circ.ahajournals.org:80/content/93/5/1043.full>
 - **Заменяет:** `ref-task-force-1996-hrv.reading@2026-12-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 

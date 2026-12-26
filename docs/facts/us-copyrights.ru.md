@@ -18,6 +18,7 @@
 - **Издатель:** publicrecords.copyright.gov
 - **Архив:** не указан
 - **Источник:** https://publicrecords.copyright.gov/detailed-record/30414706
+- **Также:** <https://publicrecords.copyright.gov/detailed-record/30445851> · <https://publicrecords.copyright.gov/detailed-record/30533452> · <https://publicrecords.copyright.gov/detailed-record/VAu001586295>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>

@@ -16,6 +16,7 @@ tproger.ru article "Осознанные сны и VR: тренировки шв
 - **Publisher:** tproger.ru
 - **Archive:** unknown
 - **Source:** https://tproger.ru/articles/vr-i-osoznannye-sny--trenirovki-olimpijcev-vo-sne
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/metadata.yaml#L11>
 - **Say (EN):** A December 2024 tproger.ru article by ASRP's CTO retells ASRP.media's interview with a sport scientist on lucid-dream training.
 - **Говорить (RU):** Статья технического директора (CTO) ASRP на tproger.ru (декабрь 2024) пересказывает интервью ASRP.media со спортивным учёным о тренировках в осознанных снах.
 - **Replaces:** `press-2024-12-09-tproger-vr-lucid-athletes.what@2024-12-09`

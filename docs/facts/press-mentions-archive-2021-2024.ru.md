@@ -15,6 +15,7 @@
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 10 июля 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused/meta.yaml#L3-L11
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused/README.md#L10> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused/meta.yaml#L21>
 - **Заменяет:** `press-mentions-archive-2021-2024.2021-09-21-aif-yenisei@2026-07-10`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -33,6 +34,7 @@ AiF Samara, 2021-09-21, &quot;Is the Moon Not Ours? Yenisei Rocket Development P
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 10 июля 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/havana-syndrome-or-the-dark-side-of-technology/meta.yaml#L3-L11
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/havana-syndrome-or-the-dark-side-of-technology/README.md#L10> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml#L3-L5> · <https://digital-report.ru/author/banchenko/>
 - **Заменяет:** `press-mentions-archive-2021-2024.2021-10-02-digital-report-havana@2026-07-10`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -68,6 +70,7 @@ Not for outside use (status: documented): Not for citing: a crime-report sidebar
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 27 октября 2021 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/article.en.md#L23
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/meta.yaml#L3-L7>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -88,6 +91,7 @@ Not for outside use (status: documented): Not for citing: a one-paragraph commen
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-to-learn-lucid-dreaming/article.en.md#L19-L48
+- **Также:** <https://www.pravda.ru/mysterious/1677430-sni/>
 - **Заменяет:** `press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld@2022-01-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -106,6 +110,7 @@ Interview &quot;How to Learn Lucid Dreaming&quot;, published by Pravda.Ru on 202
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 10 июля 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml#L3-L11
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/README.md#L10>
 - **Заменяет:** `press-mentions-archive-2021-2024.2022-03-22-rzd-partner-facepay@2026-07-10`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -127,6 +132,7 @@ RZD-Partner (rzd-partner.ru), 2022-03-22, &quot;Chipping Postponed: Moscow Metro
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/article.en.md#L1-L49
+- **Также:** <https://samara.aif.ru/society/vozvrashchenie_vts_u_nft_i_kriptovalyut_v_rossii_otkroetsya_vtoroe_dyhanie>
 - **Заменяет:** `press-mentions-archive-2021-2024.2022-09-23-btc-nft@2022-09-23`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -145,6 +151,7 @@ Not for outside use (status: stated): Not for citing: crypto commentary, includi
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 10 июля 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml#L3-L11
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/README.md#L10> · <https://samara.aif.ru/society/slovo_bozhe_v_smartfone_it_pomozhet_veruyushchim_byt_blizhe_k_cerkvi>
 - **Заменяет:** `press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god@2026-07-10`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -163,6 +170,7 @@ AiF Samara, 2023-02-08, &quot;The Word of God on a Smartphone. Will IT Help Beli
 
 - **Статус:** открыто · **поддержка источников:** подтверждает · **дата факта:** 10 июля 2026 г. · **проверено:** 21 ноября 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml#L6
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml#L11>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -183,6 +191,7 @@ Not for outside use (status: open): Do not cite the 2023 insomnia piece; its out
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/article.en.md#L3-L11
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/khbyr-ykshf-ma-ysad-ala-alnum-fi-ywm-qTby/meta.yaml#L11> · <https://m.severpost.ru/read/152876/>
 - **Заменяет:** `press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day@2023-04-27`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -204,6 +213,7 @@ SeverPost (severpost.ru), 2023-04-27, &quot;Expert Reveals What Helps to Fall As
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/why-does-the-intelligence-iq-level-decrease/article.en.md#L25-L31
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/why-does-the-intelligence-iq-level-decrease/meta.yaml#L3-L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/why-does-the-intelligence-iq-level-decrease/article.en.md#L13-L37> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/why-does-the-intelligence-iq-level-decrease/article.en.md#L41>
 - **Заменяет:** `press-mentions-archive-2021-2024.2023-05-17-mospravda-iq@2023-05-17`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -225,6 +235,7 @@ Not for outside use (status: stated): Not for citing: popular IQ-decline figures
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.en.md#L71-L106
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.en.md#L11-L37> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/article.en.md#L95> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-borsa-what-is-types-of-trading-platforms-and-how-to-make-money-from-them/meta.yaml#L5-L11> · <https://1prime.ru/articles/20230718/841076462.html>
 - **Состояние источника** https://1prime.ru/articles/20230718/841076462.html: Материал перенесён на https://1prime.ru/20230718/841076462.html (проверено 2026-12-26)
 - **Заменяет:** `press-mentions-archive-2021-2024.2023-07-18-prime-exchange@2023-07-18`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
@@ -247,6 +258,7 @@ PRIME / RIA Novosti (1prime.ru), 2023-07-18 (archive date 2023-08-18), explainer
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.en.md#L101-L187
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/meta.yaml#L3-L7> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/meta.yaml#L11>
 - **Заменяет:** `press-mentions-archive-2021-2024.2023-07-31-prime-investor@2023-07-31`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -268,6 +280,15 @@ PRIME / RIA Novosti (1prime.ru), 2023-07-31 (archive date 2023-10-01), explainer
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md#L9-L13
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md#L7> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md#L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.en.md#L21> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/meta.yaml#L5-L6> · <https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/>
+
+  <details>
+  <summary>Ещё 1</summary>
+
+  - <https://web.archive.org/web/20231213154554/https://qje.su/ekonomicheskaya-teoriya/moskovskij-ekonomicheskij-zhurnal-8-2023-48/>
+
+  </details>
+
 - **Заменяет:** `press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market@2023-09-22`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -289,6 +310,7 @@ Not for outside use (status: stated): The market-overview digest lists drugs, he
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/article.en.md#L19
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/meta.yaml#L11> · <https://tproger.ru/articles/son-i-kod-kak-yarkie-sny-vdohnovlyayut-programmistov> · <https://www.oatext.com/pdf/JBN-8-134.pdf>
 - **Заменяет:** `press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code@2023-10-02`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -310,6 +332,7 @@ Not for outside use (status: stated): A 2023 guest article says programmers were
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md#L9-L33
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml#L11> · <https://tproger.ru/articles/tehnologii-budushhego-vzglyad-v-mir-innovacij> · <https://www.oatext.com/pdf/JBN-8-134.pdf>
 - **Заменяет:** `press-mentions-archive-2021-2024.2023-09-03-tproger-4-technologies@2023-09-03`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -331,6 +354,7 @@ Not for outside use (status: stated): Not for citing: a neurologist quoted in th
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/article.en.md#L1-L41
+- **Также:** <https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii> · <https://api.osf.io/v2/registrations/bkfhx/> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md#L11-L13>
 - **Заменяет:** `press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project@2023-09-05`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -352,6 +376,7 @@ Not for outside use (status: stated): The 2023 guest article states the synchron
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md#L28-L38
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/article.en.md#L42> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/meta.yaml#L11> · <https://web.archive.org/web/20260717044019/https://get-investor.ru/2-kejsa-neudachnyh-poiskov-investicij>
 - **Заменяет:** `press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases@2023-09-15`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -373,6 +398,7 @@ Not for outside use (status: stated): A 2023 guest article openly tells two fail
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-sleep-quality-affect-health/article.en.md#L3-L17
+- **Также:** <https://postnews.ru/a/28162> · <https://pubmed.ncbi.nlm.nih.gov/19139325/>
 - **Заменяет:** `press-mentions-archive-2021-2024.2024-01-10-postnews-sleep@2024-01-10`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -394,6 +420,7 @@ Not for outside use (status: stated): The 153-volunteer cold study is Cohen et a
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/article.en.md#L1-L17
+- **Также:** <https://phasetoday.com/ru/sinhronizaciya-bioritmov-mozga-pozvolit-popast-v-obshchij-son/>
 - **Заменяет:** `press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest@2024-01-18`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -415,6 +442,16 @@ Digest &quot;Will synchronizing brain biorhythms allow for entering a shared dre
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/README_pre-showcase_52b5a7a.md#L87
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/press-mentions_README_hand-kept_6c19bd2.md#L42-L70> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/press-mentions_README_hand-kept_6c19bd2.md#L111> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/meta.yaml#L5-L6> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-sala-wal-khadamat-fi-souq-al-ahlam-al-wadhiha/article.ru.md#L17> · <https://phasetoday.com/ru/tovary-i-uslugi-na-rynke-os/>
+
+  <details>
+  <summary>Ещё 2</summary>
+
+  - <https://samara.aif.ru/society/vozvrashchenie_vts_u_nft_i_kriptovalyut_v_rossii_otkroetsya_vtoroe_dyhanie>
+  - <https://phasetoday.com/ru/sinhronizaciya-bioritmov-mozga-pozvolit-popast-v-obshchij-son/>
+
+  </details>
+
 - **Заменяет:** `press-mentions-archive-2021-2024.live-count-by-reading@2026-07-10`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -433,6 +470,31 @@ Of the 29 items of the original press archive (2021–2024), 24 are marked live 
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 26 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/press-mentions_README_hand-kept_6c19bd2.md#L42-L70
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/havana-syndrome-or-the-dark-side-of-technology/meta.yaml#L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml#L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/meta.yaml#L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-hulm-wal-ramz-kayf-talhim-al-ahlam-al-hayat-al-mubarmijin/meta.yaml#L18> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/4-future-technologies-that-will-change-the-world/meta.yaml#L19>
+
+  <details>
+  <summary>Ещё 17</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/from-side-project-to-scientific-research-the-road-to-real-innovation/meta.yaml#L19>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/halatan-haqiqatan-min-bahth-ghyr-najih-an-estithmarat/meta.yaml#L19>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/the-future-belongs-to-dreams-why-intelligence-services-study-lucid-dreaming/meta.yaml#L11>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alimentation-based-on-genetic-code/article.ru.md#L41>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/article.ru.md#L76>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-sleep-quality-affect-health/article.ru.md#L41>
+  - <https://postnews.ru/a/28162>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/guide/ORIGINS.md#L15>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md#L126>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/alnwm-fy-lylt-shtwyh-aw-kyf-ttghlb-alaarq/article.ru.md#L128>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-does-sleep-quality-affect-health/meta.yaml#L11>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/meta.yaml#L10>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/will-brainwave-synchronization-allow-for-shared-dreaming/meta.yaml#L10>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-to-learn-lucid-dreaming/meta.yaml#L10>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-to-learn-lucid-dreaming/article.ru.md#L17>
+  - <https://samara.aif.ru/society/vozvrashchenie_vts_u_nft_i_kriptovalyut_v_rossii_otkroetsya_vtoroe_dyhanie>
+  - <https://phasetoday.com/ru/sinhronizaciya-bioritmov-mozga-pozvolit-popast-v-obshchij-son/>
+
+  </details>
+
 - **Заменяет:** `press-mentions-archive-2021-2024.typology@2026-12-25`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

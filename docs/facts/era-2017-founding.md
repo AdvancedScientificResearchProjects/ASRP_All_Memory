@@ -16,6 +16,7 @@ ASRP has existed since 2017 according to its owner (owner statement recorded 202
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** owner ruling 2026-12-22
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/LEGAL_ENTITIES.md#L34> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/LEGAL_ENTITIES.md#L90>
 - **Say (EN):** ASRP has existed since 2017, according to its owner. ASRP's own legal page lists a Florida company filed on 10 October 2017; the registry record itself has not been checked.
 - **Говорить (RU):** ASRP существует с 2017 года — по словам владельца. На собственной странице ASRP о юридических лицах для компании во Флориде указана дата подачи 10 октября 2017 года; сама запись реестра не проверена.
 - **Replaces:** `era-2017-founding.founded-2017-owner-statement@2026-12-22`

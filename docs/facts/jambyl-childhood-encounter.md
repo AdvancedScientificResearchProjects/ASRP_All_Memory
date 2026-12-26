@@ -66,6 +66,7 @@ The author says the roughly 15-minute event divided his life into before and aft
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L21
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L39>
 - **Say (EN):** In a 2021 memoir essay the author says that 15 minutes of one evening in his childhood, when he says he saw an aircraft of unknown shape, split his life into before and after.
 - **Говорить (RU):** В мемуарном очерке 2021 года автор говорит, что 15 минут одного вечера в детстве, когда он, по его словам, увидел летательный аппарат неизвестной формы, разделили его жизнь на до и после.
 - **Replaces:** `jambyl-childhood-encounter.life-divider@2021-06-18`
@@ -83,6 +84,7 @@ Not for outside use (status: stated): He describes a silent silver disc-stack ob
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L39
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L27> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L45> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.ru.md#L47>
 - **Say (EN):** Not for outside use (status: stated): He describes a silent silver disc-stack object seen at arm's length.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он описывает бесшумный серебристый объект из ступенчатых дисков, пролетевший на расстоянии вытянутой руки.
 - **Replaces:** `jambyl-childhood-encounter.object-description@2021-06-18`

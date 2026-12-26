@@ -18,6 +18,7 @@
 - **Издатель:** ROR
 - **Архив:** не указан
 - **Источник:** https://api.ror.org/v2/organizations/03v7hjb52
+- **Также:** <https://ror.org/03v7hjb52> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/data/registry.jsonld#L16>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -35,6 +36,7 @@ ROR record 03v7hjb52 was created on 2025-12-15 and lists Advanced Scientific Res
 
 - **Статус:** открыто · **поддержка источников:** подтверждает частично · **дата факта:** 21 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://api.ror.org/v2/organizations/03v7hjb52
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/dfa9a0b9da4998dae84723abe68d77e7f98d92a1/CITATION.cff#L6-L12> · <https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/dfa9a0b9da4998dae84723abe68d77e7f98d92a1/LICENSE>
 - **Заменяет:** `asrp.ror-location-review@2026-12-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -56,6 +58,7 @@ ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L25
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L43>
 - **Заменяет:** `asrp.team-cbe-cofounder@2026-11-17`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -77,6 +80,7 @@ The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Bi
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L25
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L42>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>

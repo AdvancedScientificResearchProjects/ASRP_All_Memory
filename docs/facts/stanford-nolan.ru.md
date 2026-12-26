@@ -18,6 +18,7 @@
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/graph/README.md#L107-L109
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/dbb3d69/graph/uap_kumu.json#L257> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/dbb3d69/graph/uap_kumu.json#L367> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/guide/EVIDENCE.md#L53>
 - **Заменяет:** `stanford-nolan.c22-admin-handoff@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** —
 

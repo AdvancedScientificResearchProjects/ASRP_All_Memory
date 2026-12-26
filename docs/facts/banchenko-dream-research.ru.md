@@ -15,6 +15,7 @@
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/banchenko-dream-research.md#L34
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/banchenko-dream-research.md#L26> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/banchenko-dream-research.md#L38> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/banchenko-dream-research.md#L40>
 - **Заменяет:** `banchenko-dream-research.current-status@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
@@ -33,6 +34,7 @@ As of 24 December 2026, the ASRP Research Hub lists the Banchenko Dream Research
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** май 2023 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://doi.org/10.33140/iimj.02.01.06
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L565> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/metadata.yaml#L36> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf>
 - **Заменяет:** `banchenko-dream-research.dream-sync-experiment-2023@2023-05`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -51,6 +53,7 @@ Dream-synchronisation experiment, analysis period 5 May to 30 July 2023: 8 parti
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 24 марта 2023 г. · **проверено:** 20 ноября 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://doi.org/10.15761/JBN.1000134
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L589>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -71,6 +74,7 @@ The 2023 induction paper states (p. 4) that all experimental procedures complied
 - **Издатель:** Opast Group LLC
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.33140/iimj.02.01.06
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L565>
 - **Заменяет:** `banchenko-dream-research.k-content-change@2026-12-07`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -92,6 +96,7 @@ Not for outside use (status: stated): The dream synchronisation pilot reports th
 - **Издатель:** Opast Group LLC
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.33140/iimj.02.01.06
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L565> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf>
 - **Заменяет:** `banchenko-dream-research.k-lucid-not-raised@2026-12-07`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -113,6 +118,7 @@ Not for outside use (status: stated): The dream synchronisation pilot reports th
 - **Издатель:** Opast Group LLC
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.33140/iimj.02.01.06
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L565>
 - **Заменяет:** `banchenko-dream-research.k-pilot-small-uncontrolled@2026-12-07`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -131,6 +137,7 @@ Not for outside use (status: stated): The dream study reports data from eight pa
 
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 19 ноября 2026 г. · **проверено:** 21 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://doi.org/10.33140/iimj.02.01.06
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L565>
 - **Заменяет:** `banchenko-dream-research.s-drm-1@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -149,6 +156,7 @@ Track 2: 366 dreams 2023-05-05..2023-07-30; 164 before and 202 after synchronisa
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf> · <https://doi.org/10.15761/JBN.1000134>
 - **Заменяет:** `banchenko-dream-research.s-drm-2@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -167,6 +175,7 @@ The 2023 paper on inducing lucid dreams with the &quot;Banchenko Algorithm&quot;
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 29 января 2024 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://doi.org/10.33140/iimj.02.01.06
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L565> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/images/fig-02-global-synchronization-map/image.png> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf>
 - **Заменяет:** `banchenko-dream-research.sync-map-figure@2024-01-29`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -185,6 +194,7 @@ Figure 2 of the synchronisation paper (rendered copy in the research hub) is a w
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 29 января 2024 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://doi.org/10.33140/iimj.02.01.06
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf>
 - **Заменяет:** `banchenko-dream-research.sync-pilot-adherence@2024-01-29`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -203,6 +213,7 @@ In the 2023 synchronisation pilot only 4 of 8 participants kept dream journals r
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 20 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://doi.org/10.33140/iimj.02.01.06
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf>
 - **Заменяет:** `banchenko-dream-research.sync-viewing-dates-2023@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

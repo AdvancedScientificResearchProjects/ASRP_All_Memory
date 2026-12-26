@@ -15,6 +15,7 @@
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/families/hyperbolic-field.md#L43
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L338>
 - **Заменяет:** `hyperbolic-fish-caviar.current-status@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
@@ -33,6 +34,7 @@ For the Hyperbolic Field Fish Caviar Study the ASRP Research Hub and Ecosystem M
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 21 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/families/hyperbolic-field.md#L43
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L108> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/families/hyperbolic-field.md#L40>
 - **Заменяет:** `hyperbolic-fish-caviar.hub-readme-declared@2026-12-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -51,6 +53,7 @@ The research hub&#x27;s Hyperbolic Field family page lists the fish-caviar study
 
 - **Статус:** опровергнуто · **поддержка источников:** подтверждает · **дата факта:** 22 апреля 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://api.osf.io/v2/nodes/jgt3h/
+- **Также:** <https://doi.org/10.17605/OSF.IO/JGT3H> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/families/hyperbolic-field.md#L43>
 - **Заменяет:** `hyperbolic-fish-caviar.osf-prereg-jgt3h@2026-04-22`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

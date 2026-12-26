@@ -16,6 +16,7 @@ In the interview of 6 October 2024 Denis Banchenko says that ASRP does not itsel
 - **Publisher:** ASRP.media
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.ru.md#L9
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/metadata.yaml#L11>
 - **Say (EN):** In the interview of 6 October 2024 Denis Banchenko says that ASRP does not itself develop neurointerfaces or devices and works with those who do. This describes the position at that date.
 - **Говорить (RU):** В интервью от 6 октября 2024 года Денис Банченко говорит, что ASRP сама не разрабатывает нейроинтерфейсы и устройства, а сотрудничает с теми, кто этим занимается. Это позиция на дату интервью.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -64,6 +65,7 @@ Asked by Denis Banchenko whether brain rhythms of job candidates recorded during
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L47-L79
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/metadata.yaml#L11>
 - **Say (EN):** Asked whether job candidates' recorded brain rhythms could be stored and matched to teams automatically, Alexandra Bernadotte told ASRP.media (interview published 6 October 2024) that it is possible, but needs data labelled as completely as possible, including external conditions, and that candidates could learn the "correct" reactions.
 - **Говорить (RU):** На вопрос, можно ли хранить записанные ритмы мозга соискателей и автоматически подбирать по ним команду, Александра Бернадотт ответила ASRP.media (интервью опубликовано 6 октября 2024 года), что это возможно, но нужна максимально полная разметка данных, включая внешние условия, и что кандидаты могут научиться «правильным» реакциям.
 - **Replaces:** `asrp-media-you-have-match-interview-2024.outside-voice-limits@2024-10-06`
@@ -81,6 +83,7 @@ Not for outside use (status: stated): ASRP materials state this; it is not suppo
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L121-L127
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L35>
 - **Say (EN):** Not for outside use (status: stated): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Risky health wording about depression and neurodegeneration belongs to the outside company and the conversation; never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. Рискованные формулировки о депрессии и нейродегенерации принадлежат сторонней компании и беседе; не повторять.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -126,6 +129,7 @@ Long conversation piece with publication_date 2024-10-06 between Denis Banchenko
 
 - **Status:** documented · **source support:** supports in part · **as of** 2024-10-06 · checked 2026-11-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.en.md#L1-L157
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/metadata.yaml#L11>
 - **Say (EN):** In October 2024 ASRP.media published a conversation with neurotechnology founder Alexandra Bernadotte on brain-signal synchrony in teams.
 - **Говорить (RU):** В октябре 2024 года ASRP.media опубликовало беседу с основательницей нейротехнологических компаний Александрой Бернадотт о синхронии сигналов мозга в командах.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

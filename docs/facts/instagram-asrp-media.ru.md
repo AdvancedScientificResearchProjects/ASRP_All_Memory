@@ -36,6 +36,7 @@ The channel inventory lists Instagram @asrp.media as active (login-gated preview
 
 - **Статус:** открыто · **поддержка источников:** подтверждает частично · **дата факта:** 25 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L185
+- **Также:** <https://www.instagram.com/asrp.media/>
 - **Состояние источника** https://www.instagram.com/asrp.media/: Автоматическая проверка не выполнена
 - **Заменяет:** `instagram-asrp-media.current-status@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.

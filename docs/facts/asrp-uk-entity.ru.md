@@ -16,6 +16,7 @@
 - **Статус:** опровергнуто · **поддержка источников:** подтверждает частично · **дата факта:** 24 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/graph/MONEY_FLOW.md#L23
 - **Подтверждение поправки:** https://find-and-update.company-information.service.gov.uk/company/11022831
+- **Также:** <https://find-and-update.company-information.service.gov.uk/company/11022831> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/graph/MONEY_FLOW.md#L23>
 - **Заменяет:** `asrp-uk-entity.mf15-uk@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

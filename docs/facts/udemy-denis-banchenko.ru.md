@@ -37,6 +37,7 @@ The current state of the Udemy profile of Denis Banchenko is not established: on
 - **Издатель:** не указан
 - **Архив:** не указан
 - **Источник:** https://www.udemy.com/user/denis-banchenko/
+- **Также:** <http://web.archive.org/web/20251218104525/https://www.udemy.com/user/denis-banchenko/> · <http://web.archive.org/web/20250813192626/https://www.udemy.com/user/denis-banchenko/>
 - **Состояние источника** https://www.udemy.com/user/denis-banchenko/: Автоматическая проверка не выполнена
 - **Заменяет:** `udemy-denis-banchenko.profile@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —

@@ -13,6 +13,7 @@ The field results are published in a self-published article, DOI 10.66082/asrp-2
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L137
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L9-L10> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L41>
 - **Say (EN):** ASRP's hyperbolic-field results are published in a self-published article of June 2026 (DOI 10.66082/asrp-2026-003). Its authors call the conclusions preliminary and say that an outside group cannot reproduce the work from the published data. For the blood-plasma part the article says that no independent multi-laboratory reproduction exists yet.
 - **Говорить (RU):** Результаты ASRP по гиперболическому полю изданы в самоопубликованной статье за июнь 2026 г. (DOI 10.66082/asrp-2026-003). Авторы называют выводы предварительными и пишут, что по опубликованным данным внешняя группа не может воспроизвести работу. О части с плазмой крови в статье сказано, что независимого воспроизведения в нескольких лабораториях пока нет.
 - **Replaces:** `hyperbolic-field.no-independent-replication@2026-11-19`
@@ -27,6 +28,7 @@ Not for outside use (status: open): Checked through the public OSF API on 20 Nov
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://api.osf.io/v2/nodes/jgt3h/
+- **Also / Также:** <https://api.osf.io/v2/guids/vxkum/> · <https://api.osf.io/v2/guids/m9h6g/> · <https://api.osf.io/v2/nodes/jgt3h/registrations/> · <https://api.osf.io/v2/nodes/jgt3h/contributors/> · <https://asrp.tech/en/researches/Hyperbolic_Field_Daat_Crystal_Study>
 - **State of the source** https://api.osf.io/v2/guids/vxkum/: not checked automatically (last visit 2026-12-24)
 - **State of the source** https://api.osf.io/v2/nodes/jgt3h/registrations/: not checked automatically
 - **State of the source** https://api.osf.io/v2/nodes/jgt3h/contributors/: not checked automatically
@@ -44,6 +46,7 @@ Wording differs: the yeast README says the yeast study depends on the plasma stu
 
 - **Status:** open · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L235
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/README.md#L363> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-saccharomyces.md#L34>
 - **Say (EN):** The README of ASRP's yeast study says it depends on the blood plasma study for the meaning of channels 19 and 21 of the hyperbolic-field emitter. The README of the plasma study says the studies are siblings and no code or data from one is imported into another. Both can hold: the first is about what the channels mean, the second about code and data.
 - **Говорить (RU):** В README исследования дрожжей ASRP сказано, что оно зависит от исследования плазмы крови в том, что означают каналы 19 и 21 излучателя гиперболического поля. В README исследования плазмы сказано, что эти исследования родственные и ни код, ни данные одного не импортируются в другое. Оба утверждения могут быть верны: первое — о значении каналов, второе — о коде и данных.
 - **Replaces:** `hyperbolic-field.plasma-yeast-dependency@2026-11-19`
@@ -61,6 +64,7 @@ DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion 
 - **Publisher:** MDPI AG
 - **Archive:** unknown
 - **Source:** https://doi.org/10.3390/bios13060595
+- **Also / Также:** <https://api.crossref.org/works/10.3390/bios13060595> · <https://pubmed.ncbi.nlm.nih.gov/37366960/>
 - **Say (EN):** The Zafar & Iatsunskyi hyperbolic-dispersion paper (10.3390/bios13060595) is external literature, not an ASRP publication.
 - **Говорить (RU):** Статья Zafar и Iatsunskyi о гиперболических дисперсионных материалах (10.3390/bios13060595) — внешняя литература, не публикация ASRP.
 - **Replaces:** `hyperbolic-field.zafar-doi-not-asrp@2026-12-20`

@@ -18,6 +18,7 @@
 - **Издатель:** Springer Science and Business Media LLC
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.1038/nrn3976
+- **Также:** <https://pmc.ncbi.nlm.nih.gov/articles/PMC6013051/>
 - **Заменяет:** `ref-wager-atlas-2015-placebo.reading@2026-12-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 

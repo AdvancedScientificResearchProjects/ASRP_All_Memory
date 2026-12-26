@@ -18,6 +18,7 @@
 - **Издатель:** World Scientific Pub Co Pte Ltd
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.1142/S2424942425500045
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_RESEARCH.md#L72>
 - **Заменяет:** `three-dimensional-time.definition@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

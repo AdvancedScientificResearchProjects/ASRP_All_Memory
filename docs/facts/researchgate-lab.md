@@ -13,6 +13,7 @@ Whether the ASRP lab page on ResearchGate is currently active is not established
 
 - **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L218
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L211> · <https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko> · <https://web.archive.org/web/20260504152752/https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko>
 - **State of the source** https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko: not checked automatically
 - **Say (EN):** Whether the ASRP lab page on ResearchGate is currently active is not established: the live page refused automated requests (HTTP 403) on 17 November and 25 December 2026. An archived copy of 4 May 2026 shows a lab description and a "Featured research (15)" section, of which five items are listed in the copy.
 - **Говорить (RU):** Активна ли сейчас страница лаборатории ASRP на ResearchGate, не установлено: сама страница отклонила автоматические запросы (HTTP 403) 17 ноября и 25 декабря 2026 года. В архивной копии от 4 мая 2026 года видны описание лаборатории и раздел «Featured research (15)» («Избранные исследования»), из которого в копии перечислены пять работ.
@@ -31,6 +32,7 @@ ASRP's public pages link a ResearchGate lab page (reach: academic) and a founder
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L218
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L181> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L211-L213> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/whitepaper/README.md#L70> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/README.md#L119>
 - **Say (EN):** ASRP lists a ResearchGate lab profile; its page could not be checked automatically (as of 17 Nov 2026).
 - **Говорить (RU):** ASRP указывает профиль лаборатории на ResearchGate; автоматически проверить страницу не удалось (на 17.11.2026).
 - **Replaces:** `researchgate-lab.profiles@2026-11-19`

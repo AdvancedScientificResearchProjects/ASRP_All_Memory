@@ -15,6 +15,7 @@
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 21 декабря 2026 г. · **проверено:** 21 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://doi.org/10.1017/S0140525X00574020
+- **Также:** <https://api.crossref.org/works/10.1017/S0140525X00574020>
 - **Заменяет:** `ref-laberge-2000-lucid-dreaming.doi@2026-11-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 21 декабря 2027 г.
 
@@ -36,6 +37,7 @@ LaBerge, &quot;Lucid dreaming: Evidence and methodology&quot;, Behav. Brain Sci.
 - **Издатель:** Cambridge University Press (CUP)
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.1017/S0140525X00574020
+- **Также:** <https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C> · <https://doi.org/10.2466/pms.1981.52.3.727> · <https://web.archive.org/web/20250623012812/https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C>
 - **Заменяет:** `ref-laberge-2000-lucid-dreaming.what-it-is@2026-12-21`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 

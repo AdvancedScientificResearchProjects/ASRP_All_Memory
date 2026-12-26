@@ -13,6 +13,7 @@ The ASRP Research Hub lists "Hyperbolic Field — Platform" as a planned theoret
 
 - **Status:** documented · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-platform.md#L34
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-platform.md#L26>
 - **Say (EN):** As of 24 December 2026 the ASRP Research Hub lists "Hyperbolic Field — Platform" as a planned theoretical umbrella over the Hyperbolic Field studies, with no results claimed.
 - **Говорить (RU):** На 24 декабря 2026 г. Research Hub ASRP числит «Hyperbolic Field — платформа» запланированной теоретической рамкой над исследованиями Hyperbolic Field; результаты не заявлены.
 - **Replaces:** `hyperbolic-platform.current-status@2026-12-24`

@@ -13,6 +13,7 @@ The Research Hub lists the GFS study as planned; its repository is not published
 
 - **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/global-forecasting-system.md#L34
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/global-forecasting-system.md#L26>
 - **Say (EN):** The Research Hub lists the GFS study as planned; its repository is not published.
 - **Говорить (RU):** Research Hub числит исследование GFS запланированным; его репозиторий не опубликован.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22
@@ -29,6 +30,7 @@ Not for outside use (status: stated): The paper reports two regressions and a te
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33425/2690-8077.1119
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L553> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf>
 - **Say (EN):** Not for outside use (status: stated): The paper reports two regressions and a ten-row table captioned as data for a regression model. It does not state the number of observations for either regression. None of the first regression's reported predictor p-values reaches the 5% threshold. These results do not establish predictive ability.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В статье приведены две регрессии и таблица из десяти строк, подписанная как данные для построения регрессионной модели. Число наблюдений ни для одной из регрессий прямо не указано. Для предикторов первой регрессии ни одно приведённое p-значение не достигает порога значимости 5%. Прогностическая способность этими результатами не установлена.
 - **Replaces:** `global-forecasting-system.k-only-test-null@2026-12-07`

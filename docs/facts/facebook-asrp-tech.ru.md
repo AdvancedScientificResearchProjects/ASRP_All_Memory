@@ -36,6 +36,7 @@ Facebook facebook.com/asrp.tech (&#x27;ASRP. AI technologies&#x27;) is listed as
 
 - **Статус:** открыто · **поддержка источников:** подтверждает частично · **дата факта:** 25 декабря 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L183
+- **Также:** <https://www.facebook.com/asrp.tech/> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/qa/link_check.json#L16223-L16231>
 - **Состояние источника** https://www.facebook.com/asrp.tech/: Автоматическая проверка не выполнена
 - **Заменяет:** `facebook-asrp-tech.current-status@2026-12-24`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.

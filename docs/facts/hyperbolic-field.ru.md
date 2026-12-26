@@ -15,6 +15,7 @@
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L137
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L9-L10> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L41>
 - **Заменяет:** `hyperbolic-field.no-independent-replication@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -33,6 +34,7 @@ The field results are published in a self-published article, DOI 10.66082/asrp-2
 
 - **Статус:** открыто · **поддержка источников:** подтверждает частично · **дата факта:** 20 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://api.osf.io/v2/nodes/jgt3h/
+- **Также:** <https://api.osf.io/v2/guids/vxkum/> · <https://api.osf.io/v2/guids/m9h6g/> · <https://api.osf.io/v2/nodes/jgt3h/registrations/> · <https://api.osf.io/v2/nodes/jgt3h/contributors/> · <https://asrp.tech/en/researches/Hyperbolic_Field_Daat_Crystal_Study>
 - **Состояние источника** https://api.osf.io/v2/guids/vxkum/: Автоматическая проверка не выполнена (последняя проверка 2026-12-24)
 - **Состояние источника** https://api.osf.io/v2/nodes/jgt3h/registrations/: Автоматическая проверка не выполнена
 - **Состояние источника** https://api.osf.io/v2/nodes/jgt3h/contributors/: Автоматическая проверка не выполнена
@@ -54,6 +56,7 @@ Not for outside use (status: open): Checked through the public OSF API on 20 Nov
 
 - **Статус:** открыто · **поддержка источников:** подтверждает частично · **дата факта:** 19 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L235
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/README.md#L363> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-saccharomyces.md#L34>
 - **Заменяет:** `hyperbolic-field.plasma-yeast-dependency@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -75,6 +78,7 @@ Wording differs: the yeast README says the yeast study depends on the plasma stu
 - **Издатель:** MDPI AG
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.3390/bios13060595
+- **Также:** <https://api.crossref.org/works/10.3390/bios13060595> · <https://pubmed.ncbi.nlm.nih.gov/37366960/>
 - **Заменяет:** `hyperbolic-field.zafar-doi-not-asrp@2026-12-20`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

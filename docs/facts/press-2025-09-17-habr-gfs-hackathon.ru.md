@@ -18,6 +18,7 @@ CTO ASRP написал на Habr о презентации GFS на хакат�
 - **Издатель:** habr.com
 - **Архив:** не указан
 - **Источник:** https://habr.com/ru/articles/947040/
+- **Также:** <https://habr.com/ru/users/kapustinomm/articles/> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf>
 - **Заменяет:** `press-2025-09-17-habr-gfs-hackathon.what@2025-09-17`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

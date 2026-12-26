@@ -13,6 +13,7 @@ Not for outside use (status: documented): The 2025 crystals article exists only 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-24 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md#L1
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L1>
 - **Say (EN):** Not for outside use (status: documented): The 2025 crystals article exists only in Russian; an English version would have to be translated.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья о кристаллах 2025 года существует только на русском; английскую версию нужно переводить.
 - **Replaces:** `crystals-chakras-article-2025.en-file-is-russian@2026-11-20`
@@ -30,6 +31,7 @@ The article lists four interaction pathways it calls experimentally testable: pi
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L95
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L93> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L97> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L99> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L101>
 - **Say (EN):** The Arcanum12th school’s 2025 article on crystals and chakras lists four possible mechanisms of interaction between crystals and the body and says they can be tested experimentally.
 - **Говорить (RU):** Статья школы Arcanum12th 2025 года о кристаллах и чакрах перечисляет четыре возможных механизма взаимодействия кристаллов с организмом и говорит, что они поддаются экспериментальной проверке.
 - **Replaces:** `crystals-chakras-article-2025.four-testable-pathways@2025-09-29`
@@ -44,6 +46,7 @@ The article's main framework reference is correctly cited: Hammerschlag, Levin, 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-11-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L11
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L51>
 - **Say (EN):** The biofield-physiology paper the article builds on is a real 2015 review that proposes a research framework.
 - **Говорить (RU):** Работа по физиологии биополей, на которую опирается статья, - реальный обзор 2015 года, предлагающий исследовательскую рамку.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -70,6 +73,7 @@ Original claim refuted. Correction — The article turns 18 of 20 people affecte
 
 - **Status:** refuted · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: caveat
 - **Source:** https://www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf
+- **Also / Также:** <https://doi.org/10.1109/ICSAI.2012.6223314> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L123> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L119>
 - **Say (EN):** Original claim refuted. Correction — The article turns 18 of 20 people affected into 18 of 20 with an increase. The paper (Lai et al. 2012, pp. 143-144) reports energy larger in 11 of 20 men after touching a crystal, smaller in 7 and unchanged in 2; its 18 of 20 counts changes in either direction. It is a conference paper that compares with a recording without touch and describes no control object, sham, blinding or statistical test. Its authors conclude that the crystal is effective; a study of this design does not show that.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Статья превратила 18 из 20 человек с изменением в 18 из 20 с ростом. В самой работе (Lai и др., 2012, с. 143-144) после касания кристалла энергия стала больше у 11 из 20 мужчин, меньше у 7 и не изменилась у 2; её 18 из 20 - это изменения в обе стороны. Это доклад конференции: сравнение с записью без касания, контрольный предмет, имитация, ослепление и статистический тест не описаны. Её авторы делают вывод, что кристалл действует; такая постановка опыта этого не показывает.
 - **Replaces:** `crystals-chakras-article-2025.lai-2012-checked-against-primary@2026-11-20`
@@ -87,6 +91,7 @@ The article reports Lai W-D. et al. (2012): 32-channel EEG, 20 men aged 21-23 to
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L121
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L119> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L123> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L139> · <https://www3.nccu.edu.tw/~mujinc/journal92/5-58.pdf>
 - **Say (EN):** The article says that in one small outside EEG study (20 people, 2012) touching a crystal went with more slow and alpha activity in 18 of 20; the original paper reports energy larger in 11, smaller in 7 and unchanged in 2, compares with a recording without touch and describes no control object, sham or blinding.
 - **Говорить (RU):** По словам статьи, в одном небольшом стороннем ЭЭГ-исследовании (20 человек, 2012) касание кристалла сопровождалось ростом медленных и альфа-волн у 18 из 20; в самой работе энергия больше у 11, меньше у 7, без изменений у 2; там сравнивают с записью без касания, а контрольный предмет, имитация и ослепление не описаны.
 - **Replaces:** `crystals-chakras-article-2025.lai-2012-eeg-as-reported@2025-09-29`
@@ -101,6 +106,7 @@ The article ends with the comparison of the two cited studies and has no conclus
 
 - **Status:** documented · **source support:** supports · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L139
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L1-L139>
 - **Say (EN):** The 2025 article on crystals and chakras is a literature-based argument; it reports no ASRP experiment and names no ASRP product.
 - **Говорить (RU):** Статья 2025 года о кристаллах и чакрах - рассуждение на основе литературы; собственных экспериментов ASRP в ней нет, продукт ASRP не назван.
 - **Replaces:** `crystals-chakras-article-2025.no-conclusion-no-product@2025-09-29`
@@ -115,6 +121,20 @@ The article cites, among other works: Miraglia (ResearchGate, "Biofield and Elec
 
 - **Status:** documented · **source support:** supports in part · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L11
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L7> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L19>
+
+  <details>
+  <summary>Show 6 more / Ещё 6</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L23>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L25>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L77>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L81>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L119>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L129>
+
+  </details>
+
 - **Say (EN):** The Arcanum12th school’s 2025 article on crystals and chakras cites Hammerschlag and colleagues’ paper “Biofield Physiology: A Framework for an Emerging Discipline”.
 - **Говорить (RU):** В статье школы Arcanum12th 2025 года о кристаллах и чакрах приведена ссылка на работу Хаммершлага и соавторов «Biofield Physiology: A Framework for an Emerging Discipline».
 - **Replaces:** `crystals-chakras-article-2025.outside-sources@2025-09-29`
@@ -146,6 +166,7 @@ The damaged line 105 of the Russian text (content.ru.md) keeps a cut-off fragmen
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L105
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md#L107> · <https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8981232/fullTextXML>
 - **State of the source** https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8981232/fullTextXML: not yet checked
 - **Say (EN):** An outside 2020 study (Rowold and Hewson) measured high-frequency skin-surface signals at seven body sites in 20 biofield practitioners and a group of students; its authors say neither sample was representative of the general population and leave the relation to health as a question for future research.
 - **Говорить (RU):** Стороннее исследование 2020 года (Роволд и Хьюсон) измерило высокочастотные сигналы с поверхности кожи в семи точках тела у 20 практиков биополя и группы студентов; авторы пишут, что ни одна из выборок не представляла население в целом, а связь со здоровьем оставляют вопросом для будущих исследований.
@@ -164,6 +185,7 @@ The article lists seven centres with anatomical correlates: root - sacral plexus
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L55-L67
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml#L8-L20>
 - **Say (EN):** The 2025 article "Crystals and Their Possible Interaction with the So-Called Human Energy Centers (Chakras)" maps the seven traditional centres onto nerve plexuses and glands and calls that mapping a hypothesis.
 - **Говорить (RU):** Статья 2025 года «Кристаллы и их возможное взаимодействие с так называемыми энергетическими центрами (чакрами) человека» сопоставляет семь традиционных центров с нервными сплетениями и железами и называет это сопоставление гипотезой.
 - **Replaces:** `crystals-chakras-article-2025.seven-centres-table@2025-09-29`
@@ -178,6 +200,7 @@ Not for outside use (status: documented): Some sentences of the article are stro
 
 - **Status:** documented · **source support:** supports in part · **as of** 2025-09-29 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L73
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L111>
 - **Say (EN):** Not for outside use (status: documented): Some sentences of the article are stronger than its evidence and should not be quoted on a campaign page.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Некоторые фразы статьи сильнее её доказательств, и цитировать их на странице кампании не следует.
 - **Replaces:** `crystals-chakras-article-2025.strong-wording-fluids@2025-09-29`
@@ -195,6 +218,7 @@ The article says chakras should be read not as mystical vortices but as neuro-en
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L83
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L45> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L7>
 - **Say (EN):** The article proposes reading "energy centres" as nerve-and-gland nodes and asks whether a crystal's ordered lattice could couple to them through known physics; it is a hypothesis, not a result.
 - **Говорить (RU):** Статья предлагает понимать «энергетические центры» как нервно-эндокринные узлы и спрашивает, может ли упорядоченная решётка кристалла взаимодействовать с ними через известную физику; это гипотеза, не результат.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -227,6 +251,7 @@ The article names two physically verifiable crystal properties it considers rele
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L87
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L89>
 - **Say (EN):** Two crystal properties in the article are textbook physics: piezoelectricity in quartz and tourmaline, and the sharp resonance used in quartz microbalance sensors.
 - **Говорить (RU):** Два свойства кристаллов из статьи - учебная физика: пьезоэлектричество кварца и турмалина и острый резонанс, на котором работают кварцевые микровесы.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -243,6 +268,7 @@ Not for outside use (status: stated): Do not use the Vukovic preprint as evidenc
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L135
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L129> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L139>
 - **Say (EN):** Not for outside use (status: stated): Do not use the Vukovic preprint as evidence; the article itself calls it speculative.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Препринт Вуковича нельзя приводить как доказательство; сама статья называет его спекулятивным.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
@@ -256,6 +282,17 @@ A Russian-language lesson of the Artifacts course on the school hub, published 2
 
 - **Status:** documented · **source support:** supports in part · **as of** 2025-09-29 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml#L8
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml#L12> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/metadata.yaml#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/metadata.yaml#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml#L4>
+
+  <details>
+  <summary>Show 3 more / Ещё 3</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml#L17>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml#L73>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L1>
+
+  </details>
+
 - **Say (EN):** ASRP's school published an article on crystals and the body's "energy centres" in September 2025.
 - **Говорить (RU):** Школа ASRP опубликовала статью о кристаллах и «энергетических центрах» тела в сентябре 2025 года.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —

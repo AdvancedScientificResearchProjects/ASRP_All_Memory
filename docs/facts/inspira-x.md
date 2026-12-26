@@ -13,6 +13,7 @@ The Research Hub lists the Inspira-X study as planned, while the ecosystem map l
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/inspira-x.md#L34
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/inspira-x.md#L26> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L304> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L293> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/README.md#L9>
 - **Say (EN):** As of 24 December 2026 the ASRP Research Hub lists the Inspira-X study as planned, while the ASRP ecosystem map lists the Inspira-X product under active development; the one article linked to the study in the Research Hub is self-published under ASRP's own imprint, and no independent peer review of it is documented there.
 - **Говорить (RU):** На 24 декабря 2026 года Research Hub ASRP числит исследование Inspira-X запланированным, а карта экосистемы ASRP относит продукт Inspira-X к активной разработке; единственная статья, связанная с исследованием в Research Hub, издана в собственном импринте ASRP, и независимое рецензирование этой статьи там не задокументировано.
 - **Replaces:** `inspira-x.current-status@2026-12-24`
@@ -30,6 +31,7 @@ Not for outside use (status: stated): ASRP's own imprint ASRP Science published 
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-001
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L484-L637>
 - **Say (EN):** Not for outside use (status: stated): ASRP's own imprint ASRP Science published the article on Inspira-X (DOI 10.66082/asrp-2026-001). The Research Hub lists it as the sole publication for this project and reports no independent review. ASRP records E1 as the strongest support (3 supporting, 0 undermining findings).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статью об Inspira-X выпустило собственное издание ASRP — ASRP Science (DOI 10.66082/asrp-2026-001). В научном хабе это единственная публикация по проекту. По данным хаба, статья не проходила независимого рецензирования. По учёту ASRP наивысший уровень опоры — E1 (3 поддерживающих, 0 подрывающих вывода).
 - **Replaces:** `inspira-x.k-2@2026-12-07`
@@ -47,6 +49,7 @@ Not for outside use (status: stated): The Research Hub concludes that the Inspir
 - **Publisher:** ASRP.science
 - **Archive:** unknown
 - **Source:** https://doi.org/10.66082/asrp-2026-001
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L497-L499> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L27-L119> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/README.md#L9-L18>
 - **Say (EN):** Not for outside use (status: stated): The Research Hub concludes that the Inspira-X article does not establish clinical validation in the regulatory sense.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Научный хаб заключает, что статья об Inspira-X не подтверждает клиническую валидацию в регуляторном смысле.
 - **Replaces:** `inspira-x.k-3@2026-12-07`
@@ -61,6 +64,7 @@ Inspira-X national application KZ 2025/0914.1 (Kazpatent) was filed 2025-09-20 a
 
 - **Status:** documented · **source support:** supports · **as of** 2025-12-17 · checked 2026-12-21 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2025-0914-1.md#L34
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2025-0914-1.md#L27> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2025-0914-1.md#L33> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2025-0914-1.md#L35> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L667>
 - **Say (EN):** Inspira-X has a Kazakh patent application, KZ 2025/0914.1 (filed September 2025, formal examination passed December 2025); it is an application, not a granted patent, and later stages are not confirmed.
 - **Говорить (RU):** У Inspira-X есть казахстанская заявка KZ 2025/0914.1 (подана в сентябре 2025, формальная экспертиза пройдена в декабре 2025); это заявка, а не выданный патент, дальнейшие стадии не подтверждены.
 - **Replaces:** `inspira-x.kz-2025-0914-1-filing-open@2026-12-19`

@@ -16,6 +16,7 @@ Hyperbolic field (H-field): the name ASRP uses for the field whose action its sm
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L29
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L41> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L137> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L141>
 - **Say (EN):** The 'hyperbolic field' is the name ASRP uses for a field whose effect on living systems is a hypothesis under study. ASRP's own combined report (June 2026) calls its results preliminary and "not proof", says that the plasma experiment has no independent multi-laboratory reproduction yet, and says that the physical parameters of the field are not disclosed.
 - **Говорить (RU):** «Гиперболическим полем» ASRP называет поле, действие которого на живые системы остаётся изучаемой гипотезой. В сводном отчёте самой ASRP (июнь 2026 года) результаты названы предварительными, «не доказательством»; там же сказано, что независимого многолабораторного воспроизведения опыта с плазмой пока нет и что физические параметры поля не раскрыты.
 - **Replaces:** `hyperbolic-field-theory.definition@2026-11-19`
@@ -30,6 +31,17 @@ The earliest public ASRP text found that discusses Pavlov and Kokarev hyperbolic
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2024-07-04 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/metadata.yaml#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L111>
+
+  <details>
+  <summary>Show 3 more / Ещё 3</summary>
+
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml#L8>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md#L105>
+  - <https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/metadata.yaml#L210>
+
+  </details>
+
 - **Say (EN):** The earliest ASRP text on hyperbolic fields found in its public reports and documents (searched on 25 December 2026) is a forecasting paper published in July 2024.
 - **Говорить (RU):** Самый ранний текст ASRP о гиперболических полях, найденный в её открытых отчётах и документах (поиск 25 декабря 2026 года), — статья о прогнозировании, опубликованная в июле 2024 года.
 - **Replaces:** `hyperbolic-field-theory.first-appearance-asrp-text@2024-07-04`

@@ -16,6 +16,7 @@ Kapustin Dream Match Search AI Model: AI model for dream matching/search (author
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/whitepaper/README.md#L120
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/whitepaper/README.md#L83> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf>
 - **Say (EN):** An AI model for matching dreams, authored by M. Kapustin.
 - **Говорить (RU):** AI-модель сопоставления снов, автор М. Капустин.
 - **Replaces:** `kapustin-dream-match-search.definition@2026-11-19`
@@ -33,6 +34,7 @@ In the 2024 paper "Forecasting Social, Geopolitical, and Economic Events Using t
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown
 - **Source:** https://doi.org/10.33425/2690-8077.1119
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L553>
 - **Say (EN):** The 2024 paper on forecasting with the 'Banchenko-Technology' describes how dreams are compared with news in stage 4 of its method: the Kapustin Markers algorithm extracts elements such as places, people and company names from dreams and other data, and, if several markers are similar, Kapustin's AI Dream Matching Model compares the dream with real news and calculates a similarity index. This is the authors' description of their method, not a test of its accuracy.
 - **Говорить (RU):** В статье 2024 года о прогнозировании по «Banchenko-Technology» описано, как на четвёртом этапе метода сны сопоставляют с новостями: алгоритм маркеров Капустина выделяет из снов и других данных элементы, например места, людей и названия компаний, а если похожих маркеров несколько, ИИ-модель сопоставления снов Капустина сравнивает сон с реальными новостями и вычисляет индекс сходства. Это описание метода самими авторами, а не проверка его точности.
 - **Replaces:** `kapustin-dream-match-search.stage4-in-2024-paper@2024-07-04`

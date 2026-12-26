@@ -16,6 +16,7 @@ The channel exists and shows no content: nothing is published there. The channel
 - **Publisher:** youtube.com
 - **Archive:** unknown
 - **Source:** https://www.youtube.com/@Arcanum12th
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L178>
 - **Say (EN):** The channel exists and shows no content: nothing is published there. The channel inventory calls it active.
 - **Говорить (RU):** Канал существует, но пуст: в нём ничего не опубликовано. Перечень каналов называет его активным.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22

@@ -16,6 +16,7 @@ The ecosystem map lists the bot among services that are live, and its Telegram p
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L286
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L284>
 - **Say (EN):** The ecosystem map lists the bot among services that are live, and its Telegram page opened at the check; whether the bot answers was not tested.
 - **Говорить (RU):** Карта экосистемы называет бота действующим сервисом, его страница в Telegram при проверке открылась; отвечает ли бот, не проверялось.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22
@@ -29,6 +30,7 @@ Media chain research to article to bot: the Banchenko-algorithm article refers r
 
 - **Status:** documented · **source support:** supports in part · **as of** 2023 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L27
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md#L8>
 - **Say (EN):** ASRP media articles on the dream research lead readers to the Arcanum12th bot.
 - **Говорить (RU):** Статьи медиа ASRP об исследовании сновидений ведут читателя к боту Arcanum12th.
 - **Replaces:** `arcanum12th-bot.media-chain@2023`

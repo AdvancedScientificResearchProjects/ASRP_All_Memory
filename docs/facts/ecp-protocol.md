@@ -16,6 +16,7 @@ Not for outside use (status: stated): ECP is a perception protocol whose result 
 - **Publisher:** unknown
 - **Archive:** unknown
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L87
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L20> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L71> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/guide/EXPERIMENT.md#L45>
 - **Say (EN):** Not for outside use (status: stated): ECP is a perception protocol whose result has no random baseline.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Внутреннее: ECP — протокол восприятия, результат без случайного baseline.
 - **Replaces:** `ecp-protocol.definition@2026-11-19`

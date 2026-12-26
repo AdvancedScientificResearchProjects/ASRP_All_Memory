@@ -36,6 +36,7 @@ The channel inventory lists X (Twitter) @ASRPtech as active, for announcements; 
 
 - **Статус:** открыто · **поддержка источников:** не проверено · **дата факта:** 24 декабря 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L184
+- **Также:** <https://x.com/ASRPtech>
 - **Состояние источника** https://x.com/ASRPtech: Автоматическая проверка не выполнена
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
 

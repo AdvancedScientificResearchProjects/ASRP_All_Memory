@@ -1491,6 +1491,7 @@ def fact_page_ru(D, e, facts):
             for related in x.get("also") or []:
                 if related.startswith("https://find-and-update.company-information.service.gov.uk/company/"):
                     lines.append(f"- **Подтверждение поправки:** {public_cite(related)}")
+        lines.extend(also_source_rows(x, ru=True))
         records = archive_sources.of_fact(x, source_records())
         for record in records:
             note = archive_sources.reader_note(record, ru=True)
@@ -1511,7 +1512,7 @@ def fact_page_ru(D, e, facts):
     return "\n".join(lines).rstrip() + "\n"
 
 
-def also_source_rows(fact: dict) -> list[str]:
+def also_source_rows(fact: dict, *, ru: bool = False) -> list[str]:
     links = []
     for source in fact.get("also") or []:
         if LINKS.closed.refs(source):
@@ -1521,10 +1522,12 @@ def also_source_rows(fact: dict) -> list[str]:
             links.append(f"<{url}>")
     if not links:
         return []
-    rows = ["- **Also / Также:** " + " · ".join(links[:5])]
+    label = "Также" if ru else "Also / Также"
+    rows = [f"- **{label}:** " + " · ".join(links[:5])]
     if len(links) > 5:
         more = len(links) - 5
-        rows += ["", "  <details>", f"  <summary>Show {more} more / Ещё {more}</summary>", "",
+        summary = f"Ещё {more}" if ru else f"Show {more} more / Ещё {more}"
+        rows += ["", "  <details>", f"  <summary>{summary}</summary>", "",
                  *(f"  - {link}" for link in links[5:]), "", "  </details>", ""]
     return rows
 

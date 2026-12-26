@@ -16,6 +16,7 @@ Habr report (personal account of ASRP's CTO, hubs AI / Cryptocurrency / The Futu
 - **Publisher:** habr.com
 - **Archive:** unknown
 - **Source:** https://habr.com/ru/articles/947040/
+- **Also / Также:** <https://habr.com/ru/users/kapustinomm/articles/> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf>
 - **Say (EN):** ASRP's CTO wrote on Habr about presenting GFS at the Theta EuroCon hackathon in Berlin in September 2025; the article does not mention an award.
 - **Говорить (RU):** CTO ASRP написал на Habr о презентации GFS на хакатоне Theta EuroCon в Берлине в сентябре 2025; о награде в статье не сказано.
 - **Replaces:** `press-2025-09-17-habr-gfs-hackathon.what@2025-09-17`

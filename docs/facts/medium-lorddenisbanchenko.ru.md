@@ -39,6 +39,7 @@ The newest post in the account feed at the check was dated 2023-05-28.
 - **Издатель:** не указан
 - **Архив:** не указан
 - **Источник:** https://medium.com/@lorddenisbanchenko
+- **Также:** <https://medium.com/feed/@lorddenisbanchenko>
 - **Состояние источника** https://medium.com/@lorddenisbanchenko: Автоматическая проверка не выполнена
 - **Состояние источника** https://medium.com/feed/@lorddenisbanchenko: Автоматическая проверка не выполнена
 - **Заменяет:** `medium-lorddenisbanchenko.profile@2026-11-19`

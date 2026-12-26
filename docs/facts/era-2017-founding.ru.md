@@ -18,6 +18,7 @@ ASRP существует с 2017 года — по словам владель�
 - **Издатель:** не указан
 - **Архив:** не указан
 - **Источник:** решение владельца от 22 декабря 2026 г.
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/LEGAL_ENTITIES.md#L34> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/LEGAL_ENTITIES.md#L90>
 - **Заменяет:** `era-2017-founding.founded-2017-owner-statement@2026-12-22`
 - **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** —
 

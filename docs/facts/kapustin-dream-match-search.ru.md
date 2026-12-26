@@ -18,6 +18,7 @@ AI-модель сопоставления снов, автор М. Капуст
 - **Издатель:** не указан
 - **Архив:** не указан
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/whitepaper/README.md#L120
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/whitepaper/README.md#L83> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf>
 - **Заменяет:** `kapustin-dream-match-search.definition@2026-11-19`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
@@ -39,6 +40,7 @@ Kapustin Dream Match Search AI Model: AI model for dream matching/search (author
 - **Издатель:** SciVision Publishers LLC
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.33425/2690-8077.1119
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L553>
 - **Заменяет:** `kapustin-dream-match-search.stage4-in-2024-paper@2024-07-04`
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 

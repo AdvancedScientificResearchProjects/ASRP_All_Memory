@@ -9,12 +9,13 @@ Around these facts: [story page](../../pages/projects/pub-grivtsova-stress.md) �
 
 ### `pub-grivtsova-stress.article-sample-and-follow-up`
 
-The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings for selected participants, and say that some participants did not return and provide reports at the final stage. The paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The study does not establish clinical efficacy.
+The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings for selected participants, and say that some participants did not return and provide reports at the final stage. The paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The authors conclude that their hypotheses were confirmed and call for a larger group and more rigorous laboratory studies.
 
 - **Status:** documented · **source support:** not checked · **as of** 2024-09-05 · checked 2026-12-26 · external: caveat
 - **Source:** https://doi.org/10.58372/2835-6276.1206
-- **Say (EN):** The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings for selected participants, and say that some participants did not return and provide reports at the final stage. The paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The study does not establish clinical efficacy.
-- **Говорить (RU):** В статье описаны 25 участников центра «Стратегия» в возрасте от 7 до 60 лет и ежедневное прослушивание записей, созданных на основе ЭЭГ. Авторы планировали визиты в начале, через месяц и примерно через два месяца, привели графики альфа-диапазона для отдельных участников и сообщили, что на заключительном этапе часть участников не вернулась и не предоставила отчёты. Отдельная контрольная группа, размеры подгрупп, показатели разброса и статистические тесты не описаны. Исследование не устанавливает клиническую эффективность.
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L364-L384> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L480-L485> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L528-L540> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L565-L568> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/knowledge/files/grivtsova-stress-diagnostics/paper.txt#L749-L754>
+- **Say (EN):** The article reports 25 participants aged 7 to 60 at the Strategy centre and daily listening to tracks generated from EEG data. The authors planned visits at baseline, one month and about two months, charted alpha-range readings for selected participants, and say that some participants did not return and provide reports at the final stage. The paper does not report a separate control group, subgroup sizes, variability estimates or statistical tests. The authors conclude that their hypotheses were confirmed and call for a larger group and more rigorous laboratory studies. The ASRP Memory reviewer concludes that this study does not establish clinical efficacy.
+- **Говорить (RU):** В статье описаны 25 участников центра «Стратегия» в возрасте от 7 до 60 лет и ежедневное прослушивание записей, созданных на основе ЭЭГ. Авторы планировали визиты в начале, через месяц и примерно через два месяца, привели графики альфа-диапазона для отдельных участников и сообщили, что на заключительном этапе часть участников не вернулась и не предоставила отчёты. Отдельная контрольная группа, размеры подгрупп, показатели разброса и статистические тесты не описаны. Авторы считают гипотезы подтверждёнными и призывают увеличить выборку и провести более строгие лабораторные исследования. По оценке проверяющего ASRP Memory, исследование не устанавливает клиническую эффективность.
 - **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-26
 
 <a id="f-pub-grivtsova-stress.dates-and-pages"></a>
@@ -26,6 +27,7 @@ American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 20
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Also / Также:** <https://ajmcrr.com/index.php/pub/article/view/229> · <https://api.crossref.org/works/10.58372/2835-6276.1206>
 - **Say (EN):** The paper on Grivtsova's method for diagnosing and managing stress was published in 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9. The PDF gives 5 September 2024 as the publication date; the journal's web page gives 26 August 2024.
 - **Говорить (RU):** Статья о методике Гривцовой для диагностики стресса и управления им опубликована в 2024 году в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9. В PDF указана дата публикации 5 сентября 2024 года, на странице журнала — 26 августа 2024 года.
 - **Replaces:** `pub-grivtsova-stress.dates-and-pages@2026-11-20`
@@ -43,6 +45,7 @@ Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live
 - **Publisher:** American Journal of Medical and Clinical Research & Reviews
 - **Archive:** unknown
 - **Source:** https://doi.org/10.58372/2835-6276.1206
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://api.osf.io/v2/registrations/jgubd/> · <https://api.datacite.org/dois/10.17605/osf.io/jgubd> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L531> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L533>
 - **Say (EN):** Grivtsova stress diagnostics journal DOI 10.58372/2835-6276.1206. OSF registration DOI 10.17605/OSF.IO/JGUBD.
 - **Говорить (RU):** Диагностика стресса по Гривцовой. DOI журнальной статьи — 10.58372/2835-6276.1206. DOI регистрации OSF — 10.17605/OSF.IO/JGUBD.
 - **Replaces:** `pub-grivtsova-stress.doi@2026-07-14`
@@ -57,6 +60,7 @@ Not for outside use (status: documented): The paper charts EEG readings of selec
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf>
 - **Say (EN):** Not for outside use (status: documented): The paper charts EEG readings of selected participants and values by group of participants, without statistical tests or group sizes; it does not establish that the method works.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье на графиках приведены показатели ЭЭГ отдельных участников и значения по группам участников, без статистических проверок и без численности групп; эффективность метода она не устанавливает.
 - **Replaces:** `pub-grivtsova-stress.no-group-statistics@2026-11-20`
@@ -71,6 +75,7 @@ Original claim refuted. Correction — The preprint is online at https://osf.io/
 
 - **Status:** refuted · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-24 · external: no
 - **Source:** https://api.crossref.org/works/10.31219/osf.io/trbq5_v1
+- **Also / Также:** <https://api.osf.io/v2/preprints/trbq5/> · <https://doi.org/10.31219/osf.io/trbq5_v1> · <https://doi.org/10.31219/osf.io/trbq5>
 - **State of the source** https://doi.org/10.31219/osf.io/trbq5: source no longer opens (checked 2026-12-24)
 - **Say (EN):** Original claim refuted. Correction — The preprint is online at https://osf.io/trbq5 and its registered DOI is 10.31219/osf.io/trbq5_v1 (Crossref, posted 2024-07-27). Only the form without a version, 10.31219/osf.io/trbq5, is not registered as of 2026-12-24 (doi.org answers HTTP 404); its earlier state is not known.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Препринт открывается по адресу https://osf.io/trbq5, его зарегистрированный DOI — 10.31219/osf.io/trbq5_v1 (Crossref, размещён 2024-07-27). На 2026-12-24 не зарегистрирована только форма без версии, 10.31219/osf.io/trbq5 (doi.org отвечает HTTP 404); её прежнее состояние неизвестно.
@@ -89,6 +94,7 @@ Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024
 - **Publisher:** American Journal of Medical and Clinical Research & Reviews
 - **Archive:** unknown
 - **Source:** https://doi.org/10.58372/2835-6276.1206
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/metadata.yaml#L35>
 - **Say (EN):** The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206).
 - **Говорить (RU):** Статья о диагностике стресса (Гривцова) опубликована в 2024 г. (DOI 10.58372/2835-6276.1206).
 - **Replaces:** `pub-grivtsova-stress.published-2024@2024`
@@ -103,6 +109,7 @@ Not for outside use (status: documented): The paper proposes, but does not test,
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf>
 - **Say (EN):** Not for outside use (status: documented): The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья предлагает, но не проверяет идею передачи состояния от одного человека другому через звук.
 - **Replaces:** `pub-grivtsova-stress.state-transfer-not-tested@2026-11-20`
@@ -117,6 +124,7 @@ Web check 2026-11-20: the DOI is registered in Crossref with the journal itself 
 
 - **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-24 · external: caveat
 - **Source:** https://doi.org/10.58372/2835-6276.1206
+- **Also / Также:** <https://api.crossref.org/works/10.58372/2835-6276.1206> · <https://ajmcrr.com/> · <https://portal.issn.org/resource/ISSN/2835-6276> · <https://api.openalex.org/sources/issn:2835-6276>
 - **Say (EN):** Published in 2024 in the 'American Journal of Medical and Clinical Research & Reviews'. On 20 November 2026 the journal was not found in DOAJ or the NLM Catalog.
 - **Говорить (RU):** Опубликовано в 2024 году в «American Journal of Medical and Clinical Research & Reviews». При проверке 20.11.2026 журнал не найден в DOAJ и NLM Catalog.
 - **Replaces:** `pub-grivtsova-stress.venue-status-2026-11-20@2026-11-20`

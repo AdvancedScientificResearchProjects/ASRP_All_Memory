@@ -13,6 +13,7 @@ Of 29 media articles with a publication_date, 20 are dated 2023 (lucid-dreaming 
 
 - **Status:** documented · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/metadata.yaml#L11
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L11>
 - **Say (EN):** Of the 29 ASRP.media articles with a publication date in its public archive as of 20 November 2026, 20 are from 2023 and deal with lucid dreaming and sleep; the nine from October 2024 to December 2025 also cover HR technology, art, hyperbolic fields, UAP and the BlockJam 2025 event.
 - **Говорить (RU):** Из 29 статей ASRP.media с датой публикации в открытом архиве (на 20 ноября 2026 года) 20 вышли в 2023 году и посвящены осознанным снам и сну; девять статей с октября 2024 по декабрь 2025 года касаются также HR-технологий, искусства, гиперболических полей, UAP и события BlockJam 2025.
 - **Replaces:** `era-2023-dream-publications.media-chronology@2026-11-20`

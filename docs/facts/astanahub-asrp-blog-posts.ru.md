@@ -18,6 +18,7 @@
 - **Издатель:** astanahub.com
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/my-ai-blockchain-berlin-hackathon-global-forecasting-system/meta.yaml#L13
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/how-ai-helps-study-lucid-dreams/meta.yaml#L14> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/my-ai-blockchain-berlin-hackathon-global-forecasting-system/meta.yaml#L14>
 - **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
@@ -35,6 +36,7 @@ The Astana Hub blog lists two ASRP posts under 29 October 2025. One retells the 
 
 - **Статус:** открыто · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 21 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://astanahub.com/en/blog/tekhnologicheskii-obzor-sistem-bci-i-neirointerfeisov-ot-asrp-pnir
+- **Также:** <https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii> · <https://web.archive.org/web/20251117153440/https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii> · <https://tproger.ru/articles/ot-pet-proekta-do-nauchnogo-issledovaniya-put-k-nastoyashhej-innovacii>
 - **Состояние источника** https://astanahub.com/en/blog/tekhnologicheskii-obzor-sistem-bci-i-neirointerfeisov-ot-asrp-pnir: Автоматическая проверка не выполнена (последняя проверка 2026-12-24)
 - **Состояние источника** https://astanahub.com/en/blog/ot-pet-proekta-do-nauchnogo-issledovaniia-put-k-nastoiashchei-innovatsii: Автоматическая проверка не выполнена (последняя проверка 2026-12-24)
 - **Заменяет:** `astanahub-asrp-blog-posts.what@2026-11-21`

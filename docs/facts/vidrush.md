@@ -16,6 +16,7 @@ Not for outside use (status: stated): ASRP's plan is to turn each source asset i
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L51
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L58-L63> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L219>
 - **Say (EN):** Not for outside use (status: stated): ASRP's plan is to turn each source asset into about 11 social posts automatically; the public map shows a target, not a running system.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): По плану ASRP каждый исходный материал автоматически превращается примерно в 11 публикаций; открытая карта показывает цель, а не работающую систему.
 - **Replaces:** `vidrush.derivative-fanout@2026-11-19`
