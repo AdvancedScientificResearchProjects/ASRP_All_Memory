@@ -76,6 +76,26 @@ class Pages(Base):
         self.assertNotIn("2026", en)            # no date: the same inputs give the same page
         self.assertEqual(self.written("Hub"), (en, ru))
 
+    def test_a_refuted_statement_is_named_refuted(self):
+        fact = next(f for f in self.w.files["ASRP_All_Memory"]["brain/facts/a.yaml"]["facts"] if f["id"] == "a.refuted")
+        fact.update(say_en="Not 5 but 3; see private/brain/x.md.", say_ru="Не 5, а 3.")
+        self.w.grounds("Hub", "hub", statements=[self.w.field(
+            self.w.rel("memory:a.refuted", "cites"), self.w.rel("memory:a.open", "cites"))])
+        self.w.commit("ASRP_All_Memory")
+        en, ru = self.written("Hub")
+        self.assertIn("**REFUTED statement:** Wrong. **What holds:** Not 5 but 3", en)
+        self.assertIn("**ОПРОВЕРГНУТОЕ утверждение:** ", ru)
+        self.assertIn("**Как на самом деле:** Не 5, а 3.", ru)
+        self.assertNotIn("private/", en)
+        self.assertEqual(en.count("REFUTED"), 1)        # an open question is not a refuted one
+
+    def test_a_wrong_record_of_a_hub_is_named_in_both_directions(self):
+        self.finding()["record_status"] = "refuted"
+        self.w.commit("Study")
+        wrong = "**Wrong record (this does not disprove the claim):**"
+        self.assertIn(f"{wrong} Gemini picked 11 of 19. —", self.written("Hub")[0])
+        self.assertIn(f"{wrong} **Gemini picked 11 of 19.** —", self.written("Study")[0])
+
     def test_sentence_links_to_where_it_stands(self):
         self.w.grounds("Journal", "journal", marks=self.journal_marks(), statements=[
             {"id": "s-k", "at": "KEEP_en.md", "kind": "claim", "basis": "own", "text": {"en": "Protected original"},
@@ -96,7 +116,7 @@ class Pages(Base):
         self.w.commit("Study")
         en, ru = self.written("Hub")
         for part in ("**recheck**: Gemini picked 12", "**translation**: Guide only.", "**ok**: Data say so.",
-                     "**recheck** (the target is weak): Wrong.", "**ok** (the target is unsettled): Unknown.",
+                     "**recheck** (the target is weak): **REFUTED statement:** Wrong.", "**ok** (the target is unsettled): Unknown.",
                      "*relies on* · **closed**: closed ASRP materials", "*mentions* · **broken**: target not shown"):
             self.assertIn(part, en)
         for part in ("**перепроверить**", "**сверить перевод**: другое", "**закрыто**: закрытые материалы ASRP",
@@ -377,7 +397,7 @@ class Accepted(Runs, X.Case):
 
     def test_a_ground_that_was_refuted_after_the_state(self):
         self.w.finding(record_status="refuted")             # no refresh here and in the next three
-        self.assertIn("**recheck** (the target is weak): Gemini", self.written("Hub")[0])
+        self.assertIn("**recheck** (the target is weak): **Wrong record (this does not disprove the claim):** Gemini", self.written("Hub")[0])
 
     def test_a_ground_whose_level_fell_after_the_state(self):
         self.w.finding(evidence_level="E0")
