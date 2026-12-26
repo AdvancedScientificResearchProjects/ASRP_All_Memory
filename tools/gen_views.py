@@ -446,10 +446,12 @@ def render(*, check_export=False):
                 if not say:
                     continue
                 groups[e.get("direction") or ("literature" if _outside(e, x) else "company")].append((e, x, say))
-            lines = [f"# {T(en, r)}\n", *in_short(role, facts, ru, out / "briefs"), _intro(T)]
+            lines = [f"# {T(en, r)}\n"]
             if role == "partner":
-                lines.append("\n" + T("**Products and services:** which are active, planned or dormant, with dates: [Current state](../current-state.md).",
-                                     "**Продукты и сервисы:** что действует, запланировано или затихло, с датами: [Текущее состояние](../current-state.md)."))
+                lines.append(T("**Products and services:** which are active, planned or dormant, with dates: [Current state](../current-state.md).",
+                               "**Продукты и сервисы:** что действует, запланировано или затихло, с датами: [Текущее состояние](../current-state.md).") + "\n")
+            lines.extend(in_short(role, facts, ru, out / "briefs"))
+            lines.append(_intro(T))
             if role == "investor":
                 lines.append("\n" + T("**Awaits legal review.** Information only: not an offer of securities, not financial, tax or legal advice; no projections.",
                                      "**Ждёт юриста.** Только информация: не оферта ценных бумаг, не финансовая, налоговая или юридическая рекомендация; без прогнозов."))

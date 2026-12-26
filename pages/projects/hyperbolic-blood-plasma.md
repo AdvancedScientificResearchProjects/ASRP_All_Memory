@@ -29,6 +29,8 @@ visibility: public
 
 # Hyperbolic field blood plasma study
 
+**Study resources** · [Repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study) · [Public data summary](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/guide/DATA.md) · [Analysis code](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/tree/main/original_research/scripts)
+
 ## What it is
 The plasma study is an exploratory pilot of whether ASRP's hyperbolic-field emitter changes plasma clotting, judged mainly from photographs of tubes. The dataset has 7 participants, 101 photographs and 33 samples, collected 24 January - 7 February 2026 [f:hyperbolic-blood-plasma.c19-data](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-data). The study repository is public [f:hyperbolic-blood-plasma.live-repo-2026-11-20](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.live-repo-2026-11-20). The authors label the March 2026 comparison exploratory, not confirmatory, and state that its one significant value does not survive multiplicity correction [f:hyperbolic-blood-plasma.c19-multiplicity](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-multiplicity) [f:hyperbolic-blood-plasma.comparative-llm-2026-03-12](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.comparative-llm-2026-03-12). Clotting time, the predeclared primary outcome, was not measured [f:hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8).
 

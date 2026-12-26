@@ -17,6 +17,10 @@ visibility: public
 
 # Фрагмент UAP-FRAG-001: контекст опубликованных исследований
 
+**Открытые материалы исследований**
+
+- Фрагмент UAP · [Репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) · [Обработанные данные](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/tree/main/data/processed) · [Код обработки](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/tree/main/pipeline)
+
 ## Что заявляет ASRP
 - ASRP указывает, что функция артефакта (фрагмента UAP-FRAG-001 из её исследования UAP, неопознанных воздушных явлений) как навигационного маяка или для триангуляции, а также свойства «биометалл» и «переменная радиоактивность» являются утверждениями; измерений методами сканирующей электронной микроскопии (SEM), рентгенофлуоресцентного анализа (XRF) или гамма-спектрометрии, которые бы их подтверждали, нет. Оценка «био/органика» 0,98 от классификатора изображений в README исследования получена на обрезанном снимке; полное фото получило 0,89 [f:uap-reverse-engineering.s-uap-4](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4).
 - В контрольном тесте от 2026-04-09 полное изображение фрагмента (объект UAP-FRAG-001) получило 0,8912 по запросу «био/органическое» у классификатора изображений; пять сопоставимых окаменелостей морских ежей получили 0,4441-0,9870 (среднее 0,7320, SD генеральной совокупности 0,1738 [f:uap-reverse-engineering.reanalysis-sd](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd); для фрагмента z=0,916); живой морской ёж, непохожий контроль с наибольшей оценкой, получил 0,2093, ржавый металл 0,0001 [f:uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers).

@@ -22,6 +22,8 @@ visibility: public
 
 # UAP Reverse Engineering Study
 
+**Study resources** · [Repository](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) · [Processed data](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/tree/main/data/processed) · [Pipeline code](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/tree/main/pipeline)
+
 ## What it is
 The UAP Reverse Engineering Study (UAP: unidentified aerial phenomena) is a hub of 11 tracks; one is ASRP's own small experiment and ten collect and analyse public material [f:uap-reverse-engineering.tracks-eleven](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.tracks-eleven). ASRP's own experiment in the repository is one group session of ECP (Extended Cognitive Perception, a perception-session protocol), one image-classifier control test and one percipient sketch, with the protocols, 13 control images and processed outputs published alongside [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory); it holds no laboratory measurement of the object (the hardware folder is empty) [f:uap-reverse-engineering.own-experiment-inventory](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.own-experiment-inventory). The asrp.tech site lists the study as an active research framework [f:uap-reverse-engineering.site-listing](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.site-listing).
 

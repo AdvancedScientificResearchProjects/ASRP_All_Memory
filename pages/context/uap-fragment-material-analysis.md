@@ -17,6 +17,10 @@ visibility: public
 
 # Fragment UAP-FRAG-001: published research context
 
+**Public study resources**
+
+- UAP fragment · [Repository](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) · [Processed data](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/tree/main/data/processed) · [Pipeline code](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/tree/main/pipeline)
+
 ## What ASRP states
 - ASRP states that the function of the artifact (fragment UAP-FRAG-001 of its study of UAP, unidentified aerial phenomena) as a navigation beacon or for triangulation, and the properties "biometal" and "variable radioactivity", are claims; no scanning electron microscopy (SEM), X-ray fluorescence (XRF) or gamma measurement supports them. An image classifier's "bio/organic" score of 0.98 in the study README was obtained on a cropped picture; the full photo scored 0.89 [f:uap-reverse-engineering.s-uap-4](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.s-uap-4).
 - In the control test of 2026-04-09 the full picture of the fragment (object UAP-FRAG-001) scored 0.8912 on a "bio/organic" prompt of an image classifier; five comparable echinoid fossils scored 0.4441-0.9870 (mean 0.7320, population SD 0.1738 [f:uap-reverse-engineering.reanalysis-sd](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.reanalysis-sd); fragment z=0.916); a living sea urchin, the highest-scoring dissimilar control, scored 0.2093 and rusty metal 0.0001 [f:uap-reverse-engineering.control-test-numbers](../../docs/facts/uap-reverse-engineering.md#uap-reverse-engineering.control-test-numbers).

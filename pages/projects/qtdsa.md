@@ -22,6 +22,8 @@ visibility: public
 
 # QTDSA (Quantum-Grade Time Deviation Sensor Array)
 
+**Study resources** · [Repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA) · [Documentation scripts](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/tree/main/tools)
+
 ## What it is
 QTDSA is a specification for a time-deviation sensor array: a written design for comparing many oscillators against a reference, not a biological sensor [f:qtdsa.definition](../../docs/facts/qtdsa.md#qtdsa.definition) [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components). It exists only as a specification and is not tied to any ASRP patent filing [f:qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only). The design describes a detector of oscillator instability, not a clock, and states its own limits: quartz is not absolute time, an MCU (microcontroller) is not a precision time source, a wireless link is not precise measurement [f:qtdsa.self-stated-limits](../../docs/facts/qtdsa.md#qtdsa.self-stated-limits). The public repository contains documentation, diagrams and helper scripts, and no hardware, firmware or measurement data [f:qtdsa.showcase-files-2026-11](../../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11).
 

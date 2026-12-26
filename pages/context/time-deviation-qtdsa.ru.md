@@ -17,6 +17,10 @@ visibility: public
 
 # Концепция массива генераторов QTDSA: контекст опубликованных исследований
 
+**Открытые материалы исследований**
+
+- QTDSA · [Репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA) · [Скрипты для документации](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/tree/main/tools)
+
 ## Что заявляет ASRP
 - QTDSA (Quantum-Grade Time Deviation Sensor Array, массив датчиков отклонения времени) находится на стадии концепции и проекта: есть спецификация и дорожная карта [f:qtdsa.current-status](../../docs/facts/qtdsa.md#qtdsa.current-status), на 20 ноября 2026 года в публичном репозитории были документация, схемы и вспомогательные скрипты, а оборудования, прошивки и данных измерений не было [f:qtdsa.showcase-files-2026-11](../../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11). README в архивной версии от 19 ноября 2026 года говорит, что патентной подачи пока нет и что проект не связан ни с одной существующей подачей ASRP в Казпатент; DOI и записи OSF (Open Science Framework) в репозитории тогда не было [f:qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only).
 - Спецификация перечисляет как проектные значения: кварцевые резонаторы, термокомпенсированные (TCXO) и термостатированные (OCXO) кварцевые генераторы и тактовые генераторы микроконтроллеров (МК) как вспомогательный экспериментальный канал; программируемая логическая схема (ПЛИС) с преобразователем время-код; опорные источники (генератор, дисциплинируемый по GPS, GPSDO; рубидиевый стандарт; резервный OCXO); выходные метрики delta-f/f, фазовое отклонение во времени и девиация Аллана. Ничто из этого не построено и не измерено [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components).

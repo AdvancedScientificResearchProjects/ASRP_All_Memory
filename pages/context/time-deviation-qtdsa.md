@@ -17,6 +17,10 @@ visibility: public
 
 # QTDSA oscillator-array concept: published research context
 
+**Public study resources**
+
+- QTDSA · [Repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA) · [Documentation scripts](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/tree/main/tools)
+
 ## What ASRP states
 - QTDSA (Quantum-Grade Time Deviation Sensor Array) is at the concept and design stage: a specification and roadmap exist [f:qtdsa.current-status](../../docs/facts/qtdsa.md#qtdsa.current-status), and as of 20 November 2026 the public repository held documentation, diagrams and helper scripts, and no hardware, firmware or measurement data [f:qtdsa.showcase-files-2026-11](../../docs/facts/qtdsa.md#qtdsa.showcase-files-2026-11). The README, as archived on 19 November 2026, says that there is no patent filing yet and that the project does not tie to any existing ASRP filing with Kazpatent; the repository then named no DOI or OSF (Open Science Framework) record [f:qtdsa.c24-readme-only](../../docs/facts/qtdsa.md#qtdsa.c24-readme-only).
 - The specification lists as design values: quartz resonators, temperature-compensated (TCXO) and oven-controlled (OCXO) crystal oscillators, and microcontroller (MCU) clocks as an auxiliary experimental channel; a field-programmable gate array (FPGA) with a time-to-digital converter; references (a GPS-disciplined oscillator, GPSDO; a rubidium standard; an OCXO as fallback); output metrics delta-f/f, phase deviation over time and Allan deviation. None is built or measured [f:qtdsa.design-components](../../docs/facts/qtdsa.md#qtdsa.design-components).
