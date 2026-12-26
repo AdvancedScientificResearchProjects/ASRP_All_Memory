@@ -762,7 +762,7 @@ def schema(nested=True):
         err.append("study and hypothesis history checks failed")
     if nested and nested_tests("test_evolution.py"):
         err.append("evidence replay checks failed")
-    warn = also_warn + warn
+    warn.extend(also_warn)
     print(f"schema: {len(ids)} neurons, {len(fids)} facts, {pages} pages, {ncon} conflicts — {len(err)} errors, {len(warn)} warnings")
     for e in err[:60]:
         print("  ERROR", e)
