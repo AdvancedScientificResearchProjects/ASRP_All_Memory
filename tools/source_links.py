@@ -36,6 +36,12 @@ def parse(src: str):
     return m.group("path"), (int(a) if a else None), (int(b) if b else (int(a) if a else None))
 
 
+def line_fragment(first, last):
+    if first is None:
+        return ""
+    return f"#L{first}" + (f"-L{last}" if last != first else "")
+
+
 def blank_set(spec) -> set:
     """'1,3,5-7' -> {1,3,5,6,7} (line numbers of blank lines, as stored in the cache)."""
     out = set()
@@ -110,8 +116,11 @@ class Links:
                     return (repo, self.sha[p], path[len(p) + 1:]) if repo.lower() in public else None
             return None
         m = re.match(r"ext/([A-Za-z0-9._-]+)/(.+)$", path)
-        if m and m.group(1).lower() in public and m.group(1) in self.pins:
-            return public[m.group(1).lower()], self.pins[m.group(1)], m.group(2)
+        if m:
+            name = m.group(1).lower()
+            pins = {repo.lower(): sha for repo, sha in self.pins.items()}
+            if name in public and name in pins:
+                return public[name], pins[name], m.group(2)
         return None
 
     def check(self, src):
@@ -138,13 +147,19 @@ class Links:
             return None, f"line beyond EOF ({b} > {n})" if b > n else "bad line range"
         if a is not None and all(i in blank for i in range(a, b + 1)):
             return None, "cited line(s) blank"
-        url = f"https://github.com/{ORG}/{repo}/blob/{sha}/{rel}"
-        if a is not None:
-            url += f"#L{a}" + (f"-L{b}" if b != a else "")
-        return url, ""
+        return f"https://github.com/{ORG}/{repo}/blob/{sha}/{rel}{line_fragment(a, b)}", ""
 
     def url(self, src):
         return self.check(src)[0]
+
+    def also_warnings(self, fact):
+        """Report unverifiable public file citations without printing their addresses."""
+        for i, src in enumerate(fact.get("also") or []):
+            if not str(src or "").startswith(("sources/", "ext/")) or self.closed.refs(src):
+                continue
+            _, reason = self.check(src)
+            if reason:
+                yield f"{fact['id']}.also[{i}]: public citation not verified: {reason}"
 
 
 HUB_CLAIMS = "sources/research-hub/knowledge/claims.yaml"

@@ -1543,7 +1543,7 @@ def export_say(x, ru=False):
     return quotations.verdict(x, ru=ru) + say if say else say
 
 
-PUBLIC_REPOS = set((ld(ROOT / "rules/public-repos.yaml") or {}).get("public") or [])
+PUBLIC_REPOS = {repo.lower() for repo in ((ld(ROOT / "rules/public-repos.yaml") or {}).get("public") or [])}
 CLOSED = "source held in a closed ASRP repository"
 LINKS = source_links.Links(ROOT)   # public sources/ext paths -> link at a pinned commit (tools/source_links.py)
 
@@ -1553,9 +1553,9 @@ def open_text(s):
     `ext/<repo>/…` path of a repository that is not public."""
     if s is None:
         return None
-    s = re.sub(r"\bext/([A-Za-z0-9._-]+)/\S*", lambda m: m.group(0) if m.group(1) in PUBLIC_REPOS else f"[{CLOSED}]", str(s))
+    s = re.sub(r"\bext/([A-Za-z0-9._-]+)/\S*", lambda m: m.group(0) if m.group(1).lower() in PUBLIC_REPOS else f"[{CLOSED}]", str(s))
     return re.sub(r"https?://github\.com/AdvancedScientificResearchProjects/([A-Za-z0-9._-]+)\S*",
-                  lambda m: m.group(0) if m.group(1) in PUBLIC_REPOS else f"[{CLOSED}]", str(s))
+                  lambda m: m.group(0) if m.group(1).lower() in PUBLIC_REPOS else f"[{CLOSED}]", str(s))
 
 
 def public_cite(src) -> str:
@@ -1566,9 +1566,11 @@ def public_cite(src) -> str:
         return s if open_text(s) == s else CLOSED
     if s.startswith(("sources/", "ext/")):
         return LINKS.url(s) or CLOSED
-    path = s.split(":")[0]
-    if path and not path.startswith(("sources/", "ext/", "v1", "owner", "private/", "archive/")) and (ROOT / path).exists():
-        return BLOB + s.replace(":", "#L", 1) if ":" in s else BLOB + s
+    parsed = source_links.parse(s)
+    if parsed:
+        path, first, last = parsed
+        if not path.startswith(("v1", "owner", "private/", "archive/")) and (ROOT / path).exists():
+            return BLOB + path + source_links.line_fragment(first, last)
     return CLOSED
 
 

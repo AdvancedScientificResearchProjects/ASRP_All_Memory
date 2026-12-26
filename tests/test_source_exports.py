@@ -11,6 +11,35 @@ import source_links
 
 
 class SourceExports(unittest.TestCase):
+    def test_public_repository_case_preserves_the_url_and_pinned_path(self):
+        prefix = f"https://github.com/{source_links.ORG}"
+        for name in ("ASRP_Ecosystem_Marketing", "ASRP_ecosystem_marketing"):
+            with self.subTest(repository=name):
+                url = f"{prefix}/{name}/blob/{'a' * 40}/docs/LEGAL_ENTITIES.md#L94"
+                self.assertEqual(build_public.source_label(url), url)
+                self.assertEqual(build_public.also_source_rows({"also": [url]}), [f"- **Also / Также:** <{url}>"])
+        self.assertTrue(build_public.public_cite("tools/import_corners.py:117-127").endswith("#L117-L127"))
+
+    def test_unverified_public_also_warns_without_showing_closed_addresses(self):
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "rules").mkdir()
+            (root / "rules/public-repos.yaml").write_text("public: [PublicRepo]\n")
+            sha = "a" * 40
+            (root / source_links.PINS).write_text(f"pins: {{PublicRepo: {sha}}}\n")
+            (root / source_links.LINES).write_text(f"files:\n  PublicRepo@{sha}:\n    File.md: {{n: 3, blank: '2'}}\n")
+            resolver = source_links.Links(root)
+            fact = {"id": "demo.fact", "also": [
+                "ext/publicrepo/File.md:1", "ext/publicrepo/File.md:2",
+                "ext/PublicRepo/File.md:4", "ext/ClosedRepo/File.md:2",
+            ]}
+            self.assertEqual(resolver.url(fact["also"][0]),
+                             f"https://github.com/{source_links.ORG}/PublicRepo/blob/{sha}/File.md#L1")
+            self.assertEqual(list(resolver.also_warnings(fact)), [
+                "demo.fact.also[1]: public citation not verified: cited line(s) blank",
+                "demo.fact.also[2]: public citation not verified: line beyond EOF (4 > 3)",
+            ])
+
     def test_fact_cards_link_additional_public_sources_in_order(self):
         examples = {
             "pub-banchenko-business-model.nep-reports-2024-07-29": [
