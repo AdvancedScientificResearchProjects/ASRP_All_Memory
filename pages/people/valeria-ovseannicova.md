@@ -26,10 +26,10 @@ Founder of ASRP and its CBE (Chief Biomedical Engineer); Denis Banchenko is Foun
   ecosystem team table [f:valeria-ovseannicova.role-founder-cbe](../../docs/facts/valeria-ovseannicova.md#valeria-ovseannicova.role-founder-cbe) [f:asrp.team-cbe-cofounder](../../docs/facts/asrp.md#asrp.team-cbe-cofounder).
 
 ## Co-author of (as printed on the papers)
-- [[pub-inspira-x-validation]] — first author.
-- [[pub-chrono-regulatory]].
-- [[pub-reincarnation]].
-- [[pub-gms-gfs-whitepaper]].
+- [[pub-inspira-x-validation]] — first author; DOI 10.66082/asrp-2026-001 (self-published) [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi).
+- [[pub-chrono-regulatory]] — DOI 10.66082/asrp-2026-003 (self-published) [f:pub-chrono-regulatory.doi-first-hyperbolic-pub](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.doi-first-hyperbolic-pub).
+- [[pub-reincarnation]] — DOI 10.66082/asrp-2026-002 (self-published) [f:pub-reincarnation.doi](../../docs/facts/pub-reincarnation.md#pub-reincarnation.doi).
+- [[pub-gms-gfs-whitepaper]] — DOI 10.33140/JIBF.03.01.03 [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01).
 
 ## Honest status
 - Stated: the title, from the owner's ruling and the team tables [f:valeria-ovseannicova.role-founder-cbe](../../docs/facts/valeria-ovseannicova.md#valeria-ovseannicova.role-founder-cbe).

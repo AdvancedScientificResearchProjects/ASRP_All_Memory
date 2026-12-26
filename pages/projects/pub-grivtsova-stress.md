@@ -21,7 +21,7 @@ visibility: public
 # Grivtsova stress diagnostics and management (article)
 
 ## What it is
-A 2024 journal article on a stress diagnosis and management method, with DOI 10.58372/2835-6276.1206 [f:pub-grivtsova-stress.doi](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi). It was published on 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9 [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages). An ASRP.media interview of 2024-12-26 with the head of a Tomsk centre describes "neurotraining with alpha rhythm", individually selected binaural-beat tracks after EEG [f:asrp-media-grivtsova-stress-interview-2024.what](../../docs/facts/asrp-media-grivtsova-stress-interview-2024.md#asrp-media-grivtsova-stress-interview-2024.what).
+A 2024 journal article on a stress diagnosis and management method, with DOI 10.58372/2835-6276.1206 and an OSF registration, DOI 10.17605/OSF.IO/JGUBD [f:pub-grivtsova-stress.doi](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.doi). It was published on 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9 [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages). An ASRP.media interview of 2024-12-26 with the head of a Tomsk centre describes "neurotraining with alpha rhythm", individually selected binaural-beat tracks after EEG [f:asrp-media-grivtsova-stress-interview-2024.what](../../docs/facts/asrp-media-grivtsova-stress-interview-2024.md#asrp-media-grivtsova-stress-interview-2024.what).
 
 ## Study card
 | Field | Value |
@@ -37,7 +37,7 @@ A 2024 journal article on a stress diagnosis and management method, with DOI 10.
 | Code public | Not documented in public facts |
 | Independent replication | Cited-by 0 in Crossref at the web check [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20); replication: not documented in public facts |
 | Publication | DOI 10.58372/2835-6276.1206; American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 2024, vol. 3, issue 9; received 15 Aug 2024, accepted 25 Aug 2024, published 5 Sep 2024; citation pages 1-11, the PDF has 15 pages; five authors [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages). Registered in Crossref with the journal itself as publisher; on 2026-11-20 not in DOAJ; no NLM Catalog record [f:pub-grivtsova-stress.venue-status-2026-11-20](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.venue-status-2026-11-20). Peer-review record: not documented |
-| State | Published article; ten days from receipt to acceptance [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages) |
+| State | Published article [f:pub-grivtsova-stress.dates-and-pages](../../docs/facts/pub-grivtsova-stress.md#pub-grivtsova-stress.dates-and-pages) |
 
 ## Reported numbers
 | Number | What it is | n behind it | Caveat |

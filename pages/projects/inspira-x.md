@@ -23,7 +23,7 @@ visibility: public
 # Inspira-X
 
 ## What it is
-Inspira-X is an ASRP project; the neuron's name describes it as a pneumograph with ECG. The ASRP ecosystem map names it as the respiratory biosensor of the planned DAAT Crystal stack and as an ASRP.drift module; the DAAT study does not combine them [f:asrp-ecosystem-map.inspira-in-daat-stack](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.inspira-in-daat-stack). Its only study material in public facts is one article that ASRP published itself. The article title uses the words "Clinical Validation"; the record does not support that reading (see below) [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi).
+Inspira-X is an ASRP project; the neuron's name describes it as a pneumograph with ECG. The ASRP ecosystem map names it as the respiratory biosensor of the planned DAAT Crystal stack and as an ASRP.drift module; the DAAT study does not combine them [f:asrp-ecosystem-map.inspira-in-daat-stack](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.inspira-in-daat-stack). Its study material in public facts is one self-published article, DOI 10.66082/asrp-2026-001: a four-week before-and-after pilot with 77 participants, with no comparison group described [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design). The article title uses the words "Clinical Validation"; the record does not support that reading (see below) [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi).
 
 ## Study card
 | Field | Value |
@@ -38,7 +38,7 @@ Inspira-X is an ASRP project; the neuron's name describes it as a pneumograph wi
 | Raw data public | The article describes no raw data [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3) |
 | Code public | Not documented in public facts |
 | Independent replication | Not documented in public facts |
-| Publication | DOI 10.66082/asrp-2026-001, self-published by ASRP; not an independent clinical validation [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi). ASRP.science is ASRP's own journal; peer review is not documented: no reviewers, dates or ISSN are in the journal repo [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal). Peer-review record: not documented |
+| Publication | DOI 10.66082/asrp-2026-001, self-published by ASRP; not an independent clinical validation [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi). ASRP.science is ASRP's own journal; peer review is not documented: no reviewers, dates or ISSN are in the journal repo [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal) |
 | State | The Research Hub lists the study as planned, while the ecosystem map lists the product under active development [f:inspira-x.current-status](../../docs/facts/inspira-x.md#inspira-x.current-status). One pilot article is self-published [f:pub-inspira-x-validation.doi](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.doi). Kazakh patent application KZ 2025/0914.1 filed 2025-09-20, formal examination passed 2025-12-11, later stages not confirmed; it is an application, not granted [f:inspira-x.kz-2025-0914-1-filing-open](../../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open) |
 
 ## Reported numbers
@@ -60,7 +60,6 @@ Inspira-X is an ASRP project; the neuron's name describes it as a pneumograph wi
 
 ## What it does not show
 - The pilot article shows no recording from the device itself [f:pub-inspira-x-validation.no-device-signal-in-article](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.no-device-signal-in-article).
-- The article reports a before-and-after pilot with 77 participants. It describes neither a comparison group nor a statistical test [f:pub-inspira-x-validation.c18-design](../../docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-design).
 - The patent filing is an application, not a granted patent [f:inspira-x.kz-2025-0914-1-filing-open](../../docs/facts/inspira-x.md#inspira-x.kz-2025-0914-1-filing-open).
 
 ## Not documented

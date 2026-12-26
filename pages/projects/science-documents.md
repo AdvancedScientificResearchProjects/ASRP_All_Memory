@@ -24,11 +24,12 @@ visibility: public
 
 ## The corpus
 - Three articles carry DOIs under ASRP's own Crossref prefix [f:asrp-science.three-doi-articles](../../docs/facts/asrp-science.md#asrp-science.three-doi-articles); the journal is self-published [f:asrp-science.self-published-journal](../../docs/facts/asrp-science.md#asrp-science.self-published-journal).
+- The three articles are under CC BY 4.0 since 22 December 2026, with exceptions listed in NOTICE; Figure 1 of article 002 is under CC BY-SA 4.0 [f:science-documents.articles-licence-cc-by-and-figure-exception](../../docs/facts/science-documents.md#science-documents.articles-licence-cc-by-and-figure-exception).
 - On 2026-11-20 the Crossref records were typed "dataset", with no ISSN and no deposited references [f:asrp-science.crossref-records-typed-dataset](../../docs/facts/asrp-science.md#asrp-science.crossref-records-typed-dataset).
 
 ## Statements about the articles
 - Article 001 (Inspira-X) claims a significant effect without a described comparison arm or statistical method; 5 of its 12 percentages do not recompute from their own before and after values [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3).
-- Article 002 (reincarnation) admits the absence of unambiguous empirical proof [f:asrp-science.s-jrn-5](../../docs/facts/asrp-science.md#asrp-science.s-jrn-5).
+- Article 002 (reincarnation) itself states the absence of unambiguous empirical proof [f:asrp-science.s-jrn-5](../../docs/facts/asrp-science.md#asrp-science.s-jrn-5).
 - Article 003 (hyperbolic field) calls its own result preliminary; the reported result of one blind AI-model run does not survive correction for multiple comparisons [f:asrp-science.s-jrn-4](../../docs/facts/asrp-science.md#asrp-science.s-jrn-4).
 - Article 003 (June 2026) says in its section 10 that, when the report was prepared, the available project documentation contained no records of ethics-committee approval or of documented informed donor consent for the plasma line [f:pub-chrono-regulatory.caveat-no-ethics](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics).
 

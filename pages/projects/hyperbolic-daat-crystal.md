@@ -23,7 +23,7 @@ visibility: public
 # DAAT Crystal study
 
 ## What it is
-The DAAT Crystal study is an ASRP study; what it measures is not recorded in public facts. The dated texts the study lists as its ASRP articles are: a 2025 course article on crystals and chakras and a 2026 two-part crystal-biology hypothesis text, with the name DAAT older still [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras). No measurement or result is recorded in public facts.
+The DAAT Crystal study is an ASRP study; what it measures is not recorded in public facts. The dated texts the study lists as its ASRP articles are: a 2025 course article on crystals and chakras and a 2026 two-part crystal-biology hypothesis text, with the name DAAT older still [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras](../../docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras).
 
 ## Study card
 | Field | Value |

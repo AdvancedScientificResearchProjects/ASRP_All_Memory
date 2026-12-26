@@ -40,7 +40,7 @@ visibility: public
 ## Comparison
 | Published research | ASRP states | What would close the gap |
 |---|---|---|
-| Binaural beats: medium pooled effect across cognition, anxiety and pain outcomes; a large but highly heterogeneous effect on perioperative anxiety; EEG entrainment results inconsistent | a method that the publication describes as stress diagnosis and management, publication #4 [f:grivtsova-method.definition](../../docs/facts/grivtsova-method.md#grivtsova-method.definition); ASRP has published no group statistics for it in the sources opened | a pre-specified stress or anxiety scale (for example a validated questionnaire), a control audio arm, n per arm, group statistics, preregistration |
+| Binaural beats: medium pooled effect across cognition, anxiety and pain outcomes; a large but highly heterogeneous effect on perioperative anxiety; EEG entrainment results inconsistent | a method that the publication describes as stress diagnosis and management, publication #4 [f:grivtsova-method.definition](../../docs/facts/grivtsova-method.md#grivtsova-method.definition) | a pre-specified stress or anxiety scale (for example a validated questionnaire), a control audio arm, n per arm, group statistics, preregistration |
 | Individualisation by EEG was not tested against non-individual tracks in the sources read | no published comparison in the sources opened | a randomised comparison of individual and generic tracks with blinded outcome |
 
 ## In one sentence
