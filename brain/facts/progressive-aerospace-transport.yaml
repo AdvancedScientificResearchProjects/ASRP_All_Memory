@@ -2,21 +2,31 @@ entity: progressive-aerospace-transport
 visibility: public
 facts:
 - id: progressive-aerospace-transport.term-usage
-  claim: The author uses 'progressive aerospace transport' (PAT, ПАТ) for craft of unknown origin, including reported UFOs/UAP
-    and ancient 'vimanas'.
+  claim: In a 2021 article series the author uses 'progressive aerospace transport' (PAT, ПАТ) for reported UFOs/UAP and for
+    the 'vimanas' of ancient times, which he calls 'precisely the same' as PAT.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:3
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:33
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.ru.md:21
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:37
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:64
   as_of: '2021-06-23'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: He uses PAT for craft of unknown origin and ancient vimanas.
-  say_ru: Он использует ПАТ для аппаратов неизвестного происхождения и древних вимана.
-  supersedes: null
+  say_en: In a 2021 article series Denis Banchenko uses the term 'progressive aerospace transport' (PAT) for reported UFOs/UAP
+    and for the vimanas of ancient times, which he calls the same thing.
+  say_ru: В серии статей 2021 года Денис Банченко называет «прогрессивным аэрокосмическим транспортом» (ПАТ) НЛО/НВЯ, о которых
+    сообщают очевидцы, и древние виманы, которые, по его словам, и есть ПАТ.
+  supersedes: progressive-aerospace-transport.term-usage@2021-06-23
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: "Craft of unknown origin" removed: none of the cited lines defines PAT that way. The line
+    that equates UFO, PAT and UAP (part eight, content.ru.md:21) is now cited; the quotes expand the abbreviation and name
+    the author.'
 - id: progressive-aerospace-transport.dod-terms-claim
   claim: Part four states that from 4 August 2020 the US DoD recognises UAP and also introduces the terms PAT and AVF; the
     quoted DoD text (lines 57-64) mentions only UAP.
@@ -33,18 +43,26 @@ facts:
   supersedes: null
   origin: agent:bio-2026-11-20
 - id: progressive-aerospace-transport.terminology-matters
-  claim: The author argues that the change of official names is important because searching with old terms will not find current
-    objective information.
+  claim: In part four of a 2021 article series the author argues that the change of the official names for UFOs is important
+    because searching with the old terms will not find current objective information.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/content.ru.md:66
   as_of: '2021-06-10'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: He says new terms matter for finding current information.
-  say_ru: Он считает смену терминов важной для поиска актуальной информации.
-  supersedes: null
+  say_en: In a June 2021 article Denis Banchenko argued that the change of the official names for UFOs matters, because in
+    his view searching with the old terms will not find current, objective information.
+  say_ru: 'В статье от июня 2021 года Денис Банченко утверждал, что смена официальных названий НЛО важна: по его мнению, по
+    старым терминам в поисковых системах не найти актуальной и объективной информации.'
+  supersedes: progressive-aerospace-transport.terminology-matters@2021-06-10
   origin: agent:bio-2026-11-20
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-four/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:64
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The quotes left out who speaks and which terms are meant; both are now named from the source
+    (part four, line 66; author named in part nine of the same series).'
 - id: progressive-aerospace-transport.vimana-archaeological
   claim: The author says Lazar's account implies at least one disc craft came from archaeological excavations, so it is an
     ancient artifact (vimana).

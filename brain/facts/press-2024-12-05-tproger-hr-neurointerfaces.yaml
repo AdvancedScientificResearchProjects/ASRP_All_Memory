@@ -11,7 +11,7 @@ facts:
   provenance: {"author": "unknown", "publisher": "tproger.ru", "archive": "unknown"}
   source: https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
   as_of: '2024-12-05'
-  checked: '2026-11-21'
+  checked: '2026-12-25'
   external: caveat
   say_en: A December 2024 tproger.ru article by ASRP's CTO and an outside co-author discusses neurointerfaces in recruitment.
   say_ru: Статья на tproger.ru (декабрь 2024) CTO ASRP с внешним соавтором о нейроинтерфейсах в найме.
@@ -21,19 +21,30 @@ facts:
   format: article
   language: ru
   paid: no label
+  also:
+  - sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  - sources/knowledge/media-documents/documents/you-have-match/content.ru.md:35
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Text unchanged; two references added 2026-12-25 for parts the tproger page does not carry:
+    the date of the ASRP.media conversation and the co-author being a company founder.'
 - id: press-2024-12-05-tproger-hr-neurointerfaces.claims
-  claim: 'Claims in the article: onboarding cost "up to 2 million rubles per employee" (co-author); a rejected candidate could
-    be matched to another employer by AI without retesting (founder); the founder''s systems are used in HR, military, psychology
-    and consciousness research and can "transplant" states of consciousness and value artworks from neuroactivity; no sample
-    size, validation or error rate is given.'
+  claim: 'Claims in the article: onboarding cost "up to 2 million rubles per employee" (co-author); in future, with a large
+    database, AI could match a rejected candidate to another employer without a repeat session (ASRP''s founder); ASRP''s
+    founder is said to develop forecasting systems that find application in HR, the military, psychology and consciousness
+    research, and, separately, to be developing methods for analysing and "transplanting" states of consciousness and technologies
+    for valuing artworks from neuroactivity; no sample size, validation or error rate is given.'
   status: stated
   provenance: {"author": "unknown", "publisher": "tproger.ru", "archive": "unknown"}
   source: https://tproger.ru/articles/nejroseti-v-hr--budushhee-podbora-personala-cherez-sinhronizaciyu-sostoyanij
   as_of: '2024-12-05'
-  checked: '2026-11-21'
+  checked: '2026-12-25'
   external: 'no'
   say_en: 'Not for citing: unvalidated HR-matching and state-transfer claims.'
   say_ru: 'Не цитировать: непроверенные заявления о подборе персонала и переносе состояний.'
-  supersedes: null
+  supersedes: press-2024-12-05-tproger-hr-neurointerfaces.claims@2024-12-05
   origin: agent:2026-11-21
   basis: press (fetched 2026-11-21)
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: To the article text: "systems ... can transplant states and value artworks" -> three separate
+    things, of which the last two are described as being developed; "founder" -> "ASRP''s founder"; the rematching is described
+    as a future possibility.'

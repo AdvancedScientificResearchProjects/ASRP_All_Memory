@@ -2,16 +2,20 @@ entity: asrp-trademark-kz-94456
 visibility: public
 facts:
 - id: asrp-trademark-kz-94456.logo-mark
-  claim: KZ trademark No. 94456 (RGP National Institute of Intellectual Property, Ministry of Justice of KZ, 2024-09-30) covers
-    the ASRP logo, not a product (verified media-documents/asrpart 2026-07-14).
+  claim: A caption in an ASRP.media article says the ASRP logo is an officially registered trademark, certificate No. 94456,
+    issued by the RGP National Institute of Intellectual Property of the Ministry of Justice of the Republic of Kazakhstan,
+    2024-09-30. It concerns the logo, not a product.
   status: proven
   source: sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:43
   as_of: '2024-09-30'
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  note: 'Primary: article reproduces certificate No. 94456 of 30.09.2024 (logo). The registry text index lists the holder
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The source is a caption in an ASRP.media article: it prints the number, issuer and date of
+    certificate No. 94456 of 30.09.2024 (logo) and does not reproduce the certificate. The registry text index lists the holder
     as the individual Banchenko, not ASRP LLC.'
   external: ok
-  say_en: Kazakhstan trademark 94456 protects the ASRP logo, not a product.
-  say_ru: Товарный знак РК № 94456 защищает логотип ASRP, не продукт.
-  supersedes: null
+  say_en: According to ASRP's own media site, the ASRP logo is a registered trademark in Kazakhstan, certificate No. 94456
+    of 30 September 2024; this concerns the logo, not a product.
+  say_ru: По сообщению собственного медиа ASRP, логотип ASRP зарегистрирован как товарный знак в Казахстане, свидетельство
+    № 94456 от 30 сентября 2024 года; речь о логотипе, а не о продукте.
+  supersedes: asrp-trademark-kz-94456.logo-mark@2024-09-30

@@ -16,21 +16,30 @@ facts:
 - id: press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18
   claim: A separate archive item dated 2022-01-18, "Lucid Dreams Will Be Studied in Russia", says the RAS institute laboratory
     head and Denis Banchenko "agreed to conduct a joint scientific experiment", that he "will allocate money for research
-    from his own funds", and that the launch "will be accompanied by the release of" an NFT token; the archive links it to
-    the same AiF URL only as a PROBABLE match needing manual check.
+    from his own funds", and that the launch "will be accompanied by the release of" an NFT token. The archive card links
+    it to an AiF Samara page dated 2022-02-22 only as a "Probable match, not confirmed by a text comparison"; the AiF Samara
+    page of 2022-01-18 with the same title and text is at samara.aif.ru/society/v_rossii_budut_izuchat_osoznannye_sny (read
+    2026-12-25).
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
   source: sources/press/press-mentions/study-of-clear-dreams-in-russia/article.en.md:9-13
   also:
   - sources/press/press-mentions/study-of-clear-dreams-in-russia/meta.yaml:11
   - sources/press/press-mentions/study-of-clear-dreams-in-russia/meta.yaml:15
+  - https://samara.aif.ru/society/v_rossii_budut_izuchat_osoznannye_sny
   as_of: '2022-01-18'
-  checked: '2026-12-24'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
-  say_en: "An item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and that Banchenko would fund it. The outcome is not documented; the original URL is only a probable match."
-  say_ru: "В заметке от 18.01.2022 сказано, что заведующий лабораторией института РАН и Банченко договорились о совместном эксперименте и что Банченко выделит на него средства. Результат не задокументирован; исходный URL — лишь вероятное совпадение."
+  say_en: An AiF Samara item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment
+    and that Banchenko would fund it. The outcome is not documented; the URL in the archive card leads to a different article,
+    and the original page was found on 25 December 2026.
+  say_ru: В заметке «АиФ — Самара» от 18.01.2022 сказано, что заведующий лабораторией института РАН и Банченко договорились
+    о совместном эксперименте и что Банченко выделит на него средства. Результат не задокументирован; адрес в карточке архива
+    ведёт на другую статью, исходная страница найдена 25.12.2026.
   supersedes: press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18@2022-01-18
   origin: agent:2026-11-20
   note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:5-9 -> article.en.md:9-13 New version 2026-12-21 (round
-    4 narrowing): say marked as the item''s own statement.'
+    4 narrowing): say marked as the item''s own statement. New version 2026-12-25: "PROBABLE match needing manual check" ->
+    "Probable match, not confirmed by a text comparison" (the card''s current words), and the original AiF Samara page of
+    2022-01-18 is now cited, so the original URL is no longer only a probable match.'

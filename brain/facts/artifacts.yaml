@@ -10,21 +10,29 @@ facts:
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml:13
   also:
-  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml:13
-  - sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/metadata.yaml:13
-  - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:13
-  - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:229
-  - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/metadata.yaml:13
-  - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/metadata.yaml:13
+  - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/metadata.yaml:8-18
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml:8-18
+  - sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/metadata.yaml:8-18
+  - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:8-20
+  - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:229-231
+  - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/metadata.yaml:8-18
+  - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/metadata.yaml:8-18
+  - sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.en.md:49
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:1
   as_of: '2025-09-29'
-  checked: '2026-12-24'
-  verified_by: agent:fullcheck-2026-12-24
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: The Artifacts course has six published lessons on the school site, from 2020 to 2025.
-  say_ru: У курса «Артефакты» на сайте школы шесть опубликованных уроков, с 2020 по 2025 год.
+  say_en: As of 24 December 2026, six lessons on the school's public document hub carry the id of its Artifacts course; they
+    are dated from 2020 to 2025.
+  say_ru: На 24 декабря 2026 года в публичном хабе документов школы шесть уроков отмечены идентификатором курса «Артефакты»;
+    их даты — с 2020 по 2025 год.
   supersedes: artifacts.hub-lessons@2025-09-29
   origin: agent:2026-11-20
-  note: 'New version 2026-12-24: recounted; two lessons with the same course id were missing.'
+  note: 'New version 2026-12-24: recounted; two lessons with the same course id were missing. New version 2026-12-25: Say_en
+    and say_ru: "on the school site" → "on the school''s public document hub", dated 2026-12-24, because the six lessons were
+    counted in the hub, while the page of the same course id on the school site shows 1 lesson (checked 2026-12-25); references
+    widened from metadata.yaml:13 to the lines with date and title.'
 - id: artifacts.artifact-definition-2020
   claim: The first lecture defines an artifact as "a super-high-technology device made by a magus, or by a person using a
     magical technology, able to exert a registrable influence on a person's consciousness, physiology, or the noosphere of
@@ -136,16 +144,21 @@ facts:
   source: sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:213
   also:
   - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:195
+  - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:203
+  - sources/knowledge/arcanum12th-documents/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md:3
   as_of: '2020-09-30'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: In 2020 the founder explained an artifact as an object with an added layer, like augmented reality on top of the
-    physical world.
-  say_ru: В 2020 году основатель объяснял артефакт как предмет с добавленным слоем, подобно дополненной реальности поверх
-    физического мира.
-  supersedes: null
+  say_en: In the 2020 lecture "Artifacts | Amulets" the author compares the tying of a "subtle component" to a physical object
+    with augmented reality laid over the physical world.
+  say_ru: В лекции 2020 года «Артефакты | Амулеты» автор сравнивает привязывание «тонкой составляющей» к физическому предмету
+    с дополненной реальностью поверх физического мира.
+  supersedes: artifacts.link-object-to-person-ar-analogy@2020-09-30
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Say_*: the lecture is named, "the founder" -> "the author", and "an object with an added
+    layer" -> the comparison the source makes (tying a "subtle component" to an object); pointers added for Ingress (:203)
+    and the title (:3).'
 - id: artifacts.copper-nmr-claim
   claim: The lecture claims copper is "the highest-frequency Yang metal" because in the NMR table it "absorbs the highest-frequency
     spectrum of electromagnetic radiation" among metals, and silver "the strongest Yin metal"; it also presents a 1906 Mendeleev
@@ -168,28 +181,34 @@ facts:
   origin: agent:2026-11-20
 - id: artifacts.market-three-levels
   claim: 'The lecture "Closed market of artifacts" describes a "market of magic" with three levels and price bands: first
-    level 9-999 GBP (public esoteric shops, amulets made to order), second level 999-99,000 GBP (closed, for "healer magi
-    and alchemist magi"), third level from 99,000 GBP with no upper limit, said to be trade with "extraterrestrial or higher
-    civilizations". Price bands are the lecture''s statements, not records of sales.'
+    level 9-999 GBP (public esoteric shops, amulets made to order), second level 999-99,000 GBP (closed, for "Healer Mages
+    and Alchemist Mages"), third level from 99,000 GBP with no upper limit, said to be mainly trade with "Extraterrestrial
+    or Higher Civilizations". Price bands are the lecture''s statements, not records of sales.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:89
   also:
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:17
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:30
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:85
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:147
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:171
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:183
   as_of: '2020-10-21'
-  checked: '2026-12-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: The 2020 lecture describes a three-level "market of magic" with price bands; these are the lecture's own statements,
     not records of sales, and the doctrine is not part of any campaign.
   say_ru: Лекция 2020 года описывает трёхуровневый «рынок магии» с ценовыми диапазонами; это собственные утверждения лекции,
     а не записи о продажах; в кампаниях это учение не используется.
-  supersedes: artifacts.market-three-levels@2026-11-21
+  supersedes: artifacts.market-three-levels@2020-10-21
   origin: agent:2026-11-20
   note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:90 -> content.en.md:89 New version 2026-12-21 (round 4 narrowing):
-    say_en/say_ru restore the claim caveat that price bands are statements of the lecture, not sales records.'
+    say_en/say_ru restore the claim caveat that price bands are statements of the lecture, not sales records. New version
+    2026-12-25: The quoted words "healer magi and alchemist magi" are brought to the literal text "Healer Mages and Alchemist
+    Mages", the third level is "mainly" trade as the lecture says, and lines 30, 85 and 171 are added for the shops, the amulets
+    and the third-level trade.'
 - id: artifacts.daat-ver-2-origin-story
   claim: 'The market lecture says the author bought crystals in a shop in Mount Shasta, California, and that some of them
     "formed the basis for the creation and growth of crystals in the Magic Machine, to create a high-level artifact - DAAT
@@ -202,37 +221,49 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:141
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:143
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:145
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.ru.md:77
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml:8
   as_of: '2020-10-21'
-  checked: '2026-12-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'A school lecture on the school hub (dated 2020-10-21) describes a grown crystal called DAAT Ver. 2.0: the author
-    says some of the crystals he bought in Mount Shasta "formed the basis" for growing crystals in his "Magic Machine".'
+    says some of the crystals he bought in Mount Shasta "formed the basis" for creating and growing crystals in the "Magic
+    Machine".'
   say_ru: 'В лекции школы в хабе школы (дата 2020-10-21) описан выращенный кристалл DAAT Ver. 2.0: автор пишет, что часть
-    купленных им в Маунт-Шасте кристаллов «послужила основой» для выращивания кристаллов в его «магической машине».'
-  supersedes: artifacts.daat-ver-2-origin-story@2026-11-21
+    купленных им в Маунт-Шасте кристаллов «легла в основу создания и роста» кристаллов в «магической машине».'
+  supersedes: artifacts.daat-ver-2-origin-story@2020-10-21
   origin: agent:2026-11-20
   note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:76 -> content.en.md:75 New version 2026-12-21 (round 4 narrowing):
     caption quoted in full ("second level of the institute"); "seed crystals" removed because the lecture says only "formed
-    the basis"; lecture date is the hub date. Review fixes (PR #89): EN and RU both say "school hub".'
+    the basis"; lecture date is the hub date. Review fixes (PR #89): EN and RU both say "school hub". New version 2026-12-25:
+    Say_ru now quotes the Russian lecture literally («послужила основой» → «легла в основу создания и роста», content.ru.md:77),
+    and "his" / «его» before "Magic Machine" is removed in both languages, because the lecture does not say whose machine
+    it was; content.ru.md:77 and metadata.yaml:8 (date) added to the references.'
 - id: artifacts.assembly-point-fixed-by-artifacts
   claim: The market lecture says "the necessary condition for the development of wizards are artifacts or items of power,
     as well as magical machines, allowing to fix the assembly point at a higher position".
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:85
   as_of: '2020-10-21'
-  checked: '2026-12-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: The 2020 market lecture says artifacts and magical machines allow the "assembly point" to be fixed at a higher position;
-    the passage says nothing of attention or of a remedy. This is the lecture's own statement, not medical advice.
-  say_ru: В лекции о рынке 2020 года сказано, что артефакты и магические машины позволяют закрепить «точку сборки» в более
-    высоком положении; о внимании и о лекарстве в отрывке не говорится. Это утверждение самой лекции, а не медицинская рекомендация.
+  say_en: The 2020 lecture "Closed Market of Artifacts" says artifacts and magical machines allow the "assembly point" to
+    be fixed at a higher position; the passage says nothing of attention or of a remedy. This is the lecture's own statement,
+    not medical advice.
+  say_ru: В лекции 2020 года «Закрытый рынок артефактов» сказано, что артефакты и магические машины позволяют закрепить «точку
+    сборки» в более высоком положении; о внимании и о лекарстве в отрывке не говорится. Это утверждение самой лекции, а не
+    медицинская рекомендация.
   supersedes: artifacts.assembly-point-fixed-by-artifacts@2020-10-21
   origin: agent:2026-11-20
-  note: 'New version 2026-12-24 (medical safety review of the list of changes): the limit "not medical advice" is stated. pointer fixed 2026-12-21 (round 3 verify): content.en.md:86 -> content.en.md:85 New version 2026-12-21 (round 4 narrowing):
+  note: 'New version 2026-12-24 (medical safety review of the list of changes): the limit "not medical advice" is stated.
+    pointer fixed 2026-12-21 (round 3 verify): content.en.md:86 -> content.en.md:85 New version 2026-12-21 (round 4 narrowing):
     say_en/say_ru keep the lecture wording "assembly point"; the reading through attention and the remedy contrast are not
-    in the cited passage.'
+    in the cited passage. New version 2026-12-25: Say_*: the unexplained "market lecture" is now named by its title "Closed
+    Market of Artifacts"; the safety limits are kept; title pointer :1 added.'
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:1
 - id: artifacts.tarot-as-tuning-glyphs
   claim: Captions in the market lecture define tarot as "a system of cryptographic visual glyphs for tuning the consciousness
     and human brain to the corresponding systemic channels of Gaia" and attach example "forms" to the 13th, 15th, 17th and
@@ -262,9 +293,10 @@ facts:
     to protect for ten Earth hours against all weapons, including nuclear; IBM, CERN, Los Alamos and EG&G captioned as participants
     of the third level of the market, with IONS and the Monroe Institute shown with encyclopedic captions among its second-level
     examples (those two captions do not say "participant"); "regenerative tablets" offered by "Extraterrestrial or Higher
-    Civilizations", said to revive a recently deceased person (:171); "body parts, internal organs of humans and animals,
-    and even people" listed as payment units, sold "through smuggling"; the sentence that practically any global war is fought
-    for access to the third level.'
+    Civilizations", said to revive a recently deceased person (:171); body parts and internal organs of humans and animals,
+    "and in some special cases, even people", listed as payment units, with the sale of people and their organs said to be
+    "usually" carried out "through smuggling"; the sentence that practically any global war is fought for access to the third
+    level.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:245
   also:
@@ -279,20 +311,22 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:159
   - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:265
   as_of: '2020-10-21'
-  checked: '2026-12-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: The 2020 market lecture is not quotable outside except for the DAAT origin line; its health, invulnerability and
     organisation claims are the lecture's own statements.
   say_ru: Лекцию о рынке 2020 года нельзя цитировать наружу, кроме строки о происхождении DAAT; её утверждения о здоровье,
     неуязвимости и организациях - собственные утверждения лекции.
-  supersedes: artifacts.market-dangerous-claims@2026-11-21
+  supersedes: artifacts.market-dangerous-claims@2020-10-21
   origin: agent:2026-11-20
   note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:246 -> content.en.md:245 New version 2026-12-21 (round 4
     narrowing): claim split by what the lecture says: "tablets reviving the dead" kept (:171 has "regenerative tablets" said
     to revive a recently deceased person); IONS and Monroe captions described as captions; also :151, :159 added; say_en/say_ru
     weakened to the lecture''s own statements. Review fixes (PR #89): item restored after review; the earlier "no such passage"
-    statement was wrong.'
+    statement was wrong. New version 2026-12-25: Payment units brought to the source: "and even people ... sold through smuggling"
+    -> "and in some special cases, even people", with the smuggling said of people and their organs and only "usually"; say_*
+    unchanged.'
 - id: artifacts.seven-base-courses
   claim: 'Both the market lecture and "The society of magi" end with the same list of seven base courses of the school: Fundamentals
     of extrasensory perception; Artifacts (full course); The art of dreaming; Tarot as a science; History of magic; Preparation
@@ -301,14 +335,23 @@ facts:
   source: sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/content.en.md:289
   also:
   - sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/content.ru.md:116
+  - sources/knowledge/arcanum12th-documents/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/the-society-of-magi-a-fragment-of-the-artifacts-course/metadata.yaml:8
   as_of: '2020-10-21'
-  checked: '2026-12-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: The 2020 school curriculum had seven base courses, among them dreaming, tarot and artifacts.
-  say_ru: В программе школы 2020 года было семь базовых курсов, среди них сновидения, таро и артефакты.
-  supersedes: null
+  say_en: Two lessons of the Arcanum12th school, one on the "Market of Magic" (dated 21 October 2020 in the school's public
+    document hub) and "The Society of Magi" (dated 3 March 2024), give the same list of seven basic courses, among them the
+    art of dreaming, tarot and artifacts.
+  say_ru: В двух уроках школы Arcanum12th — о «Рынке Магии» (в открытом хабе документов школы датирован 21 октября 2020 года)
+    и «Социум “Магов”» (3 марта 2024 года) — приведён один и тот же список из семи базовых курсов, среди них искусство сновидения,
+    таро и артефакты.
+  supersedes: artifacts.seven-base-courses@2020-10-21
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The quotes said "the 2020 school curriculum had seven base courses"; the two lessons only
+    list seven basic courses a reader may have completed, so the quotes now name the two lessons and their hub dates (21 October
+    2020 and 3 March 2024).'
 - id: artifacts.society-of-magi-thesis
   claim: The fragment "The society of magi" says that above the 17th channel lies a "magical area"; magi work by tuning consciousness
     to channels through the settings described by the corresponding arcanum ("taking the arcanum"); it grades "healer magi"
@@ -351,10 +394,10 @@ facts:
   basis: site crawl
   note: Student counters are platform-reported and unverified, so the student number is not traction.
 - id: artifacts.public-catalog-entry-2026-12-21
-  claim: 'ASRP_Courses_Catalog lists the course "Artifacts as High-Tech Devices (full title on the school site)" as on sale
-    on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric); per the school
-    page it is an introductory lesson (1 module, 1 lesson). Programme in development: the school website lists one introductory
-    module; repository draft topics were removed from the catalog in 1.1.1 (owner decision 2026-12-21).'
+  claim: 'ASRP_Courses_Catalog lists the course "Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production
+    and Use" as on sale on the Arcanum12th school website as of 2026-12-21 (group: consciousness and practice; frame: esoteric);
+    per the school page it is an introductory lesson (1 module, 1 lesson). Programme in development: the school website lists
+    one introductory module; repository draft topics were removed from the catalog in 1.1.1 (owner decision 2026-12-21).'
   status: proven
   source: ext/ASRP_Courses_Catalog/data/courses/artifacts.yaml:7
   also:
@@ -365,11 +408,26 @@ facts:
   - ext/ASRP_Courses_Catalog/CHANGELOG.md:31
   - ext/ASRP_Courses_Catalog/data/courses/artifacts.yaml:168
   - ext/ASRP_Courses_Catalog/data/courses/artifacts.yaml:4
+  - ext/ASRP_Courses_Catalog/CHANGELOG.md:24
+  - ext/ASRP_Courses_Catalog/data/courses/artifacts.yaml:8
+  - ext/ASRP_Courses_Catalog/data/courses/artifacts.yaml:9
+  - ext/ASRP_Courses_Catalog/data/courses/artifacts.yaml:13
+  - ext/ASRP_Courses_Catalog/metadata.yaml:77
   as_of: '2026-12-21'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: "As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (an introductory lesson: 1 module, 1 lesson; programme in development); details and purchase on the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method."
-  say_ru: "На 21.12.2026 курс продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке); подробности и покупка — на сайте школы. Курс подаётся как практика и авторский подход школы, а не научно подтверждённый метод."
+  say_en: 'As of 21 Dec 2026 the course "Artifacts as High-Tech Devices: Amulets, Talismans, Magical Machines - Production
+    and Use" is on sale on the Arcanum12th school website (an introductory lesson: 1 module, 1 lesson; programme in development);
+    details and purchase on the school site. ASRP''s public course catalog describes it as practice, tradition and the school''s
+    author''s approach, not a scientifically confirmed method.'
+  say_ru: 'На 21.12.2026 курс «Артефакты как высокотехнологичные устройства: амулеты, талисманы, магические машины - производство
+    и использование» продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке); подробности
+    и покупка — на сайте школы. Открытый каталог курсов ASRP описывает его как практику, традицию и авторский подход школы,
+    а не научно подтверждённый метод.'
   origin: agent:2026-12-21
   supersedes: artifacts.public-catalog-entry-2026-12-21@2026-12-21
-  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
+  note: 'pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25: The "not
+    a scientifically confirmed method" frame is now attributed to the ASRP catalog, not to the school''s page; the course
+    is named by its catalog title; CHANGELOG.md:24 added for the removal of the draft topics in 1.1.1 (line 31 carries only
+    the re-check of statuses); references for title, group and frame added. Lines are those of the pinned commit d08cf18.'
+  verified_by: agent:relready-2026-12-25

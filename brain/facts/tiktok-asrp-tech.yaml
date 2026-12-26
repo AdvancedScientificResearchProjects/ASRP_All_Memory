@@ -25,14 +25,17 @@ facts:
   status: proven
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:152
   also:
+  - sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:184
   - closed ASRP materials
   as_of: '2026-11-19'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: ok
   say_en: The same brand uses different handles on different platforms.
   say_ru: Один бренд использует разные хэндлы на разных платформах.
   supersedes: null
-  verified_by: provenance-auditor
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Reference for the X handle added: line 152 covers TikTok, YouTube and Telegram only; @ASRPtech
+    on X is at line 184.'
 - id: tiktok-asrp-tech.current-status
   claim: The account shows 22 videos; the newest is from 2026-04-20 (date derived from the video ID).
   status: stated

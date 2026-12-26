@@ -14,18 +14,21 @@ facts:
   - https://api.crossref.org/works/10.31219/osf.io/yq5wt
   - https://api.osf.io/v2/preprints/yq5wt/
   - sources/research-hub/metadata.yaml:518
+  - sources/research-hub/metadata.yaml:520
   as_of: '2026-07-14'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
   say_en: GMS/GFS journal DOI 10.33140/JIBF.03.01.03. Crossref links OSF preprint 10.31219/osf.io/yq5wt
     to 10.17605/OSF.IO/P9KHU. A version link to the journal article remains unverified.
   say_ru: DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. В Crossref препринт OSF 10.31219/osf.io/yq5wt связан
     с 10.17605/OSF.IO/P9KHU. Что он является версией журнальной статьи, не подтверждено.
   supersedes: null
-  verified_by: provenance-auditor
-  note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
-    resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Checked 2026-12-25: the journal DOI resolves to the publisher''s PDF and has a Crossref record
+    (Opast Group LLC, online 2025-01-23); that record gives no relation to the OSF preprint. The ResearchGate number is taken
+    from the Research Hub registry (sources/research-hub/metadata.yaml:520); the ResearchGate page itself refuses automated
+    access (HTTP 403). Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the
+    copy is private (ADR-0009 D4, A14).'
 - id: pub-gms-gfs-whitepaper.p9khu-not-article-doi
   claim: The DOI of the GMS/GFS journal article is 10.17605/OSF.IO/P9KHU.
   status: refuted
@@ -36,7 +39,7 @@ facts:
   - sources/ecosystem-map/docs/RESEARCH_AND_IP.md:90
   - sources/research-hub/reports/gms-gfs-architectural-whitepaper/README.md:45-47
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
   say_en: 10.17605/OSF.IO/P9KHU is the DOI of an OSF registration (OSF and DataCite records, checked 2026-12-21); it is not
     a journal publication. The journal article has its own DOI, 10.33140/JIBF.03.01.03 (Crossref record).
@@ -44,8 +47,9 @@ facts:
     У журнальной статьи свой DOI — 10.33140/JIBF.03.01.03 (запись Crossref).
   supersedes: pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-12-21
   note: The claim now keeps the false wording itself, as status refuted requires; it stood in the ecosystem map until its
-    commit d22a2c86 (the map now gives the article DOI and calls P9KHU an OSF registration), and the Research Hub note says
-    the DOI was attached by mistake.
+    commit 85b970d of 2026-12-24 (the map now gives the article DOI and calls P9KHU an OSF registration), and the Research
+    Hub note says the DOI was attached by mistake.
+  verified_by: agent:relready-2026-12-25
 - id: pub-gms-gfs-whitepaper.published-2025-01
   claim: 'The GMS/GFS whitepaper appeared in Journal of Investment, Banking and Finance, DOI 10.33140/JIBF.03.01.03, January 2025.'
   status: stated
@@ -64,25 +68,30 @@ facts:
   supersedes: pub-gms-gfs-whitepaper.published-2025-01@2025-01
   origin: agent:2026-12-21
 - id: pub-gms-gfs-whitepaper.submit-accept-2024-12
-  claim: Whitepaper (Paper 1) submitted 2024-12-11, accepted 2025-01-13, published 2025-01.
+  claim: The GMS/GFS whitepaper was submitted 2024-12-11, accepted 2025-01-13, published 2025-01.
   status: stated
   provenance: {"author": "unknown", "publisher": "Opast Group LLC", "archive": "unknown"}
   source: https://doi.org/10.33140/JIBF.03.01.03
   also:
-  - sources/research-hub/metadata.yaml:518
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
+  - sources/research-hub/metadata.yaml:521
   as_of: '2026-11-20'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
   say_en: The GMS/GFS whitepaper was submitted on 11 December 2024 and accepted on 13 January 2025.
   say_ru: Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 января 2025.
-  supersedes: null
-  note: Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14).
+  supersedes: pub-gms-gfs-whitepaper.submit-accept-2024-12@2026-11-20
+  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
+    (ADR-0009 D4, A14). New version 2026-12-25: The label ''(Paper 1)'' was removed from the claim, as no cited public source
+    uses it (the hub card gives this paper registry row 3); pointer sources/research-hub/metadata.yaml:518 -> 521 (publication
+    month), and page 1 of the hub PDF added for the submission and acceptance dates.'
+  verified_by: agent:relready-2026-12-25
 - id: pub-gms-gfs-whitepaper.marketing-date-oct-2024
   claim: The marketing hub's credentials timeline, at its commit d22a2c86, dates the GMS/GFS whitepaper "Oct 2024"; the Research
-    Hub registry, which owns publication dates (ADR-0013), dates it 2025-01, and the DOI record gives submission 2024-12-11,
-    acceptance 2025-01-13. The timeline now lists "Oct 2024, Preprint · GMS/GFS" and "Jan 2025, Journal pub. · JIBF". The
-    memory follows the Research Hub and the DOI record for the article.
+    Hub registry, which owns publication dates (ADR-0013), dates it 2025-01, the DOI record gives publication on 2025-01-23,
+    and page 1 of the article gives submission 2024-12-11, acceptance 2025-01-13, publication 2025-01-23. The OSF preprint
+    that the registry row links (osf.io/yq5wt) was published on 2024-10-07. The timeline now lists "Oct 2024, Preprint · GMS/GFS"
+    and "Jan 2025, Journal pub. · JIBF". The memory follows the Research Hub and the DOI record for the article.
   status: stated
   provenance:
     author: unknown
@@ -93,14 +102,22 @@ facts:
   - sources/research-hub/metadata.yaml:521
   - https://doi.org/10.33140/JIBF.03.01.03
   - sources/ecosystem-map/README.md:475
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
+  - sources/research-hub/metadata.yaml:519
+  - https://osf.io/yq5wt
+  - sources/science-documents/tools/grounds.py:1102
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: The GMS/GFS whitepaper was published in January 2025 (submitted 11 December 2024). The marketing timeline now gives
-    October 2024 for a preprint only; neither the Research Hub nor the DOI record confirms that preprint date.
-  say_ru: Whitepaper GMS/GFS опубликован в январе 2025 года (подан 11 декабря 2024). В хронологии маркетингового хаба октябрь
-    2024 теперь указан только для препринта; ни Research Hub, ни запись DOI эту дату препринта не подтверждают.
-  supersedes: pub-gms-gfs-whitepaper.marketing-date-oct-2024@2026-12-21
+  say_en: 'The GMS/GFS whitepaper was published as a journal article on 23 January 2025 (submitted 11 December 2024). October
+    2024 is the date of its preprint: the OSF record gives 7 October 2024. Do not give October 2024 as the date of the journal
+    article.'
+  say_ru: 'Whitepaper GMS/GFS опубликован как журнальная статья 23 января 2025 года (подан 11 декабря 2024). Октябрь 2024
+    — это дата препринта: в записи OSF стоит 7 октября 2024 года. Не называйте октябрь 2024 датой журнальной статьи.'
+  supersedes: pub-gms-gfs-whitepaper.marketing-date-oct-2024@2026-12-24
   origin: agent:2026-12-21
   note: 'New version 2026-12-24: the timeline separates the preprint from the journal article; the old wording is cited at
-    the commit where it stands.'
+    the commit where it stands. New version 2026-12-25: Say_* no longer calls the October 2024 preprint date unconfirmed:
+    the OSF record linked in the Research Hub row gives 2024-10-07; submission and acceptance dates are attributed to page
+    1 of the article, not to the DOI record, which gives only the publication date 2025-01-23.'
+  verified_by: agent:relready-2026-12-25

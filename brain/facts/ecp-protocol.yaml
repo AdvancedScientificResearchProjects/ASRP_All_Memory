@@ -2,14 +2,23 @@ entity: ecp-protocol
 visibility: public
 facts:
 - id: ecp-protocol.definition
-  claim: 'ECP: perception-session protocol in the UAP repo (label ECP-2026-04-04); result 7 exact / 2 partial / 1 miss of
-    10 parameters, with no random baseline.'
+  claim: 'ECP (Extended Cognitive Perception): perception-session protocol in the UAP repo; ECP-2026-04-04 is the label of
+    its session, not of the protocol. The validation report of that session states 7 exact / 2 partial / 1 miss of 10 parameters,
+    with no random baseline; the report''s own table shows exact matches for 6 parameters, partial or indirect ones for 2,
+    one incorrect answer ("Stationary") and one parameter not detected.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
-  source: closed ASRP materials
+  source: sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:87
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-12-25'
   external: 'no'
   say_en: ECP is a perception protocol whose result has no random baseline.
   say_ru: 'Внутреннее: ECP — протокол восприятия, результат без случайного baseline.'
-  supersedes: null
+  supersedes: ecp-protocol.definition@2026-11-19
+  also:
+  - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:20
+  - sources/research-hub/studies/uap-reverse-engineering/analysis/ecp_validation_report.md:71
+  - sources/research-hub/studies/uap-reverse-engineering/guide/EXPERIMENT.md:45
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: ECP-2026-04-04 is the label of one session, not of the protocol; the summary 7 / 2 / 1 is
+    attributed to the report, whose own table gives 6 / 2 / 2; public sources replace the closed reference.'

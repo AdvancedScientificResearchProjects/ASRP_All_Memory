@@ -21,20 +21,22 @@ facts:
     archive: unknown
   source: sources/research-hub/reports/bci-systems-and-neural-interfaces-review/metadata.yaml:10
   as_of: 2025-10
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The BCI neural review is dated October 2025.
-  say_ru: Обзор по BCI датирован октябрём 2025 г.
+  say_en: The ASRP Research Hub record dates the BCI neural review October 2025.
+  say_ru: В записи исследовательского хаба ASRP обзор по BCI датирован октябрём 2025 г.
   supersedes: pub-bci-neural-review.dated-2025-10@2025-10
-  note: 'New version 2026-12-24: source moved to the public report record; the old reference named a file that no longer exists.'
-  verified_by: agent:fullcheck-2026-12-24
+  note: 'New version 2026-12-24: source moved to the public report record; the old reference named a file that no longer exists.
+    New version 2026-12-25: The date is attributed to the hub record in say_en and say_ru, as in the claim: the PDF text prints
+    no publication date, and its file metadata give 2025-01-13 as the creation date.'
+  verified_by: agent:relready-2026-12-25
 - id: pub-bci-neural-review.what-it-is
   claim: 'The document is a 184-page Russian-language slide report titled ''Technological review of BCI systems and neural
     interfaces'', issued under the ASRP name with three project leads on the title page. Its content is an overview: why neurointerfaces
     matter (including a short part on dreams, virtual reality and creativity, pp. 15-26), a market section (pp. 35-45), then
-    device-by-device cards of third-party consumer and research EEG products (among them Muse, NeuroPlay, an implant, OpenBCI,
-    Emotiv, Bitbrain) and, at the end, third-party patent descriptions (the last page describes an Apple earphone-electrode
-    patent application).'
+    device-by-device cards of third-party consumer and research products, mostly EEG (among them Muse, NeuroPlay, an implant,
+    OpenBCI, Emotiv, Bitbrain) and, on the last two pages, one third-party patent description (an Apple earphone-electrode
+    application, US 2023/0225659).'
   status: proven
   source: sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1
   also:
@@ -43,24 +45,32 @@ facts:
   - sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p46
   - sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p184
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: A 184-page ASRP overview, in Russian, of brain-computer interface devices made by other companies.
-  say_ru: Обзор ASRP на 184 страницах об устройствах «мозг-компьютер» других производителей.
-  supersedes: null
+  say_ru: Обзор ASRP на 184 страницах, на русском языке, об устройствах «мозг-компьютер» других производителей.
+  supersedes: pub-bci-neural-review.what-it-is@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: 2026-12-25: ''patent descriptions'' (plural) -> one, Apple, pp. 183-184; ''EEG products''
+    -> ''products, mostly EEG'' (the cards include the Oura ring and a PEMF pad); the language of the report added to say_ru,
+    as in say_en.'
 - id: pub-bci-neural-review.no-own-experiment
   claim: Page 2 says the report 'presents the results of research carried out by' ASRP and sets out 'the analysis of conducted
     experiments'. A keyword search of the full text finds no ASRP experiment, dataset, method section, conclusion or reference
-    list, and the name ASRP occurs only on page 2. The report is a compilation of public product and patent information.
+    list, and ASRP is named only on the title page (full name and asrp.tech) and on page 2. The report is a compilation of
+    public product and patent information.
   status: proven
   source: sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p2
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: The BCI review is a technology overview; it contains no ASRP experiment.
   say_ru: Обзор BCI — это технологический обзор; экспериментов ASRP в нём нет.
-  supersedes: null
+  supersedes: pub-bci-neural-review.no-own-experiment@2026-11-20
   origin: agent:2026-11-20
+  also:
+  - sources/research-hub/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf:p1
+  note: 'New version 2026-12-25: 2026-12-25: ''the name ASRP occurs only on page 2'' -> named on the title page (full name,
+    asrp.tech) and on page 2; title page added to also. The keyword search was repeated on the text layer with the same result.'

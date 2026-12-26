@@ -2,12 +2,22 @@ entity: vadim-chernobrov
 visibility: public
 facts:
 - id: vadim-chernobrov.ru-patent-2003110067
-  claim: Chernobrov RU patent application 2003110067 was discontinued (2005) and not granted; this is an archive statement.
+  claim: RU patent application 2003110067, which names A. V. Frolov and V. A. Chernobrov as inventors, was discontinued (2005)
+    and not granted; this is an archive statement.
   status: proven
   source: sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/README.md:224
   as_of: '2026-11-20'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: "According to the archive, proceedings on Chernobrov's RU application 2003110067 ended in 2005 without a grant."
-  say_ru: "По архиву, делопроизводство по заявке Черноброва RU 2003110067 прекращено в 2005 году, патент не выдан."
+  say_en: According to the archive, proceedings on RU application 2003110067, which names Frolov and Chernobrov as inventors,
+    ended in 2005 without a grant.
+  say_ru: По архиву, делопроизводство по заявке RU 2003110067, где изобретателями указаны Фролов и Чернобров, прекращено в
+    2005 году, патент не выдан.
   supersedes: vadim-chernobrov.ru-patent-2003110067@2026-11-20
+  also:
+  - sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/articles/articles_and_patent.md:345
+  - sources/research-hub/studies/uap-reverse-engineering/chernobrov-archive/analysis/articles/articles_and_patent.md:350
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The application is no longer called Chernobrov''s own: the archive names two inventors, Frolov
+    and Chernobrov (articles_and_patent.md:345, added); the line on the legal status (:350) is added. The status of the application
+    is not changed.'

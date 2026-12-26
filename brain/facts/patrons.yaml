@@ -11,34 +11,51 @@ facts:
   source: sources/ecosystem-map/docs/FUNDING.md:21
   also:
   - sources/ecosystem-map/docs/FUNDING.md:95
+  - sources/ecosystem-map/docs/FUNDING.md:37
   - closed ASRP materials
   as_of: '2026-12-21'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: ok
   amount_public: true
-  say_en: ASRP's site lists about $165k from 22 patrons as gifts; the figure is self-reported by the company.
-  say_ru: Около $165k от 22 патронов (пожертвования) - раскрыто основателем, независимо не подтверждено.
+  say_en: ASRP's public funding page gives patron gifts of about $165k from 22 named patrons (its itemised list adds up to
+    $164.1k). The figure is self-reported by the company and not independently verified.
+  say_ru: 'На открытой странице ASRP о финансировании указаны пожертвования патронов: около $165k от 22 названных по имени
+    патронов (сумма по списку — $164,1k). Это данные самой компании, независимо не проверенные.'
   ledger: C4
-  supersedes: patrons.c4-165k@2026-07-14
+  supersedes: patrons.c4-165k@2026-12-21
   origin: agent:2026-12-21
   note: 'self-description: owner 2026-11-20 - the figure is published on the company site (asrp.tech patrons page), may be
     said outside as the company''s own figure. Patron names stay out of memory (owner 2026-11-20). Source word ''confirmed''
     removed at 9d18e62. closed-sources key patrons.c4-165k carries the masked also-cites (FUNDING.md:93 there now reads ''7
-    streams'', not the patron sum -- re-check when re-masking).'
+    streams'', not the patron sum -- re-check when re-masking). New version 2026-12-25: Say_en and say_ru brought to the same
+    content in the source''s words (company''s funding page, self-reported, not verified; RU no longer names the founder as
+    the speaker); amount and status unchanged; reference FUNDING.md:37 added.'
+  verified_by: agent:relready-2026-12-25
 - id: patrons.table-sums-164k
-  claim: The public patron table on the ecosystem funding page re-adds to $164.1k over 22 named patrons; the "about $165k"
-    figure is that sum rounded.
+  claim: The public patron table on the ecosystem funding page re-adds to $164.1k over 22 named patrons; the page's evidence
+    list calls the "about $165k" figure this sum rounded, while its metrics table says it is that sum rounded or includes
+    gifts not itemised, to be confirmed by the owner.
   status: proven
   source: sources/ecosystem-map/docs/FUNDING.md:95
   as_of: '2026-11-17'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: ok
-  say_en: The patron figure is the sum of the public list on the company site.
-  say_ru: Цифра по патронам - сумма публичного списка.
-  supersedes: null
+  say_en: The amounts ASRP itself lists publicly for 22 named patrons add up to $164.1k (added up on 17 November 2026; self-reported
+    by ASRP, payments not verified).
+  say_ru: Суммы, которые сама ASRP публично указывает для 22 названных патронов, складываются в 164,1 тыс. долларов США (подсчёт
+    на 17 ноября 2026 года; данные самой ASRP, платежи не проверены).
+  supersedes: patrons.table-sums-164k@2026-11-17
   origin: fill:G1
-  verified_by: provenance-auditor
+  verified_by: agent:relready-2026-12-25
   amount_public: true
+  also:
+  - sources/ecosystem-map/docs/FUNDING.md:37
+  - https://asrp.tech/en/patrons
+  note: 'New version 2026-12-25: The claim no longer gives "about $165k is that sum rounded" as settled: FUNDING.md:95 says
+    so, but FUNDING.md:37 leaves open whether gifts not itemised are included, which is a question for the owner and is left
+    out of the quotable lines. The quotable lines now give the sum, the 22 patrons, the date of the count and the condition
+    that the amounts are self-reported and payments not verified (FUNDING.md:37, :96); the sum and the count were re-added
+    from the live list on 2026-12-25 and hold.'
 - id: patrons.payments-not-documented
   claim: 'The page evidence table marks "patrons actually paid these amounts" as STATED: no payment records in the repository,
     and the Russian text says "accumulated" not "confirmed".'

@@ -41,23 +41,33 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media-you-have-match-interview-2024.outside-voice-limits
-  claim: 'Asked whether recorded rhythms could be stored and matched automatically across employers, Bernadotte answers with
-    limits: labelled data under identical conditions are needed; a repeated test "can be learned" so "a moment of cheating
-    arises"; "to create verifiable and falsifiable information about a person, the most complete labeling is necessary, including
-    external conditions"; "Automation is possible, but it still falls into the category of expert opinions."'
+  claim: 'Asked by Denis Banchenko whether brain rhythms of job candidates recorded during a team game could be stored and
+    matched automatically with teams of other employers, Alexandra Bernadotte answers that it is possible, with limits: labelled
+    data are needed, and "the more precise and identical the conditions, the better the result"; the test becomes one "that
+    can be learned", so "a moment of cheating arises"; "to create verifiable and falsifiable information about a person, the
+    most complete labeling is necessary, including external conditions"; "Automation is possible, but it still falls into
+    the category of expert opinions."'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
-  source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:63-79
+  source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:47-79
   as_of: '2024-10-06'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: The outside neurotechnology founder told ASRP.media that a database of brain-state signatures would need fully labelled,
-    repeatable data and could be gamed by learning.
-  say_ru: Сторонняя основательница нейротехнологической компании сказала ASRP.media, что база «подписей» состояний мозга потребует
-    полностью размеченных воспроизводимых данных и её можно обмануть обучением.
-  supersedes: null
+  say_en: Asked whether job candidates' recorded brain rhythms could be stored and matched to teams automatically, Alexandra
+    Bernadotte told ASRP.media (interview published 6 October 2024) that it is possible, but needs data labelled as completely
+    as possible, including external conditions, and that candidates could learn the "correct" reactions.
+  say_ru: На вопрос, можно ли хранить записанные ритмы мозга соискателей и автоматически подбирать по ним команду, Александра
+    Бернадотт ответила ASRP.media (интервью опубликовано 6 октября 2024 года), что это возможно, но нужна максимально полная
+    разметка данных, включая внешние условия, и что кандидаты могут научиться «правильным» реакциям.
+  supersedes: asrp-media-you-have-match-interview-2024.outside-voice-limits@2024-10-06
   origin: agent:2026-11-20
+  also:
+  - sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  note: 'New version 2026-12-25: The statement that identical conditions are required was corrected to the speaker''s own
+    words (the more precise and identical the conditions, the better the result), and her answer that such matching is possible
+    was added. The quotable lines now give the speaker''s name and the question instead of a description of her role, and
+    no longer use "signatures" and "repeatable", which her answer to this question does not contain.'
 - id: asrp-media-you-have-match-interview-2024.science-repeatable-quote
   claim: 'Bernadotte: "Science does not define the nature of the experiment; it merely asserts that the experiment must be
     repeatable with proper description"; and on sharing: "no matter how beautiful the sunset is, you still want to share that
@@ -115,8 +125,8 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/you-have-match/content.en.md:121-127
   as_of: '2024-10-06'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: ASRP materials state this; it is not supported by clinical evidence and is not medical advice. Risky health wording
     about depression and neurodegeneration belongs to the outside company and the conversation; never repeat.
@@ -124,6 +134,10 @@ facts:
     о депрессии и нейродегенерации принадлежат сторонней компании и беседе; не повторять.
   supersedes: null
   origin: agent:2026-11-20
+  also:
+  - sources/knowledge/media-documents/documents/you-have-match/content.en.md:35
+  note: 'New version 2026-12-25: Pointer added: the tooltip "halt or reverse neurodegeneration" is at content.en.md:35, outside
+    the cited range 121-127; the text is unchanged.'
 - id: asrp-media-you-have-match-interview-2024.rng-ions
   claim: The piece says that "at the conference with" the Institute of Noetic Sciences researchers discussed influencing random
     number generators, and Banchenko asks whether such a state can be fixed and transferred; the tooltip describes the institute

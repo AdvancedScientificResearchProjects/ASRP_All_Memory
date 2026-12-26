@@ -9,13 +9,15 @@ facts:
   also:
   - closed ASRP materials
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: Babcock et al. 2024, J. Phys. Chem. B 128:4035.'
-  say_ru: 'Внешняя работа: Babcock и др., 2024, J. Phys. Chem. B.'
-  supersedes: null
+  say_ru: 'Внешняя работа: Babcock и др., 2024, J. Phys. Chem. B 128:4035.'
+  supersedes: ref-babcock-2024-superradiance.record@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The volume and first page (128:4035) were added to the Russian line, as in the English one;
+    checked against Crossref and PubMed.'
 - id: ref-babcock-2024-superradiance.finding
   claim: The abstract reports a theoretical prediction of strongly superradiant states in organised networks of more than
     10^5 tryptophan dipoles in microtubule architectures, with an enhancement of fluorescence quantum yield "confirmed by
@@ -25,15 +27,19 @@ facts:
   also:
   - https://pubmed.ncbi.nlm.nih.gov/38641327/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: A 2024 experiment found a collective quantum optical effect in protein networks at body-like temperatures (Babcock
-    et al.); it shows such effects can survive in warm biology, and nothing about minds or crystals.
-  say_ru: Эксперимент 2024 года обнаружил коллективный квантово-оптический эффект в белковых сетях при обычных температурах
-    (Babcock и др.); это не говорит ничего о сознании или кристаллах.
-  supersedes: null
+  say_en: A 2024 paper (Babcock et al.) predicts a collective quantum optical effect, superradiance, in large networks of
+    the amino acid tryptophan in microtubules, and reports laboratory fluorescence measurements on tubulin structures at thermal
+    equilibrium that agree with the prediction. Its abstract says nothing about consciousness or crystals.
+  say_ru: Статья 2024 года (Babcock и др.) предсказывает коллективный квантово-оптический эффект, сверхизлучение, в больших
+    сетях аминокислоты триптофана в микротрубочках и сообщает о лабораторных измерениях флуоресценции структур из тубулина
+    при тепловом равновесии, которые согласуются с предсказанием. В аннотации ничего не говорится о сознании и кристаллах.
+  supersedes: ref-babcock-2024-superradiance.finding@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Say_en and say_ru rewritten: a theoretical prediction supported by fluorescence measurements,
+    not an experiment at "body-like temperatures"; the conclusion about warm biology removed; EN and RU now match.'
 - id: ref-babcock-2024-superradiance.reading
   claim: The paper concerns collective optical (superradiant) states of tryptophan networks in protein architectures, not
     mass superposition or gravity-related collapse; it is evidence about optics, not about consciousness.

@@ -16,8 +16,9 @@ facts:
   origin: agent:2026-12-24
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: global-forecasting-system.k-only-test-null
-  claim: The forecasting paper presents two regressions and a ten-row table. The first regression’s sample size is unspecified.
-    Its reported predictor p-values do not reach the 5% significance threshold.
+  claim: The forecasting paper presents two regressions and a ten-row table captioned 'Data to build a regression model',
+    printed directly before the coefficient table of the first regression. The paper does not state the number of observations
+    for either regression. The first regression's reported predictor p-values do not reach the 5% significance threshold.
   status: stated
   provenance:
     author: unknown
@@ -26,16 +27,24 @@ facts:
   source: https://doi.org/10.33425/2690-8077.1119
   also:
   - sources/research-hub/metadata.yaml:553
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p10
   as_of: '2026-12-07'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: The paper reports two regressions and a ten-row table. It does not give the sample size for the first regression.
-    None of its reported predictor p-values reaches the 5% threshold. These results do not establish predictive ability.
-  say_ru: В статье приведены две регрессии и таблица из десяти строк. Размер выборки первой регрессии не указан. Для её предикторов
-    ни одно приведённое p-значение не достигает порога значимости 5%. Прогностическая способность не установлена.
+  say_en: The paper reports two regressions and a ten-row table captioned as data for a regression model. It does not state
+    the number of observations for either regression. None of the first regression's reported predictor p-values reaches the
+    5% threshold. These results do not establish predictive ability.
+  say_ru: В статье приведены две регрессии и таблица из десяти строк, подписанная как данные для построения регрессионной
+    модели. Число наблюдений ни для одной из регрессий прямо не указано. Для предикторов первой регрессии ни одно приведённое
+    p-значение не достигает порога значимости 5%. Прогностическая способность этими результатами не установлена.
   note: 'Global id global-forecasting-system:(closed ASRP materials); supports: global-forecasting-system:(closed ASRP materials)
     Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009
     D4, A14). New version 2026-12-21 (round 3 verify): say_en/say_ru state the verdict instead of the "Critical premise" template.
-    pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
+    pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553 New version 2026-12-25: "The first
+    regression''s sample size is unspecified" hid that the ten-row table is captioned as regression data; now the caption
+    is given and the missing count is stated for both regressions; hub copy of the article added (pp. 6, 10), because the
+    DOI page does not open.'
   supersedes: global-forecasting-system.k-only-test-null@2026-12-07
   origin: corner:global-forecasting-system:p-only-test-null
+  verified_by: agent:relready-2026-12-25

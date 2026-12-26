@@ -18,7 +18,7 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: owner:2026-12-21
   as_of: '2026-12-21'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
   say_en: Denis Banchenko is the Founder & CEO of ASRP.
   say_ru: Денис Банченко — основатель и генеральный директор (CEO) ASRP.
@@ -26,8 +26,11 @@ facts:
   origin: owner:2026-12-21
   also:
   - sources/ecosystem-map/docs/TEAM.md:31
+  - sources/ecosystem-map/docs/TEAM.md:25
   note: 'New version: owner ruling 2026-12-21 fixes the title as "Founder & CEO" (old: founder and CEO per the team table
-    and registry; one study metadata file differs).'
+    and registry; one study metadata file differs). New version 2026-12-25: Reference added for the Valeria Ovseannicova part
+    of the claim (TEAM.md:25, Founder, CBE); the cited line 31 carries only Denis Banchenko. Text unchanged.'
+  verified_by: agent:relready-2026-12-25
 - id: denis-banchenko.school-author-2020
   claim: 'In 2020 Banchenko wrote about running an online course "The Art of Dreaming - The First Gates" and a course "Artifacts
     | Amulets": the article gives schedules, links to Medium fragments of both courses, and a Facebook event for the artifacts
@@ -55,16 +58,22 @@ facts:
   claim: Banchenko is named as the author of the 'How I found my way home' series (June 2021).
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
-  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:70
+  source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:72
   also:
-  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:62
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md:64
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-one/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/metadata.yaml:8
   as_of: '2021-06-08'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Banchenko wrote the 2021 series 'How I found my way home'.
-  say_ru: Банченко — автор серии 2021 года «Как я нашёл дорогу домой».
-  supersedes: null
+  say_en: Photo captions in the June 2021 article series 'How I found my way home' name Denis Banchenko as the author.
+  say_ru: В подписях к фото в серии статей «Как я нашёл дорогу домой» (июнь 2021 года) автором назван Денис Банченко.
+  supersedes: denis-banchenko.wrote-way-home-series@2021-06-08
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Pointers moved from image links to the captions that name the author (part two :70 → :72,
+    part nine :62 → :64); the first and last publication dates are cited for "June 2021"; the say lines now state what the
+    captions say, as the claim does, instead of plain authorship.'
 - id: denis-banchenko.byline-lord
   claim: 'In the series the author''s name appears with the title ''Lord'' (as ''Lord Denis Banchenko'' / #LordDenisBanchenko).'
   status: stated
@@ -74,85 +83,119 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:87
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:80
   as_of: '2021-06-08'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: In the 2021 series his name appears with the title 'Lord' in photo credits and hashtags.
-  say_ru: «В серии 2021 года его имя с титулом Lord стоит в подписях к фото и хэштегах.»
-  supersedes: null
+  say_en: In the 2021 series 'How I found my way home' Denis Banchenko's name appears with the title 'Lord' in photo credits
+    and hashtags.
+  say_ru: В серии 2021 года «Как я нашёл дорогу домой» имя Дениса Банченко стоит с титулом «Лорд» (Lord) в подписях к фото
+    и хэштегах.
+  supersedes: denis-banchenko.byline-lord@2021-06-08
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Quotation marks around the whole Russian line removed: it is not a quotation from the source;
+    both lines now name the person and the series, because "his name" was unclear on its own.'
 - id: denis-banchenko.childhood-jambyl
-  claim: The author says his childhood events took place in the city of Jambyl (now Taraz), Kazakh SSR.
+  claim: The author (Denis Banchenko) says his childhood events took place in the city of Jambyl (now Taraz), Kazakh SSR.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:5
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:72
   as_of: '2021-06-18'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: By his own account, the events of his childhood took place in Jambyl (now Taraz), Kazakhstan.
-  say_ru: По его словам, события его детства происходили в городе Джамбул (ныне Тараз), Казахстан.
-  supersedes: null
+  say_en: In his 2021 series 'How I found my way home' Denis Banchenko says that the events of his childhood took place in
+    Jambyl, Kazakh SSR (now Taraz, Kazakhstan).
+  say_ru: В серии 2021 года «Как я нашёл дорогу домой» Денис Банченко пишет, что события его детства происходили в городе
+    Джамбул Казахской ССР (ныне Тараз, Казахстан).
+  supersedes: denis-banchenko.childhood-jambyl@2021-06-18
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The quoted lines said "the author" or "he" without a name and were unclear on their own;
+    Denis Banchenko and the series are now named, with the caption that names the author (part two, line 72) added as a reference.
+    The content is unchanged.'
 - id: denis-banchenko.childhood-reading
-  claim: The author says he read Soviet popular-science magazines as a child and was fascinated by brochures of the Znanie
-    publishing house, the first being on the destroyer 'Eldridge' in the 'Question Mark' series.
+  claim: The author (Denis Banchenko) says he read Soviet popular-science magazines as a child and was fascinated by brochures
+    of the Znanie publishing house, the first being on the destroyer 'Eldridge' in the 'Question Mark' series.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-ten-part-ii/content.en.md:15
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:5
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:72
   as_of: '2021-06-30'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: As a child he read Soviet popular-science magazines and Znanie brochures.
-  say_ru: В детстве он читал советские научно-популярные журналы и брошюры издательства «Знание».
-  supersedes: null
+  say_en: In his 2021 series 'How I found my way home' Denis Banchenko says that as a child he read Soviet popular-science
+    magazines and Znanie brochures.
+  say_ru: В серии 2021 года «Как я нашёл дорогу домой» Денис Банченко пишет, что в детстве читал советские научно-популярные
+    журналы и брошюры издательства «Знание».
+  supersedes: denis-banchenko.childhood-reading@2021-06-30
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The quoted lines said "he" without a name and stated the author''s own account as a plain
+    fact; they now name Denis Banchenko and attribute the statement to him, with the caption that names the author (part two,
+    line 72) added as a reference. The content is unchanged.'
 - id: denis-banchenko.wildlife-years
-  claim: The author says he later lived for about seven years close to wild nature, keeping his own owl, falcon and hawk.
+  claim: The author (Denis Banchenko) says he later lived for about seven years close to wild nature, keeping his own owl,
+    falcon and hawk.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:33
   as_of: '2021-06-18'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: He says he spent about seven years close to wild nature and kept birds of prey.
-  say_ru: Он говорит, что около семи лет жил близко к дикой природе и держал хищных птиц.
-  supersedes: null
+  say_en: In his 2021 series 'How I found my way home' Denis Banchenko says he spent about seven years close to wild nature
+    and kept birds of prey.
+  say_ru: В серии 2021 года «Как я нашёл дорогу домой» Денис Банченко пишет, что около семи лет жил близко к дикой природе
+    и держал хищных птиц.
+  supersedes: denis-banchenko.wildlife-years@2021-06-18
   origin: agent:bio-2026-11-20
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:72
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The quoted lines said "the author" or "he" without a name and were unclear on their own;
+    Denis Banchenko and the series are now named, with the caption that names the author (part two, line 72) added as a reference.
+    The content is unchanged.'
 - id: denis-banchenko.1996-energy-program
-  claim: The author says that in 1996 he was among students of an experimental Kazakhstan specialty 'Non-Traditional and Renewable
-    Energy Sources'.
+  claim: The author (Denis Banchenko) says that in 1996 he was among students of an experimental Kazakhstan specialty 'Non-Traditional
+    and Renewable Energy Sources'.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:29
   as_of: '1996'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
-  say_en: According to the author, in 1996 he studied in an experimental programme on non-traditional and renewable energy
+  say_en: According to Denis Banchenko, in 1996 he studied in an experimental programme on non-traditional and renewable energy
     in Kazakhstan.
-  say_ru: По словам автора, в 1996 году он учился на экспериментальной специальности по нетрадиционным и возобновляемым источникам
-    энергии в Казахстане.
-  supersedes: denis-banchenko.1996-energy-program@2026-11-20
+  say_ru: По словам Дениса Банченко, в 1996 году он учился на экспериментальной специальности по нетрадиционным и возобновляемым
+    источникам энергии в Казахстане.
+  supersedes: denis-banchenko.1996-energy-program@1996
   origin: agent:bio-2026-11-20
-  note: 'New version 2026-12-21 (round 4 not_supported recheck): say now carries the attribution ''according to the author'';
-    the full line 29 at 8c9d2df confirms the 1996 specialty.'
+  note: 'New version 2026-12-25: The statement is the author''s own account in part eight of the series (line 29); the say
+    lines attribute it to Denis Banchenko by name, and the photo caption at line 78 names him as the author.'
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:78
+  verified_by: agent:relready-2026-12-25
 - id: denis-banchenko.kozyrev-introduction
-  claim: The author says an acquaintance introduced him to Nikolai Kozyrev's works on the nature of time.
+  claim: The author (Denis Banchenko) says an acquaintance introduced him to Nikolai Kozyrev's works on the nature of time.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:29
   as_of: '2021-06-22'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
-  say_en: According to the author, he learned of Kozyrev's work on the nature of time from an acquaintance.
-  say_ru: По словам автора, о работах Козырева о природе времени он узнал от знакомого.
-  supersedes: denis-banchenko.kozyrev-introduction@2026-11-20
+  say_en: According to Denis Banchenko, he learned of Nikolai Kozyrev's work on the nature of time from an acquaintance.
+  say_ru: По словам Дениса Банченко, о работах Николая Козырева о природе времени он узнал от знакомого.
+  supersedes: denis-banchenko.kozyrev-introduction@2021-06-22
   origin: agent:bio-2026-11-20
-  note: 'New version 2026-12-21 (round 4 not_supported recheck): say now carries the attribution ''according to the author'';
-    the episode is in the full line 29 at 8c9d2df, beyond the earlier excerpt.'
+  note: 'New version 2026-12-25: The episode is the author''s own account in part eight of the series (line 29); the say lines
+    attribute it to Denis Banchenko by name, and the photo caption at line 78 names him as the author.'
+  also:
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md:78
+  verified_by: agent:relready-2026-12-25
 - id: denis-banchenko.podcast-higher-civilizations
   claim: The series embeds, in parts six and seven, a two-part podcast ('Podcast Lord Denis Banchenko') interview with a psychologist
     about higher and extraterrestrial civilizations.
@@ -161,25 +204,43 @@ facts:
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:87
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:66
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.ru.md:89
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.ru.md:66
   as_of: '2021-06-21'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The series includes a two-part podcast about higher civilizations.
-  say_ru: В серию встроен двухчастный подкаст о высших цивилизациях.
-  supersedes: null
+  say_en: 'Parts six and seven of the June 2021 series ''How I found my way home'' embed a two-part podcast by Denis Banchenko:
+    an interview with a psychologist on the subject of higher and extraterrestrial civilizations.'
+  say_ru: В шестую и седьмую части серии «Как я нашёл дорогу домой» (июнь 2021 года) встроен двухчастный подкаст Дениса Банченко
+    — интервью с психологом на тему высших и внеземных цивилизаций.
+  supersedes: denis-banchenko.podcast-higher-civilizations@2021-06-21
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The quoted lines said "the series" without its title and called the podcast one "about higher
+    civilizations"; they now name the series and say that it is an interview on that subject. The player links, which only
+    the Russian files keep, are added as references for "embeds".'
 - id: denis-banchenko.long-term-uap-interest
-  claim: The author says that after the childhood event he 'immersed himself in the topic completely', and that years later
-    he studied the Arecibo-reply issue 'as part of a serious scientific study'.
+  claim: The author (Denis Banchenko) writes that later, after an event in his childhood, he 'would immerse myself in this
+    topic completely' (the topic of UFOs), and in another part that he 'delved into' the issue of the reply to the Arecibo
+    message 'as part of a serious scientific study'.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md:9
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-three/content.en.md:5
+  - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-two/content.en.md:72
   as_of: '2021-06-18'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: He describes a decades-long personal interest in UAP.
-  say_ru: Он описывает многолетний личный интерес к НЛО/НЯВ.
-  supersedes: null
+  say_en: In his 2021 series 'How I found my way home' Denis Banchenko writes that some time after an event in his childhood
+    he immersed himself completely in the topic of UFOs, and that he studied the reported 'reply' to the Arecibo message as
+    part of what he calls a serious scientific study.
+  say_ru: В серии 2021 года «Как я нашёл дорогу домой» Денис Банченко пишет, что спустя какое-то время после случая в детстве
+    полностью погрузился в тему НЛО, а предполагаемый «ответ» на послание Аресибо изучал в рамках, по его словам, серьёзного
+    научного исследования.
+  supersedes: denis-banchenko.long-term-uap-interest@2021-06-18
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Old say_en "decades-long personal interest" and say_ru «многолетний» are not in the source,
+    which gives no duration of the interest; the words in quotation marks now follow the source; "years later" is no longer
+    tied to the childhood event, because part three says "a few years later" without that link; the author is named.'

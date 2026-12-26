@@ -23,30 +23,47 @@ facts:
   status: proven
   source: closed ASRP materials
   also:
-  - closed ASRP materials
   - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/the-relationship-between-crystalline-structures-and-biological-systems-the-ovsyannikova-banchenko-hypothesis-p-2/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:133
+  - sources/knowledge/arcanum12th-documents/guide/CATALOG.md:87
+  - sources/knowledge/arcanum12th-documents/guide/CATALOG.md:94
   as_of: '2025-09-29'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The DAAT crystal study rests on a 2025 course article and a 2026 hypothesis text.
-  say_ru: Исследование кристалла DAAT опирается на статью курса 2025 года и текст-гипотезу 2026 года.
+  say_en: The DAAT crystal study lists among its ASRP articles a course article on crystals and chakras (29 September 2025)
+    and a two-part hypothesis text (11 January 2026); the ASRP text catalogue describes both as hypothesis essays without
+    data.
+  say_ru: Исследование кристалла DAAT указывает среди своих статей ASRP статью курса о кристаллах и чакрах (29 сентября 2025
+    года) и текст-гипотезу в двух частях (11 января 2026 года); каталог текстов ASRP относит их к эссе с гипотезами, без данных.
   supersedes: hyperbolic-daat-crystal.first-appearance-crystal-chakras@2025-09-29
   origin: sleep:B1
-  note: 'New version 2026-12-24: pointer metadata.yaml:13 -> :8.'
-  verified_by: agent:fullcheck-2026-12-24
+  note: 'New version 2026-12-24: pointer metadata.yaml:13 -> :8. New version 2026-12-25: Quotes: "rests on" -> "lists among
+    its ASRP articles", with exact dates; public records added for the 2026-01-11 parts and for the 2020-10-09 text that names
+    Daat.'
+  verified_by: agent:relready-2026-12-25
 - id: hyperbolic-daat-crystal.current-status
-  claim: 'No documented state: the site labels the study Active, while the Research Hub records only its title and family,
-    an unpublished repository and no results claimed.'
+  claim: 'Two public pages do not show the stage of the Hyperbolic Field DAAT Crystal Study: the ASRP site''s research list
+    labels it Active, while its Research Hub page gives the status "Not yet published", says the hub records only its title
+    and place in the family because the repository is not published, and claims no results.'
   status: open
   source: sources/research-hub/docs/studies/hyperbolic-daat-crystal.md:34
   also:
   - https://asrp.tech/en/researches
+  - sources/research-hub/docs/studies/hyperbolic-daat-crystal.md:26
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: 'No documented state: the site labels the study Active, while the Research Hub records only its title and family,
-    an unpublished repository and no results claimed.'
-  say_ru: 'Состояние не задокументировано: сайт ставит исследованию метку Active, а Research Hub записывает только название
-    и семейство, неопубликованный репозиторий и отсутствие заявленных результатов.'
-  supersedes: null
+  say_en: As of 24 December 2026 the ASRP site labels the Hyperbolic Field DAAT Crystal Study Active, while the ASRP Research
+    Hub lists it as not yet published, records only its title and family and claims no results. These two pages do not show
+    what stage the study has reached.
+  say_ru: По состоянию на 24 декабря 2026 года сайт ASRP ставит исследованию кристалла DAAT (Hyperbolic Field DAAT Crystal
+    Study) метку Active, а Research Hub ASRP указывает, что оно ещё не опубликовано, записывает только название и семейство
+    и не заявляет результатов. На какой стадии исследование, эти две страницы не показывают.
+  supersedes: hyperbolic-daat-crystal.current-status@2026-12-24
   origin: agent:2026-12-24
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: "No documented state" -> "two public pages do not show the stage": the negative holds only
+    for the pages cited; the hub status "Not yet published" (line 26) added; the quotes now name the study and the date.'

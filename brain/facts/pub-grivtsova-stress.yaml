@@ -12,18 +12,22 @@ facts:
   - https://api.osf.io/v2/registrations/jgubd/
   - https://api.datacite.org/dois/10.17605/osf.io/jgubd
   - sources/research-hub/metadata.yaml:531
+  - sources/research-hub/metadata.yaml:533
   as_of: '2026-07-14'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
   say_en: Grivtsova stress diagnostics journal DOI 10.58372/2835-6276.1206. OSF registration DOI 10.17605/OSF.IO/JGUBD.
   say_ru: Диагностика стресса по Гривцовой. DOI журнальной статьи — 10.58372/2835-6276.1206. DOI регистрации OSF — 10.17605/OSF.IO/JGUBD.
   supersedes: pub-grivtsova-stress.doi@2026-07-14
   origin: agent:2026-12-21
-  note: DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
-    resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). Secondary DOI pointer corrected from line 519 to 531 at hub pin 353b63e. The author field follows the five-author byline on PDF page 1.
-    The suggested citation lists only the first author. The Research Hub summary at
-    docs/publications/grivtsova-stress-diagnostics.md:22 (353b63e) lists only authors two through five.
+  note: 'New version 2026-12-25: Checked 2026-12-25: the journal DOI resolves to the article page of AJMCRR and has a Crossref
+    record; the OSF registration is public and its DOI is findable in DataCite. The ResearchGate number is taken from the
+    Research Hub registry (sources/research-hub/metadata.yaml:533). Re-sourced 2026-12-19 to the public record (DOI / hub
+    registry); the study repository that held the copy is private (ADR-0009 D4, A14). Secondary DOI pointer corrected from
+    line 519 to 531 at hub pin 353b63e. The author field follows the five-author byline on PDF page 1. The suggested citation
+    lists only the first author. The Research Hub summary at docs/publications/grivtsova-stress-diagnostics.md:22 (353b63e)
+    lists only authors two through five.'
+  verified_by: agent:relready-2026-12-25
 - id: pub-grivtsova-stress.osf-trbq5-dead
   claim: 'The DOI of the OSF preprint of the Grivtsova paper is 10.31219/osf.io/trbq5, without a version number.'
   status: refuted
@@ -51,65 +55,100 @@ facts:
   source: https://doi.org/10.58372/2835-6276.1206
   also:
   - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/metadata.yaml:35
   as_of: '2024'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
   say_en: The Grivtsova stress-diagnostics article was published in 2024 (DOI 10.58372/2835-6276.1206).
   say_ru: Статья о диагностике стресса (Гривцова) опубликована в 2024 г. (DOI 10.58372/2835-6276.1206).
   supersedes: pub-grivtsova-stress.published-2024@2024
   origin: agent:2026-12-21
-  note: The author field follows the five-author byline on PDF page 1.
-    The suggested citation lists only the first author. The Research Hub summary at
-    docs/publications/grivtsova-stress-diagnostics.md:22 (353b63e) lists only authors two through five.
+  note: 'The author field follows the five-author byline on PDF page 1. The suggested citation lists only the first author.
+    The Research Hub summary at docs/publications/grivtsova-stress-diagnostics.md:22 (353b63e) lists only authors two through
+    five. New version 2026-12-25: Pointer added 2026-12-25: ''Publication #4'' is the row number in the Research Hub card
+    (sources/research-hub/reports/grivtsova-stress-diagnostics/metadata.yaml:35) and was in neither cited reference; the text
+    is unchanged.'
+  verified_by: agent:relready-2026-12-25
 - id: pub-grivtsova-stress.no-group-statistics
-  claim: The paper prints no group statistics. Figure 7 shows alpha-range values for 'some participants', chosen 'due to the
-    availability of clear data'; 'not all participants returned to the lab and provided reports ... in the final phase'; an
-    average blood-pressure drop 'of 10 units' is given 'without displaying tables and graphs'. The conclusion nevertheless
-    says 'The proposed hypotheses have been confirmed', adding that a larger group and 'rigorous laboratory studies' are needed.
+  claim: 'The paper reports no statistical tests, p-values, confidence intervals or measures of spread for its results, and
+    gives no group sizes (25 people in all). It does chart values for seven groups named by health condition: Figure 5 shows
+    the percentage of notes in participants'' diaries on improved sleep quality, reduced anxiety and improved memory; Figure
+    8 shows ''brainwave oscillation frequency'', without a unit, at the beginning, a month later and at the end. Figure 7
+    shows alpha-range values for ''some participants'', chosen ''due to the availability of clear data and a significant deviation
+    from the “golden ratio”''; ''not all participants returned to the lab and provided reports on their work in the final
+    phase''; an average blood-pressure drop ''of 10 units'' in patients with arterial hypertension is given ''without displaying
+    tables and graphs''. The conclusion nevertheless says ''The proposed hypotheses have been confirmed'', adding that a larger
+    group and ''rigorous laboratory studies'' are needed.'
   status: proven
   source: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p10
   also:
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p6
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p9
   - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p13
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
-  say_en: The paper reports selected individual EEG readings and no statistics; it does not establish that the method works.
-  say_ru: В статье приведены отдельные индивидуальные показатели ЭЭГ без статистики; эффективность метода она не устанавливает.
-  supersedes: null
+  say_en: The paper charts EEG readings of selected participants and values by group of participants, without statistical
+    tests or group sizes; it does not establish that the method works.
+  say_ru: В статье на графиках приведены показатели ЭЭГ отдельных участников и значения по группам участников, без статистических
+    проверок и без численности групп; эффективность метода она не устанавливает.
+  supersedes: pub-grivtsova-stress.no-group-statistics@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: "Prints no group statistics" and "selected individual EEG readings" were wrong: Figures 5
+    and 8 (seen on the page images, absent from the text layer) chart values for seven groups of participants; what the paper
+    lacks is statistical tests, measures of spread and group sizes.'
 - id: pub-grivtsova-stress.state-transfer-not-tested
-  claim: The title and conclusions present EEG-derived audio as 'a means of transferring transcendental states of consciousness'
-    from one person to another within the 'Banchenko-Technology Set' (Figure 2). The study itself plays each person their
-    own EEG-derived track; no donor-to-recipient transfer is tested or measured. The paper also says stress correction prepares
-    a person to take part 'as a biological element of the GFS (biological multifunctional sensor)'.
+  claim: The title presents the stress-management methodology as 'a means of transferring transcendental states of consciousness
+    within the “Bancheko-Technology Set”' (spelling as printed). The conclusions name EEG-based audio recordings, with EEG
+    analysis of 'the donor and recipient', as a method for transferring transcendental states from one biological entity to
+    another, including from one person to another; Figure 2 illustrates such a transfer. In the study itself the patients'
+    EEG data are converted into an audio file that is given to the patient to listen to; the paper reports no test or measurement
+    of a donor-to-recipient transfer. The paper also says that stress correction ultimately leads to mastering states 'necessary
+    for participation as a biological element of the GFS (biological multifunctional sensor) system'.
   status: proven
   source: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p12
   also:
   - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p3
   - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p5
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p8
+  - sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p13
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: The paper proposes, but does not test, the idea of passing a mental state from one person to another through sound.
   say_ru: Статья предлагает, но не проверяет идею передачи состояния от одного человека другому через звук.
-  supersedes: null
+  supersedes: pub-grivtsova-stress.state-transfer-not-tested@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The title calls the methodology, not the audio, the means of transfer, and prints ''Bancheko-Technology
+    Set'' (it was quoted as ''Banchenko-Technology Set''); audio recordings are named as the transfer method in the conclusions,
+    not in the title. Pages 3, 8 and 13 added to pages 1, 5 and 12.'
 - id: pub-grivtsova-stress.dates-and-pages
-  claim: 'American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 2024, volume 3, issue 9: received
-    15 Aug 2024, accepted 25 Aug 2024, published 5 Sep 2024 (ten days from receipt to acceptance). The citation line gives
-    pages 1-11; the PDF has 15 pages. Five authors.'
+  claim: 'American Journal of Medical and Clinical Research & Reviews (ISSN 2835-6276), 2024, volume 3, issue 9. The PDF prints:
+    received 15 Aug 2024, accepted 25 Aug 2024 (ten days from receipt to acceptance), published 5 Sep 2024; the publisher''s
+    article page gives 26 Aug 2024 as the publication date (checked 2026-12-25). The citation line in the PDF gives pages
+    1-11, while the PDF has 15 pages and the publisher''s page and Crossref give 1-15. The PDF names five authors.'
   status: proven
   source: sources/research-hub/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf:p1
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: Published 5 September 2024 in the American Journal of Medical and Clinical Research & Reviews, vol. 3, issue 9.
-  say_ru: Опубликовано 5 сентября 2024 года в American Journal of Medical and Clinical Research & Reviews, т. 3, вып. 9.
-  supersedes: null
+  say_en: The paper on Grivtsova's method for diagnosing and managing stress was published in 2024 in the American Journal
+    of Medical and Clinical Research & Reviews, vol. 3, issue 9. The PDF gives 5 September 2024 as the publication date; the
+    journal's web page gives 26 August 2024.
+  say_ru: Статья о методике Гривцовой для диагностики стресса и управления им опубликована в 2024 году в American Journal
+    of Medical and Clinical Research & Reviews, т. 3, вып. 9. В PDF указана дата публикации 5 сентября 2024 года, на странице
+    журнала — 26 августа 2024 года.
+  supersedes: pub-grivtsova-stress.dates-and-pages@2026-11-20
   origin: agent:2026-11-20
+  also:
+  - https://ajmcrr.com/index.php/pub/article/view/229
+  - https://api.crossref.org/works/10.58372/2835-6276.1206
+  note: 'New version 2026-12-25: 5 Sep 2024 and pages 1-11 are what the PDF prints; the publisher''s article page gives 26
+    Aug 2024 and pages 1-15 (Crossref also 01-15); both are now stated with their source, and the quotes name the article.'
 - id: pub-grivtsova-stress.venue-status-2026-11-20
   claim: 'Web check 2026-11-20: the DOI is registered in Crossref with the journal itself as publisher (''American Journal
     of Medical and Clinical Research & Reviews'', ISSN 2835-6276, first volume October 2022), cited-by 0. The journal is not

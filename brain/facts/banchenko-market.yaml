@@ -19,18 +19,31 @@ facts:
     number (#7); the article proposes a concept of a market for lucid dreaming and other transcendental states of consciousness
     (astra: definition on p. 3 of the PDF, not re-read here).'
 - id: banchenko-market.first-appearance
-  claim: The earliest dated text in the archive on the funding-of-lucid-dream-research theme is the Digital Report article
-    by Banchenko of 2022-01-25; the NFT/crypto press item is dated 2022-09-23 and the Moscow Economic Journal article "Banchenko-Market"
-    2023-08; the whitepaper of 2025-01-23 calls itself its continuation.
+  claim: The earliest dated text found in the ASRP press archive (checked 2026-12-25) on funding lucid-dream research is the
+    item "Lucid Dreams Will Be Studied in Russia", dated 2022-01-18 in the archive (its original page is only a probable match);
+    the Digital Report article by Banchenko follows on 2022-01-25. The NFT/crypto press item is dated 2022-09-23 and the Moscow
+    Economic Journal article on the "Banchenko market" 2023-08; the whitepaper of 2025-01-23 calls itself a continuation of
+    that article.
   status: proven
-  source: sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml:5
+  source: sources/press/press-mentions/study-of-clear-dreams-in-russia/meta.yaml:5
   also:
-  - closed ASRP materials
+  - sources/press/press-mentions/study-of-clear-dreams-in-russia/article.en.md:11-13
+  - sources/press/press-mentions/what-motivates-the-rich-and-influential-to-fund-research-on-clear-dreams/meta.yaml:5
+  - sources/press/press-mentions/return-btc-will-nft-and-cryptocurrencies-get-a-second-chance-in-russia/meta.yaml:5
+  - sources/research-hub/metadata.yaml:577-579
   - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
-  as_of: '2022-01-25'
-  checked: '2026-11-20'
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p18
+  as_of: '2022-01-18'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The market idea has a printed trail from January 2022.
-  say_ru: У идеи рынка есть печатный след с января 2022 года.
-  supersedes: null
+  say_en: In the ASRP press archive, the earliest texts found on funding lucid-dream research and a related NFT token are
+    dated January 2022; the journal article on the "Banchenko market" was published in August 2023.
+  say_ru: В архиве прессы ASRP самые ранние найденные тексты о финансировании исследований осознанных сновидений и о связанном
+    с ним NFT-токене датированы январём 2022 года; журнальная статья о «рынке Банченко» (Banchenko market) вышла в августе
+    2023 года.
+  supersedes: banchenko-market.first-appearance@2022-01-25
   origin: sleep:B1
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Earliest text corrected: 2022-01-25 (Digital Report) -> 2022-01-18 (press item on own funds
+    and an NFT token); the January 2022 texts speak of funding and a token, not of a market, so say_en and say_ru are narrowed;
+    the closed reference is replaced by public ones for every part.'

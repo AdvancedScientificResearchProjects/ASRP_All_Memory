@@ -2,8 +2,9 @@ entity: school-hub-tech-and-research-articles-2025-2026
 visibility: public
 facts:
 - id: school-hub-tech-and-research-articles-2025-2026.what-it-is
-  claim: 'A collection neuron for 21 hub items of 2025-2026 outside the esoteric layer: five beginner electronics lessons
-    in Russian (bits and bytes, RS latch, communication protocols, I2C bus, electronics and microelectronics), embedded-systems
+  claim: 'A collection neuron for 21 hub items outside the esoteric layer (18 with record dates of 2025-2026; three telephony
+    articles have no date in their records and were added to the hub on 2026-07-24): five beginner electronics lessons in
+    Russian (bits and bytes, RS latch, communication protocols, I2C bus, electronics and microelectronics), embedded-systems
     pieces (QNX profiling with Intel SEAPI; the Japanese TRON OS), nine AI-agent and LLM articles (Google ADK, Docling, LM
     Studio, a resume matcher, an App Store review pipeline, agent infrastructure), four programmable-telephony articles (Jambonz
     voice AI and the "Production telephony systems" series), and one review article on neurointerfaces.'
@@ -13,32 +14,50 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya/metadata.yaml:8
   - sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/metadata.yaml:8
   - sources/knowledge/arcanum12th-documents/documents/profiling-autopilot-systems-on-qnx-with-intel-seapi-qnx-remarkable-present-or-brilliant-future/metadata.yaml:8
-  as_of: '2026-07-09'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  - sources/knowledge/arcanum12th-documents/guide/shelves/electronics-and-systems.md:9
+  - sources/knowledge/arcanum12th-documents/guide/shelves/ai-and-software.md:9
+  - sources/knowledge/arcanum12th-documents/guide/series/production-telephony-systems.md:9
+  - sources/knowledge/arcanum12th-documents/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/metadata.yaml:9
+  - sources/knowledge/arcanum12th-documents/documents/anatomy-of-a-phone-call/metadata.yaml:9
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/commit/9706163
+  - https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/commit/34b7226
+  as_of: '2026-07-24'
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: Since 2025 the school site also publishes engineering lessons and articles on electronics, AI agents and telephony.
-  say_ru: С 2025 года сайт школы публикует и инженерные уроки и статьи по электронике, ИИ-агентам и телефонии.
-  supersedes: null
+  say_en: The public document hub of the Arcanum12th school also holds engineering lessons and articles on electronics, AI
+    agents and telephony, most of them with record dates of 2025-2026.
+  say_ru: В открытом хабе документов школы Arcanum12th есть и инженерные уроки и статьи по электронике, ИИ-агентам и телефонии;
+    у большинства из них даты записей — 2025–2026 годы.
+  supersedes: school-hub-tech-and-research-articles-2025-2026.what-it-is@2026-07-09
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: As_of 2026-07-09 → 2026-07-24: on 9 July the hub held 18 of the 21 items, three telephony
+    articles were added on 24 July; the claim now says these three have no record date; references for the counts added; the
+    say lines speak of the document hub, because three of the four telephony articles did not come from the school site.'
 - id: school-hub-tech-and-research-articles-2025-2026.kapustin-authored
-  claim: Articles on Google ADK, LM Studio, agent infrastructure, Jambonz and the telephony series are written in the first
-    person by Mykhailo Kapustin, who introduces himself as co-founder and CTO of ASRP; three telephony articles were added
-    to the hub directly rather than migrated from the school CMS.
+  claim: Articles on Google ADK integration, LM Studio, agent infrastructure and Jambonz are written in the first person by
+    Mykhailo Kapustin, who introduces himself as co-founder and CTO of ASRP; three further telephony articles, credited to
+    him in their metadata, were added to the hub directly rather than migrated from the school CMS.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/how-to-integrate-google-adk-with-a-custom-interface-a-step-by-step-guide-with-examples/content.en.md:2
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md:14
   - sources/knowledge/arcanum12th-documents/documents/postroenie-infrastruktury-ai-agentov-tri-puti-ot-haosa-k-masshtabiruemym-sistemam/content.ru.md:1
-  - sources/knowledge/arcanum12th-documents/documents/anatomy-of-a-phone-call/metadata.yaml:5
-  as_of: '2026-07-09'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  - sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9
+  - sources/knowledge/arcanum12th-documents/documents/anatomy-of-a-phone-call/metadata.yaml:27
+  - sources/knowledge/arcanum12th-documents/documents/why-production-telephony-breaks-not-on-the-api-but-on-state-reconciliation/metadata.yaml:27
+  - sources/knowledge/arcanum12th-documents/documents/the-voice-ai-agent-that-doesnt-own-the-call/metadata.yaml:27
+  as_of: '2026-07-24'
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: ASRP's CTO publishes practical engineering articles on the school site.
   say_ru: Технический директор ASRP публикует на сайте школы практические инженерные статьи.
-  supersedes: null
+  supersedes: school-hub-tech-and-research-articles-2025-2026.kapustin-authored@2026-07-09
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The self-introduction as co-founder and CTO was limited to the four articles that contain
+    it (the three later telephony articles name the author only in metadata); as_of 2026-07-09 -> 2026-07-24, the day those
+    three entered the hub; the metadata pointer :5 -> :27, and Jambonz and two telephony articles got pointers.'
 - id: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science
   claim: The Docling article says the tool was explored while "automating academic submission workflows" for "a new-generation
     academic journal named ASRP.science".
@@ -55,33 +74,46 @@ facts:
   supersedes: school-hub-tech-and-research-articles-2025-2026.docling-asrp-science@2026-07-09
   origin: agent:2026-11-20
 - id: school-hub-tech-and-research-articles-2025-2026.adk-agent-course
-  claim: "\"My personal exam: how I built an MVP LLM agent on Google ADK\" describes ASRP as developing educational projects and testing Google ADK in educational scenarios with a prototype knowledge-assessment system; it says that LLM agents already support students on the Arcanum12th platform, and invites readers to the author's course on building agents."
+  claim: '"My personal exam: how I built an MVP LLM agent on Google ADK" (hub record dated 2025-10-16) describes ASRP as developing
+    educational projects and testing Google ADK in educational scenarios with a prototype knowledge-assessment system; it
+    says that LLM agents already support students on the Arcanum12th platform, and invites readers to the author''s course
+    on building agents.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:1
   also:
   - sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:51
   - sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md:83
-  as_of: '2026-07-09'
-  checked: '2026-12-24'
-  verified_by: agent:memory-verify-2026-11-21
+  - sources/knowledge/arcanum12th-documents/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/metadata.yaml:9
+  as_of: '2025-10-16'
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: "ASRP tested LLM agents in educational scenarios with a prototype on Google ADK. According to the article, agents already support students on the Arcanum12th platform."
-  say_ru: "ASRP испытывала LLM-агентов в образовательных сценариях на прототипе с Google ADK. По словам автора статьи, на платформе Arcanum12th агенты уже помогают ученикам."
+  say_en: According to an article in the document hub of the Arcanum12th school (record dated 16 October 2025), ASRP tested
+    Google ADK in educational scenarios and built a prototype knowledge-assessment system, and LLM agents were by then already
+    supporting students on the Arcanum12th platform.
+  say_ru: По словам автора статьи из хаба документов школы Arcanum12th (запись от 16 октября 2025 года), ASRP испытывала Google
+    ADK в образовательных сценариях и создавала прототип системы оценки знаний, а LLM-агенты к тому времени уже помогали ученикам
+    на платформе Arcanum12th.
   supersedes: school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2026-07-09
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: As_of 2026-07-09 → 2025-10-16 (date of the article record); the say lines now give that date
+    and attribute both statements to the article, so "already" is not read as the state of today; what was tested is Google
+    ADK, as the source says.'
 - id: school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams
-  claim: The Jambonz article describes the author's research interests as artificial intelligence, neurointerfaces and cognitive
-    technologies, "including dream analysis and modeling human perception".
+  claim: The Jambonz article, by ASRP's CTO, says that ASRP conducts applied research in artificial intelligence, neurointerfaces
+    and cognitive technologies, "including dream analysis and modeling human perception".
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md:9
   as_of: '2025-10-21'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: ASRP's engineering articles name dream analysis among its research fields.
-  say_ru: Инженерные статьи ASRP называют анализ снов среди направлений исследований.
-  supersedes: null
+  say_en: A 2025 ASRP engineering article on voice AI names dream analysis among ASRP's research fields.
+  say_ru: Инженерная статья ASRP о голосовом ИИ (2025 год) называет анализ снов среди направлений исследований ASRP.
+  supersedes: school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams@2025-10-21
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: "The author''s research interests" was corrected to the applied research of ASRP ("We conduct"),
+    and the plural "articles" in the say lines to the one article cited.'
 - id: school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review
   claim: '"Biologically harmonized neurointerfaces: from invasive electrodes to autologous organoids" (no publish date in
     metadata, no author) is a literature review: implanted electrodes (Utah array, Neuropixels, Neuralink) provoke glial scarring,
@@ -128,22 +160,34 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: school-hub-tech-and-research-articles-2025-2026.electronics-lessons
-  claim: The five Russian electronics lessons (four dated 2025-08-10) are short beginner texts with numbered references, each
-    attached to a different course id (microelectronics, communication protocols, embedded systems); they carry no author.
+  claim: Five Russian beginner texts on electronics (RS latch, I2C bus, communication protocols, bits and bytes, "Electronics
+    and Microelectronics") are each attached to a different course id, and their metadata names no author. The first four
+    are typed as lessons and dated 2025-08-10; the fifth has no type and no publication date. Three of them (I2C bus, communication
+    protocols, bits and bytes) carry numbered reference marks; the other two have none.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/rs-latch-explained-how-the-simplest-memory-element-works/content.ru.md:1
   also:
-  - sources/knowledge/arcanum12th-documents/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:1
-  - sources/knowledge/arcanum12th-documents/documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:1
-  - sources/knowledge/arcanum12th-documents/documents/electronics-and-microelectronics/content.ru.md:3
+  - sources/knowledge/arcanum12th-documents/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/content.ru.md:1-5
+  - sources/knowledge/arcanum12th-documents/documents/communication-protocols-the-language-of-electronic-devices/content.ru.md:1-5
+  - sources/knowledge/arcanum12th-documents/documents/electronics-and-microelectronics/content.ru.md:1-3
+  - sources/knowledge/arcanum12th-documents/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/content.ru.md:1
+  - sources/knowledge/arcanum12th-documents/documents/rs-latch-explained-how-the-simplest-memory-element-works/metadata.yaml:4-13
+  - sources/knowledge/arcanum12th-documents/documents/understanding-the-i-c-bus-principles-wiring-and-communication-basics/metadata.yaml:4-13
+  - sources/knowledge/arcanum12th-documents/documents/communication-protocols-the-language-of-electronic-devices/metadata.yaml:4-13
+  - sources/knowledge/arcanum12th-documents/documents/bits-and-bytes-demystified-understanding-how-digital-information-forms/metadata.yaml:4-13
+  - sources/knowledge/arcanum12th-documents/documents/electronics-and-microelectronics/metadata.yaml:4-13
   as_of: '2025-08-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: The school has beginner lessons on digital electronics in Russian.
   say_ru: У школы есть уроки для начинающих по цифровой электронике на русском языке.
-  supersedes: null
+  supersedes: school-hub-tech-and-research-articles-2025-2026.electronics-lessons@2025-08-10
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Numbered references are in three of the five texts, not in all; the incomplete list of course
+    names was removed (the ids of the I2C and RS-latch texts belong to the robotics and the security/SSH course); the fifth
+    text has no type and no publication date; "no author" is now said of the metadata; metadata lines and the missing fifth
+    text were added as references.'
 - id: school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph
   claim: The Docling article calls Docling an open-source project 'designed for linguists, researchers, and digital humanists'
     and describes a paper in Docling as a knowledge graph; the Docling README describes a general document-conversion toolkit

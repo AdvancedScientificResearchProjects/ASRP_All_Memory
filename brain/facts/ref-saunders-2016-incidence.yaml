@@ -6,13 +6,14 @@ facts:
   status: proven
   source: https://doi.org/10.1016/j.concog.2016.06.002
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: Saunders et al. 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002.'
-  say_ru: 'Внешняя работа: Saunders и др., 2016, Conscious. Cogn. 43:197.'
-  supersedes: null
+  say_ru: 'Внешняя работа: Saunders и др., 2016, Conscious. Cogn. 43:197, DOI 10.1016/j.concog.2016.06.002.'
+  supersedes: ref-saunders-2016-incidence.record@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Say_ru now gives the same DOI as say_en (10.1016/j.concog.2016.06.002); nothing else changed.'
 - id: ref-saunders-2016-incidence.finding
   claim: 'The abstract reports a quality-effects meta-analysis of studies from 1966 to 2016: 34 studies give a mean estimate
     of 55 % (95 % CI 49-62 %) of people having had at least one lucid dream in their life; 25 studies give 23 % (95 % CI 20-25

@@ -69,12 +69,16 @@ facts:
     market for exchanging research, data and creative ideas.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:65-79
+  source: sources/press/press-mentions/how-does-artificial-intelligence-help-in-studying-lucid-dreams/article.en.md:69-79
   as_of: '2023-06-16'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: The lucid-dream market on blockchain is a forecast in a self-published preprint, not an existing market.
   say_ru: Рынок осознанных снов на блокчейне — прогноз из самоизданного препринта, а не существующий рынок.
-  supersedes: null
+  supersedes: press-2023-06-16-tproger-ai-lucid-dreams.market-blockchain@2023-06-16
   origin: agent:2026-11-20
+  also:
+  - https://osf.io/a26jp/
+  note: 'New version 2026-12-25: Pointer article.en.md:65-79 → :69-79 (four lines were inserted at the top of the file; lines
+    65-68 are about another topic); the OSF record added for the word "preprint", which the article itself does not use.'

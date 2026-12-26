@@ -2,7 +2,8 @@ entity: telegram-asrptech
 visibility: public
 facts:
 - id: telegram-asrptech.current-status
-  claim: The channel is open; its last post at the check was dated 2025-11-26, more than a year earlier.
+  claim: The Telegram channel @ASRPtech has a public web page; as read there on 2026-12-24, its last post was dated 2025-11-26,
+    more than a year earlier.
   status: stated
   provenance:
     author: unknown
@@ -10,10 +11,16 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:179
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The channel is open; its last post at the check was dated 2025-11-26, more than a year earlier.
-  say_ru: Канал открыт; последняя запись при проверке датирована 2025-11-26, больше года назад.
-  supersedes: null
+  say_en: On the public web page of the Telegram channel @ASRPtech, read on 24 December 2026, the last post was dated 26 November
+    2025, more than a year earlier.
+  say_ru: На публичной странице Telegram-канала @ASRPtech, прочитанной 24 декабря 2026 года, последняя запись датирована 26
+    ноября 2025 года, то есть больше чем за год до проверки.
+  supersedes: telegram-asrptech.current-status@2026-12-24
   origin: agent:2026-12-24
-  note: The source gives the public address; the date was read on the public web page of the channel at the check.
+  note: 'New version 2026-12-25: The date of the last entry was read on the public web page of the channel at the check on
+    2026-12-24; on 2026-12-25 the page showed the same last entry. The source line of the ecosystem map (MEDIA_AND_CHANNELS.md:179)
+    gives the channel''s public address, not the date; the address itself is not written here because the visibility rule
+    of the memory keeps messenger addresses out of public files.'
+  verified_by: agent:relready-2026-12-25

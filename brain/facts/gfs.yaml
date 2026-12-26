@@ -2,36 +2,50 @@ entity: gfs
 visibility: public
 facts:
 - id: gfs.mf59-title
-  claim: MONEY_FLOW:44/67 writes 'Global Forecasting System'; the official US-Copyright title is 'Global Foresight System'
-    (identifiers.md).
+  claim: 'Refuted: that "Global Forecasting System" is the title of the US copyright registration. Registration TXu002114560
+    (2018-08-27) is titled "Global Foresight System". MONEY_FLOW:44/67 uses "Global Forecasting System" for the product and
+    the patent application, which are other records.'
   status: refuted
   source: sources/ecosystem-map/graph/MONEY_FLOW.md:67
   also:
   - sources/ecosystem-map/graph/MONEY_FLOW.md:44
+  - sources/legal/patents-hub/docs/copyrights/README.md:20
+  - sources/legal/patents-hub/docs/applications/kz-2025-1096-1.md:40
   as_of: 2026-07-14
-  checked: 2026-11-20
-  verified_by: provenance-auditor
-  note: Line fixed 59->67 (also 44). external set to no (refuted wording).
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
+  note: 'Line fixed 59->67 (also 44). external set to no (refuted wording). New version 2026-12-25: The claim now says what
+    exactly is refuted; "identifiers.md" (no path) → sources/legal/patents-hub/docs/copyrights/README.md:20, and the quotes
+    no longer say that the registered title is not established (the US register gave the same title on 2026-12-25).'
   external: 'no'
-  say_en: "MONEY_FLOW uses the name “Global Forecasting System”. This entry does not establish the title in the copyright registry."
-  say_ru: "В MONEY_FLOW используется название «Global Forecasting System». По этой записи нельзя установить официальное название в реестре авторских прав."
+  say_en: US copyright registration TXu002114560 is titled “Global Foresight System”. MONEY_FLOW uses the name “Global Forecasting
+    System” for the product and the patent application, not for the copyright registration.
+  say_ru: Регистрация авторского права США TXu002114560 называется «Global Foresight System». В MONEY_FLOW название «Global
+    Forecasting System» относится к продукту и патентной заявке, а не к регистрации авторского права.
   ledger: MF-stale
-  supersedes: null
+  supersedes: gfs.mf59-title@2026-07-14
 - id: gfs.definition
   claim: 'GFS - Global Forecasting System: analysis of dreams plus biosensor data into forecasts (B2G/B2B). Rating substrate
-    Kapusta.money is [design]; biosensor input and forecast API routes - C9/C10.'
+    Kapusta.money is [design]. ASRP''s public ecosystem map (as of 2026-Q2) gives the GFS model as in development and its
+    forecasts as not deployed.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "unknown"}
   source: closed ASRP materials
   also:
-  - closed ASRP materials
+  - sources/ecosystem-map/README.md:301
+  - sources/ecosystem-map/README.md:326
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_RESEARCH.md:104
   as_of: '2026-11-19'
-  checked: '2026-11-19'
+  checked: '2026-12-25'
   external: caveat
-  say_en: GFS is ASRP's system concept for forecasting from dream and biosensor data; the forecasting routes are not available
-    in the product.
-  say_ru: GFS — системная концепция ASRP прогнозирования по данным снов и биосенсоров; прогнозные маршруты в продукте недоступны.
-  supersedes: null
+  say_en: GFS is ASRP's system concept for forecasting from dream and biosensor data; ASRP's public ecosystem map (as of 2026-Q2)
+    lists the model as in development and its forecasts as not deployed.
+  say_ru: GFS — системная концепция ASRP прогнозирования по данным снов и биосенсоров; в публичной карте экосистемы ASRP (на
+    2-й квартал 2026 года) модель указана как находящаяся в разработке, а прогнозы — как не развёрнутые.
+  supersedes: gfs.definition@2026-11-19
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Unexplained internal codes "C9/C10" and the undated "routes are not available in the product"
+    → the dated public wording "in development", "not deployed" (PATHS_TO_MONEY_RESEARCH.md:104); public references added.'
 - id: gfs.idea-first-text-2024-10-06
   claim: 'The earliest GFS-precursor text in ASRP media is the interview "You have - match!" (publication_date 2024-10-06):
     Banchenko says that when processing employees'' dreams "before a person consciously makes a decision ... their subconscious
@@ -55,19 +69,28 @@ facts:
   note: 'New version 2026-12-21 (ADR-0013): the old claim dated the first GFS filing 2024-11-27 ("by 52 days"), a date from
     the marketing chronology; the Patents Hub card gives 2025-11-08; the hub README table lists no filing before 2025-06-20.'
 - id: gfs.media-precursor-2024-06-10
-  claim: The press interview "The Economy of Dreams" (2024-06-10) describes a "market of dreams and other transcendental states"
-    and the link of dreams to global markets, 24 days before the forecasting paper and 118 days before the media text "you-have-match"
-    (2024-10-06) that the memory counts as the first predict-from-dreams statement.
+  claim: The press interview "The Economy of Dreams" (AiF Samara, 2024-06-10) describes a "market of dreams and other transcendental
+    states of consciousness" and links this new direction in economics to world stock markets, 24 days before the forecasting
+    paper (publication date 4 July 2024) and 118 days before the media text "you-have-match" (2024-10-06).
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml:5
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:7
   as_of: '2024-06-10'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: 'no'
   say_en: A June 2024 interview already tied dreams to global markets.
   say_ru: Интервью июня 2024 года уже связывало сны с мировыми рынками.
-  supersedes: null
+  supersedes: gfs.media-precursor-2024-06-10@2024-06-10
   origin: sleep:B1
+  also:
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:37
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml:5
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
+  - sources/knowledge/media-documents/documents/you-have-match/metadata.yaml:11
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Dropped the clause that "you-have-match" is the first predict-from-dreams statement: no source
+    says so, and the forecasting paper named in the same sentence is earlier (4 July 2024); source moved from meta.yaml:5
+    to article.en.md:7, references added for the stock-market link and for the two other dates.'
 - id: gfs.publication-chain-cites
   claim: The 2024 forecasting paper (Banchenko-Technology) cites the lucid-dreaming induction paper (ref 30), the dream-synchronisation
     paper (ref 31) and the Moscow Economic Journal Banchenko-Market paper (ref 32); the 2025 GMS/GFS whitepaper's abstract
@@ -88,43 +111,61 @@ facts:
   origin: agent:2026-11-20
   note: page numbers are PDF pages; verified by text extraction 2026-11-20
 - id: gfs.paper-2024-dream-count-breakdown
-  claim: The 2024 forecasting paper (p. 8) says 158 dreams were analysed, of which 86 related to the present, 34 to the recent
-    past and 16 to the supposed near future; the three groups sum to 136, and the paper does not classify the other 22. The
-    dream-activity observations it describes run over three years from late 2017.
+  claim: 'The 2024 forecasting paper (p. 8) says 158 dreams were analysed, of which 86 related to the present, 34 to the recent
+    past and 16 to the supposed near future. These three groups sum to 136; the text does not mention the other 22, but Figure
+    4 on the same page (observation period January–October 2019) plots them in four more periods: about 7 historical past,
+    4 beginning of the 20th century, 9 Second World War and 2 historical future (values read from the graph). The figure labels
+    the near past as 30–40 years ago and the near future as 30–40 years ahead. The dream-activity observations the paper describes
+    run over three years from late 2017.'
   status: proven
   source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p8
   also:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
   - closed ASRP materials
   as_of: '2024-07-04'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: "The 2024 paper assigns 16 of 158 dreams to the supposed near future. Its three categories account for 136 dreams, leaving 22 unclassified."
-  say_ru: "По статье 2024 года, из 158 снов 16 отнесены к предполагаемому ближайшему будущему. Три категории охватывают 136 снов, ещё 22 не классифицированы."
+  say_en: The 2024 paper assigns 16 of 158 dreams to the supposed near future, which its Figure 4 labels as 30–40 years ahead.
+    The text names three groups (136 dreams); the other 22 appear only in Figure 4, in four other periods.
+  say_ru: По статье 2024 года, из 158 снов 16 отнесены к предполагаемому ближайшему будущему; на рисунке 4 оно обозначено
+    как 30–40 лет вперёд. В тексте названы три группы (136 снов), остальные 22 показаны только на рисунке 4, в четырёх других
+    периодах.
   supersedes: gfs.paper-2024-dream-count-breakdown@2024-07-04
   origin: agent:2026-11-20
-  note: Arithmetic gap (136 vs 158) found by the writing agent on 2026-11-20.
+  note: 'New version 2026-12-25: Corrected: an earlier version said that the paper leaves 22 of the 158 dreams unclassified.
+    The text on p. 8 names only three groups (136 dreams), but Figure 4 on the same page plots all seven periods; the four
+    that the text omits read 7 + 4 + 9 + 2 = 22 on the graph, so the total of 158 agrees.'
+  verified_by: agent:relready-2026-12-25
 - id: gfs.paper-2024-self-critique
   claim: 'The 2024 forecasting paper itself states the deflationary reading (p. 9): dream-event coincidences ''are most likely
     the result of extremely unlikely coincidences'' that ''attract attention mainly because many other predictions do not
-    come true and are simply forgotten''; its Discussion (p. 10) nevertheless says correlations ''have been demonstrated'',
-    while the regression it prints has R2 = 0.111 on ten rows dated 21.12.2022 to 14.08.2023 with no significant coefficient.'
+    come true and are simply forgotten''; its Discussion (p. 10) nevertheless says that the presence of correlations ''has
+    been demonstrated''. The stock-market data it prints are ten rows dated 21.12.2022 to 14.08.2023 (Table 1, p. 6); the
+    regression plotted in Figure 7 (p. 9) has R² = 0.111; neither printed coefficient table (Table 2, p. 6; Table 3, p. 10)
+    has a coefficient significant at the 5% level.'
   status: proven
   derived_from: [pub-forecasting-banchenko-technology.regression-tables-values]
   independent_sources: 1
   source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p9
   also:
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p10
   - closed ASRP materials
   as_of: '2024-07-04'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: 'The 2024 paper names the survivorship problem itself: coincidences are noticed while failed predictions are forgotten.
-    Its own regression on ten rows shows no significant effect.'
-  say_ru: 'Статья 2024 года сама называет проблему выжившего: совпадения замечают, а несбывшиеся предсказания забывают. Её
-    собственная регрессия на десяти строках значимого эффекта не показывает.'
-  supersedes: null
+  say_en: The 2024 forecasting paper itself says that coincidences between dreams and events attract attention mainly because
+    failed predictions are forgotten, although its Discussion claims correlations. Neither of its two printed regression tables
+    shows a coefficient significant at the 5% level.
+  say_ru: Статья 2024 года о прогнозировании сама говорит, что совпадения снов с событиями привлекают внимание главным образом
+    потому, что несбывшиеся предсказания забывают, хотя в обсуждении заявляет о корреляциях. Ни в одной из двух напечатанных
+    в ней таблиц регрессии нет коэффициента, значимого на уровне 5%.
+  supersedes: gfs.paper-2024-self-critique@2024-07-04
   origin: agent:2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Quote corrected (''have been demonstrated'' → ''has been demonstrated''); p. 6 added for
+    the ten rows and Table 2; the paper prints two regression tables, not one, and does not tie R² = 0.111 to the ten rows,
+    so these parts are now stated separately.'
 - id: gfs.current-status
   claim: The Research Hub lists GFS as proposed and conceptual, not deployed; the site labels it Active.
   status: proven

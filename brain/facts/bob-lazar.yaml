@@ -20,18 +20,24 @@ facts:
   supersedes: null
   origin: agent:bio-2026-11-20
 - id: bob-lazar.author-confirmation-argument
-  claim: 'The author argues two Lazar claims were later confirmed: Area 51''s existence and element 115, synthesised at Dubna
-    in 2003 and named Moscovium in 2015.'
+  claim: 'The author argues that at least two of Lazar''s statements were later confirmed: Area 51''s existence and element
+    115, which the article says was synthesised at Dubna in 2003 and named Moscovium in 2015 (the year is the article''s;
+    IUPAC approved the name on 2016-11-28).'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md:35
   as_of: '2021-06-21'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: 'no'
   say_en: The author says element 115 supports Lazar; this is his argument.
   say_ru: Автор считает элемент 115 подтверждением Лазара; это его аргумент.
-  supersedes: null
+  supersedes: bob-lazar.author-confirmation-argument@2021-06-21
   origin: agent:bio-2026-11-20
+  also:
+  - https://web.archive.org/web/20201130021927/https://iupac.org/iupac-announces-the-names-of-the-elements-113-115-117-and-118/
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Naming year marked as the article''s own: "named Moscovium in 2015" -> the article says 2015,
+    IUPAC approved the name on 2016-11-28; "two" -> "at least two", as in the text.'
 - id: bob-lazar.1989-interview
   claim: The series dates Lazar's public appearance to an interview with journalist George Knapp on KLAS-TV in November 1989
     (also giving May 1989).
@@ -41,36 +47,67 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:85
   as_of: '2021-06-20'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Lazar went public in a 1989 Las Vegas TV interview.
-  say_ru: Лазар выступил публично в 1989 году в телеинтервью в Лас-Вегасе.
-  supersedes: null
+  say_en: According to the article series "How I found my way home or events that change us forever", Bob Lazar went public
+    in 1989 through journalist George Knapp on the Las Vegas TV channel KLAS; the series names November 1989 in one place
+    and both May and November 1989 in another.
+  say_ru: Согласно циклу статей «Как я нашёл дорогу домой или события, которые меняют нас навсегда», Боб Лазар выступил публично
+    в 1989 году у журналиста Джорджа Кнаппа на телеканале KLAS в Лас-Вегасе; в одном месте цикла назван ноябрь 1989 года,
+    в другом — май и ноябрь 1989 года.
+  supersedes: bob-lazar.1989-interview@2021-06-20
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The quote lines stated the dating as plain fact → they now attribute it to the article series,
+    as the claim does, and give both of its datings (May and November 1989).'
 - id: bob-lazar.author-turning-point
   claim: The author says Lazar changed the view that Area 51 had nothing to do with extraterrestrial or ancient advanced civilizations.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-six/content.en.md:85
   as_of: '2021-06-20'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The author calls Lazar the turning point in the topic.
-  say_ru: Автор называет Лазара переломным моментом темы.
-  supersedes: null
+  say_en: An Arcanum12th school text published on 20 June 2021 says that for a long time no one could even think Area 51 might
+    be connected with extraterrestrial civilizations or ancient advanced civilizations of Earth, and that “everything changed”
+    with Bob Lazar.
+  say_ru: В тексте школы Arcanum12th от 20 июня 2021 года сказано, что долгое время никто и подумать не мог о связи Зоны 51
+    с внеземными цивилизациями или с древними высокоразвитыми цивилизациями Земли и что «всё изменил» Боб Лазар.
+  supersedes: bob-lazar.author-turning-point@2021-06-20
   origin: agent:bio-2026-11-20
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Say_en and say_ru now name the text and what changed: "the topic" and "the author" were unclear
+    when quoted without the card; the pointer is unchanged.'
 - id: bob-lazar.stable-115-claim
-  claim: "Lazar has said in broadcast interviews since 1989 that a stable isotope of element 115 exists and was used as fuel (\"115 is strictly an extraterrestrial material\"); the claim rests on his testimony alone. Every measured isotope of element 115 decays in under about one second and no stable isotope has been observed. Long-lived superheavy nuclei around Z = 114 were expected in print from 1966, so that expectation was not new in 1989 (uap-literature-base.non-trivial-prediction-sentence)."
+  claim: Lazar has said in interviews since 1989 that element 115 is stable and was used as fuel ("115 is strictly an extraterrestrial
+    material"); from 2019 he words it as a stable isotope of the element. The claim rests on testimony. Every measured isotope
+    of element 115 decays in under about one second and no stable isotope has been observed; the known isotopes are far from
+    N = 184, the centre of the predicted long-lived region. Long-lived superheavy nuclei around Z = 114 were expected in print
+    from 1966, so that expectation was not new in 1989 (uap-literature-base.non-trivial-prediction-sentence).
   status: refuted
   basis: testimony, contradicted by measurement (NUBASE2020 full text)
   source: ext/ASRP_UAP_Reverse_Engineering_Study/bob-lazar-archive/analysis/MASTER_technical_claims.md:144
   also:
+  - ext/ASRP_UAP_Reverse_Engineering_Study/bob-lazar-archive/transcripts/02_1989-11-10_KLAS_Best_Evidence_Part1.txt:331
+  - ext/ASRP_UAP_Reverse_Engineering_Study/bob-lazar-archive/analysis/MASTER_technical_claims.md:154
+  - ext/ASRP_UAP_Reverse_Engineering_Study/bob-lazar-archive/analysis/MASTER_technical_claims.md:161
+  - ext/ASRP_UAP_Reverse_Engineering_Study/bob-lazar-archive/analysis/MASTER_technical_claims.md:166
   - ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/giuliani2019.md:14
-  - ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nubase2020.md:17
+  - ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/giuliani2019.md:28
+  - ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nubase2020.md:24
+  - ext/ASRP_UAP_Reverse_Engineering_Study/references/notes/nubase2020.md:32
   as_of: '2026-11-20'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The stable element-115 fuel claim is one witness's testimony and is contradicted by every measurement so far.
-  say_ru: Утверждение о стабильном топливе из 115-го элемента — показания одного свидетеля, им противоречат все измерения.
+  say_en: 'Bob Lazar''s claim that a stable element 115 was used as fuel rests on testimony and is contradicted by every measurement
+    so far: each isotope of element 115 measured to date decays in under about one second, and no stable one has been observed.'
+  say_ru: 'Утверждение Боба Лазара, что топливом служил стабильный 115-й элемент, опирается на устные свидетельства, и ему
+    противоречат все измерения на сегодня: каждый измеренный изотоп 115-го элемента распадается менее чем примерно за секунду,
+    стабильного не наблюдали.'
   supersedes: bob-lazar.stable-115-claim@2026-11-20
   origin: agent:2026-11-21
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: ''stable isotope … since 1989'' → in 1989 he called the element itself stable, the isotope
+    wording dates from 2019; ''his testimony alone'' and ''one witness'' → ''testimony'' (the archive also records a second
+    person''s account); reference nubase2020.md:17 (290Mc only) → :24 and :32 (all measured isotopes); references for the
+    1989 words, the fuel use and the 2019 wording added.'

@@ -10,9 +10,12 @@ facts:
     archive: unknown
   source: https://www.tiktok.com/@arcanum12th
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The account exists; it showed no videos at the check.
-  say_ru: Аккаунт существует; при проверке видео в нём не было.
-  supersedes: null
+  say_en: The TikTok account @arcanum12th exists; it showed no videos when checked on 2026-12-24.
+  say_ru: Аккаунт @arcanum12th в TikTok существует; при проверке 24.12.2026 видео в нём не было.
+  supersedes: tiktok-arcanum12th.current-status@2026-12-24
   origin: agent:2026-12-24
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The quotable lines now name the account and the date of the check (2026-12-24); the content
+    is unchanged.'

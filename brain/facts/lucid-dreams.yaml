@@ -8,22 +8,32 @@ facts:
   status: proven
   source: ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:6
   also:
+  - ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:6-8
   - ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:10
   - ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:59
   - ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:62
   - ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:39
   - ext/ASRP_Courses_Catalog/CHANGELOG.md:31
-  - ext/ASRP_Courses_Catalog/data/courses/lucid-dreams.yaml:31
+  - ext/ASRP_Courses_Catalog/metadata.yaml:77-80
+  - ext/ASRP_Courses_Catalog/metadata.yaml:82-85
   as_of: '2026-12-21'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
-  say_en: As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (10 modules); details and purchase on
-    the school site. It is presented as practice and the school's author's approach, not a scientifically confirmed method,
-    and is not medical advice.
-  say_ru: На 21.12.2026 курс продаётся на сайте школы Arcanum12th (10 модулей); подробности и покупка - на сайте школы. Курс
-    подаётся как практика и авторский подход школы, а не научно подтверждённый метод; это не медицинская рекомендация.
+  say_en: As of 21 Dec 2026 the Lucid Dreams course is on sale on the Arcanum12th school website (10 modules); details and
+    purchase on the school site. The ASRP course catalog describes it as practice, tradition and the author's approach of
+    the school, not a scientifically confirmed method, and as educational content, not medical advice.
+  say_ru: На 21.12.2026 курс «Осознанные сновидения» продаётся на сайте школы Arcanum12th (10 модулей); подробности и покупка
+    - на сайте школы. Каталог курсов ASRP описывает его как практику, традицию и авторский подход школы, а не научно подтверждённый
+    метод, и как образовательный материал, а не медицинскую рекомендацию.
   origin: agent:2026-12-21
-  supersedes: null
+  supersedes: lucid-dreams.public-catalog-entry-2026-12-21@2026-12-21
   note: 'New version 2026-12-21 (round 4 narrowing): health frame: "not medical advice" added to both languages. Review fixes
     (PR #89): also catalog :31 (audience note, not medical advice); same-day re-edit of a version created today: supersedes
-    left empty. pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31'
+    left empty. pointer moved with repin 2026-12-21: ext/ASRP_Courses_Catalog/CHANGELOG.md:23 -> 31 New version 2026-12-25:
+    The course is now named in say_en/say_ru; pointer CHANGELOG.md:31 (blank line) -> :36; source line 6 -> 6-8 (status, group,
+    frame); metadata.yaml:77 and :82 added for "not a scientifically confirmed method" and "not medical advice". Also: say_en
+    and say_ru now name the ASRP course catalog as the author of the words "not a scientifically confirmed method" and "not
+    medical advice"; no such words were found on the school course page (EN and RU, checked 2026-12-26). lucid-dreams.yaml:31
+    (audience) removed; metadata.yaml:77 -> 77-80 and :82 -> 82-85, so that the Russian wording is covered. The change log
+    reference is line 31.'
+  verified_by: agent:relready-2026-12-25

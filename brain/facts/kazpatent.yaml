@@ -43,27 +43,37 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub"}
   source: sources/legal/patents-hub/README.md:23
   as_of: '2026-06-06'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
-  say_en: "The Patents Hub states that the applications were filed by ASRP researchers as individuals. Applicants and
-    the authority to dispose of each application are established by each application's own documents; a confirmed chain of
-    title is not presented in this overview."
-  say_ru: "Хаб патентов указывает, что заявки поданы исследователями ASRP как физическими лицами. Заявители и полномочия
-    на распоряжение устанавливаются по документам каждой заявки; подтверждённая цепочка прав в этом обзоре не
-    представлена."
+  say_en: The ASRP Patents Hub states that the applications are filed by ASRP researchers as individuals and that no assignment
+    to the company is documented (as of 6 June 2026).
+  say_ru: Хаб патентов ASRP указывает, что заявки поданы исследователями ASRP как физическими лицами и что передача прав компании
+    не задокументирована (на 6 июня 2026 года).
   origin: agent:2026-12-21
-  supersedes: null
+  supersedes: kazpatent.filed-by-individuals-no-assignment@2026-06-06
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Say_en/say_ru brought to the literal words of README.md:23 with their date; the sentence
+    on applicants, authority to dispose and chain of title was removed because the cited source does not contain it.'
 - id: kazpatent.no-grant-documented
   claim: The ASRP Patents Hub documents no grant for any of its 7 listed filings; they are patent applications, not patents
     (as of each card's source date, latest stage date 2026-07-14).
   status: proven
   source: sources/legal/patents-hub/README.md:22
   as_of: '2026-07-14'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
   value: 0
   unit: grants
-  say_en: No grant is documented for any of them; all are applications, not patents.
-  say_ru: Ни по одной заявке выдача патента не задокументирована; все они - заявки, а не патенты.
+  say_en: The ASRP Patents Hub lists 7 patent applications, not patents; no grant is documented for any of them as of each
+    card's source date (the latest is 14 July 2026), and nothing is confirmed after those dates.
+  say_ru: В ASRP Patents Hub перечислены 7 патентных заявок, а не патентов; ни по одной из них выдача патента не задокументирована
+    на дату источника в каждой карточке (самая поздняя — 14 июля 2026 года), после этих дат ничего не подтверждено.
   origin: agent:2026-12-21
-  supersedes: null
+  supersedes: kazpatent.no-grant-documented@2026-07-14
+  also:
+  - sources/legal/patents-hub/README.md:7
+  - sources/legal/patents-hub/README.md:73
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The short lines now name the hub, the number of applications and the date limit in the words
+    of the hub README, because the earlier lines did not say which filings they meant or as of when. One of the 7 applications,
+    the PCT one, is listed there as deemed withdrawn since 2026-05-12.'

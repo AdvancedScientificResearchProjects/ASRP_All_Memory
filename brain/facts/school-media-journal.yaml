@@ -2,15 +2,39 @@ entity: school-media-journal
 visibility: public
 facts:
 - id: school-media-journal.flows-evidence
-  claim: Of the cross-links between media, school and journal, only the media-to-bot call-to-action is shown by article text;
-    the account link, journal links from media and school-to-study biodata are claims without evidence.
+  claim: 'Cross-links between media, school and journal that the texts themselves show include: media to the Arcanum12th bot
+    (dream-dictionary article, Russian text), media to a school course page (ASRP.art article), media to ASRP.science (one
+    interview), school to ASRP.science (Docling lesson), school to ASRP.media (crystals lesson) and journal to the Arcanum12th
+    platform (article 10.66082/asrp-2026-002, reference 99). The ecosystem page, checked on 17 November 2026, marks as NOT
+    VERIFIED the single account for every service and the collection of raw biological data from students that feeds publications.'
   status: open
   source: sources/ecosystem-map/docs/ECOSYSTEM.md:159
-  as_of: '2026-11-20'
-  checked: '2026-12-21'
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: Say which links are shown and which are plans.
-  say_ru: Говорить, какие связи показаны, а какие — планы.
-  supersedes: null
+  say_en: 'Texts of ASRP''s media, school and journal show only individual cross-links: for example, one ASRP.media article
+    links to the Arcanum12th bot, one to a school course, and one journal article cites the school''s platform. A single account
+    for every service, and the use of students'' biological data in publications, are marked as not verified on the ecosystem
+    page (checked on 17 November 2026); do not present them as working.'
+  say_ru: 'Тексты медиа, школы и журнала ASRP показывают только отдельные перекрёстные ссылки: например, одна статья ASRP.media
+    ведёт в бот Arcanum12th, одна — на курс школы, а одна статья журнала ссылается на платформу школы. Единый аккаунт для
+    всех сервисов и использование биологических данных учеников в публикациях на странице экосистемы (проверка 17 ноября 2026
+    года) помечены как непроверенные; не представлять их как работающие.'
+  supersedes: school-media-journal.flows-evidence@2026-11-20
   origin: fill:G4
-  verified_by: provenance-auditor
+  verified_by: agent:relready-2026-12-25
+  also:
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:164
+  - sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.ru.md:27
+  - sources/knowledge/media-documents/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md:135
+  - sources/knowledge/media-documents/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md:3
+  - sources/knowledge/arcanum12th-documents/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md:5
+  - sources/knowledge/arcanum12th-documents/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.en.md:107
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p30
+  - sources/ecosystem-map/docs/ECOSYSTEM.md:156
+  note: 'New version 2026-12-25: "Only the media-to-bot call-to-action" and "journal links ... without evidence" were wrong:
+    article texts also link media to a school course and to the journal, the school to the journal and to media, and the journal
+    cites the platform; references to those texts and to ECOSYSTEM.md:164 added, as_of 2026-11-20 → 2026-12-25. Also: The
+    say lines now name the links that the texts show and the two claims that the ecosystem page marks NOT VERIFIED; before,
+    they only told the reader to separate shown links from plans without saying which is which. A reference was added for
+    the date of the page check.'

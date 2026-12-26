@@ -4,32 +4,38 @@ facts:
 - id: school-essays-magic-worldview-2020-2023.what-it-is
   claim: 'A collection neuron for the essays of the 2020-2023 school layer on the hub that are neither course lessons with
     their own neuron nor the "way home" series: worldview essays, the caste series, service descriptions and memoir pieces,
-    all signed or attributable to Denis Banchenko by byline or first-person voice. The corpus digest files about 22 hub articles
-    here (19 in its essay table, counting the two parts of "For the chosen ones" separately, plus "Totem", "Know your caste"
-    and "You have the right"); the writer''s count was 21. They were first posted on Facebook/Medium; hub dates run 2020-09-18
-    to 2023-06-30.'
+    all signed or attributable to Denis Banchenko by byline or first-person voice. The corpus digest (internal, not public)
+    files about 22 hub articles here (19 in its essay table, counting the two parts of "For the chosen ones" separately, plus
+    "Totem", "Know your caste" and "You have the right"); the writer''s count was 21. Most of the texts link to the author''s
+    Facebook or Medium pages; the hub cards do not record where each was first posted. Hub dates run 2020-09-18 to 2023-06-30.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/metadata.yaml:8
   also:
   - sources/knowledge/arcanum12th-documents/documents/hard-in-learning-easy-in-space/metadata.yaml:8
   - sources/knowledge/arcanum12th-documents/documents/does-magic-exist/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/metadata.yaml:15
+  - sources/knowledge/arcanum12th-documents/README.md:8-11
   as_of: '2023-06-30'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: About twenty essays from the 2020-2023 school years are kept on the school site as an archive.
-  say_ru: Около двадцати эссе школьных лет 2020-2023 хранятся на сайте школы как архив.
+  say_en: About twenty essays from the 2020-2023 school years are kept in the public documents repository of the Arcanum12th
+    school.
+  say_ru: Около двадцати эссе школьных лет 2020-2023 хранятся в публичном репозитории документов школы Arcanum12th.
   note: 'Verifier 2026-11-21: the count "21 essays" does not match the digest inventory (school-articles.md, section 1), which
-    files 22 hub articles under this neuron; now given as "about 22" with the breakdown.'
-  supersedes: null
+    files 22 hub articles under this neuron; now given as "about 22" with the breakdown. New version 2026-12-25: Removed "first
+    posted on Facebook/Medium" (the hub cards record no original address and at least two texts mention neither platform);
+    the place corrected from the school site to the public documents repository; the digest marked as internal.'
+  supersedes: school-essays-magic-worldview-2020-2023.what-it-is@2023-06-30
   origin: agent:2026-11-20
 - id: school-essays-magic-worldview-2020-2023.does-magic-exist-2023
   claim: '"Does magic exist" (2023-02-20) and its earlier two-part Russian version "For the chosen ones" (2020-12-20, 2020-12-25)
-    argue that disbelief in magic is like disbelief in unseen radio waves, give an expanded definition of magic as changing
-    surrounding space and objects by one''s own means, retell the Semmelweis story as a parable of rejected knowledge, quote
-    Castaneda''s four enemies (fear, clarity, strength, old age), and say magic lacks people able to build "magical machines",
-    artifacts and devices - "how will you study bacteria without a microscope".'
+    argue that disbelief in magic is like disbelief in unseen radio waves, give (in part one; the 2023 text links to it) an
+    expanded definition of magic as the art of changing the surrounding space with ultra-high-technology devices, voice and
+    audio commands and sequences of actions based on closed or secret information, retell the Semmelweis story as a parable
+    of rejected knowledge, quote Castaneda''s four enemies (fear, clarity, strength, old age), and say magic lacks people
+    able to build "magical machines", artifacts and devices - "how will you study bacteria without a microscope".'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:130
@@ -37,22 +43,30 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:26
   - sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:167
   - sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:200
-  - sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:145
-  - sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:13
+  - sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:211
+  - sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:222
+  - sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:231
+  - sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-one/content.ru.md:153
+  - sources/knowledge/arcanum12th-documents/documents/for-the-chosen-ones-or-does-magic-really-exist-part-two/content.ru.md:37
+  - sources/knowledge/arcanum12th-documents/documents/does-magic-exist/content.en.md:20-22
   as_of: '2023-02-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: The founder wrote in 2023 that esoteric practice needs instruments the way microbiology needed the microscope.
   say_ru: Основатель писал в 2023 году, что эзотерической практике нужны приборы так же, как микробиологии был нужен микроскоп.
-  supersedes: null
+  supersedes: school-essays-magic-worldview-2020-2023.does-magic-exist-2023@2023-02-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The definition of magic was corrected from "by one''s own means" to the wording of part one
+    (devices, commands, closed information); pointers part one :145 -> :153, part two :13 -> :37, and lines for the other
+    three enemies were added.'
 - id: school-essays-magic-worldview-2020-2023.psychokinesis-2021
-  claim: '"Psychokinesis, psionics are myths and charlatan fabrications?" (2021-10-19) lists as "facts" the Kaznacheev-Mikhailova
-    book on ultra-weak emissions (1981), the two-volume "Electromagnetic fields in the biosphere" (1984), a 2019 article in
-    the Russian Defence Ministry''s "Army Collection" on "metacommunication", and a US Justice Department record on a psychic
-    consultant, and repeats the claim that in REM sleep the right hemispheres of all sleepers "are united through biological
-    communication systems into a single network... this is the dream space", "used for training psychokinetic skills".'
+  claim: '"Psychokinesis, psionics are myths and charlatan fabrications?" (2021-10-19) lists under "Facts" the Kaznacheev-Mikhailova
+    book on ultra-weak emissions (1981), the two-volume "Electromagnetic fields in the biosphere" (dated 1978 and 1984 in
+    the essay) and a 2019 article in the Russian Defence Ministry''s "Army Collection" on "metacommunication"; in a later
+    section, "Personal and International Experience", it cites a US Justice Department record on a psychic consultant. It
+    repeats the claim that in REM sleep the right hemispheres of all sleepers "are united through biological communication
+    systems into a single network... this is the dream space", "used for training psychokinetic skills".'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:150
@@ -60,36 +74,51 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:15
   - sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:39
   - sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:51
+  - sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:112
+  - sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:120
   - sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:140
   - sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/content.en.md:156
+  - sources/knowledge/arcanum12th-documents/documents/psychokinesis-psionics-are-myths-and-charlatan-fabrications/metadata.yaml:8
   as_of: '2021-10-19'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: The "single network of sleepers" idea is restated in a 2021 essay; it remains an untested claim.
   say_ru: Идея «единой сети спящих» повторена в эссе 2021 года; она остаётся непроверенным утверждением.
-  supersedes: null
+  supersedes: school-essays-magic-worldview-2020-2023.psychokinesis-2021@2021-10-19
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The US Justice Department record is cited in the section "Personal and International Experience",
+    not under "Facts"; the two volumes are dated 1978 and 1984 in the essay (was 1984 only); lines 112 and 120 and the publication
+    date (metadata.yaml:8) added to the references.'
 - id: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary
   claim: '"Secret spell known to all USSR citizens" (2021-04-30) describes shifting the assembly point by a sequence of yoga,
     music, reading and film, and says: "Castaneda kept a dream diary. By recording dreams in a special way, when read, they
-    shift a person''s assemblage point to a position corresponding to... that specific dream... by rereading dream diaries,
-    a person destabilizes the position of the assemblage point", which eases mastery of the art of dreaming. It also says
-    contact between worlds is made "through dreams, that is, through Sephirah Netzach".'
+    shift a person''s assemblage point to a position corresponding to... that specific dream, or at least bring the assemblage
+    point closer to that position... by rereading dream diaries, a person destabilizes the position of the assemblage point",
+    which eases mastery of the art of dreaming. It also supposes ("Suppose...") that architects and engineers in both worlds
+    make contact "through ''Dreams'', that is, through ''Sephirah Netzach''".'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:249
   also:
   - sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:236
+  - sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:241
   - sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:109
-  - sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md:105
+  - sources/knowledge/arcanum12th-documents/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/metadata.yaml:8
   as_of: '2021-04-30'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: 'The school taught that a dream diary is not only a record: rereading it brings back the state of the dream.'
-  say_ru: 'Школа учила, что дневник снов - не только запись: перечитывание возвращает состояние сна.'
-  supersedes: null
+  say_en: A 2021 essay of the school says that dreams recorded in a diary "in a special way", when reread, shift the "assemblage
+    point" to the position it had in that dream, or at least closer to it.
+  say_ru: В эссе школы 2021 года говорится, что сны, записанные в дневник «особым образом», при перечитывании сдвигают «точку
+    сборки» в то положение, которое она занимала в этом сне, или хотя бы приближают к нему.
+  supersedes: school-essays-magic-worldview-2020-2023.secret-spell-dream-diary@2021-04-30
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The author''s own hedge ("or at least ... closer to that position") was restored in the claim
+    and the say lines, which had promised a return of the state of the dream; the film step got its line (:241), and :105,
+    which does not mention dreams or the diary, was removed. Also: Contact between worlds is now given as the author''s supposition
+    about architects and engineers ("Suppose", content.en.md:109), not as a flat statement; the publication date got its line
+    (metadata.yaml:8).'
 - id: school-essays-magic-worldview-2020-2023.totem-2021
   claim: '"Totem or magical animal of power" (2021-03-13, Artifacts course id) says everything "has an informational nature",
     animals of one species share a super-consciousness called a totem, and "magical civilizations" made idols or animal figurines
@@ -109,72 +138,91 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/metadata.yaml:8
   - sources/knowledge/arcanum12th-documents/documents/totem-or-magical-animal-of-power/metadata.yaml:13
   as_of: '2021-03-13'
-  checked: '2026-12-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: A 2021 school lesson says ancient idols or figurines made of a specific material served as an "access terminal"
-    to an animal "totem", which it describes as a shared super-consciousness of a species.
-  say_ru: В уроке школы 2021 года сказано, что древние идолы или фигурки из определённого материала служили «терминалом доступа»
-    к «тотему» животных, который урок описывает как общее сверхсознание вида.
-  supersedes: school-essays-magic-worldview-2020-2023.totem-2021@2026-11-21
+  say_en: A 2021 lesson of the Arcanum12th school says that "magical civilizations" made idols or animal figurines of a specific
+    material that served as an "access terminal" to an animal "totem", which it describes as a shared super-consciousness
+    of a species.
+  say_ru: В уроке школы Arcanum12th 2021 года сказано, что «магические цивилизации» делали идолов или фигурки животных из
+    определённого материала и те служили «терминалом доступа» к «тотему» животных, который урок описывает как общее сверхсознание
+    вида.
+  supersedes: school-essays-magic-worldview-2020-2023.totem-2021@2021-03-13
   origin: agent:2026-11-20
   note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:110 -> content.en.md:109 New version 2026-12-21 (round 4
     narrowing): say limited to what the lesson states; also :63, :115, :121 and metadata:8, :13 added (species, teacher, earthquake,
-    date, course id).'
+    date, course id). New version 2026-12-25: Say_en and say_ru: "ancient idols" → idols made by "magical civilizations":
+    the lesson names them as the makers and does not call the idols ancient; the school is now named.'
 - id: school-essays-magic-worldview-2020-2023.evp-2020
-  claim: '"How to call the other side, or the phenomenon of electronic voice" (2020-11-03, 428 lines) is a history of electronic
-    voice phenomena: Jurgenson, Raudive ("Breakthrough", 1968), Bacci, George Meek''s "Spiricom", ending with Tesla and Crookes.
-    Its author writes "I continue a series of articles-posts" on "Magical Technologies"; the 2021 "Magical technologies -
-    part one" opens "I begin a series". Part one tells of the Taraz TV tower, compares the anti-ballistic "defence towers"
-    of the film "Inhabited Island" to TV towers, and says a "magical technology" of broadcasting states to people is in the
-    hands of others, whose aim, it says, is to suppress and control people; it also presents I.V. Smirnov''s "psychoecology".'
+  claim: '"How to call the other side, or the phenomenon of electronic voice" (2020-11-03; English text 427 lines as of 2026-12-25)
+    is a history of electronic voice phenomena: Jurgenson, Raudive ("Breakthrough", 1968), Bacci, George Meek''s "Spiricom",
+    ending with Tesla and Crookes. Its author writes "I continue a series of articles-posts" on "Magical Technologies"; the
+    2021 "Magical technologies - part one" opens "I begin a series". Part one tells of the Taraz TV tower, compares the anti-ballistic
+    "defence towers" of the film "Inhabited Island" to TV towers, and says a "magical technology" of broadcasting states to
+    people is in the hands of others, whose aim, it says, is to suppress and control people; it also presents I.V. Smirnov''s
+    "psychoecology".'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:19
   also:
   - sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:71
-  - sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:124
+  - sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:122
   - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:3
   - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:71
   - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:121
   - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:125
   - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:135
   - sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:88
+  - sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/content.en.md:425
+  - sources/knowledge/arcanum12th-documents/documents/how-to-call-the-other-side-or-about-the-phenomenon-of-electronic-voice/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/content.ru.md:49
+  - sources/knowledge/arcanum12th-documents/documents/magical-technologies-part-one/metadata.yaml:8
   as_of: '2020-11-03'
-  checked: '2026-12-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: Two 2020-2021 essays survey fringe "technologies" (electronic voices, towers said to influence people's states);
     they are archive only.
   say_ru: Два эссе 2020-2021 годов описывают маргинальные «технологии» (электронные голоса, башни, якобы влияющие на состояние
     людей); это только архив.
-  supersedes: school-essays-magic-worldview-2020-2023.evp-2020@2026-11-21
+  supersedes: school-essays-magic-worldview-2020-2023.evp-2020@2020-11-03
   origin: agent:2026-11-20
   note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:20 -> content.en.md:19 New version 2026-12-21 (round 4 narrowing):
     "first of a series" replaced by the author''s "I continue a series" (part one: "I begin a series"); the TV-tower argument
     restated as the text has it and re-pointed to part one RU :71/:121/:125 (old also :249, Stalin/Hitler/Gurdjieff, unrelated,
-    dropped). Review fixes (PR #89): Bacci restored (EVP essay :88); part-one :125 added to the claim.'
+    dropped). Review fixes (PR #89): Bacci restored (EVP essay :88); part-one :125 added to the claim. New version 2026-12-25:
+    Length 428 -> 427 lines (English text, dated; one line went in the hub''s text clean-up of 2026-12-19); pointer for Meek
+    and "Spiricom" :124 -> :122; pointers added for the ending (:425), the date (metadata.yaml:8) and the Taraz TV tower (part
+    one :49). Also: Reference added for the year of "Magical technologies - part one" (metadata.yaml:8, published 2021-09-16).'
 - id: school-essays-magic-worldview-2020-2023.caste-series-2020
   claim: 'Four 2020 texts set out the "caste" doctrine: three castes of people (workers, merchants, warriors) and a fourth
     of magi, each tied to the position of the assembly point at a chakra and, the texts claim, to physical differences in
     brain structure; a higher-caste person is said to "lose energy" when communicating with a lower one. A paid "Know your
-    caste" service is described, done extrasensorily or with a tarot spread.'
+    caste" service is described, done by two duplicating methods together, extrasensorily and with a tarot spread.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md:67
   also:
+  - sources/knowledge/arcanum12th-documents/documents/how-to-become-a-successful-person-or-what-am-i-doing-wrong/content.en.md:63
+  - sources/knowledge/arcanum12th-documents/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:1
   - sources/knowledge/arcanum12th-documents/documents/motivation-and-value-scale-or-the-continuation-of-the-story-with-castes/content.ru.md:11
+  - sources/knowledge/arcanum12th-documents/documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md:77
   - sources/knowledge/arcanum12th-documents/documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md:121
+  - sources/knowledge/arcanum12th-documents/documents/know-your-caste/content.ru.md:43
   - sources/knowledge/arcanum12th-documents/documents/know-your-caste/content.ru.md:45
-  - sources/knowledge/arcanum12th-documents/documents/why-would-an-eagle-need-binoculars-if-it-wont-even-look-at-a-hummingbird/content.en.md:85
+  - sources/knowledge/arcanum12th-documents/documents/know-your-caste/content.ru.md:53
+  - sources/knowledge/arcanum12th-documents/documents/know-your-caste/content.ru.md:69
   as_of: '2020-11-03'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: The caste doctrine of the 2020 essays ranks people and must not appear in any campaign.
   say_ru: Доктрина каст из эссе 2020 года ранжирует людей и не должна появляться ни в одной кампании.
-  supersedes: null
+  supersedes: school-essays-magic-worldview-2020-2023.caste-series-2020@2020-11-03
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: "Extrasensorily or with a tarot spread" was corrected to both methods together, as the service
+    text says; the brain-structure pointer :85 -> :77, and lines were added for the fourth caste, the chakra link, the tarot
+    method and the payment.'
 - id: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact
   claim: '"Know your caste" says the tarot deck is an artifact: each card "has a fine-material structure linked by one part
     of its range to one of the system channels of Gaia and by the other to the physical object itself", so that the reader
@@ -184,13 +232,16 @@ facts:
   also:
   - sources/knowledge/arcanum12th-documents/documents/know-your-caste/content.ru.md:57
   as_of: '2020-11-03'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: "The school’s essay describes each tarot card as having a subtle structure that links the physical card to one of the “system channels of Gaia”."
-  say_ru: "В эссе школы говорится, что у каждой карты таро есть тонкоматериальная структура, которая связывает физическую карту с одним из «системных каналов Геи»."
-  supersedes: null
+  say_en: The Arcanum12th school’s essay “Know Your Caste” says that each tarot card has a subtle structure that links the
+    physical card to one of the “system channels of Gaia”.
+  say_ru: В эссе школы Arcanum12th «Знай свою Касту» говорится, что у каждой карты таро есть тонкоматериальная структура,
+    которая связывает физическую карту с одним из «системных каналов Геи».
+  supersedes: school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact@2020-11-03
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Say_* now name the essay and the Arcanum12th school; the claim is unchanged.'
 - id: school-essays-magic-worldview-2020-2023.covid-essay-2020
   claim: '"What Covid-19 taught me" (2020-10-09) is a first-person account of two illnesses in 2020; it says one "very powerful
     crystal artifact" had been sold at auction and one remained, that the artifact "helped me a lot", and that after breathing
@@ -214,61 +265,87 @@ facts:
   note: 'pointer fixed 2026-12-21 (round 3 verify): content.en.md:132 -> content.en.md:131 New version 2026-12-21 (round 4
     narrowing): quote corrected to "reacted much faster than usual"; say marks the effects as attributed by the author.'
 - id: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays
-  claim: '"The seductive mummy" (2020-10-10) presents mummification as "consciousness preservation" and cites a withdrawn
-    Russian paper on reincarnation experiments; "I see you" (2020-12-03) explains "vision" as seeing the energetic side of
-    the world once the assembly point is fixed above Anahata, with origin stories of lost civilisations (Mu, Atlanteans).'
+  claim: '"The seductive mummy" (2020-10-10) presents mummification as "consciousness preservation" and cites a Russian paper
+    on reincarnation experiments which, the essay says, had been withdrawn from the Scientific Electronic Library for retraction;
+    "I see you" (2020-12-03) explains "vision" as seeing the energetic side of the world once the assembly point is fixed
+    above Anahata, with origin stories of lost civilisations (Mu, Atlanteans).'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:13
   also:
+  - sources/knowledge/arcanum12th-documents/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:44
   - sources/knowledge/arcanum12th-documents/documents/the-seductive-mummy-or-there-would-be-no-happiness-if-not-for-happiness-helped/content.en.md:58
   - sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:45
   - sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:53
   - sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:13
+  - sources/knowledge/arcanum12th-documents/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.en.md:161
   as_of: '2020-12-03'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: Two 2020 essays on reincarnation and "vision" are mythology of the school era.
   say_ru: Два эссе 2020 года о реинкарнации и «видении» - мифология школьной эпохи.
-  supersedes: null
+  supersedes: school-essays-magic-worldview-2020-2023.reincarnation-vision-essays@2020-12-03
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The withdrawal of the paper is now attributed to the essay, because the library record is
+    closed to unregistered users (checked 2026-12-25); pointers were added for the subject of the paper (:44) and for Atlantis
+    (:161).'
 - id: school-essays-magic-worldview-2020-2023.memoir-pieces
   claim: 'Memoir texts: "When everything fell into place" (2021-05-04, RU) tells how one night of reading a translation of
-    Castaneda''s "The Art of Dreaming" changed the author''s understanding and started group experiments; "Hard in learning,
-    easy in space" (2023-06-30, RU, 3 long lines) is an unfinished memoir of moving to Baikonur; "The path to the spirit,
-    or the warrior''s way" (2022-08-07) mentions work on a comic script from the author''s life; "Why am I so complicated"
-    (2020-09-18) defends long, dense writing.'
+    Castaneda''s "The Art of Dreaming" changed the author''s understanding, and then describes later experiments in a group
+    in Baikonur; "Hard in learning, easy in space" (2023-06-30, RU, one long paragraph) is an unfinished memoir of moving
+    from Baikonur to Kaliningrad; "The path to the spirit, or the warrior''s way" (2022-08-07) mentions work on a comic script
+    from the author''s life; "Why am I so complicated" (2020-09-18) defends long, dense writing.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/content.ru.md:13
   also:
   - sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/content.ru.md:29
+  - sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/content.ru.md:95
+  - sources/knowledge/arcanum12th-documents/documents/when-everything-fell-into-place/content.ru.md:99
   - sources/knowledge/arcanum12th-documents/documents/hard-in-learning-easy-in-space/content.ru.md:3
   - sources/knowledge/arcanum12th-documents/documents/the-path-to-the-spirit-or-the-warrior-s-way/content.en.md:7
   - sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/content.en.md:7
+  - sources/knowledge/arcanum12th-documents/documents/why-am-i-so-complicated/content.en.md:61
   as_of: '2023-06-30'
-  checked: '2026-12-24'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: "The founder recalls that one night of reading Castaneda's \"The Art of Dreaming\" brought a new understanding and started group experiments."
-  say_ru: "Основатель вспоминает, что ночь за чтением «Искусства сновидения» Кастанеды дала новое понимание и положила начало групповым опытам."
+  say_en: The founder recalls that one night of reading Castaneda's "The Art of Dreaming" brought a new understanding; experiments
+    in a group in Baikonur came later.
+  say_ru: Основатель вспоминает, что ночь за чтением «Искусства сновидения» Кастанеды дала новое понимание; опыты в группе
+    в Байконуре были позже.
   supersedes: school-essays-magic-worldview-2020-2023.memoir-pieces@2023-06-30
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The move was corrected from "to Baikonur" to "from Baikonur to Kaliningrad", the claim that
+    the night of reading started the group experiments was removed (the text places them later and does not link them), and
+    "3 long lines" became "one long paragraph".'
 - id: school-essays-magic-worldview-2020-2023.service-and-donation-texts
-  claim: 'Three texts are service or payment pages: "Liberate yourself" (2021-01-22, a paid service for removing attachment
-    to another person), "Philosophy and the secret meaning - donation" (2021-01-08, with payment methods), and "You have the
-    right" (2020-11-03, about the copyright registration of the tarot book and course). Prices and payment details are not
-    recorded here.'
+  claim: 'Two texts are service or payment pages: "Liberate yourself" (2021-01-22, a paid service for removing attachment
+    to another person) and "Philosophy and the secret meaning - donation" (2021-01-08, with payment methods). A third text,
+    "You have the right" (2020-11-03), is about the copyright registration of the tarot book and course. Prices and payment
+    details are not recorded here.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/liberate-yourself/content.en.md:7
   also:
-  - sources/knowledge/arcanum12th-documents/documents/philosophy-and-the-secret-meaning-donation/content.ru.md:9
+  - sources/knowledge/arcanum12th-documents/documents/liberate-yourself/content.en.md:29
+  - sources/knowledge/arcanum12th-documents/documents/liberate-yourself/metadata.yaml:8
+  - sources/knowledge/arcanum12th-documents/documents/philosophy-and-the-secret-meaning-donation/content.ru.md:84
+  - sources/knowledge/arcanum12th-documents/documents/philosophy-and-the-secret-meaning-donation/metadata.yaml:8
   - sources/knowledge/arcanum12th-documents/documents/you-have-the-right/content.ru.md:7
+  - sources/knowledge/arcanum12th-documents/documents/you-have-the-right/content.ru.md:11
+  - sources/knowledge/arcanum12th-documents/documents/you-have-the-right/metadata.yaml:8
   as_of: '2021-01-22'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
-  say_en: Some 2020-2021 hub texts are paid-service and donation pages of the founder's former practice.
-  say_ru: Часть текстов хаба 2020-2021 годов - страницы платных услуг и пожертвований прежней практики основателя.
-  supersedes: null
+  say_en: 'Two texts of the Arcanum12th Documents Hub, both of January 2021, are service or payment pages: one describes a
+    paid service, the other explains donations and lists ways to donate.'
+  say_ru: 'Два текста хаба документов Arcanum12th, оба за январь 2021 года, — страницы услуги или оплаты: один описывает платную
+    услугу, другой объясняет пожертвования и перечисляет способы их внести.'
+  supersedes: school-essays-magic-worldview-2020-2023.service-and-donation-texts@2021-01-22
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: "Three texts are service or payment pages" was corrected to two, because "You have the right"
+    only tells about copyright certificates; the donation pointer :9 -> :84 (payment methods), and :29 was added for the paid
+    service. Also: The say lines no longer speak of "the founder''s former practice", because the cited texts do not say that
+    any practice has ended; references were added for the three dates (metadata.yaml:8 of each text) and for the tarot book
+    and course (you-have-the-right/content.ru.md:11).'

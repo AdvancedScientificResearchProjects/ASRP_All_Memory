@@ -19,18 +19,23 @@ facts:
   say_ru: У ASRP есть страница в Facebook; она описана как страница межотраслевых решений на основе ИИ.
   supersedes: facebook-asrp-tech.crosspost@2026-11-19
 - id: facebook-asrp-tech.current-status
-  claim: 'Activity not established: the channel inventory lists it as active, but the page returned an error to the automated
-    check.'
+  claim: 'Activity not established: the channel inventory lists the page as active, and it opened to an automated check on
+    2026-12-25, but the check found no dated posts in what it received, so it does not show whether the page is being updated.'
   status: open
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:183
   also:
   - https://www.facebook.com/asrp.tech/
-  as_of: '2026-12-24'
-  checked: '2026-12-24'
+  - sources/ecosystem-map/docs/qa/link_check.json:16223-16231
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
   external: caveat
-  say_en: 'Activity not established: the channel inventory lists it as active, but the page returned an error to the automated
-    check.'
-  say_ru: 'Активность не установлена: в перечне каналов стоит пометка Active, но страница вернула автоматической проверке
-    ошибку.'
-  supersedes: null
+  say_en: 'Activity not established: the channel inventory lists the page as active, and it opened to an automated check on
+    2026-12-25, but the check found no dated posts in what it received, so it does not show whether the page is being updated.'
+  say_ru: 'Активность не установлена: в перечне каналов страница отмечена как Active, и 2026-12-25 она открылась при автоматической
+    проверке, но публикаций с датами в полученном ответе не нашлось, поэтому обновляется ли страница, эта проверка не показывает.'
+  supersedes: facebook-asrp-tech.current-status@2026-12-24
   origin: agent:2026-12-24
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The statement that the page returned an error is replaced: it answered HTTP 200 in the map''s
+    link check of 2026-12-08 and again on 2026-12-25. Some automated requests still get an error (HTTP 400), depending on
+    the browser name they send, so an error says nothing about the page itself.'

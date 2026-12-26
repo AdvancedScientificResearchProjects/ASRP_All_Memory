@@ -14,13 +14,15 @@ facts:
   - sources/press/README.md:201
   - sources/press/press-mentions/alimentation-based-on-genetic-code/article.en.md:25
   as_of: '2026-12-19'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
   say_en: Body Food System has a US copyright registration (TXu002116250); it is a copyright, not a patent.
   say_ru: У Body Food System есть регистрация авторского права в США (TXu002116250); это авторское право, а не патент.
   supersedes: copyright-txu002116250.public-record@2026-12-19
   origin: agent:2026-12-19
-  note: 'Re-sourced to the public registry record and the public press archive (ADR-0009 red-team fixes); the registry page
-    itself was not opened (network not used); the press README line is from the press repo as of 2026-12-19 (commit 874b695).
-    New version 2026-12-24: pointer README.md:169 -> :201.'
-  verified_by: agent:fullcheck-2026-12-24
+  note: 'Re-sourced to the public registry record and the public press archive (ADR-0009 red-team fixes). The registry page
+    was not opened at that time; the record was opened through the US Copyright Office public records search on 2026-12-25:
+    TXu002116250, Body Food System, text, registered 2018-09-08, control number 30445851. The ASRP Patents Hub also records
+    a check in the official register on 2026-12-21 (sources/legal/patents-hub/docs/copyrights/README.md:39). The press README
+    line is from the press repo as of 2026-12-19 (commit 874b695). New version 2026-12-24: pointer README.md:169 -> :201.'
+  verified_by: agent:relready-2026-12-25

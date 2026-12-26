@@ -20,76 +20,106 @@ facts:
     (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer moved with repin 2026-12-21:
     sources/research-hub/metadata.yaml:588 -> 600'
 - id: pub-reincarnation.published-2026-05-17
-  claim: 'Publication #9 ''Reincarnation...'' DOI 10.66082/asrp-2026-002, 2026-05-17; self-published, theoretical.'
+  claim: The theoretical article 'Reincarnation as an Object of Interdisciplinary Research...', DOI 10.66082/asrp-2026-002,
+    is dated 2026-05-17 in the journal's public record; it is self-published.
   status: stated
   provenance: {"author": "Denis Banchenko; Valeria Ovseannicova; Mykhailo Kapustin; Kyryl Zmiienko; Nikolai Khorev; Ivan Savelev; Uladzislau Semiletau", "publisher": "ASRP.science", "archive": "unknown"}
   source: https://doi.org/10.66082/asrp-2026-002
   as_of: '2026-05-17'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: "A theoretical article on reincarnation appeared in ASRP's own journal on 17 May 2026 (self-published, no peer review documented)."
-  say_ru: "Теоретическая статья о реинкарнации вышла в собственном журнале ASRP 17 мая 2026 г. (самоиздание, рецензирование не задокументировано)."
+  say_en: A theoretical article on reincarnation appeared in ASRP's own journal on 17 May 2026 (self-published; the journal's
+    public record, checked on 25 December 2026, documents no peer review).
+  say_ru: Теоретическая статья о реинкарнации вышла в собственном журнале ASRP 17 мая 2026 г. (самоиздание; в открытой записи
+    журнала на 25 декабря 2026 г. рецензирование не задокументировано).
   supersedes: pub-reincarnation.published-2026-05-17@2026-05-17
+  also:
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/metadata.yaml:3-6
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p1
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: "Publication #9" removed: it is only the position in the hub''s list, while the article prints
+    Issue №2; references added for the date, self-publication and peer-review status.'
 - id: pub-reincarnation.structure-five-aspects
-  claim: The full text exists only as a 34-page Russian PDF (about 200,000 characters, reference numbers up to 216). It is
-    a review essay in five 'aspects' (archetypal narratives; biophysical carriers with the tukdam literature; network model;
+  claim: 'The full text exists only as a 34-page Russian PDF (about 200,000 characters, reference numbers up to 216). It is
+    a review essay in five ''aspects'' (archetypal narratives; biophysical carriers with the tukdam literature; network model;
     UAP and near-death literature; a multidimensional ontology) plus a section on legal and social implications, a testable-predictions
-    section, limitations and a conclusion. It reports no experiment or data of ASRP's own.
+    section, limitations and a conclusion. It presents no new experiment; it refers to results of other ASRP work: on p. 10
+    it says that the authors of one cited paper (reference 46) assess their own empirical results as inconclusive, and on
+    p. 17 it mentions changes that it says are observed in ASRP''s experimental programme with plants and blood plasma samples.'
   status: proven
   source: https://doi.org/10.66082/asrp-2026-002
   also:
-  - sources/research-hub/metadata.yaml:600
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/content.en.md:7-8
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p1
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p10
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p17
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p25
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p34
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: A 34-page theoretical review in Russian of how different disciplines discuss reincarnation; it contains no experiment.
-  say_ru: Теоретический обзор на 34 страницах о том, как разные дисциплины обсуждают реинкарнацию; экспериментов в нём нет.
-  supersedes: null
+  say_en: A 34-page theoretical review in Russian of how different disciplines discuss reincarnation; it presents no new experiment.
+  say_ru: Теоретический обзор на русском языке, 34 страницы, о том, как разные дисциплины обсуждают реинкарнацию; новых экспериментов
+    в нём нет.
+  supersedes: pub-reincarnation.structure-five-aspects@2026-11-20
   origin: agent:2026-11-20
-  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
+  note: 'New version 2026-12-25: "no experiment or data of ASRP''s own" became "no new experiment", because the article refers
+    to results of other ASRP work on pages 10 and 17; "in Russian" was added to the Russian line. The earlier reference held
+    only the DOI and was replaced by the hub note and the PDF pages.'
 - id: pub-reincarnation.speculative-disclaimer
-  claim: 'Aspect five opens with a boxed disclaimer: the model ''is not an empirically confirmed scientific theory, has no
-    direct experimental verification and is treated as a philosophical-metaphysical ontology''; it uses Kabbalistic Sefirot
-    and channels and the authors'' own terms (monad, observer, rays of attention, karmic core, assemblage point, allies),
-    and ''the authors do not assert scientific correlates of these terms''. Every subsection of section 7 is headed ''(speculative
-    section; see disclaimer)''.'
+  claim: 'Aspect five opens with a disclaimer set as an indented italic block: the model ''is not an empirically confirmed
+    scientific theory, has no direct experimental verification and is treated as a philosophical-metaphysical ontology'';
+    it uses Kabbalistic Sefirot and channels and the authors'' own terms (monad, observer, rays of attention, karmic core,
+    assemblage point, allies), and ''the authors do not assert scientific correlates of these terms''. Every subsection of
+    section 7 is headed ''(speculative section; see disclaimer)''.'
   status: proven
   source: https://doi.org/10.66082/asrp-2026-002
   also:
-  - sources/research-hub/metadata.yaml:600
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p13
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p14
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p15
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p21
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: The article marks its metaphysical model as speculative and says it has no experimental verification.
-  say_ru: Статья помечает свою метафизическую модель как спекулятивную и не имеющую экспериментальной проверки.
-  supersedes: null
+  say_en: The article marks its metaphysical model as speculative and says it has no direct experimental verification.
+  say_ru: Статья помечает свою метафизическую модель как спекулятивную и не имеющую прямой экспериментальной проверки.
+  supersedes: pub-reincarnation.speculative-disclaimer@2026-11-20
   origin: agent:2026-11-20
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600 New version 2026-12-25:
+    "Boxed disclaimer" → indented italic block (PDF p. 13 has no frame); metadata.yaml:600, which holds only the DOI, replaced
+    by the PDF pages with the disclaimer and the subsection marks. Also: The word "direct" is restored in say_en and say_ru:
+    the disclaimer speaks of no direct experimental verification, as the claim already does.'
 - id: pub-reincarnation.tarot-section-no-predictive-claim
   claim: Section 7.5 'Tarot as a cryptographic system' (speculative) says the Arcana may be read as archetypal operators in
-    the Jungian sense, as schemes of predictive information processing 'in a conditional functional sense', and as models
-    for retrospective analysis of event structures; it states that 'no independent claims about the predictive power or empirical
-    verifiability of such an interpretation are made in this article'.
+    the Jungian sense, as schemes of predictive information processing 'in a conditional functional sense', as models for
+    retrospective analysis of event structures, and as tools for the nonlocal correlational interpretation of processes; it
+    states that 'no independent claims about the predictive power or empirical verifiability of such an interpretation are
+    made in this article'.
   status: proven
   source: https://doi.org/10.66082/asrp-2026-002
   also:
-  - sources/research-hub/metadata.yaml:600
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p21
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: In its 2026 theory article ASRP treats tarot as a symbolic system for thinking, and states that it makes no claim
-    of predictive power.
-  say_ru: В теоретической статье 2026 года ASRP рассматривает Таро как символическую систему для размышления и прямо пишет,
-    что не утверждает его предсказательной силы.
-  supersedes: null
+  say_en: In a section marked speculative, ASRP's 2026 theory article says the Tarot Arcana may be read as archetypal operators,
+    as schemes of predictive information processing 'in a conditional functional sense', as models for retrospective analysis
+    of event structures, and as tools for the nonlocal correlational interpretation of processes; it states that it makes
+    no claim about the predictive power or empirical verifiability of such a reading.
+  say_ru: В разделе с пометкой «спекулятивный» теоретическая статья ASRP 2026 года пишет, что Арканы Таро можно рассматривать
+    как архетипические операторы, как схемы предиктивной обработки информации «в условном функциональном смысле», как модели
+    ретроспективного анализа событийных структур и как инструменты нелокальной корреляционной интерпретации процессов; о предсказательной
+    силе или эмпирической верифицируемости такой трактовки статья, по её собственным словам, ничего не утверждает.
+  supersedes: pub-reincarnation.tarot-section-no-predictive-claim@2026-11-20
   origin: agent:2026-11-20
-  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
+  note: 'New version 2026-12-25: "a symbolic system for thinking" is not in the article, so the quotable lines now follow
+    section 7.5 and name its speculative mark; the fourth reading was added to the claim. The earlier reference held only
+    the DOI and was replaced by page 21 of the Russian PDF.'
 - id: pub-reincarnation.boundary-statement-uap
   claim: 'Section 6.5 fixes a boundary: ''no independently verified case'' of the esoteric claim about UAP visiting cemeteries
     was found in open academic sources, and the claim that a non-human operator ''extracts the information structure'' of
@@ -97,36 +127,41 @@ facts:
   status: proven
   source: https://doi.org/10.66082/asrp-2026-002
   also:
-  - sources/research-hub/metadata.yaml:600
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p13
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: The article separates documented material from speculation and says which claims have no academic support.
   say_ru: Статья отделяет задокументированное от спекулятивного и указывает, какие утверждения не имеют академической поддержки.
   supersedes: null
   origin: agent:2026-11-20
-  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
+  note: 'New version 2026-12-25: Reference corrected 2026-12-25: the earlier one held only the DOI; section 6.5 stands on
+    page 13 of the public Russian PDF. The quotes in the claim are translations from Russian; the text of the fact is unchanged.'
 - id: pub-reincarnation.predictions-p1-p4
   claim: The predictions section formulates P1 as a falsifiable hypothesis (ultra-weak photon emission in the first 72 hours
     post mortem in tukdam cases against controls, paired design with n of at least 6 per group, falsified if no difference
     at p < 0.05 in all three 24-hour windows) and names P2-P4 (inter-brain network model, atypical communication under a double-blind
-    protocol, replication of the Stevenson corpus) without developing them. None has been run.
+    protocol, replication of the Stevenson corpus) without developing them. The article reports no run of any of them, and
+    the public journal repository shows no experiment for this article.
   status: proven
   source: https://doi.org/10.66082/asrp-2026-002
   also:
-  - sources/research-hub/metadata.yaml:600
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p25
+  - sources/science-documents/guide/EVIDENCE.md:48
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
-  say_en: The article proposes experiments that could test parts of its argument; none has been carried out.
-  say_ru: Статья предлагает эксперименты, которые могли бы проверить части её доводов; ни один не проведён.
-  supersedes: null
+  say_en: The article proposes experiments that could test parts of its argument; it reports none as carried out, and the
+    public journal repository shows none.
+  say_ru: Статья предлагает эксперименты, которые могли бы проверить части её доводов; о проведении какого-либо из них в ней
+    не сообщается, и в публичном репозитории журнала таких экспериментов нет.
+  supersedes: pub-reincarnation.predictions-p1-p4@2026-11-20
   origin: agent:2026-11-20
-  note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
+  note: 'New version 2026-12-25: "None has been run" became "the article reports no run", because the article only proposes
+    the tests; the absence of an experiment is stated for the public journal repository as checked on that day. The earlier
+    reference held only the DOI and was replaced by page 25 of the Russian PDF and the journal''s evidence page.'
 - id: pub-reincarnation.cites-own-papers
   claim: The article cites ASRP's earlier papers as the hypotheses it builds on (lucid-dream induction, dream synchronisation
     by its OSF DOI, the forecasting paper), the OSF framework preregistration osf.io/gwa9e and the Arcanum12th platform (references
@@ -134,14 +169,18 @@ facts:
   status: proven
   source: https://doi.org/10.66082/asrp-2026-002
   also:
-  - sources/research-hub/metadata.yaml:600
+  - sources/science-documents/guide/STUDIES.md:18-20
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p28
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p30
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: The 2026 theory article builds on ASRP's three earlier dream papers.
   say_ru: Теоретическая статья 2026 года опирается на три более ранние статьи ASRP о сновидениях.
   supersedes: null
   origin: agent:2026-11-20
   note: 'Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600'
+    (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:588 -> 600 New version 2026-12-25:
+    2026-12-25: text unchanged; pointer sources/research-hub/metadata.yaml:600 (DOI only) -> journal guide STUDIES.md:18-20
+    and pages 28 and 30 of the article PDF, where references 44-47 and 99 stand.'

@@ -21,22 +21,26 @@ facts:
     and the local-database mention; Crossref 2026-12-21: title, author LaBerge, 2000, 23(6), pages 962-964 match; pages added.'
 - id: ref-laberge-2000-lucid-dreaming.what-it-is
   claim: The publisher (Cambridge Core, checked 2026-12-21) classifies the 2000 item in Behavioral and Brain Sciences 23(6)
-    as a Brief Report, not an experiment. For the experiment with signals sent during REM sleep, cite LaBerge et al. 1981
-    (ref-laberge-1981-volitional-communication, DOI 10.2466/pms.1981.52.3.727).
+    as a Brief Report. For the experiment with signals sent during REM sleep, cite LaBerge et al. 1981 (ref-laberge-1981-volitional-communication,
+    DOI 10.2466/pms.1981.52.3.727).
   status: stated
   provenance: {"author": "Stephen LaBerge", "publisher": "Cambridge University Press (CUP)", "archive": "unknown"}
   source: https://doi.org/10.1017/S0140525X00574020
   as_of: '2026-12-21'
-  checked: '2026-12-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: The publisher lists LaBerge 2000 as a Brief Report; for the experiment cite LaBerge et al. 1981.
   say_ru: Издатель относит LaBerge 2000 к кратким сообщениям (Brief Report); для эксперимента ссылаться на LaBerge и др., 1981.
-  supersedes: ref-laberge-2000-lucid-dreaming.what-it-is@2026-11-21
+  supersedes: ref-laberge-2000-lucid-dreaming.what-it-is@2026-12-21
   origin: agent:2026-11-20
   also:
   - https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C
   - https://doi.org/10.2466/pms.1981.52.3.727
+  - https://web.archive.org/web/20250623012812/https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/lucid-dreaming-evidence-and-methodology/5F7256DC73AB1D630500FFBB8D866B5C
   note: 'New version 2026-12-21 (round 4 not_supported recheck): the publisher page (checked 2026-12-21) labels the 2000 item
     a Brief Report; removed the unestablished ''Crossref rechecked on 2026-11-20''; experiment cited to LaBerge et al. 1981
-    (DOI 10.2466/pms.1981.52.3.727, Crossref title ''Lucid Dreaming Verified by Volitional Communication during Rem Sleep'').'
+    (DOI 10.2466/pms.1981.52.3.727, Crossref title ''Lucid Dreaming Verified by Volitional Communication during Rem Sleep'').
+    New version 2026-12-25: The words "not an experiment" are removed from the sentence about the publisher: the publisher
+    page gives only the label "Brief Report". An archived copy of the page (23 June 2025), which carries the label, is added
+    because the live page answers 403.'

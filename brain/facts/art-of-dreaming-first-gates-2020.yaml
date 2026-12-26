@@ -2,7 +2,12 @@ entity: art-of-dreaming-first-gates-2020
 visibility: public
 facts:
 - id: art-of-dreaming-first-gates-2020.course-shape
-  claim: "The course \"The Art of Dreaming - The First Gates\" is described in its lecture fragments as six weeks of group classes on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered by cycle, four cycles as inferred from a closing lecture in the fourth (first lecture of the first cycle \"What are dreams\", second lecture of the second cycle \"Cocoon\" and \"Assembly point\", a closing lecture of the fourth cycle on the pineal gland). Prices quoted in the fragments differ (1.00 and 2.00 XAU) and are not a memory fact."
+  claim: 'The course "The Art of Dreaming - The First Gates" is described in its lecture fragments as six weeks of group classes
+    on Saturdays and Sundays, 11:00-13:00, lecture plus practice, the rest of the time for self-practice; lectures are numbered
+    by cycle (first lecture of the first cycle "What are dreams", second lecture of the second cycle "Cocoon" and "Assembly
+    point", a closing lecture of the fourth cycle on the pineal gland). The school''s article on the pandemic (2020-10-09)
+    gives the total: "a total of six cycles in the course or six weekends". Prices quoted in the fragments differ (1.00 and
+    2.00 XAU) and are not a memory fact.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:135
   also:
@@ -10,18 +15,26 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:1
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:237
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:3
+  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:1
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:161
+  - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml:8
   as_of: '2020-11-14'
-  checked: '2026-12-24'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: "Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the lecture numbering suggests four cycles."
-  say_ru: "Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; по нумерации лекций циклов было четыре."
+  say_en: Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the school's
+    article of 9 October 2020 counts six cycles, one per weekend.
+  say_ru: Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; статья
+    школы от 9 октября 2020 года насчитывает шесть циклов, по одному на выходные.
   supersedes: art-of-dreaming-first-gates-2020.course-shape@2020-11-14
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: "Four cycles as inferred" removed: the school''s article dated 2020-10-09 gives "a total
+    of six cycles in the course or six weekends", while a fragment places the closing lecture in the fourth cycle; both are
+    now stated, with pointers to that article (:161) and to the title of "Cocoon" (:1).'
 - id: art-of-dreaming-first-gates-2020.fragments-on-hub
   claim: 'Six lessons on the school hub carry the course id aac1c47f-...: "What are dreams" (2020-11-14, RU only), "Assembly
     point" (2020-11-07, RU only), "What is Cocoon" (2021-03-15), "Eleven or all twelve dimensions of your consciousness",
-    "Adrenochrome or how to become a superhuman", and "Consciousness, access to the subconscious and direct control of the
+    "Adrenochrome, or how to become a superhuman", and "Consciousness access to the subconscious and direct control of the
     body". Dates are hub publish dates; one of them, "What are dreams", says it was first published on Medium.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml:13
@@ -29,15 +42,20 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/metadata.yaml:13
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/metadata.yaml:13
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:130
+  - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/metadata.yaml:13
+  - sources/knowledge/arcanum12th-documents/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/metadata.yaml:13
+  - sources/knowledge/arcanum12th-documents/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/metadata.yaml:13
   as_of: '2021-03-15'
-  checked: '2026-12-24'
-  verified_by: agent:fullcheck-2026-12-24
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: Six lecture fragments of the 2020 dreaming course are published on the school site.
   say_ru: На сайте школы опубликованы шесть фрагментов лекций курса по сновидениям 2020 года.
   supersedes: art-of-dreaming-first-gates-2020.fragments-on-hub@2021-03-15
   origin: agent:2026-11-20
-  note: 'New version 2026-12-24: only one of the six texts states a first publication.'
+  note: 'New version 2026-12-24: only one of the six texts states a first publication. New version 2026-12-25: References
+    added for the three lessons that had none (Eleven, Adrenochrome, Consciousness), and two titles brought to the literal
+    form of the hub: "Consciousness, access" → "Consciousness access", "Adrenochrome or" → "Adrenochrome, or".'
 - id: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim
   claim: The lecture "What are dreams" opens with the author's claim that during REM sleep the active right hemispheres and
     subcortex of all sleeping people "are joined by means of biological communication systems into a single network", forming
@@ -56,11 +74,14 @@ facts:
   supersedes: art-of-dreaming-first-gates-2020.dreams-lecture-network-claim@2020-11-14
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits
-  claim: 'The lecture retells Soviet rabbit experiments attributed to V.P. Perov (1965-1967, published 1978 and 1984 in "Electromagnetic
-    fields in the biosphere", vol. 1): inductor and percipient rabbits 7 km apart, each trial split into 15 periods ordered
-    by lot, 35 trials and 535 periods in the control series, one of six algorithms classifying more than 70% of periods correctly
-    (chance stated as one in a billion), and a calculated signal power of about 10^-11 mW at 30 m wavelength for one bit per
-    second. The numbers are as given by the lecture from secondary books; the primary publication was not opened.'
+  claim: 'The lecture retells Soviet rabbit experiments attributed to V.P. Perov (1965-1967; published in 1978 and again in
+    1984, the second time in vol. 1 of the collective book "Electromagnetic fields in the biosphere"): inductor and percipient
+    rabbits 7 km apart, each trial split into 15 periods ordered by lot, 35 trials and 535 periods in the control series,
+    one of six algorithms classifying more than 70% of periods correctly (chance stated as one in a billion), and a calculated
+    signal power printed in the lecture as "10–11 мВт" (mW) at a wavelength of about 30 m for one bit per second. That the
+    print stands for 10^-11 mW is a reading, not the lecture''s text: the lecture only calls such a power negligible. The
+    numbers are as given by the lecture and do not fully agree with each other (35 trials of 15 periods would be 525, not
+    535); the primary publications were not opened.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:114
@@ -70,21 +91,27 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:108
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:124
   as_of: '2020-11-14'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
-  say_en: The 2020 lecture leans on Soviet animal experiments reported in popular books; they are history of the idea, not
-    evidence ASRP can vouch for.
-  say_ru: Лекция 2020 года опирается на советские опыты на животных, известные по популярным книгам; это история идеи, а не
-    доказательство, за которое ASRP может поручиться.
-  supersedes: null
+  say_en: The 2020 lecture leans on Soviet animal experiments as it retells them; the original publications were not opened.
+    They are history of the idea, not evidence ASRP can vouch for.
+  say_ru: Лекция 2020 года опирается на советские опыты на животных в собственном пересказе; исходные публикации не открывались.
+    Это история идеи, а не доказательство, за которое ASRP может поручиться.
+  supersedes: art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits@2020-11-14
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Only the 1984 publication is tied to vol. 1 of the book, not the 1978 one; "from secondary
+    books" / "reported in popular books" removed, because for the Perov experiments the lecture names a collective volume.
+    The lecture''s own figures do not multiply out (35 trials of 15 periods give 525, it says 535). Also: The power "about
+    10^-11 mW" is brought to the print of the lecture, "10–11 мВт" (:124), with 10^-11 marked as a reading; the mismatch 35
+    × 15 = 525 against 535 is moved from the note into the claim; say_en and say_ru carry no numbers and stay.'
 - id: art-of-dreaming-first-gates-2020.dreams-lecture-sources
   claim: 'The lecture "What are dreams" builds on: J. Wojciechowski, "Radioelectronic toys" (Russian edition 1978; sections
     15.7 and 15.8 on bionic navigation and biological communication); Vinokurov and Gurtovoy, "Psychotronic war"; L. Watson,
     "Supernature"; M. Ebon, "Psychic warfare: threat or illusion?" (1983); Kaznacheev and Mikhailova, "Ultra-weak emissions
-    in intercellular interactions" (1981); a 2011 Channel One TV programme on animals. The submarine "Nautilus" rabbit story
-    is retold with animal killing described.'
+    in intercellular interactions" (1981); a 2011 Channel One TV programme on animals. The lecture refers to the "Nautilus"
+    submarine telepathy story and, in connection with it, retells reports of Soviet telepathy experiments with rabbits and
+    a submarine, with animal killing described.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:15
   also:
@@ -96,13 +123,18 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:25
   - sources/knowledge/arcanum12th-documents/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md:64
   as_of: '2020-11-14'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
-  say_en: The lecture's sources are popular and parapsychology books of the 1970s-80s.
-  say_ru: Источники лекции - популярные и парапсихологические книги 1970-80-х годов.
-  supersedes: null
+  say_en: The lecture draws on popular and parapsychology books, a 1981 book on ultra-weak emissions in intercellular interactions
+    and a 2011 TV programme.
+  say_ru: Лекция опирается на популярные и парапсихологические книги, книгу 1981 года о сверхслабых излучениях в межклеточных
+    взаимодействиях и телепередачу 2011 года.
+  supersedes: art-of-dreaming-first-gates-2020.dreams-lecture-sources@2020-11-14
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The rabbits belong to the Soviet experiments, not to the "Nautilus" story; in say_* "books
+    of the 1970s-80s" is removed, because the lecture also uses a 2011 TV programme and "Psychotronic war" is listed elsewhere
+    as a 1993 book.'
 - id: art-of-dreaming-first-gates-2020.assembly-point-thesis
   claim: 'The lecture "Assembly point" explains the term through the camera obscura: perception is assembled through a small
     opening that shows only a fragment of the whole; "the assembly point works like the hole of a camera obscura, only the
@@ -114,21 +146,23 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:5
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:215
   as_of: '2020-11-07'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: 'The school''s lecture explains the "assembly point" with a camera obscura: we see only the part of the world our
-    viewpoint lets through.'
-  say_ru: 'Лекция школы объясняет «точку сборки» через камеру-обскуру: мы видим только ту часть мира, которую пропускает наша
-    точка зрения.'
-  supersedes: null
+  say_en: 'The school''s lecture "Assembly point" compares the "assembly point" to the hole of a camera obscura: by its account,
+    a person sees only the part of reality that the position of this point lets through.'
+  say_ru: 'Лекция школы «Точка сборки» сравнивает «точку сборки» с отверстием камеры-обскуры: согласно лекции, человек видит
+    лишь ту часть реальности, которую пропускает положение этой точки.'
+  supersedes: art-of-dreaming-first-gates-2020.assembly-point-thesis@2020-11-07
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Say_*: "our viewpoint" / «наша точка зрения» (also "opinion") -> the position of the assembly
+    point, as the lecture says, with the statement attributed to the lecture.'
 - id: art-of-dreaming-first-gates-2020.assembly-point-degrees
-  claim: 'The lecture distinguishes degrees of shift: a slight shift changes opinions and is "easily achieved" through another
-    person or even food; a stronger shift changes how the everyday world is seen and is linked to psychoactive substances;
-    a very strong "shift" is said to move a person into another world; madness is "random and uncontrolled" shift, magic is
-    "conscious and controlled management" of it. Three kinds of attention are listed after Castaneda, the second with "up
-    to 600 positions".'
+  claim: 'The lecture "Assembly Point" (course "The Art of Dreaming", "First Gates", hub date 2020-11-07) distinguishes degrees
+    of shift: a slight shift changes opinions and is "easily achieved" through another person or even food; a stronger shift
+    changes how the everyday world is seen and is linked to psychoactive substances; a very strong "shift" is said to move
+    a person into another world; madness is "random and uncontrolled" shift, magic is "conscious and controlled management"
+    of it. Three kinds of attention are then listed, the second with "up to 600 positions".'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:99
@@ -137,32 +171,41 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:101
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:121
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:127
-  - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:132
+  - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:129-133
+  - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/metadata.yaml:8
   as_of: '2020-11-07'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: The lecture treats everyday changes of viewpoint and altered states as one scale of "shift".
-  say_ru: Лекция рассматривает повседневную смену точки зрения и изменённые состояния как одну шкалу «сдвига».
-  supersedes: null
+  say_en: The 2020 Arcanum12th school lecture "Assembly Point" treats everyday changes of viewpoint and altered states as
+    degrees of one "shift" of the assembly point.
+  say_ru: Лекция школы Arcanum12th «Точка сборки» (2020) рассматривает повседневную смену точки зрения и изменённые состояния
+    как степени одного «смещения» точки сборки.
+  supersedes: art-of-dreaming-first-gates-2020.assembly-point-degrees@2020-11-07
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The lecture is now named and dated in claim and say_*; "listed after Castaneda" -> "then
+    listed", since the list itself does not name him; pointer content.ru.md:132 -> 129-133 (all three kinds of attention).'
 - id: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity
   claim: 'The lecture names "fragmentarity": after a strong shift the previous world and perception become unavailable and
-    only a memory remains "or not even memories, if memory is not trained enough"; in sleep, lucid dreaming, deep meditation
-    or under psychotropic substances a person "may lose full self-identification together with memories" because of breaks
-    in awareness, memory and perception.'
+    only a memory remains "or not even memories, if memory is not trained enough"; in certain strong altered states, such
+    as sleep, lucid dreaming, deep meditation or the action of strong psychotropic substances, and in any other state that
+    causes a strong shift of the assembly point, a person may lose full self-identification together with the memories of
+    life before the shift, because of breaks in awareness, memory and perception.'
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:219
   also:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:235
   as_of: '2020-11-07'
-  checked: '2026-12-24'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: "A 2020 lecture says that after a strong \"assembly point\" shift even memories of the previous world may be gone if memory is not trained enough."
   say_ru: "По лекции 2020 года, после сильного сдвига «точки сборки» от прежнего мира может не остаться даже воспоминаний, если память недостаточно тренирована."
   supersedes: art-of-dreaming-first-gates-2020.assembly-point-fragmentarity@2020-11-07
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Claim narrowed to the source: "in sleep ... or under psychotropic substances" -> "in certain
+    strong altered states ... under strong psychotropic substances", and the lost memories are those of the life before the
+    shift; say_* unchanged.'
 - id: art-of-dreaming-first-gates-2020.assembly-point-substances
   claim: 'The lecture names psychoactive substances as a way of shifting the assembly point: endogenous DMT said to be produced
     during dreaming, and the Japanese military stimulant philopon (methamphetamine), which it says sharpened vision into the
@@ -193,52 +236,79 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:33
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:57
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:155
+  - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:165
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:183
+  - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:195
+  - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:79
+  - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:1
   as_of: '2020-11-07'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: The lecture uses optics and extra-dimension physics as analogies for perception.
-  say_ru: Лекция использует оптику и физику дополнительных измерений как аналогии восприятия.
-  supersedes: null
+  say_en: The lecture "Assembly point" from the course "The Art of Dreaming" compares its "assembly point" with the hole of
+    a camera obscura and with a gravitating mass, and retells the physics of extra dimensions alongside; these are analogies,
+    not a derivation.
+  say_ru: Лекция «Точка сборки» из курса «Искусство сновидения» сравнивает «точку сборки» с отверстием камеры-обскуры и с
+    гравитационной массой и попутно пересказывает физику дополнительных измерений; это аналогии, а не вывод.
+  supersedes: art-of-dreaming-first-gates-2020.assembly-point-physics-analogy@2020-11-07
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Say_*: "The lecture uses optics and extra-dimension physics as analogies for perception"
+    -> the lecture is named, and the two comparisons it makes (camera obscura, gravitating mass) are separated from its survey
+    of extra dimensions; pointers added for Klein 1926 (:165), Calabi-Yau and branes (:195), the camera obscura comparison
+    (:79) and the title (:1).'
 - id: art-of-dreaming-first-gates-2020.assembly-point-castaneda
   claim: The assembly-point and cocoon lectures quote Carlos Castaneda at length ("The Wheel of Time", "The Power of Silence",
-    "The Eagle's Gift") and take the terms assembly point, cocoon, first/second/third attention and nagual from him; the quotations
-    are third-party copyrighted text.
+    "The Eagle's Gift"). The first explains the assembly point "according to Castaneda"; the second says that the term cocoon
+    became widely used after his works spread. The assembly-point lecture also uses first, second and third attention without
+    naming Castaneda at that place, and nagual, which it attributes to the tradition of North American Indians. The quotations
+    are third-party text marked © Carlos Castaneda.
   status: proven
   source: sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:85
   also:
+  - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:89
+  - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:93
+  - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:129
   - sources/knowledge/arcanum12th-documents/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/content.ru.md:233
+  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:17
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:59
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:133
-  as_of: '2020-11-07'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  as_of: '2021-03-15'
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
-  say_en: The dreaming course borrows its key terms from Castaneda's books.
-  say_ru: Ключевые термины курса по сновидениям взяты из книг Кастанеды.
-  supersedes: null
+  say_en: Two lectures of the dreaming course quote Castaneda's books and refer to him when they introduce the assembly point
+    and the cocoon.
+  say_ru: Две лекции курса по сновидениям цитируют книги Кастанеды и ссылаются на него, когда вводят «точку сборки» и «кокон».
+  supersedes: art-of-dreaming-first-gates-2020.assembly-point-castaneda@2020-11-07
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The lectures do not take all these terms from Castaneda: nagual is attributed to North American
+    Indians, the three attentions carry no attribution to him; references for the terms added; as_of 2020-11-07 -> 2021-03-15,
+    the date of the later (cocoon) lecture.'
 - id: art-of-dreaming-first-gates-2020.cocoon-thesis
   claim: The lecture "What is Cocoon" says every object has an egg-shaped energy structure woven of threads that fill the
-    universe; a living object's cocoon is mobile and has an assembly point, an inanimate object's cocoon is static; the world
-    "consists of unevenly distributed information in space" whose density gradient forms the threads.
+    universe; a living object's cocoon is mobile and has an assembly point, an inanimate object's cocoon is static (it does
+    not change or changes extremely slowly) and has none; the world "consists of unevenly distributed information in space"
+    whose density gradient forms the threads.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:23
   also:
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:31
+  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/metadata.yaml:8
   as_of: '2021-03-15'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: In the school's 2020 picture the world is unevenly distributed information, and a living being differs from an object
-    by having a movable point of perception.
-  say_ru: В картине школы 2020 года мир - неравномерно распределённая информация, а живое отличается от предмета подвижной
-    точкой восприятия.
-  supersedes: null
+  say_en: The lecture "What is Cocoon" (text of 2021-03-15, from the school's dreaming course) teaches that the world consists
+    of unevenly distributed information and that a living being differs from an inanimate object by a mobile "cocoon" with
+    an "assembly point".
+  say_ru: Лекция «Что такое Кокон» (текст от 15.03.2021, из курса школы по сновидениям) учит, что мир состоит из неравномерно
+    распределённой информации, а живое отличается от неживого подвижным «коконом» с «точкой сборки».
+  supersedes: art-of-dreaming-first-gates-2020.cocoon-thesis@2021-03-15
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Say_*: "2020" -> 2021-03-15 (hub card and the archived Medium page), "movable point of perception"
+    -> a mobile "cocoon" with an "assembly point"; claim: an inanimate cocoon "is static" -> "does not change or changes extremely
+    slowly"; date pointer added.'
 - id: art-of-dreaming-first-gates-2020.cocoon-seven-bodies
   claim: The cocoon lecture says a person is "seven subtle-multidimensional bodies" (six subtle plus the physical), the bodies
     from Anahata to Sahasrara forming the "monad"; it refers to the author's tarot book and Udemy tarot course for the detail
@@ -248,16 +318,21 @@ facts:
   source: sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:31
   also:
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:61
-  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:47
+  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:51
   - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:33
+  - sources/knowledge/arcanum12th-documents/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md:1
   as_of: '2021-03-15'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: The dreaming course shares its model of the person with the school's tarot course.
-  say_ru: Модель человека в курсе по сновидениям общая с курсом школы по таро.
-  supersedes: null
+  say_en: The lecture "What is Cocoon" from the course "The Art of Dreaming" describes a person as seven "subtle-multidimensional
+    bodies", one of them the physical body, and refers to the author's tarot course on Udemy for the same model.
+  say_ru: Лекция «Что такое Кокон» из курса «Искусство сновидения» описывает человека как семь «тонких-многомерных тел», одно
+    из которых физическое, и ссылается на ту же модель в курсе автора по таро на Udemy.
+  supersedes: art-of-dreaming-first-gates-2020.cocoon-seven-bodies@2021-03-15
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Say_*: the unnamed "dreaming course" and "model of the person" are now named by lecture,
+    course and content; pointer for "Tarot as a science" (Saint Petersburg) :47 -> :51, title pointer :1 added.'
 - id: art-of-dreaming-first-gates-2020.cocoon-channels
   claim: The cocoon lecture states that the "15th system channel" exists only on Earth as one of 22 system channels making
     up the planet's "Genius", that the 3rd channel leads outward to the "Genius of the Solar System", and that each system
@@ -276,29 +351,40 @@ facts:
   origin: agent:2026-11-20
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis
   claim: The lecture "Eleven or all twelve dimensions of your consciousness" (hub date 2020-09-28, 560 lines) starts from
-    the Blue Brain result in Frontiers in Computational Neuroscience (structures of up to 11 dimensions in a simulated cortical
-    column) and itself explains that "dimension" there is a mathematical term for how many elements each element is connected
-    to; it then presents the pineal gland as "the organ of multidimensional perception" and DMT made in REM sleep as the key
-    to dreaming.
+    the Blue Brain paper in Frontiers in Computational Neuroscience, which it retells as structures of up to 11 dimensions
+    in a model of a cortical column (the paper itself reports directed simplices of dimensions up to 6 or 7), and itself explains
+    that "dimension" there is a mathematical term for how many elements each element is connected to; it then calls the pineal
+    gland "the Organ of Multidimensional Perception", says that DMT is synthesised most actively in that gland during REM
+    sleep, and reports an assumption that DMT "may play a key role in the occurrence of dreams".
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:43
   also:
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:65
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:468
+  - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:532
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:11
+  - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/metadata.yaml:8
+  - https://www.frontiersin.org/articles/10.3389/fncom.2017.00048/full
   as_of: '2020-09-28'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: A 2020 dreaming lecture links dreams to the pineal gland and to brain-network mathematics; the brain-network paper
-    it cites is about connectivity, not about extra dimensions of space.
-  say_ru: Лекция о сновидениях 2020 года связывает сны с эпифизом и математикой нейронных сетей; цитируемая работа - о связности,
-    а не о дополнительных измерениях пространства.
-  supersedes: null
+  say_en: The 2020 Arcanum12th school lecture "Eleven or all twelve dimensions of your consciousness" starts from a brain-network
+    paper and reports an assumption that links dreams to the pineal gland; the paper it cites is about connectivity, not about
+    extra dimensions of space.
+  say_ru: Лекция школы Arcanum12th 2020 года «Одиннадцать или всё двенадцать измерений Вашего сознания» начинает с работы
+    о сетях нейронов мозга и пересказывает предположение, связывающее сны с эпифизом; цитируемая работа — о связности, а не
+    о дополнительных измерениях пространства.
+  supersedes: art-of-dreaming-first-gates-2020.eleven-dimensions-thesis@2020-09-28
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: DMT "as the key to dreaming" -> a reported assumption that DMT "may play a key role" (content.en.md:532
+    added); "up to 11 dimensions" is now attributed to the lecture, since the cited paper reports dimensions up to 6 or 7;
+    say_* name the lecture.'
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology
-  claim: "The lecture gives a long textbook-style account of the pineal gland: size not above 10x6x3 mm, melatonin made at night from tryptophan via serotonin, \"a short light pulse is sufficient\" to interrupt melatonin production, peak secretion at puberty and decline with age. These parts are ordinary physiology retold with links mostly to encyclopedia pages."
+  claim: 'The lecture gives a long textbook-style account of the pineal gland: size not above 10x6x3 mm, melatonin made at
+    night from tryptophan via serotonin, "a short light pulse is sufficient" to interrupt melatonin production, peak secretion
+    at puberty and decline with age. The links in these passages go mostly to encyclopedia pages.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents"}
   source: sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:375
@@ -308,13 +394,15 @@ facts:
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:381
   - sources/knowledge/arcanum12th-documents/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md:389
   as_of: '2020-09-28'
-  checked: '2026-12-24'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: "A 2020 school lecture on the pineal gland says a brief light pulse is enough to interrupt melatonin production."
   say_ru: "Лекция школы 2020 года о шишковидной железе утверждает, что короткой вспышки света достаточно, чтобы прервать выработку мелатонина."
   supersedes: art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology@2020-09-28
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Removed the judgement ''ordinary physiology'': the lecture''s puberty peak contradicts a
+    published review (PubMed 9441513), now named and cited; quotable lines unchanged.'
 - id: art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims
   claim: 'The lecture contains health claims that must not be repeated: fluoride in toothpaste and water "calcifies" the pineal
     gland; dental amalgam should be removed; vaccines "generally contain mercury derivatives" and should be analysed "especially

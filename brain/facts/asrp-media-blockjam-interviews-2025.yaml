@@ -2,41 +2,51 @@ entity: asrp-media-blockjam-interviews-2025
 visibility: public
 facts:
 - id: asrp-media-blockjam-interviews-2025.what
-  claim: Two short English-language interviews recorded by ASRP's CTO at the THETA EuroCon conference and BlockJam hackathon
-    in Berlin, published 2025-09-10 (Chang Cao) and 2025-10-07 (Siamon Piazolo); both organisers answer the same three questions
-    about the hackathon.
+  claim: 'Two short interviews recorded for ASRP.media at the THETA EuroCon conference and BlockJam hackathon in Berlin and
+    available in English and Russian, published 2025-09-10 (Chang Cao; the interviewer introduces himself as Mykhailo Kapustin,
+    CTO and co-founder of ASRP) and 2025-10-07 (Siamon Piazolo; the interviewer is not named in the text). Both organisers
+    are asked three similar questions: what makes the hackathon stand out, what participants gain from it, and what is planned
+    for the conference and the Theta cloud platform.'
   status: proven
-  source: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3
+  source: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:3-19
   also:
-  - sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:3
+  - sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/metadata.yaml:11-19
+  - sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:3-19
+  - sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/metadata.yaml:11-19
   as_of: '2025-10-07'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: ASRP.media published two short interviews with the organisers of the Berlin BlockJam hackathon in autumn 2025.
   say_ru: Осенью 2025 года ASRP.media опубликовало два коротких интервью с организаторами берлинского хакатона BlockJam.
-  supersedes: null
+  supersedes: asrp-media-blockjam-interviews-2025.what@2025-10-07
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Claim corrected: the CTO is named as interviewer only in the Chang Cao text, and the third
+    question is about the conference and the cloud platform, not the hackathon; pointers content.en.md:3 → 3-19 in both interviews,
+    metadata.yaml:11-19 added for dates and languages.'
 - id: asrp-media-blockjam-interviews-2025.five-days-incubator
-  claim: The organisers say the hackathon ran five days instead of the usual 24-48 hours, that winners get six months in an
-    incubator "with funding and our support", and one says they "saw the last year in Prague" the first Theta Hackathon and
-    this year wanted to make everything bigger and organise a hackathon themselves. Neither interview mentions ASRP's project
-    or result.
+  claim: 'Two organisers of the BlockJam hackathon in Berlin say it ran five days: Siamon Piazolo contrasts this with a 24-
+    or 48-hour hackathon and says that winners get six months in an incubator "with funding and our support"; Chang Cao contrasts
+    it with two or three days and says they "saw the last year in Prague" the first Theta Hackathon and this year wanted to
+    make everything bigger and organise a hackathon themselves. The questions and answers of neither interview mention ASRP''s
+    project or result, although the published descriptions of both name "the role of ASRP''s dream data".'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
-  source: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:7-23
+  source: sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md:1-27
   also:
-  - sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:7-23
+  - sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md:1-27
+  - sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/metadata.yaml:33-34
+  - sources/knowledge/media-documents/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/metadata.yaml:33-34
   as_of: '2025-10-07'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: ASRP's CTO interviewed the organisers of a five-day hackathon in Berlin in 2025; the interviews do not mention ASRP's
-    own project or result.
-  say_ru: Технический директор ASRP взял интервью у организаторов пятидневного хакатона в Берлине в 2025 году; в интервью
-    не упоминается ни проект ASRP, ни его результат.
-  note: 'Verifier 2026-11-21: the Prague sentence was misread ("this year''s was the conference''s first hackathon"): the
-    source says the first Theta Hackathon was seen in Prague the year before; say_en/say_ru claimed ASRP "took part" in September
-    2025, which these sources do not show.'
-  supersedes: null
+  say_en: ASRP.media interviewed two organisers of a five-day hackathon in Berlin in 2025; the questions and answers do not
+    mention ASRP's own project or result, although the page descriptions name ASRP's dream data.
+  say_ru: ASRP.media взяло интервью у двух организаторов пятидневного хакатона в Берлине в 2025 году; в вопросах и ответах
+    не упоминается ни проект ASRP, ни его результат, хотя в описаниях страниц названы данные о сновидениях ASRP.
+  note: 'New version 2026-12-25: Siamon Piazolo says "This year’s hackathon was our very first", while Chang Cao says they
+    saw the first Theta Hackathon in Prague the year before; these are statements of two different organisers. The questions
+    and answers of these two interviews do not show whether ASRP took part in the hackathon.'
+  supersedes: asrp-media-blockjam-interviews-2025.five-days-incubator@2025-10-07
   origin: agent:2026-11-20

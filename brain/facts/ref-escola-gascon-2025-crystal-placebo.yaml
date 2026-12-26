@@ -9,14 +9,18 @@ facts:
   source: https://doi.org/10.1017/S1092852925100515
   also:
   - closed ASRP materials
+  - https://pubmed.ncbi.nlm.nih.gov/40855750/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: Escolà-Gascón et al. 2025, CNS Spectrums 30(1):e70, DOI 10.1017/S1092852925100515.'
-  say_ru: 'Внешняя работа: Escolà-Gascón и др., 2025, CNS Spectrums 30(1):e70.'
-  supersedes: null
+  say_ru: 'Внешняя работа: Escolà-Gascón и др., 2025, CNS Spectrums 30(1):e70, DOI 10.1017/S1092852925100515.'
+  supersedes: ref-escola-gascon-2025-crystal-placebo.record@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The Russian line had no DOI while the English one gives it; DOI 10.1017/S1092852925100515
+    added to say_ru, and the PubMed record named in the claim is added as a reference (it carries the PMID and the date 26
+    Aug 2025).'
 - id: ref-escola-gascon-2025-crystal-placebo.finding
   claim: The abstract reports a randomised controlled study of 138 adults, classified as believers or non-believers, assigned
     to rose quartz or a visually matched placebo crystal for 14 days; anxiety (Beck Anxiety Inventory, Kuwait University Anxiety
@@ -44,13 +48,22 @@ facts:
   status: open
   source: https://api.crossref.org/works/10.1017/S1092852925100515
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: This trial tested rose quartz and anxiety, not our crystal and not our measures.
-  say_ru: Это исследование проверяло розовый кварц и тревогу, а не наш кристалл и не наши измерения.
-  supersedes: null
+  say_en: The 2025 randomised trial by Escolà-Gascón and co-authors tested rose quartz and anxiety scales, not the copper-sulfate
+    DAAT crystal and not physiological measures, so it does not test DAAT directly. As of 20 November 2026 no independent
+    replication had been found; Crossref listed one citing work.
+  say_ru: Рандомизированное исследование Escolà-Gascón и соавторов (2025) проверяло розовый кварц и шкалы тревоги, а не кристалл
+    DAAT из медного купороса и не физиологические показатели, поэтому DAAT напрямую оно не проверяет. На 20 ноября 2026 года
+    независимых повторов не найдено; в Crossref значилась одна цитирующая работа.
+  supersedes: ref-escola-gascon-2025-crystal-placebo.status@2026-11-20
   origin: agent:2026-11-20
+  also:
+  - sources/ecosystem-map/docs/PATHS_TO_MONEY_PRODUCTS.md:130
+  note: 'New version 2026-12-25: The quotable lines now name the trial and the copper-sulfate DAAT crystal instead of "this
+    trial", "our crystal" and "our measures", and add from the claim that no independent replication had been found as of
+    20 November 2026, with the Crossref count. A reference for the crystal material was added; the claim itself is unchanged.'
 - id: ref-escola-gascon-2025-crystal-placebo.not-described-blinded
   claim: 'Full-text reading (2026-11-20): the article does not call itself blinded. Design: 138 non-clinical adults (70 believers,
     68 non-believers), within each group randomly assigned to rose quartz or a glass look-alike, 14 days; anxiety fell only

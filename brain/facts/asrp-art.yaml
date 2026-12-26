@@ -31,7 +31,7 @@ facts:
     archive: unknown
   source: closed ASRP materials
   as_of: '2024'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
   say_en: An article on art and lucid dreams whose annotation names ASRP was printed in 'Russkaya Galereya XXI' no. 6, 2024
     (pp. 66-69).
@@ -39,10 +39,12 @@ facts:
     стр. 66–69.
   supersedes: asrp-art.printed-mention-2024@2024
   note: 'New version 2026-12-24: pages 66-69 per the press archive; "first" and the mention of ASRP.art itself are not established
-    by the annotation.'
-  verified_by: agent:fullcheck-2026-12-24
+    by the annotation. New version 2026-12-25: Text unchanged; README.md:8 → README.md:3-8 (title and magazine stand on lines
+    3-4), and the press record of the English catalogue page (README.md:12) added, which gives the printed pages 66-69.'
+  verified_by: agent:relready-2026-12-25
   also:
-  - sources/press/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/README.md:8
+  - sources/press/press-mentions/awakening-art-through-lucid-dreams-and-new-technologies/README.md:3-8
+  - sources/press/press-mentions/creative-awakening-art-through-lucid-dreams-new-technologies-en/README.md:12
 - id: asrp-art.current-status
   claim: A public site is online with a catalogue of three works and no creation records; some of its author and expert profiles
     are test entries. The Research Hub claims no results for the study.

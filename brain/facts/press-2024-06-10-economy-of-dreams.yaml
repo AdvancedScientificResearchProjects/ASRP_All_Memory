@@ -3,37 +3,45 @@ visibility: public
 facts:
 - id: press-2024-06-10-economy-of-dreams.what
   claim: Interview with Denis Banchenko, "The Economy of Dreams. How do our dreams influence global markets?", AiF Samara,
-    2024-06-10; archive status live on 2026-07-10 ("Earlier memory incorrectly marked this dead - corrected"). The journalist's
-    lead calls him a "Kazakhstan-Russian scientist-enthusiast" studying lucid dreaming "for over 25 years".
+    2024-06-10; archive status live on 2026-07-10. The journalist's lead calls him a "Kazakhstan-Russian scientist-enthusiast"
+    studying lucid dreaming "for over 25 years".
   status: proven
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml:11
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml:3-11
   also:
-  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:3
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:7-9
   as_of: '2026-07-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: AiF Samara published an interview with Denis Banchenko on the "economy of dreams" in June 2024; the page was live
     in July 2026.
   say_ru: В июне 2024 года «АиФ-Самара» опубликовала интервью с Денисом Банченко об «экономике сновидений»; страница была
     доступна в июле 2026 года.
-  supersedes: null
+  supersedes: press-2024-06-10-economy-of-dreams.what@2026-07-10
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The quoted remark "Earlier memory incorrectly marked this dead - corrected" removed, the
+    archive card no longer has it (removed in hub commit c1ae6cf, 2026-12-19); pointers meta.yaml:11 -> :3-11, article.en.md:3
+    -> :7-9.'
 - id: press-2024-06-10-economy-of-dreams.four-countries
   claim: 'Banchenko says the group tried to publish the market concept "in four countries: first in Great Britain, then in
     Kazakhstan, and finally in Latin America", and only the Russian economic publication (Moscow Economic Journal, August
     2023) took it.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:11-25
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:15-29
   as_of: '2024-06-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: "The author says they tried to publish their concept in four countries."
-  say_ru: "По словам автора, они пытались опубликовать свою концепцию в четырёх странах."
-  supersedes: null
+  say_en: In a June 2024 interview with AiF Samara, Denis Banchenko said that the group had tried to publish its dream-market
+    concept in four countries and that only a Russian economic publication accepted it.
+  say_ru: В интервью «АиФ-Самара» в июне 2024 года Денис Банченко сказал, что группа пыталась опубликовать свою концепцию
+    рынка сновидений в четырёх странах и что приняло её только российское экономическое издание.
+  supersedes: press-2024-06-10-economy-of-dreams.four-countries@2024-06-10
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Pointer article.en.md:11-25 -> :15-29 (the journal and month are on line 29); say_* now names
+    the speaker, the concept and the outcome, because the short form did not say that only a Russian publication accepted
+    it.'
 - id: press-2024-06-10-economy-of-dreams.cocoa-shares-claim
   claim: The interview claims that after the economic article was published "shares of one of Russia's largest chocolate manufacturers
     and cocoa importers rose by almost 90%", that the new direction "influences world stock markets", and that the group "managed
@@ -59,28 +67,37 @@ facts:
     4 narrowing): "says cocoa induces lucid dreams" narrowed to the interview''s "confirmation of our hypothesis about the
     influence of cacao on induction".'
 - id: press-2024-06-10-economy-of-dreams.tdi-advertising
-  claim: The interview cites an essay by sleep scientists from MIT, Harvard and McGill on marketers trying to enter dreams,
-    and a company test of targeted dream incubation advertising in which "five of 18 test subjects dreamed of the advertised
-    product".
+  claim: The interview cites an essay by sleep scientists from MIT, Harvard and the University of Montreal on marketers trying
+    to enter dreams, and an American company's test of targeted dream incubation (TDI) advertising in which, as brand representatives
+    reported, "five of 18 test subjects dreamed of the advertised product".
   status: stated
   provenance:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:43
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md:41
   as_of: '2026-12-24'
-  checked: '2026-12-24'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: The AiF Samara interview of 10 June 2024 cites an essay by sleep scientists saying that marketers are looking for
-    ways to invade dreams, and a company test in which 5 of 18 test subjects dreamed of the advertised product; it gives no
-    source for the test.
+    ways to invade dreams, and an American company's test in which, according to the brand's own representatives, 5 of 18
+    test subjects dreamed of the advertised product; the interview names neither the company nor a publication of the test.
   say_ru: В интервью «АиФ-Самара» от 10.06.2024 приведены эссе учёных-сомнологов о том, что маркетологи ищут способы вторгаться
-    в сны, и тест компании, где рекламируемый продукт приснился 5 из 18 испытуемых; источник теста не указан.
-  supersedes: press-2024-06-10-economy-of-dreams.tdi-advertising@2024-06-10
+    в сны, и тест американской компании, где, по словам представителей самого бренда, рекламируемый продукт приснился 5 из
+    18 испытуемых; ни компания, ни публикация о тесте в интервью не названы.
+  supersedes: press-2024-06-10-economy-of-dreams.tdi-advertising@2026-12-24
   origin: agent:2026-11-20
   note: 'pointer fixed 2026-12-21 (round 3 verify): article.en.md:39 -> article.en.md:43 New version 2026-12-21 (round 4 narrowing):
-    "2021 open letter" removed (the interview says "essay" and gives no year); the brand test is the company''s report.'
+    "2021 open letter" removed (the interview says "essay" and gives no year); the brand test is the company''s report. New
+    version 2026-12-25: "McGill" -> "the University of Montreal" (McGill is an error of the English machine translation; the
+    Russian original says «Монреальского университета»); the 5-of-18 figure is now attributed to brand representatives instead
+    of "no source"; Russian original added. Also: Main reference article.en.md:43 -> article.ru.md:41 (the Russian original
+    names the University of Montreal, the English translation says McGill); the English text stays as a secondary reference;
+    live page read 2026-12-26 agrees with the Russian text.'
+  also:
+  - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:43
+  - https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki
 - id: press-2024-06-10-economy-of-dreams.seven-person-sync
   claim: 'Banchenko: "We have already learned to partially synchronize dreams ... We managed to combine dream elements in
     a group of seven people. Using AI ... we were able to identify common elements in the dreams of the entire group."'
@@ -121,39 +138,46 @@ facts:
     researcher here.'
 - id: press-2024-06-10-economy-of-dreams.prophetic-dreambooks
   claim: Banchenko announces a study that "will overturn the understanding of the value of dreams" and says "an entire new
-    generation of dream books will appear with very high accuracy and value"; he also forecasts "new treatment methods ...
-    for diseases without medication through sleep correction".
+    generation of dream books will appear with very high accuracy and value"; asked for a forecast of the dreams market, he
+    also says that "new treatment methods are already appearing for diseases without medication through sleep correction".
   status: stated
   provenance:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:83-87
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:85-87
   as_of: '2024-06-10'
-  checked: '2026-12-24'
-  verified_by: agent:fullcheck-2026-12-24
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
-  say_en: Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat.
-  say_ru: Прогнозы о «высокой точности» сонников и лечении без лекарств из интервью 2024 года не доказаны; не повторять.
+  say_en: The 2024 interview's forecast of dream books "with very high accuracy" and its statement that drug-free treatment
+    methods are already appearing are unproven; do not repeat.
+  say_ru: Прогноз из интервью 2024 года о сонниках «с очень высокой точностью» и утверждение, что методики лечения без лекарств
+    уже появляются, не доказаны; не повторять.
   supersedes: press-2024-06-10-economy-of-dreams.prophetic-dreambooks@2024-06-10
   origin: agent:2026-11-20
   also:
   - sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:91
-  note: 'New version 2026-12-24: pointer added for the dream-book quote.'
+  note: 'New version 2026-12-25: The shortened treatment quote had left out "are already appearing"; the speaker states this
+    as a present fact, not a forecast (article.en.md:87), so the claim and both say lines were corrected. The source range
+    is narrowed from lines 83-87 to 85-87 (the question about the forecast and the answer); line 91 (the announced study and
+    the dream books) stays.'
 - id: press-2024-06-10-economy-of-dreams.padova-contact
-  claim: Banchenko says the group "recently had a large conference with our colleagues from University of Padova" led by Patrizio
-    Tressoldi and that both sides are "looking for ways to combine our research".
+  claim: 'Banchenko says: "Recently we had a large conference with our colleagues from University of Padova in Italy", a team
+    led by Patrizio Tressoldi, and that they "are now looking for ways to combine our research".'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"}
-  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:115
+  source: sources/press/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md:119
   as_of: '2024-06-10'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: Contact with a University of Padova group is stated by one side only; not a partnership.
   say_ru: Контакт с группой Университета Падуи заявлен одной стороной; это не партнёрство.
-  supersedes: null
+  supersedes: press-2024-06-10-economy-of-dreams.padova-contact@2024-06-10
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Pointer corrected: article.en.md:115 -> article.en.md:119; both quotations brought to the
+    literal words of the archived text.'
 - id: press-2024-06-10-economy-of-dreams.stress-collab
   claim: Banchenko says joint work with a Tomsk neuropsychologist showed "a complete restructuring of dream content when working
     with stress" and that "Our joint work is coming out soon".

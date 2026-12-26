@@ -9,18 +9,22 @@ facts:
   independent_sources: 0
   source: https://doi.org/10.33425/2690-8077.1119
   also:
+  - https://api.crossref.org/works/10.33425/2690-8077.1119
   - sources/research-hub/metadata.yaml:553-554
+  - sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml:4
   as_of: '2026-11-19'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
-  say_en: DOI 10.33425/2690-8077.1119.
-  say_ru: DOI 10.33425/2690-8077.1119.
-  supersedes: null
-  verified_by: provenance-auditor
-  note: 'DOI is recorded in an ASRP-written metadata file (verified_against_source flag, no Crossref line); stated, not independently
-    resolved Re-sourced 2026-12-19 to the public record (DOI / hub registry); the study repository that held the copy is private
-    (ADR-0009 D4, A14); pointer fixed 2026-12-21 (round 3 verify): source unchanged; also metadata.yaml:541 -> metadata.yaml:541-542
-    pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541-542 -> 553-554'
+  say_en: '"Forecasting Social, Geopolitical, and Economic Events Using the ''Banchenko-Technology''" (Japan Journal of Research,
+    2024), DOI 10.33425/2690-8077.1119.'
+  say_ru: Статья «Forecasting Social, Geopolitical, and Economic Events Using the 'Banchenko-Technology'» (Japan Journal of
+    Research, 2024), DOI 10.33425/2690-8077.1119.
+  supersedes: pub-forecasting-banchenko-technology.doi@2026-11-19
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Checked 2026-12-25: the DOI has a Crossref record with the same title and journal (Japan
+    Journal of Research, 2024). The ResearchGate number rests on the Research Hub registry only (metadata.yaml:553-554). The
+    quotable lines now name the paper and the journal. This replaces the earlier remark that the DOI was not independently
+    resolved.'
 - id: pub-forecasting-banchenko-technology.bkfhx-citation-error
   claim: The forecasting article wrongly cites the dream-synchronisation paper by OSF DOI 10.17605/OSF.IO/BKFHX instead of
     10.33140/iimj.02.01.06 (a citation error, not a separate publication).
@@ -48,11 +52,16 @@ facts:
   provenance: {"author": "unknown", "publisher": "SciVision Publishers LLC", "archive": "unknown"}
   source: https://doi.org/10.33425/2690-8077.1119
   as_of: '2024'
-  checked: '2026-12-20'
+  checked: '2026-12-25'
   external: caveat
   say_en: The Forecasting / Banchenko-Technology article was published in 2024 (DOI 10.33425/2690-8077.1119).
   say_ru: Статья Forecasting / Banchenko-Technology опубликована в 2024 г. (DOI 10.33425/2690-8077.1119).
   supersedes: null
+  also:
+  - sources/research-hub/reports/forecasting-banchenko-technology/metadata.yaml:30
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Reference added for "#5": it is the number of the paper in ASRP''s own registry, which the
+    DOI record does not carry.'
 - id: pub-forecasting-banchenko-technology.submit-accept-publish-2024
   claim: 'The first page of the forecasting paper (publisher PDF) prints: received 21 June 2024, accepted 30 June 2024, publication
     date 4 July 2024. Crossref gives 2024-06-30 as the date of online publication, the same day as the printed acceptance; its
@@ -63,22 +72,26 @@ facts:
   also:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
   - https://api.crossref.org/works/10.33425/2690-8077.1119
-  - sources/research-hub/metadata.yaml:553
+  - sources/research-hub/metadata.yaml:553-555
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
   say_en: The forecasting methodology paper was received on 21 June 2024, accepted on 30 June and published on 4 July 2024, as
     printed in the paper. Crossref lists 30 June 2024 as the online date; cite 4 July 2024 as the publication date.
   say_ru: Статья о методологии прогнозирования получена 21 июня 2024, принята 30 июня и опубликована 4 июля 2024 — так напечатано
     в самой статье. В Crossref датой онлайн-публикации указано 30 июня 2024; датой публикации называть 4 июля 2024.
   supersedes: pub-forecasting-banchenko-technology.submit-accept-publish-2024@2026-11-20
-  note: 'New version 2026-12-24: the two dates are kept apart. Why the publisher sent Crossref the acceptance date is not known.
-    Re-sourced 2026-12-19 to the public record (ADR-0009 D4, A14).'
+  note: 'New version 2026-12-24: the two dates are kept apart. Why the publisher sent Crossref the acceptance date is not
+    known. Re-sourced 2026-12-19 to the public record (ADR-0009 D4, A14). New version 2026-12-25: Pointer metadata.yaml:553
+    → 553-555: line 553 holds only the DOI, the registry date (month only, 2024-07) is on line 555.'
+  verified_by: agent:relready-2026-12-25
 - id: pub-forecasting-banchenko-technology.regression-tables-values
   claim: 'The regression tables are extractable text. Table 1 has ten rows dated 21.12.2022 to 14.08.2023. Table 2: intercept
-    p = 0.097, ''price at the moment'' p = 0.323, exporter/domestic market p = 0.527. Table 3: stock index p = 0.788, inflation
-    rate p = 0.230, key rate p = 0.339, political events p = 0.906, ''Black Swans'' p = 0.928. Figure 7 gives R2 = 0.111.
-    No coefficient is significant at 0.05 and every 95 % interval includes zero.'
+    p = 0.097, ''price at the moment'' p = 0.323, exporter/domestic market p = 0.527; three further price rows are printed
+    without test values. Table 3 (outcome: the direction of the market change seen in the dream): intercept p = 0.486, stock
+    index p = 0.788, inflation rate p = 0.230, key rate p = 0.339, political events p = 0.906, ''Black Swans'' p = 0.928.
+    The caption of Figure 7 (actual price change against the direction seen in the dream) gives R2 = 0.111 and no p-value.
+    No coefficient with a printed p-value is significant at 0.05, and every printed 95 % interval includes zero.'
   status: proven
   derived_from: [series:events]
   independent_sources: 1
@@ -87,15 +100,20 @@ facts:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p9
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p10
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: The paper's only statistics, a regression on ten cases, found no significant link between dreams and share prices
-    (R² = 0.111).
-  say_ru: Единственная статистика статьи, регрессия на десяти случаях, не показала значимой связи снов с ценами акций (R²
-    = 0,111).
-  supersedes: null
+  say_en: In the paper's two regression tables no coefficient with a printed p-value is significant at the 5 % level. For
+    the actual change in share price against the direction seen in the dream, a figure caption gives R² = 0.111 and no p-value;
+    the paper's data table has ten rows (December 2022 to August 2023).
+  say_ru: В двух регрессионных таблицах статьи ни один коэффициент с приведённым p-значением не значим на уровне 5 %. Для
+    фактического изменения цены акций в зависимости от направления, увиденного во сне, в подписи к рисунку дано R² = 0,111
+    без p-значения; в таблице данных статьи десять строк (декабрь 2022 — август 2023 года).
+  supersedes: pub-forecasting-banchenko-technology.regression-tables-values@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: "The paper''s only statistics, a regression" was untrue: there are two regression tables,
+    the Figure 7 fit and descriptive counts; R² = 0.111 belongs to Figure 7 and the p-values to other models; the claim now
+    says that three rows of Table 2 have no test values and what Table 3 explains.'
 - id: pub-forecasting-banchenko-technology.conclusion-reads-coefficients-as-effects
   claim: After Table 3 the paper writes that 'the change in the stock price according to the dream is positively influenced
     by the inflation rate, Black Swans; the negative impact is the key rate and political events', reading the signs of non-significant
@@ -132,24 +150,28 @@ facts:
 - id: pub-forecasting-banchenko-technology.data-pipeline-as-stated
   claim: 'Methods, as stated: a multilingual ''Dream Diary'' web application; a contract with a news portal for direct news
     transfer; daily stock-price requests; an ''Event Diary'' kept by participants; then marker extraction and a similarity
-    index by the matching model, with a notification asking the user to confirm a match. Users can attach a news link to ''prove
-    the prophetic nature'' of a dream and receive bonuses. No counts of users, dreams matched or confirmations are given for
-    this pipeline.'
+    index by the matching model, with a notification to confirm a match. For a match with a personal event the user is asked
+    to confirm it; matches with news were processed internally. Users can attach a news link to ''prove the prophetic nature''
+    of a dream and receive bonuses. No counts of users, dreams matched or confirmations are given for this pipeline.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"}
   source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p4
   also:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p5
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: The 2024 paper describes the design of a system that compares dream diaries with news and prices; it reports no
-    results from that system.
-  say_ru: Статья 2024 года описывает устройство системы, сопоставляющей дневники снов с новостями и ценами; результатов работы
-    системы в ней нет.
-  supersedes: null
+  say_en: The 2024 'Banchenko-Technology' forecasting paper describes a system that compares dream diaries with news and stock
+    prices; it gives no counts of the system's users, matched dreams or confirmed matches.
+  say_ru: Статья 2024 года о прогнозировании по «Banchenko-Technology» описывает систему, сопоставляющую дневники снов с новостями
+    и ценами акций; числа пользователей системы, совпавших снов и подтверждённых совпадений в ней не приведены.
+  supersedes: pub-forecasting-banchenko-technology.data-pipeline-as-stated@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Quotes corrected 2026-12-25: ''reports no results from that system'' -> ''gives no counts
+    of its users, matched dreams or confirmed matches'', because the paper itself says the system ''has shown great promise''
+    (p. 10); in the claim, user confirmation is now tied to personal events, since news matches were processed internally
+    (p. 5).'
 - id: pub-forecasting-banchenko-technology.money-and-dominance-wording
   claim: 'The paper contains investment and dominance wording: investors in a lucid-dream study ''can count on an increase
     in the price of an NFT token by the end of the research'' (p. 4); ''after the publication of the first economic article,
@@ -170,28 +192,33 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: pub-forecasting-banchenko-technology.four-hypotheses
-  claim: 'The paper offers four mechanism hypotheses, none tested: the planet as a superorganism (Gaia, Lovelock 1989); the
-    brain as an H-field antenna with ''brain sand'' as a hyperbolic lens (Pavlov, Kokarev et al. 2012); simulation theory
-    (Vopson 2023) and ''consciousness strings''; and multidimensional consciousness. It says of them ''this concept requires
-    further research and verification''.'
+  claim: 'The paper offers four mechanism hypotheses and reports no test of any of them: the planet as a superorganism (Gaia,
+    Lovelock 1989); the brain as an H-field antenna with ''brain sand'' as a possible hyperbolic lens (Pavlov, Kokarev et
+    al. 2012); simulation theory (Vopson 2023) and ''consciousness strings''; and multidimensional consciousness.'
   status: proven
   source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p11
   also:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p12
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p13
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: The paper proposes four untested ideas about how dreams could carry information about the future.
   say_ru: Статья предлагает четыре непроверенные идеи о том, как сны могли бы нести информацию о будущем.
-  supersedes: null
+  supersedes: pub-forecasting-banchenko-technology.four-hypotheses@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The sentence ''this concept requires further research and verification'' was removed from
+    the claim, because on p. 11 it stands before the hypotheses and concerns dreams as a stage of information processing and
+    its use in artificial intelligence; p. 15 (reference list) added for the cited works and years.'
 - id: pub-forecasting-banchenko-technology.cites-own-media-and-school
-  claim: 'References 20-29 are ten ASRP.media pieces of 2023: nine interviews (Schredl, Raduga, Karkotis, Dorokhov, Blokhin, Nelin, Gorelik,
-    Fan and Tan, Erlacher) and a biographical article on Stephen LaBerge (reference 28); reference 56 is a 2020 fragment of the school course ''The Art of Lucid Dreaming - The
-    First Gate'' on arcanum12th.education; references 37-42 are newspaper pieces. The introduction says: ''the mass media
-    outlet we have created ... has conducted a series of interviews with leading specialists in the field of sleep and dreams''.'
+  claim: 'References 20-29 are ten ASRP.media pieces of 2023: nine interviews (Schredl, Raduga, Karkotis, Dorokhov, Blokhin,
+    Nelin, Gorelik, Fan and Tan, Erlacher) and an article on Stephen LaBerge''s techniques and research (reference 28); reference
+    56 is a 2020 fragment of the school course ''The Art of Lucid Dreaming - The First Gate'' on arcanum12th.education; references
+    37-42 are pieces on the media sites samara.aif.ru, mospravda.ru, kp.ru and digital-report.ru. The introduction says: ''the
+    mass media outlet we have created ... has conducted a series of interviews with leading specialists in the field of sleep
+    and dreams''.'
   status: proven
   derived_from: [pub-forecasting-banchenko-technology.doi]
   independent_sources: 0
@@ -200,14 +227,20 @@ facts:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p15
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
   - sources/knowledge/media-documents/documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/metadata.yaml:4
+  - sources/knowledge/media-documents/documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:1-20
   as_of: '2026-11-20'
-  checked: '2026-12-24'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: 'The 2024 paper cites ten 2023 pieces of ASRP''s own media outlet: nine interviews on sleep and dreams and one biographical article.'
-  say_ru: 'Статья 2024 года ссылается на десять материалов собственного медиа ASRP за 2023 год: девять интервью о сне и сновидениях и одну биографическую статью.'
+  say_en: 'The 2024 ''Banchenko-Technology'' forecasting paper cites ten 2023 pieces of ASRP''s own media outlet: nine interviews
+    on sleep and dreams and one article on Stephen LaBerge''s techniques and research.'
+  say_ru: 'Статья 2024 года о прогнозировании по «Banchenko-Technology» ссылается на десять материалов собственного медиа
+    ASRP за 2023 год: девять интервью о сне и сновидениях и одну статью о техниках и исследованиях Стивена Лабержа.'
   supersedes: pub-forecasting-banchenko-technology.cites-own-media-and-school@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: ''a biographical article on Stephen LaBerge'' -> ''an article on Stephen LaBerge''s techniques
+    and research'' (the text has no biography); ''references 37-42 are newspaper pieces'' -> pieces on four named media sites,
+    since reference 41 is on the online portal digital-report.ru.'
 - id: pub-forecasting-banchenko-technology.psi-meta-analyses-cited
   claim: 'For ''event predictability'' the paper leans on three outside reviews, paraphrasing their abstracts at length: Cardeña
     2018 (American Psychologist 73(5):663-677), Mossbridge and Radin 2018 (Psychology of Consciousness 5(1):78-93) and Bem,
@@ -219,16 +252,20 @@ facts:
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p4
   - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p14
   as_of: '2026-11-20'
-  checked: '2026-12-24'
-  verified_by: agent:fullcheck-2026-12-24
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: The paper's case that precognition is worth testing rests on three published reviews by other authors, with a very
-    small pooled effect (g = 0.09).
-  say_ru: Довод статьи о том, что предвидение стоит проверять, опирается на три опубликованных обзора других авторов с очень
-    малым суммарным эффектом (g = 0,09).
+  say_en: The section on event predictability in the 2024 'Banchenko-Technology' paper rests on three published reviews by
+    other authors; one of them, a 2015 meta-analysis of 90 experiments, reports a very small pooled effect (Hedges g = 0.09).
+  say_ru: Раздел о предсказуемости событий в статье 2024 года о «Banchenko-Technology» опирается на три опубликованных обзора
+    других авторов; один из них, метаанализ 90 экспериментов 2015 года, сообщает очень малый суммарный эффект (g Хеджеса =
+    0,09).
   supersedes: pub-forecasting-banchenko-technology.psi-meta-analyses-cited@2026-11-20
   origin: agent:2026-11-20
-  note: 'New version 2026-12-24: the numbers are not shifted: 34 Cardeña, 35 Mossbridge, 36 Bem in the text and in the list.'
+  note: 'New version 2026-12-24: the numbers are not shifted: 34 Cardeña, 35 Mossbridge, 36 Bem in the text and in the list.
+    New version 2026-12-25: Quotes corrected 2026-12-25: g = 0.09 was given as the pooled effect of three reviews; it is the
+    result of one of them, the 2015 meta-analysis of 90 experiments (reference 36). The in-text numbers remain as checked
+    on 2026-12-24: 34 Cardeña, 35 Mossbridge, 36 Bem.'
 - id: pub-forecasting-banchenko-technology.licence-cc-by-4
   claim: The article is open access under Creative Commons Attribution 4.0 International, copyright 2024 the authors; it lists
     14 authors.
@@ -254,36 +291,47 @@ facts:
   - https://api.crossref.org/works/10.33425/2690-8077.1119
   - https://portal.issn.org/resource/ISSN/2690-8077
   - https://api.openalex.org/sources/issn:2690-8077
+  - https://doaj.org/api/search/journals/issn:2690-8077
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p1
   as_of: '2026-11-20'
-  checked: '2026-12-24'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: Published in 2024 in the 'Japan Journal of Research' (SciVision Publishers), an open-access journal not indexed
-    in PubMed or DOAJ.
-  say_ru: Опубликовано в 2024 году в «Japan Journal of Research» (SciVision Publishers) — журнале открытого доступа, не индексируемом
-    в PubMed и DOAJ.
+  say_en: Published in 2024 in the 'Japan Journal of Research' (SciVision Publishers). On 20 November 2026 the journal was
+    not found in DOAJ or the NLM Catalog.
+  say_ru: Опубликовано в 2024 году в «Japan Journal of Research» (SciVision Publishers). На 20 ноября 2026 года журнал не
+    найден ни в DOAJ, ни в каталоге NLM.
   supersedes: pub-forecasting-banchenko-technology.venue-status-2026-11-20@2026-11-20
   origin: agent:2026-11-20
-  note: 'New version 2026-12-24: the publication date printed in the paper added; only the dates were rechecked.'
+  note: 'New version 2026-12-25: The quotable lines now date the negative and name the two catalogues searched, and no longer
+    call the journal open access, because the claim does not say it. Rechecked 2026-12-25 with the same result: DOAJ and the
+    NLM Catalog have no record of the journal, the ISSN Portal names Science Excel (Wilmington, Delaware) as the earliest
+    publisher, and Crossref gives SciVision Publishers LLC, 2024-06-30 and no citations. The publication date printed in the
+    paper (4 July 2024) was added on 2026-12-24.'
 - id: pub-forecasting-banchenko-technology.figure7-r2-not-reproduced
-  claim: The Figure 7 caption gives R2 = 0.111 for the regression of the actual price change on the dream 'potential' (1/0).
-    A straight-line fit over the ten rows printed in Table 1 gives r = 0.433, R2 = 0.187, p = 0.21. The analysed data may
-    differ from the printed table; this does not say the paper's R2 is wrong, and neither value is significant.
+  claim: The Figure 7 caption gives R2 = 0.111 for the regression of the actual price change on the dream 'potential' (1/0),
+    without a sample size or p-value; the residual chart beside it, also captioned Figure 7, shows ten observations. A straight-line
+    fit over the ten rows printed in Table 1 gives r = 0.433, R2 = 0.187, p = 0.21. The analysed data may differ from the
+    printed table; this does not say the paper's R2 is wrong. With ten rows neither value would be significant (for R2 = 0.111,
+    p = 0.35).
   status: stated
   provenance: {"author": "unknown", "publisher": "SciVision Publishers LLC", "archive": "unknown"}
-  source: https://doi.org/10.33425/2690-8077.1119
+  source: sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p9
   also:
-  - sources/research-hub/metadata.yaml:553
+  - sources/research-hub/reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf:p6
+  - https://doi.org/10.33425/2690-8077.1119
   as_of: '2026-12-12'
-  checked: '2026-12-12'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: The paper's R2 of 0.111 cannot be rebuilt from its printed table (0.187 from the ten rows); either way the link
-    is not significant.
-  say_ru: R2 = 0,111 из статьи не воспроизводится по напечатанной таблице (по десяти строкам 0,187); в любом случае связь
-    незначима.
-  note: 'Recomputed by the deep-study statistician and again by this writer (Pearson over potential vs percent change of the
-    ten rows). Hold A (debate A) applies; this is not a statement that dreams have no predictive value. Re-sourced 2026-12-19
-    to the public record (DOI / hub registry); the study repository that held the copy is private (ADR-0009 D4, A14). pointer
-    moved with repin 2026-12-21: sources/research-hub/metadata.yaml:541 -> 553'
-  supersedes: null
+  say_en: The paper's R2 of 0.111 cannot be rebuilt from its printed table (0.187 from the ten rows); with ten rows neither
+    value would be significant, and the figure caption gives no p-value.
+  say_ru: R2 = 0,111 из статьи не воспроизводится по напечатанной таблице (по десяти строкам 0,187); при десяти строках ни
+    одно из этих значений не было бы значимым, а p-значение в подписи к рисунку не указано.
+  note: 'New version 2026-12-25: Recomputed from the ten rows of Table 1 (Pearson correlation of ''potential'' with the percent
+    change): r = 0.433, R2 = 0.187, p = 0.21; R2 = 0.111 with ten rows gives p = 0.35. This is not a statement that dreams
+    have no predictive value. Corrected 2026-12-25: ''neither value is significant'' became ''with ten rows neither value
+    would be significant'', because the caption prints no sample size or p-value; the source is now the public PDF (p. 9 and
+    p. 6), and the registry line was dropped because it carries only the DOI.'
+  supersedes: pub-forecasting-banchenko-technology.figure7-r2-not-reproduced@2026-12-12
   origin: agent:2026-12-12
+  verified_by: agent:relready-2026-12-25

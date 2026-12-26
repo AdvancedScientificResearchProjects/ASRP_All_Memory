@@ -25,22 +25,28 @@ facts:
   claim: 'Interview "Exiting the sandbox" (2023-05-18) with a Russian-language author of lucid-dream fiction and courses:
     defines the "Sandbox" as the dreamer''s inner personal world inside a lucid dream, lists "archetypal locations" from dream-hacker
     maps (Bridge, Arena, Eternal City and others) and portal techniques. In both the English and the Russian text all three
-    answers are labelled with a different person''s name (the interviewee of another article), an editing or migration error.'
+    answers are labelled with a different person''s name (the interviewee of another article); the text does not explain why.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.en.md:5-27
   as_of: '2023-05-18'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
-  say_en: A 2023 interview with a lucid-dream fiction author describes dream-map folklore; the English version mislabels the
-    speaker. Practitioner lore, not research.
-  say_ru: Интервью 2023 года с автором книг об осознанных снах описывает фольклор «карт сновидений»; в английской версии перепутано
-    имя отвечающего. Это практика, не исследование.
+  say_en: A 2023 interview with a lucid-dream fiction author describes dream-map folklore; both the English and the Russian
+    versions mislabel the speaker. Practitioner lore, not research.
+  say_ru: Интервью 2023 года с автором книг об осознанных снах описывает фольклор «карт сновидений»; и в английской, и в русской
+    версии перепутано имя отвечающего. Это практика, не исследование.
   note: 'Verifier 2026-11-21: the wrong speaker label is in the Russian text too (content.ru.md:5,15,25), not only in the
-    English one.'
-  supersedes: null
+    English one. New version 2026-12-25: Say_en and say_ru corrected: the wrong speaker label is in both language versions,
+    not only in the English one; "an editing or migration error" removed from the claim (the source gives no cause); references
+    added for the Russian text, the date and the other article.'
+  supersedes: asrp-media-2023-lucid-wave.nelin-interview@2023-05-18
   origin: agent:2026-11-20
+  also:
+  - sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/content.ru.md:5-25
+  - sources/knowledge/media-documents/documents/exiting-the-sandbox-secrets-of-the-world-of-dreams-revealed-by-the-renowned-author-of-books-on-lucid-dreaming-dmitry-nel/metadata.yaml:11
+  - sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:5
 - id: asrp-media-2023-lucid-wave.participant-interview
   claim: 'Interview "It''s as if you become a superhuman..." (2023-05-28) with a participant of the two-month induction study
     run inside the "Art of Lucid Dreaming" course (enrolment October 2022): she reports more vivid, longer dreams, a first
@@ -60,44 +66,57 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media-2023-lucid-wave.fan-tan-interview
-  claim: 'Interview "In the future dreams will be prescribed as medicine" (2023-06-01, byline Irina Bukach) with two Chinese
+  claim: 'Interview "In the future, dreams will be prescribed as medicine" (2023-06-01, byline Irina Bukach) with two Chinese
     researchers named only as Professors Fan and Tan: they have worked on lucid dreaming about two years, have not yet induced
     a lucid dream in the laboratory, expect a combination of methods "from all four sections of the classification system"
     to work best, and name the main obstacle: "the difficulty in inducing lucid dreams and maintaining lucidity, which limits
     the size of our sample". The headline promise ("prescribed as medicine") does not appear in their answers.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
-  source: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:7-88
+  source: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:7-90
   as_of: '2023-06-01'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: Two Chinese researchers told ASRP.media in 2023 that the main obstacle in lucid-dream research is how hard lucidity
     is to induce and keep, which keeps samples small. The headline about dreams as medicine is not their statement.
   say_ru: Двое китайских исследователей сказали ASRP.media в 2023 году, что главная трудность — вызвать и удержать осознанность,
     из-за чего выборки малы. Заголовок о снах как лекарстве — не их слова.
-  supersedes: null
+  supersedes: asrp-media-2023-lucid-wave.fan-tan-interview@2023-06-01
   origin: agent:2026-11-20
+  also:
+  - sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/metadata.yaml:11
+  - sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/metadata.yaml:30
+  note: 'New version 2026-12-25: Pointer content.en.md:7-88 → 7-90 (the byline is on line 90); references for the date and
+    the title added (metadata.yaml:11, :30); the comma of the title restored.'
 - id: asrp-media-2023-lucid-wave.fan-tan-contamination
   claim: 'In the Fan and Tan interview one answer (lines 23-24) is the same passage, in a slightly different English wording,
     that the course participant speaks in the 2023-05-28 interview (lines 25-26: "This was the concluding phase of the research
-    under the guidance of Denis Banchenko. For two months, our team ..."). The passage is an editing or migration contamination
-    and must not be read as the Chinese researchers saying they worked under ASRP guidance.'
+    under the guidance of Denis Banchenko. For two months, our team ..."). The duplication looks like an editing or migration
+    error, but no source read states its cause. The passage must not be used as evidence that the Chinese researchers worked
+    under Denis Banchenko''s guidance.'
   status: proven
-  source: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:23-24
+  source: sources/knowledge/media-documents/documents/in-the-future-dreams-will-be-prescribed-as-medicine-chinese-scientists-on-the-impact-of-lucid-dreams-on-human-health/content.en.md:21-24
   also:
-  - sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:25-26
+  - sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:23-26
+  - sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md:7
+  - sources/knowledge/media-documents/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/metadata.yaml:11
   as_of: '2023-06-01'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
-  say_en: 'Page correction: a paragraph in the Fan and Tan interview belongs to another interview; the Chinese researchers
-    did not say they worked under ASRP guidance.'
-  say_ru: 'Правка страницы: абзац в интервью с Фань и Тань принадлежит другому интервью; китайские исследователи не говорили,
-    что работали под руководством ASRP.'
+  say_en: 'Internal: a paragraph printed as the answer of Fan and Tan is nearly the same as a course participant''s answer
+    in another ASRP.media interview; probably an editing error, the cause is not stated. Do not use it as evidence that the
+    Chinese researchers worked under Denis Banchenko''s guidance.'
+  say_ru: 'Внутреннее: абзац, напечатанный как ответ Фань и Тань, почти совпадает с ответом участницы курса в другом интервью
+    ASRP.media; вероятно, это ошибка редактирования, причина в источниках не указана. Не использовать его как доказательство
+    того, что китайские исследователи работали под руководством Дениса Банченко.'
   note: 'Verifier 2026-11-21: "word for word" was wrong: the two English texts word the passage differently ("final phase"
-    / "concluding phase"); the substance is the same.'
-  supersedes: null
+    / "concluding phase"); the substance is the same. New version 2026-12-25: The cause ("is an editing or migration contamination")
+    and "did not say" were inferences given as fact → "looks like an error, cause not stated"; the page still printed the
+    paragraph under the names of Fan and Tan on 2026-12-25; pointers widened to include the speaker headings (:23-24 → :21-24,
+    :25-26 → :23-26).'
+  supersedes: asrp-media-2023-lucid-wave.fan-tan-contamination@2023-06-01
   origin: agent:2026-11-20
 - id: asrp-media-2023-lucid-wave.algorithm-explainer
   claim: 'Explainer "The Banchenko Algorithm..." (2023-09-15): lists seven components (special diet, daily routine, breathing
@@ -123,7 +142,7 @@ facts:
   note: 'New version 2026-12-24: only the routine is called daily.'
 - id: asrp-media-2023-lucid-wave.prestigious-journal-wording
   claim: The dream-dictionary explainer (2023-09-11) says the induction study was "published in the prestigious British scientific
-    journal 'Brain and Nerves'"; tproger texts say "an article from a British journal". The paper is in the journal Brain
+    journal 'Brain and Nerves'"; one tproger text says "An article from a British journal". The paper is in the journal Brain
     and Nerves (OAText, DOI 10.15761/JBN.1000134; Crossref-checked 2026-11-20, issue year 2022), an open-access publisher's
     journal; "prestigious" is the article's own adjective.
   status: stated
@@ -134,9 +153,11 @@ facts:
   source: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:1
   also:
   - sources/press/press-mentions/4-future-technologies-that-will-change-the-world/article.en.md:33
+  - sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/metadata.yaml:11
+  - https://api.crossref.org/works/10.15761/JBN.1000134
   as_of: '2023-09-11'
-  checked: '2026-12-24'
-  verified_by: agent:fullcheck-2026-12-24
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: Say "published in the journal Brain and Nerves (OAText; Crossref issue year 2022)"; do not say "prestigious British
     journal".
@@ -144,7 +165,9 @@ facts:
     британский журнал».
   supersedes: asrp-media-2023-lucid-wave.prestigious-journal-wording@2023-09-11
   origin: agent:2026-11-20
-  note: 'New version 2026-12-24: pointer :29 -> :33.'
+  note: 'New version 2026-12-24: pointer :29 -> :33. New version 2026-12-25: "tproger texts" → "one tproger text": a search
+    of the press archive finds the wording in a single tproger article; the explainer''s date and the Crossref record are
+    now cited. The publisher''s page gives "Published: March 24, 2023", while Crossref gives issue year 2022 (both read 2026-12-25).'
 - id: asrp-media-2023-lucid-wave.dream-dictionary-bot
   claim: The dream-dictionary explainer presents the Arcanum12th Telegram bot as an electronic dream diary that stores dreams,
     keeps statistics, compares a user's dreams with those of other users and shows shared symbols; it says the bot "can also
@@ -155,15 +178,23 @@ facts:
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:6-25
   also:
-  - sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:69
+  - sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md:13-69
+  - sources/knowledge/media-documents/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/metadata.yaml:11
+  - sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/metadata.yaml:11
+  - sources/ecosystem-map/README.md:287
   as_of: '2023-09-20'
-  checked: '2026-12-24'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: "According to the explainers, the 2023 Telegram bot stores dreams and shows symbols shared across users."
-  say_ru: "По материалам медиа, Telegram-бот 2023 года хранит сны и показывает общие символы у разных пользователей."
+  say_en: According to two 2023 articles on ASRP.media, ASRP's own outlet, the Arcanum12th Telegram bot, which ASRP released
+    in 2023, stores users' dreams and shows symbols shared across users.
+  say_ru: По двум статьям 2023 года на ASRP.media, собственной площадке ASRP, Telegram-бот Arcanum12th, выпущенный ASRP в
+    2023 году, хранит сны пользователей и показывает общие символы в снах разных людей.
   supersedes: asrp-media-2023-lucid-wave.dream-dictionary-bot@2023-09-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The quotable lines were changed to name the bot, its maker and the outlet, because the earlier
+    wording ("the explainers") could be read as independent coverage; ASRP.media is ASRP''s own outlet. References for both
+    article dates, for the order of the gadget list and for the status of the outlet were added.'
 - id: asrp-media-2023-lucid-wave.market-explainer
   claim: 'Explainer "Blockchain, NFTs and science..." (2023-10-04) summarises the Moscow Economic Journal paper (DOI 10.55186/2413046X_2023_8_8_414):
     NFTs and IP-NFTs as research funding, a review of lucid dreaming, the "Banchenko Market" (medicines, devices, herbal products,
@@ -182,25 +213,36 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media-2023-lucid-wave.history-explainers
-  claim: 'Four history explainers of September 2023: Freud and LaBerge ("The history of lucid dreaming research", 2023-09-16);
-    "Stephen LaBerge" (2023-09-27: MILD, reality checks, wake-back-to-sleep); Aristotle (2023-09-17); Ibn al-Haytham (2023-09-21).
-    The LaBerge piece says his experiments showed that participants could "communicate with researchers from a state of lucid
-    dreaming", which matches the eye-signal studies.'
+  claim: 'Four history explainers of September 2023 on ASRP.media: Freud and LaBerge ("The History of Lucid Dreaming Research",
+    2023-09-16); Aristotle (2023-09-17); Ibn al-Haytham (2023-09-21); "Stephen LaBerge" (2023-09-27: MILD, reality checks,
+    waking early and going back to sleep). The LaBerge piece says participants of his experiments "were able to freely communicate
+    with researchers from a state of lucid dreaming" and names no study; the abstract of the 1981 paper by LaBerge and co-authors
+    reports something narrower: 5 selected subjects gave signals agreed before sleep.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/content.en.md:5-17
   also:
   - sources/knowledge/media-documents/documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/content.en.md:3-7
+  - sources/knowledge/media-documents/documents/stephen-laberge-leading-researcher-in-the-world-of-lucid-dreams/metadata.yaml:11
+  - sources/knowledge/media-documents/documents/the-history-of-lucid-dreaming-research-from-ancient-cultures-to-modern-science/metadata.yaml:11
+  - sources/knowledge/media-documents/documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/metadata.yaml:11
+  - sources/knowledge/media-documents/documents/ibn-al-haytham-and-his-book-of-experiments-lucid-dreams-in-arabic-science/metadata.yaml:11
+  - https://doi.org/10.2466/pms.1981.52.3.727
   as_of: '2023-09-27'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: ASRP.media has short history pieces on Freud, LaBerge, Aristotle and Ibn al-Haytham; only the LaBerge and Freud
-    pieces are safe to reuse without re-checking.
-  say_ru: У ASRP.media есть короткие исторические тексты о Фрейде, ЛаБерже, Аристотеле и Ибн аль-Хайсаме; без перепроверки
-    можно использовать только тексты о ЛаБерже и Фрейде.
-  supersedes: null
+  say_en: 'In September 2023 ASRP.media published four short history pieces: on Freud and LaBerge, on Aristotle, on Ibn al-Haytham
+    and on Stephen LaBerge. The LaBerge piece says sleepers could "freely communicate" with researchers; the abstract of the
+    1981 paper by LaBerge and co-authors reports only signals agreed before sleep, from 5 selected subjects.'
+  say_ru: 'В сентябре 2023 года ASRP.media опубликовало четыре коротких исторических текста: о Фрейде и ЛаБерже, об Аристотеле,
+    об Ибн аль-Хайсаме и о Стивене ЛаБерже. В тексте о ЛаБерже сказано, что спящие могли «свободно общаться» с исследователями;
+    в аннотации статьи ЛаБержа с соавторами 1981 года речь только об условленных до сна сигналах пяти отобранных участников.'
+  supersedes: asrp-media-2023-lucid-wave.history-explainers@2023-09-27
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: "Safe to reuse without re-checking" removed (no source); the dropped word "freely" restored
+    in the quotation, and "matches the eye-signal studies" replaced by what the abstract of the 1981 paper reports (pre-agreed
+    signals, 5 selected subjects); references added for the four dates and the paper.'
 - id: asrp-media-2023-lucid-wave.ibn-al-haytham-unverified
   claim: The Ibn al-Haytham explainer says his "Book of Experiments, also known as Kitab al-Manazir" has a section on lucid
     dreaming where he describes flying and teleporting in a dream he knew to be a dream, "one of the first such descriptions
@@ -219,50 +261,73 @@ facts:
 - id: asrp-media-2023-lucid-wave.aristotle-partly-wrong
   claim: The Aristotle explainer attributes to him memory consolidation during sleep, slower regular breathing as a sign of
     restoration, and a named state "enypnion" from which "consciousness can control the course of events". Aristotle's On
-    Dreams does say that a sleeper sometimes perceives that what appears is only a dream; the control claim, the memory-consolidation
-    claim and the Greek title given for On Divination in Sleep are not accurate.
+    Dreams does say that a sleeper is often aware that what appears is only a dream. The control claim and the memory-consolidation
+    claim were not found in the English texts of On Dreams, On Sleep and Sleeplessness and On Divination in Sleep (searched
+    2026-12-25), and the Greek title the explainer gives for On Divination in Sleep is not the title of that work (Περὶ τῆς
+    καθ᾽ ὕπνον μαντικῆς).
   status: open
   source: sources/knowledge/media-documents/documents/dreams-in-ancient-greek-philosophy-aristotles-perspective/content.en.md:1-28
   as_of: '2023-09-17'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: 'Safe to say: Aristotle noted that a sleeper can be aware that what he sees is a dream (On Dreams). Do not reuse
     the rest of the explainer.'
   say_ru: 'Можно говорить: Аристотель отмечал, что спящий может сознавать, что видит сон («О сновидениях»). Остальное из статьи
     не использовать.'
-  supersedes: null
+  supersedes: asrp-media-2023-lucid-wave.aristotle-partly-wrong@2023-09-17
   origin: agent:2026-11-20
+  also:
+  - https://classics.mit.edu/Aristotle/dreams.html
+  - https://classics.mit.edu/Aristotle/sleep.html
+  - https://classics.mit.edu/Aristotle/prophesying.html
+  - https://en.wikipedia.org/wiki/On_Divination_in_Sleep
+  note: 'New version 2026-12-25: References to Aristotle''s texts and to the title of the treatise added; ''not accurate''
+    narrowed to what was checked (not found in the three treatises on sleep and dreams); ''sometimes'' → ''often'', as in
+    the translation.'
 - id: asrp-media-2023-lucid-wave.methods-explainer
   claim: 'Explainer "Lucid dreams: neurophysiological research methods" (2023-09-14) lists MRI, fNIRS, EMG, fMRI and ECoG
-    with one general sentence each and no references; it ends "in the future, dreams may be prescribed as medicine". The six-life-hacks
-    piece (2023-10-09) repeats its first section twice and recommends reality checks, MILD, meditation and reminder devices.'
+    in one short general paragraph each and gives no references; its conclusion says "in the future, dreams may be prescribed
+    as medicine". The six-life-hacks piece (2023-10-09) prints its first section, "Reality check", twice and recommends reality
+    checks, MILD, meditation and reminder devices.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/lucid-dreams-neurophysiological-research-methods/content.en.md:1-27
   also:
   - sources/knowledge/media-documents/documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/content.en.md:1-25
+  - sources/knowledge/media-documents/documents/lucid-dreams-neurophysiological-research-methods/metadata.yaml:11
+  - sources/knowledge/media-documents/documents/want-to-control-your-dreams-here-are-6-life-hacks-for-achieving-lucid-dreaming/metadata.yaml:11
   as_of: '2023-10-09'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: 'no'
   say_en: The methods explainer has no references; cite the primary studies instead.
   say_ru: В статье о методах нет ссылок; цитировать первичные исследования.
-  supersedes: null
+  supersedes: asrp-media-2023-lucid-wave.methods-explainer@2023-10-09
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: "One general sentence each" → one short paragraph each (two or three sentences); "ends" →
+    "its conclusion says", because one more sentence follows; "repeats twice" → "prints twice"; dates now cited.'
 - id: asrp-media-2023-lucid-wave.bylines
   claim: 'Public bylines of the 2023 wave: several named ASRP authors and Denis Banchenko (co-author of the Blokhin interview);
-    18 of the 20 pieces are signed "Translation and editing: Mykhailo Kapustin", the Raduga interview "Mikhail Kapustin",
-    and the dream-dictionary explainer carries no translator line.'
+    in the English texts 18 of the 20 pieces are signed "Translation and editing: Mykhailo Kapustin", the Raduga interview
+    "Mikhail Kapustin", and the dream-dictionary explainer carries no translator line.'
   status: proven
   source: sources/knowledge/media-documents/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md:89-91
   as_of: '2023-11-06'
-  checked: '2026-12-24'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: "Of 20 pieces in 2023, 18 credit Mykhailo Kapustin for translation and editing, the Raduga interview credits Mikhail Kapustin and the dream dictionary has no translator credit."
-  say_ru: "В 18 из 20 текстов 2023 года перевод и редактура подписаны Mykhailo Kapustin, в интервью Радуги — Mikhail Kapustin, в статье о соннике подписи переводчика нет."
+  say_en: In the English texts of the 20 ASRP.media pieces dated 2023, 18 credit Mykhailo Kapustin for translation and editing,
+    the Raduga interview spells the name Mikhail Kapustin, and the dream-dictionary article has no translator credit.
+  say_ru: В английских версиях 20 материалов ASRP.media 2023 года перевод и редактура в 18 случаях подписаны Mykhailo Kapustin,
+    в интервью Радуги имя написано как Mikhail Kapustin, а в статье о соннике подписи переводчика нет.
   note: 'Verifier 2026-11-21: "every piece is signed" was wrong: the Raduga interview spells the name "Mikhail" and the dream-dictionary
-    explainer has no translator line (counted over the 20 2023 folders).'
+    explainer has no translator line (counted over the 20 2023 folders). New version 2026-12-25: The count is now limited
+    to the English texts: the Russian text of the Raduga interview is signed "Mykhailo", so there it would be 19 of 20; references
+    for the Raduga and dream-dictionary pieces added.'
   supersedes: asrp-media-2023-lucid-wave.bylines@2023-11-06
   origin: agent:2026-11-20
+  also:
+  - sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.en.md:52
+  - sources/knowledge/media-documents/documents/connect-the-world-of-dreams-and-reality-mikhail-raduga-talked-about-his-private-research-on-phase-states-phase-and-lucid/content.ru.md:52
+  - sources/knowledge/media-documents/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md:1-27

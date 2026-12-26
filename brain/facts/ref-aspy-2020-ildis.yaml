@@ -3,18 +3,24 @@ visibility: public
 facts:
 - id: ref-aspy-2020-ildis.record
   claim: 'Crossref and PubMed (PMID 32765385, PMC7379166): Frontiers in Psychology 11:1746, 17 July 2020, single author, University
-    of Adelaide. Both registries now list the author under the name "Adventure-Heart DJ"; the article''s copyright line reads
-    "© 2020 Aspy". A search by the name "Aspy" in Crossref will not find the record: cite the DOI.'
+    of Adelaide. Both registries now list the author under the name "Adventure-Heart DJ" (Crossref: Denholm Jay Adventure-Heart).
+    On 2026-12-25 the copyright line on the article page and in PMC read "© 2020 Adventure-Heart", while the PubMed abstract
+    still carried "Copyright © 2020 Aspy." On the same date a Crossref author search for "Aspy" did not return the record:
+    cite the DOI.'
   status: proven
   source: https://doi.org/10.3389/fpsyg.2020.01746
-  as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  as_of: '2026-12-25'
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: Aspy 2020 (listed as Adventure-Heart in registries), Front. Psychol. 11:1746, DOI 10.3389/fpsyg.2020.01746.'
-  say_ru: 'Внешняя работа: Aspy, 2020 (в реестрах автор указан как Adventure-Heart), Front. Psychol. 11:1746.'
-  supersedes: null
+  say_ru: 'Внешняя работа: Aspy, 2020 (в реестрах автор указан как Adventure-Heart), Front. Psychol. 11:1746, DOI 10.3389/fpsyg.2020.01746.'
+  supersedes: ref-aspy-2020-ildis.record@2026-11-20
   origin: agent:2026-11-20
+  also:
+  - https://pubmed.ncbi.nlm.nih.gov/32765385/
+  note: 'New version 2026-12-25: Copyright line corrected and dated: the article page and PMC read "© 2020 Adventure-Heart",
+    only PubMed still has "© 2020 Aspy"; DOI added to the Russian line; PubMed record added as a reference.'
 - id: ref-aspy-2020-ildis.finding
   claim: 'The paper reports 355 participants with an interest in lucid dreaming who kept a baseline logbook for one week and
     practised one of five technique combinations for a second week. All groups set an alarm 5 hours after going to bed. The
@@ -43,10 +49,17 @@ facts:
   also:
   - https://pmc.ncbi.nlm.nih.gov/articles/PMC7379166/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: Always give the Aspy figure together with the alarm condition.
-  say_ru: Число из Aspy всегда приводить вместе с условием будильника.
-  supersedes: null
+  say_en: In the study by Aspy (2020), participants used the MILD technique for inducing lucid dreams after an alarm set for
+    five hours after going to bed. Over a week of practice they reported lucid dreams on 16.5% of mornings on average (four
+    MILD groups), which is about one night in six. The study did not test MILD without an alarm.
+  say_ru: В исследовании Aspy (2020) участники применяли технику MILD для вызова осознанных снов после будильника, поставленного
+    на пять часов позже отхода ко сну. За неделю практики они сообщали об осознанных снах в среднем в 16,5 % случаев, если
+    считать по утрам (четыре группы с MILD), то есть примерно в одну ночь из шести. MILD без будильника в этом исследовании
+    не проверяли.
+  supersedes: ref-aspy-2020-ildis.asrp-use@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The editor instruction in say_en and say_ru is replaced by the finding itself: MILD after
+    an alarm set 5 h after going to bed, 16.5 % on average over four groups, about one night in six.'

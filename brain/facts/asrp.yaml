@@ -12,46 +12,65 @@ facts:
   also:
   - 'owner: 2026-11-19 overview review (overall picture confirmed)'
   as_of: '2026-11-19'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: 'ASRP works on three connected ideas: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible
-    signal about the future; all are research hypotheses.'
-  say_ru: 'ASRP работает над тремя связанными идеями: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал
-    о будущем; всё это исследовательские гипотезы.'
-  supersedes: null
+  say_en: 'An internal summary, not a company statement, groups the work of ASRP into three idea cores: consciousness and
+    dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses.'
+  say_ru: 'Внутреннее обобщение, а не заявление компании, сводит работу ASRP к трём основным идеям: сознание и сны, гипотеза
+    гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы.'
+  supersedes: asrp.three-cores@2026-11-19
   origin: fill:G1
-  verified_by: provenance-auditor
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Say_en and say_ru now keep the limit of the claim (an internal summary, not a company statement)
+    and no longer call all three ideas connected: the claim names a joining hypothesis only for cores 1 and 2.'
 - id: asrp.team-roles-stated
-  claim: 'The ecosystem map lists seven leaders: two co-founders (one of them Kapustin, CTO), a chief science officer, three
-    lead engineers (AI, front-end, back-end) and Banchenko (CEO, founder); the table is a copy of the asrp.tech team page
-    and was not compared with it.'
+  claim: 'As of 17 November 2026 (commit 5f75412) the leadership table of the ecosystem map listed seven people: two co-founders
+    (one of them Kapustin, CTO), a chief scientific officer, a senior AI engineer, a lead front-end developer, a lead back-end
+    developer and Banchenko (CEO, founder). The page names the asrp.tech team page as its source; the table was not compared
+    with it.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
-  source: sources/ecosystem-map/docs/TEAM.md:25
+  source: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/5f75412/docs/TEAM.md#L25-L31
   also:
+  - sources/ecosystem-map/docs/TEAM.md:17
   - sources/ecosystem-map/docs/TEAM.md:42
   as_of: '2026-11-17'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: The public team page names founders and five lead engineers and scientists.
-  say_ru: Публичная страница команды называет основателей и пятерых ведущих специалистов.
-  supersedes: null
+  say_en: As of 17 November 2026 the leadership table of the ecosystem map listed seven people; it had not been compared with
+    the public team page it names as its source.
+  say_ru: На 17 ноября 2026 года таблица руководства в карте экосистемы называла семь человек; с публичной страницей команды,
+    которую она указывает как источник, её не сверяли.
+  supersedes: asrp.team-roles-stated@2026-11-17
   origin: fill:G1
-  verified_by: provenance-auditor
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Claim dated to the version of 17 November 2026 (commit 5f75412) and brought to its literal
+    titles; "copy" → "names as its source"; say_*: "the public team page … five" → the leadership table, seven people; source
+    TEAM.md:25 (current line, since reworded) → the table at commit 5f75412, lines 25-31.'
 - id: asrp.whitepaper-seven-coauthors
-  claim: 'The GMS/GFS whitepaper credits seven co-authors: the four leadership members on the team table plus three more per
-    preprint credit (a CRO, a CPO, a stress-clinic director); those three roles have no external record.'
+  claim: 'The GMS/GFS whitepaper credits seven co-authors: four of the seven people on the ecosystem map''s leadership table
+    plus three more, whose roles are given per preprint credit (a CRO, a CPO, and the founder and CEO of the Stress Relief
+    Center "Strategy"). The map''s evidence list, checked on 17 November 2026, marks these three roles NOT VERIFIED and names
+    no external record.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"}
   source: sources/ecosystem-map/docs/TEAM.md:21
   as_of: '2026-11-17'
-  checked: '2026-11-20'
+  checked: '2026-12-25'
   external: 'no'
   say_en: The flagship whitepaper has seven credited authors, not only the founders.
   say_ru: У флагманского whitepaper семь указанных авторов, не только основатели.
-  supersedes: null
+  supersedes: asrp.whitepaper-seven-coauthors@2026-11-17
   origin: fill:G1
-  verified_by: provenance-auditor
+  verified_by: agent:relready-2026-12-25
+  also:
+  - sources/ecosystem-map/docs/TEAM.md:46
+  - sources/ecosystem-map/whitepaper/README.md:23
+  - sources/ecosystem-map/whitepaper/README.md:84-87
+  - sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p1
+  note: 'New version 2026-12-25: "the four leadership members on the team table" → "four of the seven people on the leadership
+    table"; "no external record" is now attributed to the map''s evidence list of 17 November 2026; "a stress-clinic director"
+    → the literal title; TEAM.md:46, whitepaper/README.md and the article PDF added to the references.'
 - id: asrp.ror-id
   claim: ROR record 03v7hjb52 was created on 2025-12-15 and lists Advanced Scientific Research Projects in Baikonur, Kazakhstan, with 2024 as the establishment year. The ASRP Research Hub uses this identifier as its Organization @id.
   status: stated
@@ -75,12 +94,20 @@ facts:
   - https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/dfa9a0b9da4998dae84723abe68d77e7f98d92a1/CITATION.cff#L6-L12
   - https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/dfa9a0b9da4998dae84723abe68d77e7f98d92a1/LICENSE
   as_of: '2026-12-21'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: caveat
-  say_en: ROR lists Baikonur, Kazakhstan. The LLC named in CITATION.cff is the Florida rights holder in LICENSE. The owner decides whether to request a ROR update.
-  say_ru: В ROR указан Байконур, Казахстан. В CITATION.cff названа компания, которая в LICENSE указана как правообладатель из Флориды. Решение о запросе на изменение ROR принимает владелец.
-  supersedes: null
+  say_en: The Research Organization Registry (ROR) gives Baikonur, Kazakhstan as the location of Advanced Scientific Research
+    Projects. The CITATION.cff file of the ASRP memory repository names Advanced Scientific Research Projects LLC, and its
+    LICENSE file gives that company as the rights holder, in Florida, USA. Whether to request a change to the ROR record is
+    for the owner to decide.
+  say_ru: 'Реестр исследовательских организаций ROR указывает для Advanced Scientific Research Projects место: Байконур, Казахстан.
+    В файле CITATION.cff репозитория памяти ASRP названа компания Advanced Scientific Research Projects LLC, а в файле LICENSE
+    она указана как правообладатель из Флориды, США. Просить ли ROR изменить запись, решает владелец.'
+  supersedes: asrp.ror-location-review@2026-12-21
   origin: agent:2026-12-21
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: Content confirmed at all three references on 2026-12-25; the quotes did not say what ROR
+    is or whose location it gives, so they now name the registry, the organization and the repository.'
 - id: asrp.team-cbe-cofounder
   claim: The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Biomedical Engineer), citing the
     owner ruling of 2026-12-19; it lists Mykhailo Kapustin as CTO and co-founder.

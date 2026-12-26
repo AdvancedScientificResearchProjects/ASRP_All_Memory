@@ -3,22 +3,29 @@ visibility: public
 facts:
 - id: asrp-media-interview-2023-dorokhov.what
   claim: 'Interview (3 questions) with sleep neurophysiologist Vladimir Dorokhov, publication_date 2023-04-18; byline: an
-    ASRP author, translation and editing Mykhailo Kapustin. The title calls him "a member of the Russian Academy of Sciences";
-    the 2021 AiF Samara article gives his position as Doctor of Biological Sciences, head of the Laboratory of Sleep and Wakefulness
-    Neurobiology, Institute of Higher Nervous Activity and Neurophysiology RAS.'
+    ASRP author, translation and editing Mykhailo Kapustin. The English title calls him "a member of the Russian Academy of
+    Sciences", the Russian title "профессор РАН" (Professor of the RAS); the 2021 AiF Samara article gives his position as
+    Doctor of Biological Sciences, head of the Laboratory of Sleep and Wakefulness Neurobiology, Institute of Higher Nervous
+    Activity and Neurophysiology RAS.'
   status: proven
-  source: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:37-39
+  source: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:1-39
   also:
-  - sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:43
+  - sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/metadata.yaml:11
+  - sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/metadata.yaml:30-31
+  - sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:3
+  - sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:47
   as_of: '2023-04-18'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: In April 2023 ASRP.media published an interview with sleep researcher Vladimir Dorokhov (Institute of Higher Nervous
     Activity and Neurophysiology, RAS).
-  say_ru: В апреле 2023 года ASRP.media опубликовало интервью с сомнологом В. Б. Дороховым (ИВНД и НФ РАН).
-  supersedes: null
+  say_ru: В апреле 2023 года ASRP.media опубликовало интервью с исследователем сна В. Б. Дороховым (ИВНД и НФ РАН).
+  supersedes: asrp-media-interview-2023-dorokhov.what@2023-04-18
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Pointers corrected: press article line 43 (a heading) → 47, interview lines 37-39 → 1-39,
+    metadata.yaml:11 and 30-31 added for date and titles; the claim now says that the English and Russian titles differ, and
+    say_ru "сомнолог" → "исследователь сна" to match say_en.'
 - id: asrp-media-interview-2023-dorokhov.sleep-talk-anecdote
   claim: Dorokhov recounts that as a junior researcher on a building job he heard two co-workers, asleep in different corners
     of a room during a lunchtime nap, hold a coherent conversation about carrying a stretcher ("Raise the stretcher higher"
@@ -40,25 +47,29 @@ facts:
   supersedes: null
   origin: agent:2026-11-20
 - id: asrp-media-interview-2023-dorokhov.academic-council
-  claim: Dorokhov says that about seven years before the interview his institute's academic council did not want to approve
-    a dissertation topic on lucid dreams, "considering it to be some sort of pseudoscience", that the council chairman had
-    witnessed the same episode and supported the topic, and that he believes this was the first official academic approval
-    of a lucid-dream dissertation topic in the country.
+  claim: Dorokhov says that about seven years before the interview his institute's academic council "did not want to support"
+    a dissertation topic on lucid dreams, "considering it to be some sort of pseudoscience", that the council chairman, who
+    had witnessed the same shared-dream episode as Dorokhov, supported him and the council then voted in favour, and that
+    he believes this was the first official academic approval of a lucid-dream dissertation topic in the country.
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents"}
   source: sources/knowledge/media-documents/documents/a-chance-shared-dream-led-to-a-unique-study-of-lucid-dreaming-the-personal-story-of-professor-v-b-dorokhov-a-member-of-t/content.en.md:7
   as_of: '2023-04-18'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: Dorokhov says a lucid-dream dissertation topic was approved at his RAS institute after initial refusal, which he
-    believes was a first in Russia (his statement, not checked). Reuse of the interviewee's words on a campaign page needs
-    the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
-  say_ru: Дорохов говорит, что тема диссертации об осознанных снах была утверждена в его институте РАН после первоначального
-    отказа — по его мнению, впервые в России (его слова, не проверено). Цитировать на странице кампании только с разрешения
-    собеседника; это интервью ASRP.media, а не поддержка проекта.
-  supersedes: null
+  say_en: Dorokhov says a lucid-dream dissertation topic was approved at his institute although the academic council at first
+    did not want to support it, which he believes was a first in Russia (his statement, not checked). Reuse of the interviewee's
+    words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
+  say_ru: Дорохов говорит, что тема диссертации об осознанных снах была утверждена в его институте, хотя учёный совет сначала
+    не хотел её поддерживать, — по его мнению, впервые в России (его слова, не проверено). Цитировать на странице кампании
+    только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
+  supersedes: asrp-media-interview-2023-dorokhov.academic-council@2023-04-18
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Changed "after initial refusal" / "после первоначального отказа" to "at first did not want
+    to support it": the interview describes unwillingness and then a vote in favour, not a refusal; the claim now quotes "did
+    not want to support" instead of "approve". Also: "at his RAS institute" / «в его институте РАН» -> "at his institute"
+    / «в его институте»: neither the claim nor the cited interview text names the institute or its Academy affiliation.'
 - id: asrp-media-interview-2023-dorokhov.dialogue-study-dropped
   claim: Dorokhov says his laboratory ran many dialogue-in-sleep experiments with one highly experienced dreamer (partly in
     the lab, mostly at home over the internet), published an article in a Russian journal, and was invited into a joint publication
@@ -107,10 +118,10 @@ facts:
     author: Марина Куцина
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
-  source: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:49
+  source: sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:43-49
   as_of: '2021-11-17'
-  checked: '2026-12-24'
-  verified_by: agent:fullcheck-2026-12-24
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'Dorokhov (AiF Samara, 2021): lucid dreaming should not be practised at the expense of regular sleep, and claims
     of travel in such dreams are not scientifically proven. Reuse of the interviewee''s words on a campaign page needs the
@@ -122,4 +133,5 @@ facts:
   origin: agent:2026-11-20
   also:
   - sources/press/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/article.en.md:3
-  note: 'New version 2026-12-24: the words were given to AiF Samara, not to ASRP.media; pointer :45 -> :49.'
+  note: 'New version 2026-12-25: The source reference was widened to lines 43-49, so that it also covers the heading "Special
+    Opinion" and the speaker''s name. The words were given to the newspaper AiF Samara, not to ASRP.media.'

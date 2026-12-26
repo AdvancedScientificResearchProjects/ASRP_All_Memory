@@ -9,11 +9,12 @@ facts:
   status: proven
   source: sources/research-hub/docs/studies/README.md:52-56
   also:
-  - sources/research-hub/metadata.yaml:706
-  - sources/research-hub/metadata.yaml:266
-  - sources/research-hub/metadata.yaml:328
+  - sources/research-hub/docs/studies/README.md:11
+  - sources/research-hub/docs/studies/README.md:80
+  - sources/research-hub/metadata.yaml:265-266
+  - sources/research-hub/metadata.yaml:327-328
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
   say_en: 'The catalogue page of the Research Hub lists 14 studies: 3 Available (blood plasma, yeast, QTDSA), 1 "Descriptive
     results" (UAP), 1 "Planned, no results" (agricultural), 7 unpublished ones Planned, and 2 Not yet published (DAAT crystal,
@@ -25,8 +26,11 @@ facts:
     не означает, что эффект доказан.'
   supersedes: research-hub.registry-status-split-2026-12-19@2026-12-19
   origin: agent:2026-12-24
-  note: The hub moved UAP from "Planned, no results" to "Descriptive results" after 2026-12-19; the split is as at hub commit
-    eabbbc23.
+  note: 'The hub moved UAP from "Planned, no results" to "Descriptive results" after 2026-12-19; the split is as at hub commit
+    eabbbc23. New version 2026-12-25: References corrected: metadata.yaml:706 (only the last-updated date) removed; README.md:11
+    (total of 14), README.md:80 (caveat on results) and the visibility lines added (metadata.yaml:266 -> 265-266, 328 -> 327-328);
+    text unchanged.'
+  verified_by: agent:relready-2026-12-25
 - id: research-hub.public-since-2026-12-19
   claim: The Research Hub repository has been public since 19 December 2026; this does not open the study repositories that
     it marks as private.
@@ -61,27 +65,39 @@ facts:
   origin: agent:2026-12-24
 # --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: research-hub.k-thesis
-  claim: The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they are mostly self-published
-    and self-cited, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not lift
-    any claim above E1.
+  claim: By the thesis of the ASRP Research Hub's knowledge corner, the hub's reports are ASRP's own publications that state
+    the Banchenko programme's claims; the literature they cite is mostly adjacent rather than a direct test, and the data
+    they show do not lift any claim above E1 (the cap for a record made by an agent from a document without data access).
+    They share authors with the programme and cite prior ASRP work as their basis, so the corner does not count them as independent
+    validation. In the hub registry as it stood on 2026-12-24, 3 of the 11 works are self-published by ASRP and 6 appeared
+    with outside publishers.
   status: stated
   provenance:
     author: unknown
     publisher: unknown
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
-  source: sources/research-hub/knowledge/argument.yaml:4
+  source: sources/research-hub/knowledge/argument.yaml:5-7
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they are mostly self-published
-    and self-cited, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not lift
-    any claim above E1.
-  say_ru: Отчёты хаба — собственные публикации ASRP, излагающие утверждения программы Банченко; они в основном изданы и цитируются
-    самими авторами, литература, на которую они ссылаются, в основном смежная, а не прямая проверка, а показанные данные не
-    поднимают ни одно утверждение выше E1.
-  note: Thesis of knowledge corner research-hub (asrp-knowledge/1.0), global id research-hub:t-hub-reports.
-  supersedes: null
+  say_en: The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they share authors with
+    the programme and are not independent validation, the literature they cite is mostly adjacent rather than a direct test,
+    and the data they show do not lift any claim above E1. Of the 11 works in the hub registry as of 24 December 2026, 3 are
+    self-published by ASRP and 6 appeared with outside publishers.
+  say_ru: Отчёты хаба — собственные публикации ASRP, излагающие утверждения программы Банченко; у них общие с программой авторы,
+    и независимой проверкой они не служат, литература, на которую они ссылаются, в основном смежная, а не прямая проверка,
+    а показанные данные не поднимают ни одно утверждение выше E1. Из 11 работ, указанных в реестре хаба на 24 декабря 2026
+    года, 3 изданы самой ASRP, 6 вышли у внешних издателей.
+  note: '"Mostly self-published and self-cited" removed: the hub registry marks 3 of 11 works self-published and 6 are with
+    outside publishers, and the only self-citation count found is 16 of 57 references in one paper; pointer argument.yaml:4
+    → :5-7. Thesis of knowledge corner research-hub (asrp-knowledge/1.0), global id research-hub:t-hub-reports.'
+  supersedes: research-hub.k-thesis@2026-12-07
   origin: corner:research-hub:t-hub-reports
+  also:
+  - sources/research-hub/knowledge/argument.yaml:128-129
+  - sources/research-hub/knowledge/argument.yaml:283-284
+  - sources/research-hub/metadata.yaml:484
+  verified_by: agent:relready-2026-12-25
 - id: research-hub.k-evidence
   claim: 'Knowledge corner research-hub: 344 findings (E0 179, E1 165, E2 0, E3 0, E4 0); 4 critical premises, 4 of them rest
     only on E0–E1; core 57 (57 on the source''s own text); 4 failed the strict check.'
@@ -92,15 +108,25 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/findings.yaml:1
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-25'
   external: 'no'
   say_en: 'Knowledge corner research-hub: 344 findings (E0 179, E1 165, E2 0, E3 0, E4 0); 4 critical premises, 4 of them
     rest only on E0–E1; core 57 (57 on the source''s own text); 4 failed the strict check.'
   say_ru: 'Уголок знаний research-hub: 344 выводов (E0 179, E1 165, E2 0, E3 0, E4 0); критичных посылок 4, из них 4 держатся
     только на E0–E1; ядро 57 (на тексте источника 57); строгую проверку не прошли 4.'
-  note: All semantic checks are agent-made; human spot check pending (ADR-0006 D8).
+  note: 'New version 2026-12-25: Only references were added, for the critical premises, the core findings and the failed checks,
+    which the findings file alone does not show; a recount confirmed all numbers. All checks of meaning were made by AI agents;
+    a spot check by a human is still pending.'
   supersedes: null
   origin: corner:research-hub
+  also:
+  - sources/research-hub/knowledge/argument.yaml:95
+  - sources/research-hub/knowledge/argument.yaml:133
+  - sources/research-hub/knowledge/argument.yaml:163
+  - sources/research-hub/knowledge/argument.yaml:219
+  - sources/research-hub/knowledge/runs/run-research-hub-0801.yaml:32
+  - sources/research-hub/knowledge/runs/run-research-hub-0901.yaml:22
+  verified_by: agent:relready-2026-12-25
 - id: research-hub.k-pr-programme-claims
   claim: 'The hub''s reports state the Banchenko programme''s own claims: dream synchronisation changes dream content, the
     Banchenko algorithm induces lucid dreams, dreams carry forecast information, a consciousness-state exchange architecture
@@ -160,22 +186,27 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/argument.yaml:155
   as_of: '2026-12-07'
-  checked: '2026-12-21'
+  checked: '2026-12-25'
   external: 'no'
   say_en: The Research Hub reports that most of the cited literature addresses adjacent topics and that the cited work does
-    not directly test the programme's claims. One paper reports finding no prior study of its specific question about co-presence
-    in dreams.
+    not directly test the programme's claims. One paper says that no study had been conducted on phase synchronisation of
+    brain activity between people interacting from separate rooms, so it remains unclear whether it depends on physical co-presence.
   say_ru: По оценке научного хаба, большинство цитируемых работ посвящено смежным темам, а прямых проверок тезисов программы
-    в этой литературе нет. В одной статье сообщается, что авторы не нашли более раннего исследования поставленного ими вопроса
-    о совместном присутствии в сновидениях.
+    в этой литературе нет. В одной статье сказано, что фазовую синхронизацию мозговой активности у людей, взаимодействующих
+    из разных комнат, ранее не изучали, поэтому неясно, зависит ли она от физического соприсутствия.
   note: 'Global id research-hub:pr-literature-adjacent; supports: research-hub:f-p1-dream-sync-nft-literature-gap-co-presence,
     research-hub:f-p1-dream-sync-nft-literature-pilots-synchrony, research-hub:f-p1-dream-sync-nft-literature-teacher-student,
     research-hub:f-p1-dream-sync-nft-duane-first-eeg, research-hub:f-p1-dream-sync-nft-voss-gamma-stimulation, research-hub:f-p1-dream-sync-nft-kox-sympathetic-immune,
     research-hub:f-p1-dream-sync-nft-laberge-nagel-occipital, research-hub:f-p3-forecasting-cardena-report, research-hub:f-p3-forecasting-mossbridge-report,
     research-hub:f-p4-gms-gfs-autoencoders-gans-reconstruct. New version 2026-12-21 (round 3 verify): say_en/say_ru state
-    the verdict instead of the "Critical premise" template.'
+    the verdict instead of the "Critical premise" template. New version 2026-12-25: Say_en/say_ru corrected: the gap named
+    in the paper is phase synchronisation between people interacting from separate rooms, not co-presence in dreams; the paper
+    lines were added as a reference.'
   supersedes: research-hub.k-pr-literature-adjacent@2026-12-07
   origin: corner:research-hub:pr-literature-adjacent
+  also:
+  - sources/research-hub/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf:p5
+  verified_by: agent:relready-2026-12-25
 - id: research-hub.k-pr-no-data-above-e1
   claim: 'No report shows data that lift a programme claim above E1: the dream-synchronisation, lucid-induction and forecasting
     results rest on small, uncontrolled or null data, and the reports themselves name the missing EEG, field measurement,
@@ -286,8 +317,11 @@ facts:
   supersedes: null
   origin: hub-claim:c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues
 - id: research-hub.kc-blind-llm-panels-near-chance-on-field-images
-  claim: Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the few
-    above-chance results are single runs or single frames.
+  claim: 'Cross-study claim of the Research Hub: blinded LLM panels asked to tell hyperbolic-field-treated images from control
+    perform at or near chance; the hub describes the few above-chance results as single runs or single frames. The blood-plasma
+    report also has above-chance batch results over 3 runs per provider: channel 19 was picked in 7 of 15 verdicts by GPT-5
+    and in 8 of 15 by Perplexity, against a 33% baseline; the report calls its sample too small for significance testing,
+    and channel 19 was always sample B.'
   status: stated
   provenance:
     author: unknown
@@ -295,22 +329,37 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/claims.yaml:37
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: 'no'
   say_en: 'Cross-study claim (supported, 3 studies): Blinded LLM panels asked to tell hyperbolic-field-treated images from
-    control perform at or near chance; the few above-chance results are single runs or single frames. — agree: hyperbolic-agricultural,
-    hyperbolic-blood-plasma; qualify: hyperbolic-saccharomyces.'
+    control perform at or near chance; the hub describes the few above-chance results as single runs or single frames. The
+    blood-plasma report also has above-chance batch results over 3 runs per provider: channel 19 was picked in 7 of 15 verdicts
+    by GPT-5 and in 8 of 15 by Perplexity, against a 33% baseline; the report calls its sample too small for significance
+    testing, and channel 19 was always sample B. — agree: hyperbolic-agricultural, hyperbolic-blood-plasma; qualify: hyperbolic-saccharomyces.'
   say_ru: 'Утверждение нескольких исследований (согласованное, исследований 3): Слепые панели LLM, различающие изображения
-    под гиперболическим полем и контроль, дают результат на уровне случая; редкие результаты выше случая - единичные прогоны
-    или один кадр. — согласны: hyperbolic-agricultural, hyperbolic-blood-plasma; уточняют: hyperbolic-saccharomyces.'
+    под гиперболическим полем и контроль, дают результат на уровне случая или близко к нему; редкие результаты выше случая
+    хаб описывает как единичные прогоны или один кадр. В отчёте по плазме крови есть и результаты выше случая в пакетном режиме,
+    по 3 прогона на модель: канал 19 выбран в 7 из 15 вердиктов у GPT-5 и в 8 из 15 у Perplexity при базовом уровне 33%; сам
+    отчёт считает выборку слишком малой для проверки значимости, а канал 19 всегда был образцом B. — согласны: hyperbolic-agricultural,
+    hyperbolic-blood-plasma; уточняют: hyperbolic-saccharomyces.'
   note: 'Hub claim registry c-blind-llm-panels-near-chance-on-field-images (ADR-0007 D3); members are findings in the study
     corners, by global id. New version 2026-12-24: the hub re-read the yeast finding as a narrower scope (density scoring,
-    a different task), not a contradiction.'
-  supersedes: research-hub.kc-blind-llm-panels-near-chance-on-field-images@2026-12-07
+    a different task), not a contradiction. New version 2026-12-25: "The few above-chance results are single runs or single
+    frames" is now given as the hub''s description, and the batch results of the blood-plasma report (3 runs per provider,
+    7/15 and 8/15 against 33%) that it leaves out were added; the Russian text now says "at or near chance".'
+  supersedes: research-hub.kc-blind-llm-panels-near-chance-on-field-images@2026-12-24
   origin: hub-claim:c-blind-llm-panels-near-chance-on-field-images
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:207-211
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:57
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:364
+  verified_by: agent:relready-2026-12-25
 - id: research-hub.kc-unblinded-llm-image-analysis-label-primed
-  claim: LLM image analysis done with labels or the hypothesis visible is biased by that information, in an unpredictable
-    direction, so only blinded runs carry any weight.
+  claim: 'In the blood-plasma study, LLM image verdicts differed between prompts with and without the channel labels, in a
+    direction that varied by model (on identical images in batch mode Perplexity chose channel 19 in 53% of blinded and 0%
+    of unblinded verdicts); its report concludes that unblinded LLM results should not be used as evidence. The agricultural
+    study states that its channel 17 review was not blind and therefore computes no accuracy; it did not measure a bias. Blinding
+    alone is not enough: label position, image orientation or prompt content can still carry the answer.'
   status: stated
   provenance:
     author: unknown
@@ -318,18 +367,29 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/claims.yaml:80
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: 'Cross-study claim (supported, 2 studies): LLM image analysis done with labels or the hypothesis visible is biased
-    by that information, in an unpredictable direction, so only blinded runs carry any weight. — agree: hyperbolic-agricultural,
-    hyperbolic-blood-plasma.'
-  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): Анализ изображений LLM при видимых метках
-    или гипотезе смещается этой информацией в непредсказуемую сторону, поэтому вес имеют только слепые прогоны. — согласны:
-    hyperbolic-agricultural, hyperbolic-blood-plasma.'
-  note: Hub claim registry c-unblinded-llm-image-analysis-label-primed (ADR-0007 D3); members are findings in the study corners,
-    by global id.
-  supersedes: null
+  say_en: One ASRP study (blood plasma) found that LLM image verdicts differed when the channel labels were visible, in a
+    direction that varied by model; its report concludes that unblinded LLM results should not be used as evidence. The agricultural
+    study computes no accuracy from its channel 17 review because it was not blind; it did not measure a bias. Blinding alone
+    does not remove other cues.
+  say_ru: В одном исследовании ASRP (плазма крови) ответы LLM по изображениям отличались, когда были видны метки каналов,
+    причём направление зависело от модели; отчёт заключает, что неслепые результаты LLM нельзя использовать как доказательство.
+    В агроисследовании точность по просмотру канала 17 не вычисляется, потому что он не был слепым; само смещение там не измеряли.
+    Одно лишь ослепление не устраняет других подсказок.
+  note: 'Hub claim registry c-unblinded-llm-image-analysis-label-primed (ADR-0007 D3); members are findings in the study corners,
+    by global id. On 2026-12-26 the general rule was narrowed to what the two studies show: the effect of the labels was measured
+    only in the blood-plasma study. "Only blinded runs carry any weight" was removed, because a blinded run can also be misled
+    by other cues.'
+  supersedes: research-hub.kc-unblinded-llm-image-analysis-label-primed@2026-12-07
   origin: hub-claim:c-unblinded-llm-image-analysis-label-primed
+  also:
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:296
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:301
+  - sources/research-hub/studies/hyperbolic-blood-plasma/original_research/reports/2026-03-12_comparative-llm-analysis/report_en.md:343
+  - sources/research-hub/studies/hyperbolic-agricultural/studies/2026-11-28-channel17/README.md:41
+  - sources/research-hub/knowledge/claims.yaml:7
+  verified_by: agent:relready-2026-12-25
 - id: research-hub.kc-preregistration-did-not-fix-analysis-before-data
   claim: 'Where ASRP studies cite preregistration, the registration does not show that outcomes and analysis were fixed before
     the data: dates follow data, registered outcomes were not measured or differ from those analysed, or no registration exists.'
@@ -377,8 +437,13 @@ facts:
   supersedes: null
   origin: hub-claim:c-smartphone-photo-capture-not-standardised
 - id: research-hub.kc-percipient-sessions-lack-blinding-and-baseline
-  claim: Percipient (ECP) sessions in ASRP studies are single, partly unblinded sessions with post-hoc scoring and no chance
-    baseline, so they can only generate hypotheses.
+  claim: 'The ASRP Research Hub claim registry describes percipient (ECP) sessions in ASRP studies as single, partly unblinded
+    sessions with post-hoc scoring and no chance baseline that can only generate hypotheses. Its members are two sessions:
+    a UAP group session of 2026-04-04 (three percipients; blinding compromised for two, scoring after the reference was disclosed,
+    no chance baseline) and a plant session of 2026-06-30 (one percipient, three trays; blind, but the codes were assigned
+    afterwards by the researcher and there was no objective metric). The registry entry does not cover the blind survey in
+    ASRP article 003, which had an objective key and a comparison with chance: 6 of 10 correct by one percipient, p ≈ 0.38,
+    chance level.'
   status: stated
   provenance:
     author: unknown
@@ -386,18 +451,30 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/claims.yaml:168
   as_of: '2026-12-07'
-  checked: '2026-12-07'
+  checked: '2026-12-25'
   external: 'no'
-  say_en: 'Cross-study claim (supported, 2 studies): Percipient (ECP) sessions in ASRP studies are single, partly unblinded
-    sessions with post-hoc scoring and no chance baseline, so they can only generate hypotheses. — agree: hyperbolic-agricultural,
-    uap-reverse-engineering.'
-  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): Сессии с перципиентами (ECP) в исследованиях
-    ASRP - единичные, частично не слепые, со скорингом после раскрытия и без базовой вероятности, поэтому годятся лишь для
-    генерации гипотез. — согласны: hyperbolic-agricultural, uap-reverse-engineering.'
-  note: Hub claim registry c-percipient-sessions-lack-blinding-and-baseline (ADR-0007 D3); members are findings in the study
-    corners, by global id.
-  supersedes: null
+  say_en: 'Cross-study claim (supported, 2 studies): the percipient (ECP) sessions of the UAP study (2026-04-04, blinding
+    compromised for two of three percipients, scoring after disclosure, no chance baseline) and of the plant study (2026-06-30,
+    blind, but codes assigned afterwards and no objective metric) can only generate hypotheses. — agree: hyperbolic-agricultural,
+    uap-reverse-engineering. Not covered: the blind survey in ASRP article 003, compared with chance and at chance level (6
+    of 10 correct, one percipient, p ≈ 0.38).'
+  say_ru: 'Утверждение нескольких исследований (согласованное, исследований 2): сеансы с перципиентами (ECP) в исследовании
+    UAP (2026-04-04, ослепление нарушено у двух из трёх перципиентов, скоринг после раскрытия, базовая вероятность не вычислена)
+    и в исследовании растений (2026-06-30, слепой, но коды присвоены постфактум и объективной метрики нет) годятся лишь для
+    генерации гипотез. — согласны: hyperbolic-agricultural, uap-reverse-engineering. Не охвачен слепой опрос из статьи ASRP
+    003: его сравнили со случайным угадыванием, результат на уровне случайности (6 верных из 10, один перципиент, p ≈ 0,38).'
+  note: 'Hub claim registry c-percipient-sessions-lack-blinding-and-baseline (ADR-0007 D3); members are findings in the study
+    corners, by global id. New version 2026-12-25: The registry sentence covered all ASRP percipient sessions; it is now attributed
+    to the hub registry and limited to its two member sessions (the plant session was blind), with the blind survey of ASRP
+    article 003, which had an objective key and a comparison with chance, named as not covered.'
+  supersedes: research-hub.kc-percipient-sessions-lack-blinding-and-baseline@2026-12-07
   origin: hub-claim:c-percipient-sessions-lack-blinding-and-baseline
+  also:
+  - sources/research-hub/studies/uap-reverse-engineering/guide/EXPERIMENT.md:45-49
+  - sources/research-hub/studies/uap-reverse-engineering/guide/EVIDENCE.md:87-89
+  - sources/research-hub/studies/hyperbolic-agricultural/reports/percipient_reports/PLANT_CENSOR_EVIDENCE_SO_FAR.md:15-27
+  - sources/science-documents/documents/chrono-regulatory-hyperbolic-field/content.en.md:109-113
+  verified_by: agent:relready-2026-12-25
 - id: research-hub.kc-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
   claim: Nominal p-values quoted from the ASRP pilots are uncorrected, descriptive, or based on non-independent units, and
     cannot be read as inferential tests.
@@ -421,7 +498,9 @@ facts:
   supersedes: null
   origin: hub-claim:c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
 - id: research-hub.kc-blinded-llm-scoring-position-and-orientation-confound
-  claim: Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect.
+  claim: 'The ASRP Research Hub claim registry holds as a contested statement, not an established one, that above-chance verdicts
+    of a blinded vision-LLM on treated versus control images show a field effect: of the 8 linked findings from three studies,
+    1 supports it, 5 undermine it and 2 qualify it.'
   status: stated
   provenance:
     author: unknown
@@ -429,7 +508,7 @@ facts:
     archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   source: sources/research-hub/knowledge/claims.yaml:224
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: 'no'
   say_en: 'Cross-study claim (contested, 3 studies): Above-chance verdicts of a blinded vision-LLM on treated versus control
     images show a field effect. — agree: hyperbolic-agricultural; undermine: hyperbolic-agricultural, hyperbolic-blood-plasma,
@@ -437,11 +516,14 @@ facts:
   say_ru: 'Утверждение нескольких исследований (спорное, исследований 3): Выше-случайные вердикты слепой vision-LLM по снимкам
     обработанных и контрольных образцов показывают действие поля. — согласны: hyperbolic-agricultural; подрывают: hyperbolic-agricultural,
     hyperbolic-blood-plasma, hyperbolic-saccharomyces.'
-  note: 'Hub claim registry c-blinded-llm-scoring-position-and-orientation-confound (ADR-0007 D3); members are findings in
-    the study corners, by global id. New version 2026-12-24: the hub no longer lists a yeast finding in support of this claim.'
-  supersedes: research-hub.kc-blinded-llm-scoring-position-and-orientation-confound@2026-12-07
+  note: 'Claim now says that the sentence is a contested registry entry and gives the relations of its 8 members, instead
+    of stating it as a fact. Hub claim registry c-blinded-llm-scoring-position-and-orientation-confound (ADR-0007 D3); members
+    are findings in the study corners, by global id. New version 2026-12-24: the hub no longer lists a yeast finding in support
+    of this claim.'
+  supersedes: research-hub.kc-blinded-llm-scoring-position-and-orientation-confound@2026-12-24
   origin: hub-claim:c-blinded-llm-scoring-position-and-orientation-confound
 # --- end of generated block ---
+  verified_by: agent:relready-2026-12-25
 - id: research-hub.registry-14-studies
   claim: The ASRP Research Hub registry (metadata.yaml, studies list) holds 14 study entries.
   status: proven
@@ -462,15 +544,17 @@ facts:
   status: proven
   source: sources/research-hub/metadata.yaml:96-191
   as_of: '2026-12-19'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
   value: 8
   unit: families
-  say_en: The studies fall into 8 study families.
-  say_ru: Исследования сгруппированы в 8 семейств.
+  say_en: The ASRP Research Hub groups the studies in its registry into 8 families (as of 2026-12-19).
+  say_ru: Научный хаб ASRP делит исследования своего реестра на 8 семейств (на 2026-12-19).
   origin: agent:2026-12-21
-  supersedes: null
-  note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:84 -> 96'
+  supersedes: research-hub.registry-8-families@2026-12-19
+  note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:84 -> 96 New version 2026-12-25: Say_* now
+    name the ASRP Research Hub and the date of the count; the claim and the pointer are unchanged.'
+  verified_by: agent:relready-2026-12-25
 - id: research-hub.registry-5-public-studies
   claim: Of the 14 study entries in the ASRP Research Hub registry, 5 are marked public (agricultural, blood plasma, yeast,
     UAP reverse engineering, QTDSA) and 9 private.
@@ -503,7 +587,7 @@ facts:
   supersedes: null
   note: 'pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:472 -> 484'
 - id: research-hub.current-status
-  claim: The repository is public and was updated on the day of the check.
+  claim: The GitHub repository ASRP_Research_Hub is public and was updated on the day of the check, 2026-12-24.
   status: stated
   provenance:
     author: unknown
@@ -511,9 +595,12 @@ facts:
     archive: unknown
   source: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The repository is public and was updated on the day of the check.
-  say_ru: Репозиторий публичный, обновлён в день проверки.
-  supersedes: null
+  say_en: The GitHub repository ASRP_Research_Hub is public and was updated on 24 December 2026, the day of the check.
+  say_ru: Репозиторий ASRP_Research_Hub на GitHub публичный и обновлён 24 декабря 2026 года, в день проверки.
+  supersedes: research-hub.current-status@2026-12-24
   origin: agent:2026-12-24
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The repository name and the date of the check (2026-12-24, as in as_of) are now in the text,
+    so the line can be quoted without the card.'

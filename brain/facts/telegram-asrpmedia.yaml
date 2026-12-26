@@ -2,7 +2,8 @@ entity: telegram-asrpmedia
 visibility: public
 facts:
 - id: telegram-asrpmedia.current-status
-  claim: The channel is open; its last post at the check was dated 2025-08-10, more than a year earlier.
+  claim: The ASRP.media Telegram channel is open; at the check on 2026-12-24 its last post was dated 2025-08-10, more than
+    a year earlier.
   status: stated
   provenance:
     author: unknown
@@ -10,10 +11,16 @@ facts:
     archive: unknown
   source: https://asrp.media/en
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The channel is open; its last post at the check was dated 2025-08-10, more than a year earlier.
-  say_ru: Канал открыт; последняя запись при проверке датирована 2025-08-10, больше года назад.
-  supersedes: null
+  say_en: The ASRP.media Telegram channel is open; at the check on 2026-12-24 its last post was dated 2025-08-10, more than
+    a year earlier.
+  say_ru: Telegram-канал ASRP.media открыт; при проверке 2026-12-24 его последняя запись была датирована 2025-08-10, больше
+    года назад.
+  supersedes: telegram-asrpmedia.current-status@2026-12-24
   origin: agent:2026-12-24
-  note: The source gives the public address; the date was read on the public web page of the channel at the check.
+  note: 'The source gives the public address; the date was read on the public web page of the channel at the check. New version
+    2026-12-25: The text now names the channel and the date of the check. The source stays the site page that gives the channel''s
+    address; the date was read on the public web page of the channel, whose address is not written here because the visibility
+    rule of the memory keeps messenger addresses out of public files.'
+  verified_by: agent:relready-2026-12-25

@@ -9,28 +9,35 @@ facts:
   also:
   - closed ASRP materials
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: Derakhshani et al. 2022, Phys. Life Rev. 42:8.'
-  say_ru: 'Внешняя работа: Derakhshani и др., 2022, Phys. Life Rev.'
-  supersedes: null
+  say_ru: 'Внешняя работа: Derakhshani и др., 2022, Phys. Life Rev. 42:8.'
+  supersedes: ref-derakhshani-2022-orch-or-bounds.record@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Say_ru: volume and first page added (42:8), as in say_en; checked in Crossref on 2026-12-25.'
 - id: ref-derakhshani-2022-orch-or-bounds.finding
   claim: The abstract concludes that the Orch OR theory, "when based on the simplest version of gravity-related dynamical
     collapse, is highly implausible in all the cases analyzed", using results from the search for spontaneous radiation; it
-    names the limits and the need for more realistic collapse models.
+    says that the paper also discusses limitations and future plans "toward the development of more realistic gravity-related
+    collapse models".
   status: proven
   source: https://doi.org/10.1016/j.plrev.2022.05.004
   also:
   - https://pubmed.ncbi.nlm.nih.gov/35617922/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: An experimental search for collapse radiation found the simplest version of the Penrose-Hameroff collapse model
-    "highly implausible" (Derakhshani et al., 2022); other versions remain untested.
-  say_ru: Экспериментальный поиск излучения коллапса признал простейшую версию модели Пенроуза-Хамероффа «крайне неправдоподобной»
-    (Derakhshani и др., 2022); другие версии не проверены.
-  supersedes: null
+  say_en: Derakhshani et al. (2022) set the Orch OR theory of consciousness against results of the search for spontaneous
+    radiation and concluded that the theory, when based on the simplest version of gravity-related collapse, is "highly implausible
+    in all the cases analyzed"; they name more realistic collapse models as future work.
+  say_ru: Derakhshani и др. (2022) сопоставили теорию сознания Orch OR с результатами поиска спонтанного излучения и заключили,
+    что теория, если она основана на простейшей версии динамического коллапса, связанного с гравитацией, «крайне неправдоподобна
+    во всех рассмотренных случаях»; более реалистичные модели такого коллапса они относят к будущей работе.
+  supersedes: ref-derakhshani-2022-orch-or-bounds.finding@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Say_en and say_ru: "an experimental search found" → a critical analysis that uses experimental
+    results; "other versions remain untested" removed (not in the abstract); the condition "in all the cases analyzed" restored;
+    the end of the claim brought to the words of the abstract.'

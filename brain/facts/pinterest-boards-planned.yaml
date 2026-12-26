@@ -2,9 +2,9 @@ entity: pinterest-boards-planned
 visibility: public
 facts:
 - id: pinterest-boards-planned.planned
-  claim: 'Planned, not launched: channels asrp.drift, asrp.exchange, asrp.fashion (TikTok only), kapusta.money, body_food_system,
-    inspira-x; Pinterest per-project boards with SEO hourly automation, VK (Clips/Video/Notes) and per-project Medium (status
-    planned).'
+  claim: 'Planned, not launched: per-project TikTok / YouTube channels for asrp.drift, asrp.exchange, asrp.fashion (TikTok
+    only), kapusta.money, body_food_system, inspira-x; Pinterest per-project boards with SEO hourly automation, VK (Clips/Video/Notes)
+    and per-project Medium (status planned).'
   status: stated
   provenance:
     author: unknown
@@ -13,14 +13,23 @@ facts:
   source: sources/ecosystem-map/docs/MEDIA_AND_CHANNELS.md:187
   also:
   - closed ASRP materials
+  - sources/ecosystem-map/graph/asrp_kumu.json:1701-1706
+  - sources/ecosystem-map/graph/asrp_kumu.json:1715-1720
+  - sources/ecosystem-map/graph/asrp_kumu.json:1729-1734
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: ok
-  say_en: These channels are planned and not yet launched.
-  say_ru: Эти каналы запланированы, но ещё не запущены.
-  supersedes: pinterest-boards-planned.planned@2026-11-19
-  verified_by: provenance-auditor
-  note: self-description
+  say_en: According to the ASRP ecosystem map (statuses as of the second quarter of 2026), separate TikTok and YouTube channels
+    for ASRP.drift, ASRP.exchange, Kapusta.money, Body Food System and Inspira-X and a TikTok channel for ASRP.fashion are
+    not yet launched; Pinterest boards, VK and per-project Medium publications are planned.
+  say_ru: По карте экосистемы ASRP (статусы на второй квартал 2026 года), отдельные каналы TikTok и YouTube для ASRP.drift,
+    ASRP.exchange, Kapusta.money, Body Food System и Inspira-X и канал TikTok для ASRP.fashion ещё не запущены; доски Pinterest,
+    VK и отдельные публикации проектов на Medium запланированы.
+  supersedes: pinterest-boards-planned.planned@2026-12-24
+  verified_by: agent:relready-2026-12-25
+  note: This is a self-description from the ecosystem map. The claim holds, including VK Notes, which is in the public graph
+    file of the ecosystem map; references to the Pinterest, Medium and VK entries of that file were added, and the quotes
+    now name the channels and the period to which the page dates its statuses (second quarter of 2026).
 - id: pinterest-boards-planned.current-status
   claim: 'Planned: the channel inventory names Pinterest as in scope and not yet represented; a statement elsewhere on the
     same page that three boards are running is marked not verified.'

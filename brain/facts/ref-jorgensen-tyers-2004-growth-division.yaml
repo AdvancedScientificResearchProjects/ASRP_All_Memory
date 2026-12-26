@@ -2,36 +2,50 @@ entity: ref-jorgensen-tyers-2004-growth-division
 visibility: public
 facts:
 - id: ref-jorgensen-tyers-2004-growth-division.record
-  claim: 'Crossref: Current Biology 14(23):R1014-R1027, Dec 2004, a review; 522 citing works in Crossref on 2026-11-20. Its
-    companion in the ASRP text, Di Talia et al. 2007 (Nature 448:947-951, DOI 10.1038/nature06072, "The effects of molecular
-    noise and size control on variability in the budding yeast cell cycle"), also resolves in Crossref.'
+  claim: 'Crossref: Current Biology 14(23):R1014-R1027, Dec 2004; PubMed (PMID 15589139) lists it as a review; 522 citing
+    works in Crossref on 2026-11-20. Its companion in the ASRP text, Di Talia et al. 2007 (Nature 448:947-951, DOI 10.1038/nature06072,
+    "The effects of molecular noise and size control on variability in the budding yeast cell cycle"), also resolves in Crossref.'
   status: proven
   source: https://doi.org/10.1016/j.cub.2004.11.027
   also:
   - sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:203
+  - https://pubmed.ncbi.nlm.nih.gov/15589139/
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: Jorgensen & Tyers 2004, Curr. Biol. 14:R1014.'
-  say_ru: 'Внешняя работа: Jorgensen & Tyers, 2004, Curr. Biol.'
-  supersedes: null
+  say_ru: 'Внешняя работа: Jorgensen & Tyers, 2004, Curr. Biol. 14:R1014.'
+  supersedes: ref-jorgensen-tyers-2004-growth-division.record@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: The claim now names PubMed as the source for calling the paper a review, because the Crossref
+    record does not label it so, and the PubMed record was added to the references. The Russian line now gives the volume
+    and first page (14:R1014), as the English line does.'
 - id: ref-jorgensen-tyers-2004-growth-division.asrp-use
-  claim: 'The density-analysis report of the yeast study cites these two papers (Di Talia 2007; Jorgensen & Tyers 2004) to
-    say that faster division giving smaller cells is "biologically coherent" in budding yeast; the same paragraph cites
-    two more outside papers (Schmidt-Glenewinkel & Barkai 2014 on division rate and biomass; Kato 2021 on area loss in
-    dying cells). The two papers are textbook-level cell-size control; they say nothing about any field. The plasma and plant studies cite
-    no outside literature in the files read (their only DOIs are ASRP''s own OSF records).'
+  claim: The density-analysis report of the yeast study (2026-06-09) calls its CH19 prediction, accelerated division yielding
+    smaller cells without a biomass or count increase, "biologically coherent", and cites Di Talia 2007 and Jorgensen & Tyers
+    2004 for accelerated Start passage producing smaller daughter cells in budding yeast; the same paragraph cites two more
+    outside papers (Schmidt-Glenewinkel & Barkai 2014 on division rate and biomass; Kato 2021 on area loss in dying cells).
+    The abstracts of the first two papers deal with cell-size control and the cell cycle and mention no field; their full
+    texts were not read. The report says its own endpoint dataset does not support accelerated division.
   status: proven
   source: sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:203
   as_of: '2026-11-20'
-  checked: '2026-12-22'
-  verified_by: agent:fable-audit-2026-12-22
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
-  say_en: That yeast can divide faster into smaller cells is ordinary cell biology (Jorgensen & Tyers, 2004); whether the
-    device causes it is the open question.
-  say_ru: То, что дрожжи могут делиться быстрее на более мелкие клетки, — обычная клеточная биология (Jorgensen & Tyers, 2004);
-    вызывает ли это устройство — открытый вопрос.
-  supersedes: null
+  say_en: 'The ASRP yeast report of June 2026 calls faster division giving smaller cells "biologically coherent" in budding
+    yeast, citing Jorgensen & Tyers (2004) and Di Talia et al. (2007). This is a prediction, not a result: the report says
+    its own data do not support accelerated division and that a proper test is still needed.'
+  say_ru: 'Отчёт ASRP по дрожжам (июнь 2026) называет ускоренное деление с более мелкими клетками биологически связным предположением
+    для почкующихся дрожжей и ссылается на Jorgensen & Tyers (2004) и Di Talia et al. (2007). Это предсказание, а не результат:
+    по словам отчёта, его собственные данные не подтверждают ускоренного деления и нужна надлежащая проверка.'
+  supersedes: ref-jorgensen-tyers-2004-growth-division.asrp-use@2026-11-20
   origin: agent:2026-11-20
+  also:
+  - sources/research-hub/studies/hyperbolic-saccharomyces/reports/2026-06-09_density-analysis/report_en.md:201
+  - https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=15589139,17713537&rettype=abstract&retmode=text
+  note: 'New version 2026-12-25: Removed the statement that the plasma and plant studies cite no outside literature (both
+    have cited outside papers since 2026-12-07) and the unsourced ''textbook-level''; ''say nothing about any field'' is narrowed
+    to the abstracts. Added that the report''s own data do not support accelerated division, which the old quotable lines
+    took for granted.'

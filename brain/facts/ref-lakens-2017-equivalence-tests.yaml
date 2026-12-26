@@ -9,24 +9,33 @@ facts:
   also:
   - closed ASRP materials
   as_of: '2026-11-20'
-  checked: '2026-11-21'
-  verified_by: agent:memory-verify-2026-11-21
+  checked: '2026-12-25'
+  verified_by: agent:relready-2026-12-25
   external: caveat
   say_en: 'External reference: Lakens 2017, Soc. Psychol. Personal. Sci. 8:355.'
-  say_ru: 'Внешняя работа: Lakens, 2017.'
-  supersedes: null
+  say_ru: 'Внешняя работа: Lakens, 2017, Soc. Psychol. Personal. Sci. 8:355.'
+  supersedes: ref-lakens-2017-equivalence-tests.record@2026-11-20
   origin: agent:2026-11-20
+  note: 'New version 2026-12-25: Journal, volume and page added to say_ru to match say_en; the dated citation count is kept
+    as a snapshot.'
 - id: ref-lakens-2017-equivalence-tests.reading
-  claim: The paper introduces two one-sided tests (TOST) for equivalence, which let a study state 'no meaningful difference'
-    as a tested finding rather than as a failure to find an effect.
+  claim: 'The paper, a practical primer, explains the two one-sided tests (TOST) procedure for equivalence: with bounds specified
+    from the smallest effect size of interest, a study can statistically reject effects large enough to be considered worthwhile,
+    so ''no meaningful difference'' is a tested finding rather than a failure to find an effect.'
   status: stated
   provenance: {"author": "Daniël Lakens", "publisher": "SAGE Publications", "archive": "unknown"}
   source: https://doi.org/10.1177/1948550617697177
   as_of: '2026-12-20'
-  checked: '2026-12-20'
+  checked: '2026-12-25'
   external: caveat
-  say_en: Equivalence tests (Lakens, 2017) let a null result be stated as a finding.
-  say_ru: Тесты эквивалентности (Lakens, 2017) позволяют сформулировать нулевой результат как вывод.
-  supersedes: null
+  say_en: Equivalence tests (Lakens, 2017) let a study support the absence of a meaningful effect by a separate test against
+    bounds based on the smallest effect size of interest; a nonsignificant result alone does not show that there is no effect.
+  say_ru: Тесты эквивалентности (Lakens, 2017) позволяют обосновать отсутствие значимого по величине эффекта отдельной проверкой
+    относительно границ, заданных по наименьшему эффекту, представляющему интерес; сам по себе статистически незначимый результат
+    не доказывает, что эффекта нет.
+  supersedes: ref-lakens-2017-equivalence-tests.reading@2026-12-20
   origin: agent:2026-12-20
-  note: Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials
+  note: 'Critical-reading note on a published work; ASRP study internals stay in closed ASRP materials New version 2026-12-25:
+    "Introduces" → "explains" (the paper is a primer on the procedure), and the say lines now carry the condition: a separate
+    test against bounds from the smallest effect size of interest, not a nonsignificant result alone.'
+  verified_by: agent:relready-2026-12-25

@@ -2,8 +2,8 @@ entity: asrp-exchange
 visibility: public
 facts:
 - id: asrp-exchange.current-status
-  claim: The project's own list has the exchange under active development and its /stock database as planned, technical launch
-    pending; no working exchange is documented.
+  claim: 'ASRP.exchange: the project''s own component list, dated 2026-Q2, has the exchange under active development and its
+    /stock database as planned, technical launch pending; the project''s valuation page says that no exchange is live.'
   status: stated
   provenance:
     author: unknown
@@ -16,12 +16,18 @@ facts:
   - sources/ecosystem-map/docs/VALUATION.md:363
   - sources/ecosystem-map/README.md:312
   - sources/ecosystem-map/README.md:293
+  - sources/ecosystem-map/README.md:278-279
   as_of: '2026-12-24'
-  checked: '2026-12-24'
+  checked: '2026-12-25'
   external: caveat
-  say_en: The project's own list has the exchange under active development and its /stock database as planned, technical launch
-    pending; no working exchange is documented.
-  say_ru: В собственном списке проекта биржа стоит в активной разработке, а её база /stock — в планах, технический запуск
-    впереди; действующая биржа не задокументирована.
-  supersedes: null
+  say_en: In the project's own component list (dated Q2 2026) ASRP.exchange is under active development and its /stock database
+    is planned, technical launch pending; the project's valuation page (as of 24 December 2026) says that no exchange is live.
+  say_ru: В собственном списке компонентов проекта (II квартал 2026 года) ASRP.exchange стоит в активной разработке, а её
+    база /stock — в планах, технический запуск впереди; на странице оценки проекта (на 24 декабря 2026 года) сказано, что
+    действующей биржи нет.
+  supersedes: asrp-exchange.current-status@2026-12-24
   origin: agent:2026-12-24
+  verified_by: agent:relready-2026-12-25
+  note: 'New version 2026-12-25: The list is dated 2026-Q2 by its own page and the quotes gave it as undated and did not name
+    ASRP.exchange; "no working exchange is documented" → the source''s own words "no exchange is live"; the line with the
+    date of the list is added.'
