@@ -32668,7 +32668,7 @@
    "say_ru": "Для утверждения, что осознанные сновидения подтверждены сигналами, поданными во время REM-сна, ссылаться на La Berge и др., 1981 (5 отобранных испытуемых).",
    "short_id": "asrp:fact/ref-laberge-1981-volitional-communication.asrp-use",
    "source": "https://doi.org/10.2466/pms.1981.52.3.727",
-   "source_check_complete": false,
+   "source_check_complete": true,
    "source_state": [
     {
      "checked": "2026-12-24",
