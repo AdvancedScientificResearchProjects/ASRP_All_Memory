@@ -99,19 +99,19 @@ statements:
     source:
       source_id: s-d377bc902a8feccdb7450731638636301ef6a5d88fb89fc5ce650c39d103f2e2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-3698c677363a29e13ce2d3d8db75b6d068c4ad6b7490e5c05a99f7ad2e5b61f5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
   disputes: []
   extensions: {}
-checksum: a964ad948aaf08a8820cbcf1ea7000a516eb7b9655ee102890750f1f66b9a666
+checksum: a1ac2b45aa4173423c519c087cf0c98f60b3ac1cede87a517c75ca4df88a8c74

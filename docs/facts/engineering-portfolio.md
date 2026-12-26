@@ -54,7 +54,7 @@ ASRP's portfolio dates the AI-agent platform case from 2025 and marks it as in p
 
 ASRP’s anonymised AI-agent platform case describes activity and audit logs, step-by-step execution traces and a documented API.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L89-L90
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/ai-agent-platform/README.md#L22-L27>
 - **Say (EN):** ASRP’s anonymised AI-agent platform case describes activity and audit logs, step-by-step execution traces and a documented API.
@@ -188,7 +188,7 @@ The public ASRP Engineering Portfolio holds 2 anonymized cases; the texts are AS
 
 ASRP says that reviewing a corpus of voice-agent test runs revealed digit transcription and date parsing errors. The described test framework logged the transcript, events and exact instructions in force for runs directly against the model or through the full telephony pipeline. The team says it addressed relative-date errors by including the current date and worked examples such as “next Friday”. Its routing tests check that exactly one operator acquires the lock when two answer together and that fallback routing starts when dialling fails.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L214-L216
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public/blob/89d3fcd0c20c98f436fee655c92d24fa741486c7/projects/cloud-telephony-platform/README.md#L193>
 - **Say (EN):** ASRP says that reviewing a corpus of voice-agent test runs revealed digit transcription and date parsing errors. The described test framework logged the transcript, events and exact instructions in force for runs directly against the model or through the full telephony pipeline. The team says it addressed relative-date errors by including the current date and worked examples such as “next Friday”. Its routing tests check that exactly one operator acquires the lock when two answer together and that fallback routing starts when dialling fails.

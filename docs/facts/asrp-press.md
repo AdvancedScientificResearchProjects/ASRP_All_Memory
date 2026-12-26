@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/asrp-press.md) · [definit
 
 On 19 December 2026 the press archive reported that 39 of 61 entries linked to a Web Archive copy and that it retained 24 images from eight pieces. It reported that all 25 ASRP publication pages and all 36 third-party pages carried their respective attribution label. The catalogue lists 60 dated entries and one undated CAMERTON Wikipedia entry with metadata and a link only.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-19 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-19 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/README.md#L94
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/guide/CATALOG.md#L15-L109>
 - **Say (EN):** On 19 December 2026 the press archive reported that 39 of 61 entries linked to a Web Archive copy and that it retained 24 images from eight pieces. It reported that all 25 ASRP publication pages and all 36 third-party pages carried their respective attribution label. The catalogue lists 60 dated entries and one undated CAMERTON Wikipedia entry with metadata and a link only.

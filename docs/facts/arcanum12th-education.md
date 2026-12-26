@@ -25,7 +25,7 @@ The About page describes Arcanum12th as integrating "cutting-edge scientific res
 
 According to the catalogue, the breathing course has its own safety file. It warns against breath holds, hyperventilation and intensive breathing during pregnancy, with cardiovascular or neurological risk, in panic states or without a doctor’s approval. The catalogue reports no clinical risk assessment. It says the educational material cannot replace medical care and advises checking contraindications with a qualified professional before starting.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-21 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/docs/courses/breathing-practices.md#L11-L12
 - **Say (EN):** According to the catalogue, the breathing course has its own safety file. It warns against breath holds, hyperventilation and intensive breathing during pregnancy, with cardiovascular or neurological risk, in panic states or without a doctor’s approval. The catalogue reports no clinical risk assessment. It says the educational material cannot replace medical care and advises checking contraindications with a qualified professional before starting.
 - **Говорить (RU):** По данным каталога, у курса дыхательных практик есть собственная памятка. Она предостерегает от задержек дыхания, гипервентиляции и интенсивных практик при беременности, сердечно-сосудистых или неврологических рисках, панических состояниях либо без разрешения врача. Каталог не приводит клинической оценки рисков. В нём сказано, что учебный материал не заменяет врача и перед началом занятий следует обсудить противопоказания с квалифицированным специалистом.
@@ -66,7 +66,7 @@ The 14 public catalogue cards (crawl 2026-07-09) showed 62 lessons in total: luc
 
 Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both published programmes as in development. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L21-L24
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L31-L34>
 - **Say (EN):** Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both published programmes as in development. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses.
@@ -80,7 +80,7 @@ Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draf
 
 In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded Systems and 26 for AI Agents. The Robotics page's lesson counter showed zero, while its published syllabus named four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The catalogue did not list individual lessons for Robotics.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-21 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-21 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/README.md#L94-L102
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/docs/courses/robotics.md#L40-L61>
 - **Say (EN):** In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded Systems and 26 for AI Agents. The Robotics page's lesson counter showed zero, while its published syllabus named four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The catalogue did not list individual lessons for Robotics.

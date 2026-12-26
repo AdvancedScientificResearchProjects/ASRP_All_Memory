@@ -257,7 +257,7 @@ On 2026-11-20 the live GitHub repository is public and its main branch is 3 comm
 
 The 2 July microscopy pilot records eight unique eyepiece frames, with one duplicate disclosed in the image inventory. The report found no difference in its circularity measure. Missing scale calibration and unreliable segmentation prevented measurement of cell size on these frames.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-02 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-02 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-02_microscopy-cell-structure/report_en.md#L38-L41
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-02_microscopy-cell-structure/report_en.md#L5-L6> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-02_microscopy-cell-structure/report_en.md#L55-L58>
 - **Say (EN):** The 2 July microscopy pilot records eight unique eyepiece frames, with one duplicate disclosed in the image inventory. The report found no difference in its circularity measure. Missing scale calibration and unreliable segmentation prevented measurement of cell size on these frames.
@@ -430,7 +430,7 @@ The radish blind panel used one top-down tray frame captured 2026-05-11 with tre
 
 The radish pilot script prepares the original and mirrored views and tallies recorded vision-model verdicts from stored correctness flags. The model runs are performed separately.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-06-16 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-06-16 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/scripts/llm_analysis/run_blind_panel.py#L5-L19
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/scripts/llm_analysis/run_blind_panel.py#L43-L57> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-06-16_llm-blind-photo/report_en.md#L63>
 - **Say (EN):** The radish pilot script prepares the original and mirrored views and tallies recorded vision-model verdicts from stored correctness flags. The model runs are performed separately.
@@ -580,7 +580,7 @@ Radish: in 10 of 10 runs a blind LLM chose the treated side; pixel metrics did n
 
 Pattern analysis of 52 frames (34 control / 18 treated): balanced accuracy 0.921, permutation p=0.001; blind LLM panel on 16 balanced frames (8/8) 51 % (chance). Frame-level with leakage (admitted); the report concludes the sets are distinguishable at the frame level, which is not proof of a treatment effect (pseudoreplication); the greenness difference of the 2026-07-02 set was not reproduced.
 
-- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-12-24 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L42
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L27-L31> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L24> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L49> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L67-L68> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/739c269cbdd5aeaa1014d0cd55db9d33f5e16b08/reports/2026-07-03_pattern-embedding-analysis/report_en.md#L71>
 
@@ -621,7 +621,7 @@ Claim: RCT on 6 crops and 8 substrates (protocol v8.3); 15,600 seeds (13 groups 
 
 Plan only: channel 14 (new cultivars), a target of >80 % survival in Mars/Moon regolith simulants, a crystal arm of the planned trial. As of 2026-12-25 the study repository holds no data on channel 14 or regolith and the trial's crystal groups are empty; which crystal is not stated. Separately, a video and two photographs added on 2026-11-28 are described by their provider as an experiment with channel 17 crystals and coils; the groups are not confirmed and no effect is established.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
