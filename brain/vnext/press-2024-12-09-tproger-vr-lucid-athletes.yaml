@@ -57,14 +57,14 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-c4b652716f20d0ada532b784ae4fe621876589cdbac77018427ab31e04e43801
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -81,4 +81,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: Say_ru now says, as say_en does, that the author is ASRP''s CTO and that the topic is lucid-dream
       training; a reference for the 2023 date of the interview added.'
-checksum: 52aaed9aa1cdc953bb3f31ab59601a4b0075d5284811712dee4052e1564fb4b4
+checksum: 650c5ef7dbd24675706bad2748fcef580e1d72eb1ad25d9410a35b272cb32d18

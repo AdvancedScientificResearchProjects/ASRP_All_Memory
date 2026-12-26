@@ -25,7 +25,7 @@ Kapustin (CTO)'s ORCID iD is 0009-0004-6680-7349. name-on-record 'Mykhailo Kapus
 
 Not for outside use (status: stated): Kapustin is called 'CTO' in his author byline on tproger and 'technical director' by Denis Banchenko in an AiF Samara interview; neither text is a registry record.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
@@ -42,7 +42,7 @@ Not for outside use (status: stated): Kapustin is called 'CTO' in his author byl
 
 Kapustin is co-founder and CTO of ASRP per the team table; the Florida registry listing, as reproduced in the ecosystem map, names Kapustin as an authorized member of the LLC; the dream-matching AI model of the dream-research study is attributed to Kapustin in the paper.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-17 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-17 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing

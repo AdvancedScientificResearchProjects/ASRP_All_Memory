@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/media-documents.md) · [de
 
 Not for outside use (status: stated): Document records of media-documents hold 63 links to research from 24 documents (relation same_topic 44, qualifies 13, explains 3, disputed_by 2, hypothesis_source 1; strength unknown 59, thematic 4; target corners closed 59, uap-reverse-engineering 3, research-hub 1); document records verified: pending 20, pass 10, none 1.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -28,7 +28,7 @@ Not for outside use (status: stated): Document records of media-documents hold 6
 
 Not for outside use (status: stated): As of 13 December 2026: Document records of media-documents held 63 links to research from 24 documents (relation same_topic 45, qualifies 12, explains 3, disputed_by 2, hypothesis_source 1; strength thematic 43, direct 20; target corners research-hub 54, axionetic-art 3, uap-reverse-engineering 3, banchenko-dream-research 1, global-forecasting-system 1, gms 1); document records verified: pending 20, pass 10, none 1.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-13 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -45,7 +45,7 @@ Not for outside use (status: stated): As of 13 December 2026: Document records o
 
 Not for outside use (status: stated): As of 2026-12-24 (commit 163947b) the knowledge corner of media-documents holds 76 findings that compare what an article or interview attributes to a source with the source itself: partly 50, consistent 18, unconfirmed 5, contradicted 3. The corner README says that funding, valuation and legal-entity content was removed in a privacy sweep.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -62,7 +62,7 @@ Not for outside use (status: stated): As of 2026-12-24 (commit 163947b) the know
 
 Not for outside use (status: stated): At commit 50b2a81 (2026-12-12) the knowledge corner of media-documents held 76 findings that compare what an article or interview attributes to a source with the source itself: unconfirmed 55, consistent 18, contradicted 3. On 2026-12-13 (commit cd0bacd) 50 of the 55 were relabelled partly, which left unconfirmed 5. The corner README says that funding, valuation and legal-entity content was removed in a privacy sweep.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-13 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-13 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -79,7 +79,7 @@ Not for outside use (status: stated): At commit 50b2a81 (2026-12-12) the knowled
 
 Not for outside use (status: stated): Hub claim registry of media-documents: 46 claims; 29 passed the semantic check by a second agent, 17 failed and stay open.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -96,7 +96,7 @@ Not for outside use (status: stated): Hub claim registry of media-documents: 46 
 
 Not for outside use (status: stated): Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1271 findings (core 237, raw 1034; record status proven 679, stated 492, open 100; basis own-text 744, study-text 527), 235 sources (resolved 94, probable 50, unresolved 91; 237 before merging duplicates), 30 run records.
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -113,7 +113,7 @@ Not for outside use (status: stated): Knowledge corner media-documents (standard
 
 Not for outside use (status: stated): As of 12 December 2026: Knowledge corner media-documents (standard 1.2, content hub): 31 document records, 1280 findings (core 239, raw 1041; record status proven 688, stated 492, open 100; basis own-text 753, study-text 527), 235 sources (resolved 70, probable 32, unresolved 133; 237 before merging duplicates), 30 run records.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-12 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -130,7 +130,7 @@ Not for outside use (status: stated): As of 12 December 2026: Knowledge corner m
 
 Not for outside use (status: stated): Findings of media-documents by evidence level: E0 997, E1 274; core 237 by level E0 174, E1 63, by basis own-text 152, study-text 85. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -147,7 +147,7 @@ Not for outside use (status: stated): Findings of media-documents by evidence le
 
 Not for outside use (status: stated): As of 12 December 2026: Findings of media-documents by evidence level: E0 1000, E1 280; core 239 by level E0 174, E1 65, by basis own-text 154, study-text 85. In a content hub `proven` on own-text means only that the document says it.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-12 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-12 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -164,7 +164,7 @@ Not for outside use (status: stated): As of 12 December 2026: Findings of media-
 
 Not for outside use (status: stated): The corpus holds two stances on who can reach lucid dreams: an ASRP practice text says the Banchenko algorithm needs no special inclination or prior training, and in an ASRP.art interview Banshenko says that the technology for inducing lucid dreams has become accessible to the masses, while the researchers interviewed say that lucid dreams are difficult to induce (Fan and Tan), that experienced dreamers are hard to find (Dorokhov) and that none of the cue stimuli given during sleep provides a 100% guarantee (Erlacher); inside ASRP's own voice Banshenko also says that an ordinary person without proper training, except for some outstanding individuals, will not be able to hold the needed state. This is a difference of stance, not a contradiction of quoted statements.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -181,7 +181,7 @@ Not for outside use (status: stated): The corpus holds two stances on who can re
 
 Not for outside use (status: stated): ASRP.media texts say that the Banchenko algorithm needs no special inclination or prior training, is 'the leading method' in its field and has a positive effect on health. The study of the algorithm (Brain and Nerves, 2023) also says that no tendency to lucid dreams or special training is needed; it was conducted without EEG, 11 of its 18 volunteers dropped out, and it says that its positive results 'can also be considered subjective'. In a separate ASRP.media interview Professors Fan and Tan say they have not yet been able to induce lucid dreaming in laboratory conditions.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -310,7 +310,7 @@ Not for outside use (status: stated): ASRP's dream-synchronisation research appe
 
 Not for outside use (status: stated): Of the eight explainers published 11-27 September 2023 (algorithm, history, methods, Aristotle, Al-Hazen, LaBerge, AI dream book, gadgets), five point the reader to other pieces of the same group: the algorithm article to the dream-book, LaBerge and history pieces; the history piece to the LaBerge and methods pieces; Aristotle to the dream book; Al-Hazen to the LaBerge and history pieces; gadgets to the algorithm article. These pointers are cross-references inside ASRP.media, not support from outside it.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -359,7 +359,7 @@ Not for outside use (status: stated): ASRP materials state this; it is not suppo
 
 Not for outside use (status: stated): A pattern across seven interviews: the editor's question carries a premise (participants lost their abilities, shared dreams are established, lucid dreaming is a lost natural ability, a food or substance market for lucid dreams, brain sand as hyperbolic lenses, Lazar's fuel theory, anyone can sell dream art) and the guest does not endorse it.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -376,7 +376,7 @@ Not for outside use (status: stated): A pattern across seven interviews: the edi
 
 Not for outside use (status: stated): Health benefits are claimed in at least three documents with no measure: the algorithm promises 'benefits for your physical and psychological well-being', the bot rests on a method 'that has a positive impact on health', and alpha neurotraining is called 'effective for overcoming any types of addiction' and said to have 'no contraindications' (as of 9 December 2026 the interview on alpha neurotraining also offered anonymous case examples as support); Michael Schredl, asked about pharmacology and special menus for lucid dreaming, says the data on substances and types of food are inconclusive.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -426,7 +426,7 @@ Not for outside use (status: stated): The gadget survey presents masks, EEG head
 
 Not for outside use (status: stated): Bob Lazar is cited in two 2025 pieces in different ways: the Dubna article uses his element-115 story to frame a JINR interview and reads the speaker's restrained reply as indirect evidence of classified work, while the Banchenko interview cites Lazar on EG&G's secret programmes and does not mention element 115; the JINR speaker himself says superheavy elements are obtained as single atoms that live for fractions of a second and have no practical application. The UAP research study records such archive tracks as claims recorded, not validated.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
@@ -443,7 +443,7 @@ Not for outside use (status: stated): Bob Lazar is cited in two 2025 pieces in d
 
 Not for outside use (status: stated): Two interviews say lucid dreams can be used to rehearse and learn: Erlacher reports from his own studies that simple motor skills such as finger tapping improve, and Fan and Tan expect goal-directed lucid dreams to help memory; Erlacher thinks the same mechanisms should work for semantic material such as languages, but says it must first be learned awake.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-09 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-12-09 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents

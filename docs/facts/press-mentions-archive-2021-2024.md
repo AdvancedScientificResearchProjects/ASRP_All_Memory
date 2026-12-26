@@ -11,7 +11,7 @@ Around these facts: [definition](../../pages/definitions.md#press-mentions-archi
 
 AiF Samara, 2021-09-21, "Is the Moon Not Ours? Yenisei Rocket Development Paused at Progress": Denis Banchenko quoted as a former aerospace engineer on the lunar programme and alternative propulsion; metadata only, live 2026-07-10.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/is-the-moon-not-ours-yenisei-rocket-development-paused/meta.yaml#L3-L11
 - **Say (EN):** Denis Banchenko was one of the experts quoted by AiF Samara on the Russian lunar programme (September 2021).
 - **Говорить (RU):** Денис Банченко — один из экспертов, которых «АиФ-Самара» процитировала о российской лунной программе (сентябрь 2021).
@@ -25,7 +25,7 @@ AiF Samara, 2021-09-21, "Is the Moon Not Ours? Yenisei Rocket Development Paused
 
 digital-report.ru, 2021-10-02, "'Havana Syndrome' or the Dark Side of Technology", byline Denis Banchenko; an opinion column retelling published reports, not an account of ASRP research; metadata only, live 2026-07-10; the outlet's author page lists only this piece and the 2022-01-25 essay.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/havana-syndrome-or-the-dark-side-of-technology/meta.yaml#L3-L11
 - **Say (EN):** Denis Banchenko wrote an opinion column on "Havana syndrome" for digital-report.ru (October 2021); it retells published reports and is not ASRP research.
 - **Говорить (RU):** Денис Банченко написал авторскую колонку о «гаванском синдроме» для digital-report.ru (октябрь 2021); это пересказ опубликованных сообщений, а не исследование ASRP.
@@ -65,7 +65,7 @@ Not for outside use (status: documented): Not for citing: a one-paragraph commen
 
 Interview "How to Learn Lucid Dreaming", published by Pravda.Ru on 2022-01-24 under the headline "Осознанные сновидения: учёные рассказали о своём опасном открытии" (the archive title is the subtitle there; live 2026-12-25): a joint interview of a specialist of the RAS sleep laboratory and Denis Banchenko "who are now working together on a fundamental scientific research of consciousness". The specialist's advice: keep a dream journal, do daytime reality checks, plan the dream, wake after about 4.5 hours only on days when you can sleep in, "you should not practice such sleep interruptions frequently". Banchenko adds that past a certain threshold the field "becomes dangerous".
 
-- **Status:** stated · **source support:** not checked · **as of** 2022-01-24 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2022-01-24 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -82,7 +82,7 @@ Interview "How to Learn Lucid Dreaming", published by Pravda.Ru on 2022-01-24 un
 
 RZD-Partner (rzd-partner.ru), 2022-03-22, "Chipping Postponed: Moscow Metro Switches to FacePay": Denis Banchenko quoted as "high-tech expert" on NXP Mifare chips and FacePay privacy; metadata only, live 2026-07-10.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/chipping-postponed-moscow-metro-switches-to-facepay/meta.yaml#L3-L11
 - **Say (EN):** RZD-Partner quoted Denis Banchenko as a high-tech expert on Moscow metro card chips and the FacePay face-recognition payment system (March 2022).
 - **Говорить (RU):** «РЖД-Партнёр» процитировал Дениса Банченко как эксперта в области высоких технологий: о чипах для карт московского метро и системе оплаты по лицу FacePay (март 2022).
@@ -96,7 +96,7 @@ RZD-Partner (rzd-partner.ru), 2022-03-22, "Chipping Postponed: Moscow Metro Swit
 
 Not for outside use (status: stated): Not for citing: crypto commentary, including a remark on tax visibility.
 
-- **Status:** stated · **source support:** not checked · **as of** 2022-09-23 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2022-09-23 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -113,7 +113,7 @@ Not for outside use (status: stated): Not for citing: crypto commentary, includi
 
 AiF Samara, 2023-02-08, "The Word of God on a Smartphone. Will IT Help Believers Get Closer to the Church?": Denis Banchenko quoted as a "researcher" testing ChatGPT, on AI in religion; metadata only, live 2026-07-10.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/the-word-of-god-on-a-smartphone-will-it-help-believers-get-closer-to-church/meta.yaml#L3-L11
 - **Say (EN):** AiF Samara quoted Denis Banchenko as a researcher testing ChatGPT, in an article on technology and religion (February 2023).
 - **Говорить (RU):** «АиФ-Самара» процитировала Дениса Банченко как исследователя, тестирующего ChatGPT, в статье о технологиях и религии (февраль 2023).
@@ -140,7 +140,7 @@ Not for outside use (status: open): Do not cite the 2023 insomnia piece; its out
 
 SeverPost (severpost.ru), 2023-04-27, "Expert Reveals What Helps to Fall Asleep on a Polar Day": short news item quoting Denis Banchenko as "independent researcher, psychokinetician, head of an international research group" recommending red lamps to imitate sunset; live 2026-07-10.
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-04-27 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2023-04-27 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -157,7 +157,7 @@ SeverPost (severpost.ru), 2023-04-27, "Expert Reveals What Helps to Fall Asleep 
 
 Not for outside use (status: stated): Not for citing: popular IQ-decline figures that the article attributes to scientists without naming a publication.
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-05-17 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2023-05-17 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -174,7 +174,7 @@ Not for outside use (status: stated): Not for citing: popular IQ-decline figures
 
 PRIME / RIA Novosti (1prime.ru), 2023-07-18 (archive date 2023-08-18), explainer "Exchange: What Is It...": Denis Banchenko, "head of the international research group ASRP", is one of seven quoted experts and lists trading instruments, indices and risks ("risk of capital loss").
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-07-18 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2023-07-18 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -192,7 +192,7 @@ PRIME / RIA Novosti (1prime.ru), 2023-07-18 (archive date 2023-08-18), explainer
 
 PRIME / RIA Novosti (1prime.ru), 2023-07-31 (archive date 2023-10-01), explainer "Investor: What is the Nature of the Activity...": Denis Banchenko quoted as "investor, head of the international research group Advanced Scientific Research Projects"; his advice includes "investing is always associated with risks and there is no guarantee of profit".
 
-- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2023-07-31 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2023-07-31 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -209,7 +209,7 @@ PRIME / RIA Novosti (1prime.ru), 2023-07-31 (archive date 2023-10-01), explainer
 
 Not for outside use (status: stated): The market-overview digest lists drugs, herbs, essential oils and diet items said to help lucidity, dream recall or sleep and carries its own medical disclaimer; never present them as advice.
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-09-22 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2023-09-22 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -226,7 +226,7 @@ Not for outside use (status: stated): The market-overview digest lists drugs, he
 
 Not for outside use (status: stated): A 2023 guest article says programmers were among the leaders by profession in the lucid-dream induction study; no result by profession was found in the paper's text (checked 2026-12-25).
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-10-02 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2023-10-02 · checked 2026-12-25 · external: no
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -243,7 +243,7 @@ Not for outside use (status: stated): A 2023 guest article says programmers were
 
 Not for outside use (status: stated): Not for citing: a neurologist quoted in the article calls the induction paper proof of lifelong neuroplasticity, but the paper reports no test of neuroplasticity: the word is not in its text, and new connections in the brain appear there only as a hypothesis about walking backwards (checked 2026-12-25).
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-10-03 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2023-10-03 · checked 2026-12-25 · external: no
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -260,7 +260,7 @@ Not for outside use (status: stated): Not for citing: a neurologist quoted in th
 
 Not for outside use (status: stated): The 2023 guest article states the synchronisation hypotheses as confirmed; a later digest notes lucid dreams did not increase and nothing was peer reviewed. Use the cautious wording.
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-10-05 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2023-10-05 · checked 2026-12-25 · external: no
 - **Author:** Капустин Михаил
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -277,7 +277,7 @@ Not for outside use (status: stated): The 2023 guest article states the synchron
 
 Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and third-party statements stay internal.
 
-- **Status:** stated · **source support:** not checked · **as of** 2023-09-15 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports · **as of** 2023-09-15 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -294,7 +294,7 @@ Not for outside use (status: stated): A 2023 guest article openly tells two fail
 
 Not for outside use (status: stated): The 153-volunteer cold study is Cohen et al. 2009 (third party), not an ASRP study; the article cites it as other research.
 
-- **Status:** stated · **source support:** not checked · **as of** 2024-01-10 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2024-01-10 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -311,7 +311,7 @@ Not for outside use (status: stated): The 153-volunteer cold study is Cohen et a
 
 Digest "Will synchronizing brain biorhythms allow for entering a shared dream?", published on 2024-01-18 by Phase Today (phasetoday.com, a news site about lucid dreams; original found and opened on 2026-12-25; quotations here follow the ASRP machine translation): a third-party-voiced summary of the OSF preprint osf.io/preprints/osf/mgpxn. It reports: the authors proceeded from the idea that a group should consist of at least seven people; topics discussed during the day appeared in dreams; "the number of dreams involving group members increased by 2.5 times. However, the number of lucid dreams did not increase"; and it adds: "neither previous research on this topic, nor this article (even not formatted according to scientific community rules) underwent peer review in scientific journals. The author named a method by his own name, which currently has no confirmation."
 
-- **Status:** stated · **source support:** not checked · **as of** 2024-01-18 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2024-01-18 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -328,7 +328,7 @@ Digest "Will synchronizing brain biorhythms allow for entering a shared dream?",
 
 Of the 29 items of the original press archive (2021–2024), 24 are marked live as of 2026-07-10 and 5 as not found by web search. Two of the 24 are only probable matches, not confirmed by text (postnews.ru and the 2022-01-18 announcement), and one, a digest of a Moscow Economic Journal paper, is live at phasetoday.com, not at the journal's address. Not found: "Nutrition Based on Genetic Code" (2021-10-07), "How to Learn Lucid Dreaming" (2022-01-24), the BTC/NFT article (2022-09-23), the insomnia explainer (2023-02-28) and the shared-dream article (2024-01-18). Two of the five were found later, on 2026-12-25: the BTC/NFT article on samara.aif.ru and the shared-dream article on phasetoday.com (see the facts on these two items).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -345,7 +345,7 @@ Of the 29 items of the original press archive (2021–2024), 24 are marked live 
 
 By the item records and saved texts of the 29 items the press archive held on 2026-07-10 (six of them have no saved text), read on 2026-12-25: eight are texts authored or co-authored by ASRP people in outside outlets (tproger.ru x4, digital-report.ru x2, get-investor.ru, AiF Samara 2022-02-22); two more are signed by Denis Banchenko as author but have no outside original found (nutrition by genetic code, 2021-10-07; insomnia, 2023-02-28); 17 are interviews, expert comments or announcements that quote Denis Banchenko, alone or among other experts (two of them have his author line in the saved copy: mospravda.ru, 2022-12-21, where the same text names another person as the interviewer, and postnews.ru, 2024-01-10, where the page that the item record links only as a probable match is a different text on the subject: other title, dated 2024-03-18, signed by another author, quoting Banchenko as an expert; checked 2026-12-26); two are digests of ASRP papers (one of them critical). The archive marks five of the 29, including the two signed texts, as having no outside original found; the originals of two of these five opened on 2026-12-26: the article on BTC and NFT (samara.aif.ru, 2022-09-23) and the digest on shared dreams (phasetoday.com, 2024-01-18). The saved text of a third, the interview on learning lucid dreaming (2022-01-24), names Pravda.Ru as the outlet; its page was not opened in this check. No independent reporting about ASRP's research by a journalist who was not given the text was found among them; the closest items are the 2021 AiF article with two independent expert comments and the two digests.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-26 · checked 2026-12-26 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-12-26 · checked 2026-12-26 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/archive/press-mentions_README_hand-kept_6c19bd2.md#L42-L70
 - **Say (EN):** Of the 29 items ASRP's press archive held on 10 July 2026, ASRP contributors wrote or co-wrote at least ten: eight in outside outlets and two with no outside original found. Interviews, comments and announcements predominate among the rest. Say "published in" or "quoted by", not "covered by".
 - **Говорить (RU):** Из 29 материалов, которые были в пресс-архиве ASRP на 10.07.2026, не менее десяти написаны авторами ASRP или при их участии: восемь вышли в сторонних изданиях, у двух внешний оригинал не найден. В остальных преобладают интервью, комментарии и объявления. Говорить «опубликовано в» или «процитирован», а не «о нас писали».

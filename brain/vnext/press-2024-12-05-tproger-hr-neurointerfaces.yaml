@@ -57,20 +57,20 @@ statements:
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-3b6a96bea46960a6795be2549f518a5916f248d1dd6bd23ea7245d3656af8f28
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-37326062f9cb3379e33c90c06ac7daa803f686acd1dcee45624b451860652f09
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -126,9 +126,9 @@ statements:
     source:
       source_id: s-5c1de2a94589b04629a8f99d7d28ab7c196a44f79d64da52b08fc4736662865f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -143,4 +143,4 @@ statements:
     note: 'New version 2026-12-25: To the article text: "systems ... can transplant states and value artworks" -> three separate
       things, of which the last two are described as being developed; "founder" -> "ASRP''s founder"; the rematching is described
       as a future possibility.'
-checksum: 1c9e87e0ab9eddf7673a3ae8d388f59b6e50be161bdb9520aba8e9a0f1dc7699
+checksum: aff0f47733f46142f07e30a603541b8a2432db11053c1fd2e602fb166c234016

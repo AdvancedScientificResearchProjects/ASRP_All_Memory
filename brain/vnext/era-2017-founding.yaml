@@ -52,21 +52,21 @@ statements:
       source_id: s-f1af0cd9ee63cf5fb73e010f79fc887dfa134690b8743435107597c18856f15e
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-ffd5b18ecf4d90da35efa063dc126391d95a0e587d8ef9cb9f39f771467a24ea
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-027e3a6697f3500effa65c874e09f1dc5bf16133a3d4620f1bc48d50a97eb332
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -81,4 +81,4 @@ statements:
       because the earlier wording read as if no 2017 registration were known; search.sunbiz.org returned 403 again on 2026-12-25,
       so the status stays stated.'
     verified_by: agent:relready-2026-12-25
-checksum: 96c32d647f5a923cc4f8d9fa7f159d6f240fc740d49c184df56c2ba1d7540a3a
+checksum: 3f04d80d62a5b4d7c918399f8b13d97802fde90d246db73d228b75b4afc87432

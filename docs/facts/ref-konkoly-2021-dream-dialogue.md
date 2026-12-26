@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Listed in the course reading list per the dreams dossier (dreams-A-science.md:101). It is the best outside source for "dream content can be checked from outside in real time"; it concerns a sleeper and an experimenter, and gives no support to two sleepers sharing a dream.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown
@@ -28,7 +28,7 @@ Listed in the course reading list per the dreams dossier (dreams-A-science.md:10
 
 The abstract reports that procedures for two-way communication were used during polysomnographically verified REM sleep in 36 individuals, across four independent laboratory groups; lucid dreamers perceived questions and answered with electrophysiological signals, with correctly answered questions on 29 occasions across 6 of the individuals tested. The full text (read in PMC on 2026-12-25) gives 158 communication attempts during signal-verified lucid dreams, with a correct response on 18.4% of them; the most common outcome was no response.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.cub.2021.01.026
 - **Say (EN):** Konkoly et al. (2021) tried two-way communication during verified REM sleep with 36 people. Six of them answered questions correctly from a lucid dream with eye or facial-muscle signals, 29 times in all; of 158 attempts made during signal-verified lucid dreams, 18.4% got a correct answer and most got no response.
 - **Говорить (RU):** Konkoly и др. (2021) пробовали двустороннее общение во время подтверждённого REM-сна с 36 людьми. Шестеро из них в осознанном сне правильно ответили на вопросы сигналами глаз или мышц лица, всего 29 раз; из 158 попыток во время осознанных снов, подтверждённых сигналом, правильный ответ получен в 18,4 %, а чаще всего ответа не было.
@@ -42,7 +42,7 @@ The abstract reports that procedures for two-way communication were used during 
 
 Crossref and PubMed (PMID 33607035): Current Biology 31(7):1417-1427.e6, April 2021, 20 authors; PubMed lists two published comments. The article reports results of four independent scientific teams (USA, Germany, France, Netherlands).
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1016/j.cub.2021.01.026
 - **Say (EN):** External reference: Konkoly et al. 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026.
 - **Говорить (RU):** Внешняя работа: Konkoly и др., 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026.

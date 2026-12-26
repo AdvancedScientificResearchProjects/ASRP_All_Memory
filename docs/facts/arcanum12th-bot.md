@@ -27,7 +27,7 @@ The ecosystem map lists the bot among services that are live, and its Telegram p
 
 Media chain research to article to bot: the Banchenko-algorithm article refers readers by title (without a hyperlink) to the dream-dictionary article, which ends with a step "Go to the Arcanum12th bot".
 
-- **Status:** documented · **source support:** not checked · **as of** 2023 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** supports in part · **as of** 2023 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L27
 - **Say (EN):** ASRP media articles on the dream research lead readers to the Arcanum12th bot.
 - **Говорить (RU):** Статьи медиа ASRP об исследовании сновидений ведут читателя к боту Arcanum12th.

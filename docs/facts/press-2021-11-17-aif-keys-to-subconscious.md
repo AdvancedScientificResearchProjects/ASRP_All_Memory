@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 Not for outside use (status: stated): Risky 2021 wording (rejuvenation, memory recovery, all dreams prophetic) is Banchenko's own statement; no evidence for it is in memory; do not repeat.
 
-- **Status:** stated · **source support:** not checked · **as of** 2021-11-17 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2021-11-17 · checked 2026-12-25 · external: no
 - **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -44,7 +44,7 @@ The RAS laboratory head's comment retells Salvador Dalí's spoon-and-basin nap m
 
 The psychotherapist's comment: lucid-dream techniques are used in the USA against nightmares in post-traumatic stress, "However, in my view, the essence of this interference with the nature of sleep is not yet studied ... I do not exclude the possibility that insomnia may appear"; and "in people with unstable psyches, they can provoke mental disorders".
 
-- **Status:** stated · **source support:** not checked · **as of** 2021-11-17 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2021-11-17 · checked 2026-12-25 · external: caveat
 - **Author:** Марина Куцина
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
@@ -61,7 +61,7 @@ The psychotherapist's comment: lucid-dream techniques are used in the USA agains
 
 AiF Samara article of 2021-11-17 by Marina Kutsina: an interview with Denis Banchenko plus comments by two sleep specialists (the head of a RAS sleep laboratory, and a St. Petersburg psychotherapist and sleep-laboratory head); archive status live on 2026-07-10. It is the earliest lucid-dream press item in the archive and the one the 2022 announcements refer back to.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2026-07-10 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/keys-to-the-subconscious-mind-what-are-lucid-dreams-and-their-benefits/meta.yaml#L11
 - **Say (EN):** In November 2021 AiF Samara published an article on lucid dreams: an interview with Denis Banchenko and comments by two sleep specialists.
 - **Говорить (RU):** В ноябре 2021 года «АиФ-Самара» опубликовала статью об осознанных снах: интервью с Денисом Банченко и комментарии двух специалистов по сну.

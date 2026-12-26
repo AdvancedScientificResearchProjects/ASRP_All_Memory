@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 A caption in an ASRP.media article says the ASRP logo is an officially registered trademark, certificate No. 94456, issued by the RGP National Institute of Intellectual Property of the Ministry of Justice of the Republic of Kazakhstan, 2024-09-30. It concerns the logo, not a product.
 
-- **Status:** documented · **source support:** not checked · **as of** 2024-09-30 · checked 2026-12-25 · external: ok
+- **Status:** documented · **source support:** supports · **as of** 2024-09-30 · checked 2026-12-25 · external: ok
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md#L43
 - **Say (EN):** According to ASRP's own media site, the ASRP logo is a registered trademark in Kazakhstan, certificate No. 94456 of 30 September 2024; this concerns the logo, not a product.
 - **Говорить (RU):** По сообщению собственного медиа ASRP, логотип ASRP зарегистрирован как товарный знак в Казахстане, свидетельство № 94456 от 30 сентября 2024 года; речь о логотипе, а не о продукте.

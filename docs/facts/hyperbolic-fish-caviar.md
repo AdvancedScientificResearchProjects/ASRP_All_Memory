@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/hyperbolic-fish-caviar.md)
 
 For the Hyperbolic Field Fish Caviar Study the ASRP Research Hub and Ecosystem Map document only a plan: an OSF pre-registration was planned for 2026-04-22 and the Research Hub does not record whether it was made.
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/families/hyperbolic-field.md#L43
 - **Say (EN):** For the Hyperbolic Field Fish Caviar Study, the ASRP Research Hub and Ecosystem Map document only a plan (as of 24 December 2026): an OSF pre-registration was planned for 22 April 2026, and the Research Hub does not record whether it was made.
 - **Говорить (RU):** По исследованию рыбьей икры (Hyperbolic Field Fish Caviar Study) в Research Hub и Ecosystem Map ASRP задокументирован только план (по состоянию на 24 декабря 2026 года): предрегистрация на OSF намечалась на 22 апреля 2026 года, и Research Hub не записывает, состоялась ли она.
@@ -39,7 +39,7 @@ The research hub's Hyperbolic Field family page lists the fish-caviar study only
 
 Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is not a pre-registration of ASRP's fish-caviar study: as of 25 December 2026 it is an OSF project, not a registration, and its title and description concern yeast fermentation only. No registration identifier for the fish-caviar study is documented: the ASRP Research Hub says only that filing one was planned for 22 April 2026 and does not record whether it was done.
 
-- **Status:** refuted · **source support:** not checked · **as of** 2026-04-22 · checked 2026-12-25 · external: caveat
+- **Status:** refuted · **source support:** supports · **as of** 2026-04-22 · checked 2026-12-25 · external: caveat
 - **Source:** https://api.osf.io/v2/nodes/jgt3h/
 - **Say (EN):** Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is not a pre-registration of ASRP's fish-caviar study: as of 25 December 2026 it is an OSF project, not a registration, and its title and description concern yeast fermentation only. No registration identifier for the fish-caviar study is documented: the ASRP Research Hub says only that filing one was planned for 22 April 2026 and does not record whether it was done.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — не предрегистрация исследования рыбьей икры ASRP: на 25 декабря 2026 г. это проект OSF, а не регистрация, и его название и описание относятся только к брожению дрожжей. Идентификатор регистрации для исследования икры не задокументирован: в Research Hub ASRP сказано только, что подать её планировали 22 апреля 2026 г., а сделано ли это, не записано.

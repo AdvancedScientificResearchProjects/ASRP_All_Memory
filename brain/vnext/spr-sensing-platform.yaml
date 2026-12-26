@@ -51,34 +51,34 @@ statements:
     source:
       source_id: s-1ffee5bfdeb50d533ab0ba836c44c916b639073e7e9593583e866c47a826b550
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-e525457278dcb2fdfdf4e4f3de95a5f34ae62db80a5751f93a63e66c224b5537
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-fdf359a4dd4d264604afd8350d4c9ebfb8ee3e00d553c57b8f3472b62347e33c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-1f5590e07e077097bb9ffc5a2a33df74691fb191fc121445e7218a07a935bfad
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -96,4 +96,4 @@ statements:
       title) added. Also: The internal code "(C17)" after the family name is removed: the card of KZ 2025/0592.1 gives the
       name without it, and in the ecosystem map C17 marks a different statement (a yearly funding figure); the meaning is
       unchanged.'
-checksum: 0f94a7af6e215801bfe74b05e6b0387ded991f45e93324b819fd5db1d4a8e19b
+checksum: 6ad1e202bcbac3b6ee15e385f95c5ef8039130d944d4a182c0438d435005093d

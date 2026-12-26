@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 In the 2025 GMS/GFS paper (J Invest Bank Finance, vol. 3, issue 1) the ASRP authors deliberately use the term 'neurointerface', not 'brain-computer interface', as the closest to the goal of their research: seeking technological solutions for transferring states from one biologically conditioned subject to another. Section 6 of the same paper uses the word in its ordinary sense, for devices that allow interaction between the brain and external devices.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

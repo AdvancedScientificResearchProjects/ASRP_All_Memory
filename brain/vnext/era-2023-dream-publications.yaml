@@ -97,16 +97,16 @@ statements:
     source:
       source_id: s-3b6a96bea46960a6795be2549f518a5916f248d1dd6bd23ea7245d3656af8f28
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
     also:
     - source_id: s-d3a65d03a528d94acac5f525424cd9311de2ddb5453291cfc27fa6f7e4fdf013
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -116,4 +116,4 @@ statements:
     note: 'New version 2026-12-25: The doubled line number :11:11 and a reference without a line were fixed; the short lines
       no longer state a change of direction. The counts 20/3/6 were recounted from all metadata.yaml files; two pieces of
       March 2025 whose date is kept in another field are not among the 29.'
-checksum: 9cbcf381d7ed1075a49f49fa5a5376535d51644680f1d5a932ad9b83cb1ec44d
+checksum: e40343ce3043e5d24020487351e67fb3d77a138390663f745d018348054ee2fa

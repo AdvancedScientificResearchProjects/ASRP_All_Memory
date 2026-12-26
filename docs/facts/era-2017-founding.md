@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 ASRP has existed since 2017 according to its owner (owner statement recorded 2026-12-22). ASRP's own legal entities page lists the Florida company as filed on 10 October 2017 (document L17000209665) and marks this as stated: the registry link returned 403 and the record was not checked. No registration document itself is cited here.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-22 · checked 2026-12-25 · external: caveat
 - **Author:** ASRP owner
 - **Publisher:** unknown
 - **Archive:** unknown

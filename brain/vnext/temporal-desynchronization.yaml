@@ -45,16 +45,16 @@ statements:
     source:
       source_id: s-00b47d3f0f984381ed13bd9f3e3a8550086ac3faedc7f72dd7bbfdab21218250
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-0b4aab91db093af3ac5d44e4a62ace3ecc8ced3a8a8312cc796aa3f13a4bb1c6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -66,4 +66,4 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
     ledger: C8
     verified_by: provenance-auditor
-checksum: 1e57af162217e4cfde71576b6db33b56a29edb4081ef2272f77280bdb6da42fb
+checksum: c8dc66e6743dbeaaf66b60b1cbfa1b3fd7b138db62b91add731deeaa842391a2

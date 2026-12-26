@@ -927,11 +927,11 @@ facts:
   supersedes: hyperbolic-saccharomyces.literature-base-40@2026-11-21
   origin: agent:2026-11-21
   basis: ASRP document (literature base and reading notes)
-# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
   verified_by: agent:relready-2026-12-25
   note: 'New version 2026-12-25: ''the method sources behind the campaign''s corrections match'' narrowed: four match, four
     (Schuirmann, Student, Simmons, MacCoun) are marked not checked in sources.json; ''reading notes'' → ''literature base'',
     because the plasma record has no note; lines for the counts and verdicts added.'
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: hyperbolic-saccharomyces.k-thesis
   claim: Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against control CH0) may change how S. cerevisiae
     divides and ferments; on the one analysed batch of static photographs, CH17 shows more and CH21 fewer cells than control
@@ -1156,6 +1156,7 @@ facts:
   verified_by: agent:relready-2026-12-25
   also:
   - sources/research-hub/studies/hyperbolic-saccharomyces/knowledge/argument.yaml:50-76
+# --- end of generated block ---
 - id: hyperbolic-saccharomyces.reanalysis-mix
   claim: In the blind AI scoring of the yeast images, the median cell-number estimate for channel CH19 is 6.45% below the
     control CH0 (290 vs 310). If the magnification classes (100x, 10x, no label) get the same weights in both groups, namely

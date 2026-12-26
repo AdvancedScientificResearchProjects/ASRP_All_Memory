@@ -51,22 +51,22 @@ statements:
     source:
       source_id: s-5b03dfe02e1bb3d7f93fecdc7725aa198e890a6bf55af622f6730f5fe20d0a2d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-2e8c911b344337c7ad0b819e7792029783209374453b23019f963664d01957eb
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -119,22 +119,22 @@ statements:
     source:
       source_id: s-088278c393826d514280c7f857bf9a79bd81aadbb91abc55ef607cc40ee4a77d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-fb9d2b81e94d68d1fc967c70c140a351277dc97ec6418935c1d42ee7da909e1a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-15b2e184addd022e419063ae4badfc55d568646272cab1b17109bae97ec589ae
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -145,4 +145,4 @@ statements:
       have cited outside papers since 2026-12-07) and the unsourced ''textbook-level''; ''say nothing about any field'' is
       narrowed to the abstracts. Added that the report''s own data do not support accelerated division, which the old quotable
       lines took for granted.'
-checksum: c4f92736801ac1ae95e98c56c23faa8fad7d5023d40427f474e533cae8582748
+checksum: 52d7018c402c27bf942e8b614e743ada3a798783e86b72f9e1dedf49a37bee19

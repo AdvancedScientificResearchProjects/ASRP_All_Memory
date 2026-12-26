@@ -58,34 +58,34 @@ statements:
     source:
       source_id: s-8e73c22b34f34efe8b45f7eb2f33d42901a5fa35125b82c1682f013d577ac660
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-e39bb6efe516daaf2ca921625ac4816d3de762416c598cc7032f11a92cce2e4a
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-ddc88eaddcdb984d7a3526a555fb7135c6405d798fda92ec8ebc7797f41b00b9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-afa91d96a8fe99a3154160df4e6c7a9bf877242801fa7337ea87171ae566cf3a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -150,28 +150,28 @@ statements:
     source:
       source_id: s-fb5591a2404b4ab00b278701ed2ca03b6fdc3538a009cc10d2370ec2276dd8e2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-cae5233f31bf064c0eb3d3ff1b16209de40795ee0c6c7af99a94f350efef2999
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e8a438bc3760b8f4eb61ec30c4686fd5177d728e98c2c95387c62b1562543099
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-050696b15506bf94f104123e1d127e61090f3867cc0d4a7688de75cb520fd246
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -222,16 +222,16 @@ statements:
     source:
       source_id: s-050696b15506bf94f104123e1d127e61090f3867cc0d4a7688de75cb520fd246
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-3c8d5867b510114cd7f7d3d9cc5d82ceed8e356f89a9e091d1c8fb76b2c95754
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -241,4 +241,4 @@ statements:
     note: 'New version 2026-12-25: The study, the places searched and the date are now named, so that the line is not read
       as covering all ASRP work on plants; the registry entries found in the git history of the Hub and of the ecosystem map
       give only the same planned or declared date.'
-checksum: 410b33eceb35b752a6aa61a37c26816775112d151ffdd5e0b729d6e5f2454f0c
+checksum: 34091dfe57c79a97008f8d546d2a45607bcab2e914b4bb5e625f033e2a8b8144

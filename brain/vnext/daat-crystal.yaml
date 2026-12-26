@@ -57,33 +57,33 @@ statements:
     source:
       source_id: s-73a8cca0a00468f5075db9bce9d6043f5ac39e4b06f136f1c195249ba1c92e59
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-1055b3ba58b8bf4bff3f1d162bd04e7ac1756a42d4bc2472c7a44914b4583e3c
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-161b044467dcc58bfac34891d3c37f668e0750eee966fcae6291d0742aa79473
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
     - source_id: s-d4220849cc1bfb002483192d1de08981bd2c48c2efb3095543bac18ad7d90f5a
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
     - source_id: s-216ae5694d02bc05a53c5fe2cae4dbf921e84205e8ac5a688435a59415fe49ee
       relation: cited
-      support: unknown
-      availability: unknown
+      support: partial
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -137,22 +137,22 @@ statements:
     source:
       source_id: s-5d287510c05c975f5fb841e700e83a6f0edb3c53e8814fc7f7c5304750bc723f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-d57311b788a1563363a1648e4486e30cc8ede680bb3f714969b6ace7c4bf6ec9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-2fa47401b70257baa25fbea17c8af193bba30ffaa402ae36037cef8152aea95d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -162,4 +162,4 @@ statements:
     note: 'New version 2026-12-25: Pointer corrected: README.md:307 (product description) -> 644; the second, differing report
       of the same map (TRACK_RECORD.md:44, crystals already acquired) was added; the negative now says where it was looked
       for and as of when, and the product is named.'
-checksum: 3cb4163e9ce1bc7ff0a46575b4142c8d0b2061dc4ab458d7f4f2612ed98947e2
+checksum: 087c78a95fdcb7124187788c18705224d1886bf951650fb50a2bcdfa17cf461a

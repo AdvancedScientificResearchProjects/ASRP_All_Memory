@@ -24,7 +24,7 @@ The Research Hub lists the GFS study as planned; its repository is not published
 
 Not for outside use (status: stated): The paper reports two regressions and a ten-row table captioned as data for a regression model. It does not state the number of observations for either regression. None of the first regression's reported predictor p-values reaches the 5% threshold. These results do not establish predictive ability.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-07 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-07 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** SciVision Publishers LLC
 - **Archive:** unknown

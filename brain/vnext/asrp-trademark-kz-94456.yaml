@@ -45,9 +45,9 @@ statements:
     source:
       source_id: s-13a7b79758293b3a063394ce94edf25bb715fa025fafcc9ab7e6ae43bf459f8e
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -57,4 +57,4 @@ statements:
     note: 'New version 2026-12-25: The source is a caption in an ASRP.media article: it prints the number, issuer and date
       of certificate No. 94456 of 30.09.2024 (logo) and does not reproduce the certificate. The registry text index lists
       the holder as the individual Banchenko, not ASRP LLC.'
-checksum: c65bc3494dd423cc59a720a039eecfad457aaa1e85f0c707bedd08753690faad
+checksum: 6f7113a2d4fa064911ad01ac471ed7155fd278e54c31ce6dec08ab4fb62efc14

@@ -106,51 +106,51 @@ statements:
       source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-ccc26003cc9a6a9aaf2822116e9ccebea436bb310add608e2010cc884706b8ed
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-f6283f81b78e9ad57079ea798656d5326e9fb972580192529070ca933c8772dd
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-15eba9f722ce6262cb32cd56f78fafcd7edd40838f7c4177231110526df22102
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-9d237199723672b952166a1bf5749e6666ea26313f3d0e08b5c226b56516b912
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e8415e420df24fd0a4424e0562e6bfffdde22a799910f28d1e92557bbe979d22
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-34772fdec1da192250bf0aca8b491ac68ae8cce6de258fcbb812a10ac189f7b4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-67573f363b0644b9311dc86114352767f1b0f76c3962261c68d47630aa46eb52
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -200,22 +200,22 @@ statements:
     source:
       source_id: s-fec57c2b3a4cb4e9025f0523b007953c840049527de1fb5d73b479253bbf7024
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-c4a898a8c62cb87ae85659843e55328e186f00e8682ed031226d4b98961fe6e7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-75ecb9bb64a8b0fb9d6be2f4c4b14a4f0393c7ebfecca8480b2f378eec4d1420
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -224,4 +224,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: "No documented state" -> "two public pages do not show the stage": the negative holds only
       for the pages cited; the hub status "Not yet published" (line 26) added; the quotes now name the study and the date.'
-checksum: 47584a48bc92de2389b0aca5a6d3207e9dab384023110547d832b327d1a95bb0
+checksum: f858ae66a3ace9a49707ee40e9dcffb958ad175ecad803e09b81d13ee283ce31

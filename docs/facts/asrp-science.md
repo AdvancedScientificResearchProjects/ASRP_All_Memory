@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/asrp-science-journal.md) �
 
 Not for outside use (status: stated): Say 'patent application filed by the inventors as individuals'.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: no
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-20 · checked 2026-12-25 · external: no
 - **Author:** unknown
 - **Publisher:** ASRP.science
 - **Archive:** unknown
@@ -89,7 +89,7 @@ Web check 2026-11-20 of the venues of the six ASRP-authored papers published out
 
 The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads "Issue No. 1 | Sept. 13, 2025" (2025-09-13), although the journal record is dated 2026-04-11.
 
-- **Status:** documented · **source support:** not checked · **as of** 2025-09-13 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part · **as of** 2025-09-13 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** The header of article 001 (Inspira-X) in ASRP's journal ASRP.science gives the date 13 September 2025; the journal's record of the article is dated 11 April 2026.
 - **Говорить (RU):** В шапке статьи 001 (Inspira-X) в журнале ASRP.science, который издаёт ASRP, стоит дата 13 сентября 2025 года; запись об этой статье в журнале датирована 11 апреля 2026 года.
@@ -103,7 +103,7 @@ The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads "Issue N
 
 Not for outside use (status: open): Article 001: 5 of the 12 percentages checked differ by more than 0.5 percentage points from the change divided by the value before. Four of them, all in Table 3, are counted from the midpoint of before and after, which the article does not say; the fifth, quality of life in Table 2, fits neither rule. Table 4 differs from Tables 1-2, no statistical method is given, there is no ethics statement although the sample includes children and older adults, and the dates disagree. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-001
 - **Say (EN):** Not for outside use (status: open): Article 001: 5 of the 12 percentages checked differ by more than 0.5 percentage points from the change divided by the value before. Four of them, all in Table 3, are counted from the midpoint of before and after, which the article does not say; the fifth, quality of life in Table 2, fits neither rule. Table 4 differs from Tables 1-2, no statistical method is given, there is no ethics statement although the sample includes children and older adults, and the dates disagree. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Статья 001: 5 из 12 проверенных процентов отличаются более чем на 0,5 процентного пункта от изменения, делённого на значение «до». Четыре из них, все в таблице 3, посчитаны от середины между «до» и «после», о чём в статье не сказано; пятый, качество жизни в таблице 2, не подходит ни под одно из двух правил. Таблица 4 расходится с таблицами 1–2, статистический метод не описан, заявления об этике нет, хотя в выборке есть дети и пожилые, даты расходятся. Не устранено; эти данные приводить только с оговоркой.
@@ -117,7 +117,7 @@ Not for outside use (status: open): Article 001: 5 of the 12 percentages checked
 
 Not for outside use (status: open): Article 003 says 'confirmed' although significance is lost after correction; its preregistration references lead to a general framework record and an unavailable yeast record; a Groq detector (33.3 %) is in Figure 1 but not in the text; its dates disagree, and article 002 carries conflicting issue numbers. Article 002 cites empirical correlates in plants and plasma, while article 003 says plant photos carry no evidential force. Unresolved; cite these data only with this caveat.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports · **as of** 2026-12-24 · checked 2026-12-25 · external: no
 - **Source:** https://doi.org/10.66082/asrp-2026-003
 - **Say (EN):** Not for outside use (status: open): Article 003 says 'confirmed' although significance is lost after correction; its preregistration references lead to a general framework record and an unavailable yeast record; a Groq detector (33.3 %) is in Figure 1 but not in the text; its dates disagree, and article 002 carries conflicting issue numbers. Article 002 cites empirical correlates in plants and plasma, while article 003 says plant photos carry no evidential force. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Статья 003 пишет «confirmed», хотя после поправки значимость теряется; ссылки на пререгистрацию ведут к общей рамочной записи и к недоступной записи по дрожжам; детектор Groq (33,3 %) есть на рисунке 1, но не в тексте; даты расходятся, а у статьи 002 противоречивые номера выпуска. Статья 002 ссылается на эмпирические корреляты в растениях и плазме, а статья 003 говорит, что фото растений не несут доказательной силы. Не устранено; эти данные приводить только с оговоркой.
@@ -131,7 +131,7 @@ Not for outside use (status: open): Article 003 says 'confirmed' although signif
 
 Claim: article 001 (Inspira-X): statistically significant positive effect; for the elderly group (n=28) an effect 'practically unattainable with other correction methods'; SpO2 94.2 to 98.0, N=77. The article does not describe a comparison arm or statistical method and provides no ethics statement or raw data; of the 12 percentages that were checked, 5 do not recompute from their own before/after.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown
@@ -148,7 +148,7 @@ Claim: article 001 (Inspira-X): statistically significant positive effect; for t
 
 Claim: article 003 (hyperbolic field): 'confirmed, though preliminary, empirical line'; patent. The text itself says not proof; the only significant blind detector (11 of 19 photo sets, chance level 33.3%; p = 0.027 as published; recalculated by the hub 0.024) does not survive Bonferroni; the article says that independent reproduction from the published data is precluded, because the key physical parameters of the emitter are not disclosed; the article says in its section 10 that no ethics-committee approval or documented donor consent is on record for the plasma line; the patent is an application not granted; the yeast registration on OSF is not public (HTTP 401, last checked 2026-12-25).
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** ASRP.science
 - **Archive:** unknown
@@ -182,7 +182,7 @@ Claim: article 002 (reincarnation): a scientific paradigm. The article admits 'a
 
 ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal under Crossref prefix 10.66082; an earlier README of the journal repository called it peer-reviewed, but the public repository of journal documents holds no reviewer, editor, review report, submission date or acceptance date, and Crossref recorded no ISSN when checked on 2026-12-22 - peer review is not documented; do NOT write 'peer-reviewed'.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-22 · checked 2026-12-25 · external: ok
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-22 · checked 2026-12-25 · external: ok
 - **Author:** Valeria Ovseannicova; Alexandr Ovseannicov; Galina Ovseannicova; Denis Banchenko; Ivan Savelev; Mykhailo Kapustin
 - **Publisher:** ASRP.science
 - **Archive:** unknown
@@ -199,7 +199,7 @@ ASRP.science (ASRP Journal of Ontology & Complex Systems) is ASRP's own journal 
 
 Not for outside use (status: open): Do not quote the journal's counters until their meaning and origin are known.
 
-- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-11-21 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part · **as of** 2026-11-21 · checked 2026-12-25 · external: no
 - **Source:** https://asrp.science/
 - **Say (EN):** Not for outside use (status: open): Do not quote the journal's counters until their meaning and origin are known.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не цитировать счётчики журнала, пока не известно, что они считают и откуда взяты их значения.

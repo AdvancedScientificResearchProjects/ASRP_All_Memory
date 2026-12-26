@@ -47,16 +47,16 @@ statements:
     source:
       source_id: s-34fd023a3bc7ba7b12b0e6fc46a97e51ddf93c1fe0078b18d369a4a0e5dc4831
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: unknown
-      inferred: null
+      availability: unavailable
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -104,16 +104,16 @@ statements:
     source:
       source_id: s-34fd023a3bc7ba7b12b0e6fc46a97e51ddf93c1fe0078b18d369a4a0e5dc4831
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-c44f2b5f5fcc65447bc0459e4f3e4d0dacf97d3c6e8dd62fcbedca8343a2b1da
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -127,4 +127,4 @@ statements:
       The review ties autonomic and brain changes to placebo effects, not to expectancy alone, and does not state the demand
       to control expectation; the finding is narrowed and the demand is marked as our reading. The open full text is added.'
     verified_by: agent:relready-2026-12-25
-checksum: 3a877d6301fc234184880c973504d8e1d59be7c731fc526e233ee9e5e9e3c17a
+checksum: 2fe920ff16e20f2efc821a6d9f0acfbceecfd336c4e9624c1ee3dd5485288eae

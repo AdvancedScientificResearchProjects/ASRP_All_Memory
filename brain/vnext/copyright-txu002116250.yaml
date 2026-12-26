@@ -48,22 +48,22 @@ statements:
     source:
       source_id: s-24587d6b4c2e4d50e71cb5c26cce7f2b69ed45148a44c0c9f6bfd58dfa4936b1
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-476b9589531e51d73ae12808b1a34ee2ee4c5f09dbb8101466e7fb115f21fdbe
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
     - source_id: s-47290bf56fb0bb63205302df401d2918da360af9ff565b9af7836f4e07b44efc
       relation: cited
       support: partial
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -79,4 +79,4 @@ statements:
       a check in the official register on 2026-12-21 (sources/legal/patents-hub/docs/copyrights/README.md:39). The press README
       line is from the press repo as of 2026-12-19 (commit 874b695). New version 2026-12-24: pointer README.md:169 -> :201.'
     verified_by: agent:relready-2026-12-25
-checksum: bcf873368926038ed02354939d4a71d86b4d983effd3f378bafdc7d9c4ceddb8
+checksum: 12154ebbe661f79f74c3dabc261b29ee2955a487fe5983b061e9f0b5910ec614

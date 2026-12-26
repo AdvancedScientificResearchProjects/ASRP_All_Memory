@@ -57,16 +57,16 @@ statements:
     source:
       source_id: s-be0ca589c80352f84f67c0862f3975e3d6215522d79bd2e00ec4f8f585bcd7ec
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-e86964ee88202581f25bf293d857840ec45512ecbab84eeccc0649c4b9b56377
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -169,15 +169,15 @@ statements:
     source:
       source_id: s-47337cf62ce81fd6b30c68b8130c824decfdff2ccde6d66f50811429df6e2ef4
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-a203d177bbc4f7b741d18fd375d74fc4cb92501f69cc3e17c98627ad84b5eed5
       relation: cited
-      support: unknown
-      availability: unknown
+      support: supports
+      availability: available
       inferred: null
       level: LEVEL_U
   rank: null
@@ -225,9 +225,9 @@ statements:
     source:
       source_id: s-2d98ea217cde16d3706038eb3673f7ecdb03f72f8200f70bb84cd6fd0e1d6527
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -332,9 +332,9 @@ statements:
     source:
       source_id: s-3b8a125d0c02cd75710da6c72771a57f7c7823ef4b55756840b297ab000fc60b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -389,9 +389,9 @@ statements:
     source:
       source_id: s-162de2d2283eeb815ae8862ebbb1aca13bc201bee3964f7f7b971822da3075de
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -445,16 +445,16 @@ statements:
     source:
       source_id: s-8dae1b03517a3aff3fc12eaab55e337e369fd9cecd54c0fd515be5c89dcc1d96
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-a005383e3b1898bdce1424d08de57f3061173baf333067e77069a7320cb185f1
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -468,4 +468,4 @@ statements:
     note: 'New version 2026-12-25: Reference added: the journal name is not in the interview (it gives authors, title, date
       and DOI); it is in the DOI record, International Journal of Dream Research, 2021. Also: Edited 2026-12-25: say_ru left
       out that the experiences were reproduced; it now says the same as say_en and the paper ("Emulating").'
-checksum: fc5c2ceb16c6cf7667f22746518000ec9c6992ff8c2c36e398e0100d1ee02204
+checksum: f74f0169fd459aaa84a2efc2a41a4358941d160f6f9306844676bf78b2b3e17e

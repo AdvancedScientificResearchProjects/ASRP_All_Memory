@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 Kapusta.money is described on its site page as a means of settlement and a cryptocurrency, and in the ASRP ecosystem map also as a rating system; according to the same map, as read on 2026-12-25, no token is issued and no exchange is live. What is recorded as existing in internal ASRP materials is an internal activity counter.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-12-25 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
@@ -28,7 +28,7 @@ Kapusta.money is described on its site page as a means of settlement and a crypt
 
 Kapusta: an internal activity counter in ASRP services (code: integer balance, +1 per published dream); 'rating substrate on QRL' is [design], not implemented.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports in part, not checked in full · **as of** 2026-11-19 · checked 2026-12-25 · external: caveat
 - **Author:** unknown
 - **Publisher:** unknown
 - **Archive:** unknown

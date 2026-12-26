@@ -11,7 +11,7 @@ Around these facts: [how to find an answer](../../START.md#route) (`START.md`, s
 
 The paper, a practical primer, explains the two one-sided tests (TOST) procedure for equivalence: with bounds specified from the smallest effect size of interest, a study can statistically reject effects large enough to be considered worthwhile, so 'no meaningful difference' is a tested finding rather than a failure to find an effect.
 
-- **Status:** stated · **source support:** not checked · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
+- **Status:** stated · **source support:** supports · **as of** 2026-12-20 · checked 2026-12-25 · external: caveat
 - **Author:** Daniël Lakens
 - **Publisher:** SAGE Publications
 - **Archive:** unknown
@@ -28,7 +28,7 @@ The paper, a practical primer, explains the two one-sided tests (TOST) procedure
 
 Crossref: Social Psychological and Personality Science 8(4):355-362, May 2017; 2 226 citing works in Crossref on 2026-11-20. Crossref gives the short title "Equivalence Tests".
 
-- **Status:** documented · **source support:** not checked · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
+- **Status:** documented · **source support:** supports in part, not checked in full · **as of** 2026-11-20 · checked 2026-12-25 · external: caveat
 - **Source:** https://doi.org/10.1177/1948550617697177
 - **Say (EN):** External reference: Lakens 2017, Soc. Psychol. Personal. Sci. 8:355.
 - **Говорить (RU):** Внешняя работа: Lakens, 2017, Soc. Psychol. Personal. Sci. 8:355.

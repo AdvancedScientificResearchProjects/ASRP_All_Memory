@@ -706,10 +706,10 @@ facts:
   say_ru: Сайт ASRP показывает исследование UAP как активную исследовательскую программу.
   supersedes: null
   origin: agent:2026-11-21
-# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
   verified_by: agent:relready-2026-12-25
   note: 'New version 2026-12-25: Dated open copy of the page added 2026-12-25: the Internet Archive capture of 2026-07-12,
     three days after the crawl, shows the same listing.'
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: uap-reverse-engineering.k-thesis
   claim: 'The study is an exploratory multi-track hub (11 tracks) asking whether the object UAP-FRAG-001 can be studied by
     combining percipient reports (one ECP session, 3 percipients; the report''s summary counts 7 of 10 reference parameters
@@ -957,7 +957,6 @@ facts:
     review, one assessment and one quasi-experiment with mixed results.'
   supersedes: uap-reverse-engineering.k-context@2026-12-07
   origin: corner:uap-reverse-engineering:t-main
-# --- end of generated block ---
   also:
   - sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:51
   - sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:57
@@ -965,6 +964,7 @@ facts:
   - sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:69
   - sources/research-hub/studies/uap-reverse-engineering/knowledge/argument.yaml:79
   verified_by: agent:relready-2026-12-25
+# --- end of generated block ---
 - id: uap-reverse-engineering.course-in-development-2026-12-21
   claim: 'ASRP_Courses_Catalog lists the course "UAP Reverse Engineering" as in development and not on sale (not on the school
     website, no purchase link); its module topics are not published; the catalog says claims about UAP propulsion, materials

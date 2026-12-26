@@ -63,40 +63,40 @@ statements:
     source:
       source_id: s-47290bf56fb0bb63205302df401d2918da360af9ff565b9af7836f4e07b44efc
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-0aceba1b74bf3a53cacbf5df9e94f01a70cf9fc5aea9e553e7dd6eab506d681b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-0e9b1c13a7d222945e46ba822fd85017811554574e92047a6dac34fe7e4c1c7d
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-366ce5e53371d506cb8e9b8d2d6f0b42375fe071d4585a63d7a1dc00ccce2987
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-fc4811eb3dc7cf62038f57562809fcb6237369bd786e4b0040b410f3dba32035
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-696642390dfa980cfde2378c7d3553e7530be415e426d6a4fe7f51ecc63f0569
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -201,34 +201,34 @@ statements:
     source:
       source_id: s-bea0f8efbcb1cacfdc02ef020f12f1522e4d65e3c298b609f68a3887677d5386
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-2aaeb3286013819f5c778e68630eadeb7d1b0c5e3037a55069d1afc6f61be0e7
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-f96e9c2795463fd94d986e89531a200e27abcb78a18e0d05b57837235d39ae2f
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-029d3eac32c205db2fe9e83a91b0b65374579a06c7b2c56977f97cbd7089dfe2
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-eead0ccdc7572eadb79fad1431dfb0058ec0f8913dbf0c45b495afc8ee328f0a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -241,4 +241,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: The text now names Body Food System, dates the statuses (2026-Q2) and says where and as
       of when no product, service or data set was found; two references for the status date were added.'
-checksum: 3f90fec43eaa3ac93f4d70955ae5f08c79f91ffbd6a9753f529527994bae1cfc
+checksum: 7ec88611b9145b54e3e7a73c7bd92c9558377f20dfa8f04c47ce9dcc8ad83104

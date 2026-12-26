@@ -56,16 +56,16 @@ statements:
     source:
       source_id: s-43f871c1c90b627819bc5b52c47d5a03ce615b210ae5f85db8c26dd480fa325a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-74dfa217ea486d1598fa364322b4911e9816640684b49c76c8ccb5634ea440c3
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -113,16 +113,16 @@ statements:
     source:
       source_id: s-a02fdf53db1dbdade75aa3b397d666b7004a26cf4dab8220c25b1de2d4d6bffb
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: true
       level: LEVEL_U
     also:
     - source_id: s-1649616716de952d4a8b7531afb670c9e8a4cdc227671296177d276c4d124ee9
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -174,7 +174,7 @@ statements:
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -232,40 +232,40 @@ statements:
     source:
       source_id: s-82c9763f161f923932f9cf2cb0739b78fb0391c0958f5103218a050cf6fa624b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-6b3dd5e1f78656eb1070408d321e05e9b381283cbbdc55dd8bfedccaea5653a3
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-1471e4b0d66aa078d475d59ca48c2bdb6c5be6fb0e18cda64620d88d8a461d00
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-b5e6458aa7038092a738bd403fbaec61ad45e254af437a07e890a26f165dd4fd
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-233a51c3ff54d680a953c6c53247521b60d5cf845846029aeced08999ce432a5
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-92f32e1c14db8c485154257684870a454fb37f317808ced175403a776767cf68
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -316,9 +316,9 @@ statements:
     source:
       source_id: s-853afd59cae41657c97e2b097d51dbfb7eceebffa3c10cc90e08fc3c08ca4893
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -331,4 +331,4 @@ statements:
     verified_by: agent:relready-2026-12-25
     note: 'New version 2026-12-25: Pointer article.en.md:29 -> :33; line 29 is about mystical practices and legends; text
       unchanged.'
-checksum: 1d269a8765645284d6fdca078c71cad49494bb53f2c5e9193be63414560303cb
+checksum: 50ac50ee8f69e1f32e4fbf18d1ddd50159b5748d24b10f989dc5262e9573569f

@@ -46,22 +46,22 @@ statements:
     source:
       source_id: s-8ac7168475051058ad6667577604e4a8f799972236d779f813363cda2a323fad
       relation: cited
-      support: unknown
-      availability: unavailable
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-8493e5c2347aa01bf3f52753cc51f862b661bac857e7d3d9d312927e90a8c61c
       relation: cited
       support: unknown
-      availability: pointer_off
+      availability: unavailable
       inferred: null
       level: LEVEL_U
     - source_id: s-e6b2172795160e16762bb6081016a7661ee6dc3932e04b1e4c0b0fcbab944c4b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -156,16 +156,16 @@ statements:
     source:
       source_id: s-8ac7168475051058ad6667577604e4a8f799972236d779f813363cda2a323fad
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-e6b2172795160e16762bb6081016a7661ee6dc3932e04b1e4c0b0fcbab944c4b
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -179,4 +179,4 @@ statements:
       The negative assessment is now marked as ASRP''s reading, and the positive result that the authors report is stated
       next to it; the PubMed abstract was added to also.'
     verified_by: agent:relready-2026-12-25
-checksum: 995ebc6ed3ae18ec3990ec98337360d23bd4f6ad0f56bb6ffc6eb3968425fe2c
+checksum: 3f055d07c801ade3ca872525ffabf6732de08e4a18f4b58c1a35e5a1c580f16d

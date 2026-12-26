@@ -11,7 +11,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · [
 
 Not for outside use (status: open): It is not confirmed that the forecasting system GFS won the Theta EuroCon 2025 hackathon: the organiser's page, read on 25 December 2026, names seven placed projects (first to fourth place), and GFS is not among them. Do not state a win.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-08-11 · checked 2026-12-25 · external: no
+- **Status:** open · **source support:** supports in part, not checked in full · **as of** 2026-08-11 · checked 2026-12-25 · external: no
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: open): It is not confirmed that the forecasting system GFS won the Theta EuroCon 2025 hackathon: the organiser's page, read on 25 December 2026, names seven placed projects (first to fourth place), and GFS is not among them. Do not state a win.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Победа системы прогнозирования GFS на хакатоне Theta EuroCon 2025 не подтверждена: на странице организатора, прочитанной 25 декабря 2026 года, названы семь проектов, занявших места с первого по четвёртое, и GFS среди них нет. Не утверждать победу.

@@ -614,8 +614,8 @@ facts:
     report puts it.'
   supersedes: hyperbolic-agricultural.report-own-limits-and-fix@2026-07-03
   origin: agent:2026-12-13
-# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
   verified_by: agent:relready-2026-12-25
+# --- knowledge-corner import (tools/import_corners.py, ADR-0006): generated below, do not edit ---
 - id: hyperbolic-agricultural.k-thesis
   claim: The study is the design of a planned, still unexecuted 13-group randomized trial of hyperbolic-field exposure on
     seed germination, plant growth and yield, plus a small pilot layer whose signals are preliminary and do not establish

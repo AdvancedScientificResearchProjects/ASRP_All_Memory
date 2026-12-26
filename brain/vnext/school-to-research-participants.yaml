@@ -53,7 +53,7 @@ statements:
       relation: cited
       support: supports
       availability: available
-      inferred: null
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -99,16 +99,16 @@ statements:
     source:
       source_id: s-8188fe717d3d19191e3818aa71eea45169e54ae59cc3e1b0cd48c9e41e49f0f8
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-dbb84381a195a63c32100a61c85140335f4e616538a2119fc7956dc895e98d9a
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -158,22 +158,22 @@ statements:
     source:
       source_id: s-fc2a56370b7ccc6255f4cd2f79e1544c214a9ebf87151331499c78e0cc4ca067
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: true
       level: LEVEL_U
     also:
     - source_id: s-a80ea18de43536f37b0cb06688d58cc68f260253b31cd24360f730d301df9ee6
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
     - source_id: s-e5e4f34c14d206331a07a6ec1cb14db8db75c51fcf12528aa35663a6a1efc4be
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: supports
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -188,4 +188,4 @@ statements:
       (ADR-0009 D4, A14). pointer moved with repin 2026-12-21: sources/research-hub/metadata.yaml:603 -> 615 New version 2026-12-25:
       The mention of the platform synthesis is removed because no public source of the fact carries it; the reference to the
       registry row sources/research-hub/metadata.yaml:615 (only a DOI) is replaced by the Russian text of the article.'
-checksum: 6b834fc50369db55c0bf937046f9cb4ed09bb25dbab9f4a2dadd1d8d9ea92548
+checksum: 5a9df1b33ed163ccd0dc5653733ae477f43058552a23adf81fe63e00c2f04f15

@@ -99,16 +99,16 @@ statements:
     source:
       source_id: s-186192a402d5b4baa7fea71d753173daedad298e5bef0cd1d5b055ecf24cbe91
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
     also:
     - source_id: s-f192639180952681057af298a0ab7c1b83bb78f75b52077843eb8adaa36bb459
       relation: cited
-      support: unknown
-      availability: unknown
-      inferred: null
+      support: partial
+      availability: available
+      inferred: false
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -173,4 +173,4 @@ statements:
       author: unknown
       publisher: unknown
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
-checksum: a31c2870cd6f2241852e12590a08c10c3fd474e5cc82fad88247a5001cec23cd
+checksum: 34f8b8e2f0c9a6163b1eb197ee356f3a72e0b222963a439a18426cc829eea30e

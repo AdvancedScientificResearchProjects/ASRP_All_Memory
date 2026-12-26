@@ -11,7 +11,7 @@ Around these facts: [story page](../../pages/projects/hyperbolic-daat-crystal.md
 
 Two public pages do not show the stage of the Hyperbolic Field DAAT Crystal Study: the ASRP site's research list labels it Active, while its Research Hub page gives the status "Not yet published", says the hub records only its title and place in the family because the repository is not published, and claims no results.
 
-- **Status:** open · **source support:** not checked · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
+- **Status:** open · **source support:** supports in part · **as of** 2026-12-24 · checked 2026-12-25 · external: caveat
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-daat-crystal.md#L34
 - **Say (EN):** As of 24 December 2026 the ASRP site labels the Hyperbolic Field DAAT Crystal Study Active, while the ASRP Research Hub lists it as not yet published, records only its title and family and claims no results. These two pages do not show what stage the study has reached.
 - **Говорить (RU):** По состоянию на 24 декабря 2026 года сайт ASRP ставит исследованию кристалла DAAT (Hyperbolic Field DAAT Crystal Study) метку Active, а Research Hub ASRP указывает, что оно ещё не опубликовано, записывает только название и семейство и не заявляет результатов. На какой стадии исследование, эти две страницы не показывают.
