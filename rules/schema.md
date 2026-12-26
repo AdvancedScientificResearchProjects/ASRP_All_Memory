@@ -356,7 +356,9 @@ written with `external: no` and listed in `owner/proposals/<topic>.md` (fact id 
 Вердикт «тезис — источник» — событие `reviewed` в `brain/vnext-edge-events.jsonl` (см. «Журнал рёбер»). До переключения
 вердикты лежали в файлах-приложениях `brain/vnext-support/<entity>.yaml`; все строки перенесены в журнал, формат, его
 валидатор и конвертер удалены (ADR-0021; описание — в истории git). Любой файл в `brain/vnext-support/` — ошибка
-`check.py --schema` (`tools/vnext_support.py`). Значения вердикта:
+`check.py --schema` (`tools/vnext_support.py`). Значения вердикта: `support` — `supports`, `partial`, `not_supported`,
+`unknown`, `not_applicable`; `availability` — `available`, `unavailable`, `pointer_off`, `unknown`; `inferred` —
+`true`, `false`, `null`.
 
 | availability | допустимый support |
 |---|---|
@@ -430,7 +432,7 @@ statements:
 Формат — по правилам § 11: одна строка JSON на событие, `id` уникален, новые строки только в конце,
 `recorded` не убывает, `date` не позже `recorded`, даты не в будущем. Сейчас допустим один тип
 `reviewed`; у него те же оси, что в § 11 (`support`, `availability`, `inferred`) и тот же допуск
-значений, что у приложений выше (`availability` не `available` допускает только `support` `unknown`
+значений, что в разделе «Вердикты по рёбрам» (`availability` не `available` допускает только `support` `unknown`
 или `not_applicable`).
 
 | Ключ | Значение |
@@ -444,11 +446,11 @@ statements:
 | `source_id` | `source_id` связи (ключ локатора) |
 | `revision` | revision утверждения, на которой вынесен вердикт. Только история, в replay не участвует |
 | `claim_sha` | H(`assertion.claim`) той редакции (§ 10, функция H) |
-| `support`, `availability`, `inferred` | вердикт, как в приложении |
-| `by`, `date` | `judged_by` дословно (`agent:label`) и `judged_at` |
+| `support`, `availability`, `inferred` | вердикт, значения — в разделе «Вердикты по рёбрам» |
+| `by`, `date` | кто вынес вердикт, `агент:метка` (`^[a-z0-9][a-z0-9._-]*:[a-z0-9][a-z0-9._+-]*$`), и дата вердикта |
 | `recorded` | когда о вердикте узнала память |
 | `source`, `link` | `путь:строка` и закреплённая ссылка `blob/<sha>/путь#L<строка>` (тот же путь и строка). Путь только под `brain/vnext-support/` или `brain/vnext/`. У перенесённых строк это строка приложения на SHA слияния. У новых событий после переключения — строка оценённой связи в `brain/vnext/<entity>.yaml` на базовом SHA |
-| `note` | необязательно, до 500 символов, правило `pointer off` как у приложений |
+| `note` | необязательно, до 500 символов, правило `pointer off` из раздела «Вердикты по рёбрам» |
 | `thesis` | `null` (вердикт по связи целиком) или `"<claim>#t<n>"` (тезис из `brain/vnext-theses`, префикс равен `claim`). Ключ есть всегда |
 | `thesis_sha` | H(`text_en`) тезиса на момент вердикта. Обязателен, если `thesis` не `null`; иначе `null`. Ключ есть всегда |
 
@@ -496,8 +498,7 @@ git или `origin/main` — проверка пропускается с пре
 (принята оркестратором как стандартная):
 
 1. В строке события заменяется только `note` на `[redacted]`. `id`, вердикт и прочие поля не меняются, порядок
-   строк тоже. Вердикты в replay и копия не меняются (в состоянии replay меняется только текст заметки). Откат
-   `--to-sidecars` тоже не меняется, кроме восстановленной заметки: она будет `[redacted]`.
+   строк тоже. Вердикты в replay и копия не меняются (в состоянии replay меняется только текст заметки).
    B покрывает только `note`. Утечка в другом поле (`by`, `id`, `claim`, `thesis`, `source`, `link`) — вне B:
    остановиться и получить решение владельца. Id факта есть также в `brain/facts`, `brain/vnext` и тезисах; его
    меняют переименованием через `rules/id-aliases.yaml` (при необходимости плюс C). Для `by` нужен расширенный B
