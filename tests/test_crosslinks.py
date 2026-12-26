@@ -33,6 +33,16 @@ class CrossLinksTest(unittest.TestCase):
         self.assertEqual(b.also_line("pages/projects/x.md", "no-such-neuron"), "")
 
 
+class ChronologyCountTest(unittest.TestCase):
+    def test_only_the_event_table_contributes_to_the_count(self):
+        tables = "| 2025 | Event |\n| 2026-01-03 | Event |\n\n## Date conflicts\n| 2025-01 | Conflict |\n\n"
+        for ru, old, updated in (
+            (False, "Counts: 100 events", "Counts: 2 events"),
+            (True, "Всего событий в таблице: 100.", "Всего событий в таблице: 2."),
+        ):
+            self.assertEqual(b.update_chronology_count(tables + old, ru), tables + updated)
+
+
 class RouteTest(unittest.TestCase):
     def test_route_targets_exist(self):
         for _q, _ru, links in b.ROUTE:

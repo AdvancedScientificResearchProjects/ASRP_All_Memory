@@ -1682,7 +1682,8 @@ def public_cite(src) -> str:
     if re.match(r"https?://", s):
         if open_text(s) != s:
             return CLOSED
-        return ORG_REPO_URL.sub(lambda m: m[1] + PUBLIC_REPO_NAMES[m[2].casefold()], s, count=1)
+        repo = ORG_REPO_URL.match(s)
+        return repo[1] + PUBLIC_REPO_NAMES[repo[2].casefold()] + s[repo.end():] if repo else s
     if s.startswith(("sources/", "ext/")):
         return LINKS.url(s) or CLOSED
     path = s.split(":")[0]

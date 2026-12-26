@@ -603,13 +603,13 @@ def reader_note(r, ru=False):
         if state == "gone_with_capture":
             t = str(max(caps))
             date = f"{t[:4]}-{t[4:6]}-{t[6:8]}"
-            capture = "архивная копия от" if ru else "archived capture of"
-            return f"{note}; {capture} {date}: {CAPTURE}{t}/{r['url']}"
+            capture = ". Архивная копия от" if ru else "; archived capture of"
+            return f"{note}{capture} {date}: {CAPTURE}{t}/{r['url']}"
         known = next((c["text_sha256"] for c in reversed(r["checks"]) if c["text_sha256"]), None)
         if known:
             if ru:
                 kind = "текста" if r["class"] == "page" else "записи"
-                return f"{note}; SHA-256 {kind} на момент проверки: {known}"
+                return f"{note}. SHA-256 {kind} на момент проверки: {known}"
             kind = "text" if r["class"] == "page" else "record"
             return f"{note}; SHA-256 of the {kind} we saw: {known}"
         return note
