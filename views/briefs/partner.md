@@ -86,7 +86,7 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 <details><summary><b>ASRP.drift (PlayOne)</b> (2)</summary>
 
 - The Research Hub lists ASRP.drift as planned and holds no data on it; the site labels it Development. (caveat) <sub>[asrp-drift.current-status](../../docs/facts/asrp-drift.md#asrp-drift.current-status)</sub>
-- ASRP describes the intended use of PlayOne as team synchronisation through neurointegration. The map gives a product goal. A study question remains undocumented. (caveat) <sub>[asrp-drift.ecosystem-map-intended-use](../../docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use)</sub>
+- ASRP describes the intended use of PlayOne as team synchronisation through neurointegration. (caveat) <sub>[asrp-drift.ecosystem-map-intended-use](../../docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use)</sub>
 
 </details>
 

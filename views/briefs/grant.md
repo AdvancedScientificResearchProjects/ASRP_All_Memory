@@ -342,7 +342,7 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 <details><summary><b>ASRP.drift (PlayOne)</b> (2)</summary>
 
 - The Research Hub lists ASRP.drift as planned and holds no data on it; the site labels it Development. (caveat) <sub>[asrp-drift.current-status](../../docs/facts/asrp-drift.md#asrp-drift.current-status)</sub>
-- ASRP describes the intended use of PlayOne as team synchronisation through neurointegration. The map gives a product goal. A study question remains undocumented. (caveat) <sub>[asrp-drift.ecosystem-map-intended-use](../../docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use)</sub>
+- ASRP describes the intended use of PlayOne as team synchronisation through neurointegration. (caveat) <sub>[asrp-drift.ecosystem-map-intended-use](../../docs/facts/asrp-drift.md#asrp-drift.ecosystem-map-intended-use)</sub>
 
 </details>
 
@@ -1036,7 +1036,7 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 <details><summary><b>ASRP.media documents (articles and interviews; knowledge corner)</b> (2)</summary>
 
-- The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews, nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these counts describe the archive. (caveat) <sub>[media-documents.public-archive-inventory](../../docs/facts/media-documents.md#media-documents.public-archive-inventory)</sub>
+- The hub provides English and Russian texts for all 29 records across nine topics and classifies them as 18 interviews, nine articles and two research pieces. Separately, the hub copies the source platform's status labels as recorded: four published and 25 todo. (caveat) <sub>[media-documents.public-archive-inventory](../../docs/facts/media-documents.md#media-documents.public-archive-inventory)</sub>
 - The hub reports that a second agent checked each finding against a verbatim quotation. A failed check left the record marked open and raw. When a cited work could not be identified, the team did not guess its identifier. Rejected records remain available for audit. Most sources behind the core findings have yet to be appraised. (caveat) <sub>[media-documents.public-verification-limits](../../docs/facts/media-documents.md#media-documents.public-verification-limits)</sub>
 
 </details>

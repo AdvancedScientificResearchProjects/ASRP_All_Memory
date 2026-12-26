@@ -895,20 +895,20 @@ facts:
   - sources/knowledge/media-documents/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md:15
   verified_by: agent:relready-2026-12-25
 - id: media-documents.public-archive-inventory
-  claim: The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews,
-    nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these
-    counts describe the archive.
+  claim: 'The hub provides English and Russian texts for all 29 records across nine topics and classifies them as 18
+    interviews, nine articles and two research pieces. Separately, the hub copies the source platform''s status labels
+    as recorded: four published and 25 todo.'
   status: proven
   source: sources/knowledge/media-documents/README.md:36-39
   as_of: '2026-12-19'
   checked: '2026-12-26'
   external: caveat
-  say_en: The hub provides English and Russian texts for all 29 records across nine topics. It classifies 18 as interviews,
-    nine as articles and two as research pieces. The source export marks four as `published` and 25 as `todo`, so these
-    counts describe the archive.
-  say_ru: По всем 29 записям девяти тематических разделов хаб даёт английский и русский тексты. В нём 18 интервью,
-    девять статей и два исследовательских материала. В исходной выгрузке четыре помечены published, 25 имеют метку
-    todo. Числа описывают архив.
+  say_en: 'The hub provides English and Russian texts for all 29 records across nine topics and classifies them as
+    18 interviews, nine articles and two research pieces. Separately, the hub copies the source platform''s status
+    labels as recorded: four published and 25 todo.'
+  say_ru: 'Хаб публикует английский и русский тексты всех 29 записей по девяти темам. Он относит 18 записей к интервью,
+    девять к статьям и две к исследовательским материалам. Статусы перенесены отдельно из исходной платформы без интерпретации:
+    четыре published и 25 todo.'
   supersedes: null
   origin: agent:2026-12-26
 - id: media-documents.public-verification-limits
