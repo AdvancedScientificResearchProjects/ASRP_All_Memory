@@ -17,7 +17,7 @@
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://theta-euro.com/block-jam/> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/my-first-ai-blockchain-hackathon-global-forecasting-system-theta-eurocon/README.md#L12>
 - **Заменяет:** `theta-hackathon-berlin.c12-win@2026-08-11`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -39,7 +39,7 @@ Not for outside use (status: open): It is not confirmed that the forecasting sys
 - **Источник:** https://habr.com/ru/articles/947040/
 - **Также:** <https://asrp.tech/en/chronology>
 - **Заменяет:** `theta-hackathon-berlin.gfs-presented-2025-09-11@2025-09-11`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -60,7 +60,7 @@ ASRP reports showing a GFS demo video at the Theta EuroCon hackathon in Berlin o
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md#L18
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/meta.yaml#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/README.md#L16> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/asrp-gfs-theta-network-hackathon-linkedin/meta.yaml#L14>
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

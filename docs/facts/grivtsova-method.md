@@ -20,4 +20,4 @@ Grivtsova stress diagnostics: stress diagnosis and management method (publicatio
 - **Say (EN):** The methodology for diagnosing and managing stress developed by I. Grivtsova is the subject of a 2024 article in the American Journal of Medical and Clinical Research & Reviews.
 - **Говорить (RU):** Методике диагностики и управления стрессом, разработанной И. Гривцовой, посвящена статья 2024 года в American Journal of Medical and Clinical Research & Reviews.
 - **Replaces:** `grivtsova-method.definition@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

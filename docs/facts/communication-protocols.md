@@ -16,7 +16,7 @@ Not for outside use (status: documented): The course has a card in the school ca
 - **Also / Также:** <https://arcanum12th.education/en/courses/c16f6ce7-17d8-4c93-a5df-3ea2f2d0d6b6>
 - **Say (EN):** Not for outside use (status: documented): The course has a card in the school catalogue.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У курса есть карточка в каталоге школы.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-communication-protocols.public-catalog-entry-2026-12-21"></a>
 <a id="communication-protocols.public-catalog-entry-2026-12-21"></a>
@@ -41,4 +41,4 @@ ASRP_Courses_Catalog lists the course "Communication Protocols and Telemetry" as
 - **Say (EN):** As of 21 Dec 2026 the course “Communication Protocols and Telemetry” is on sale on the Arcanum12th school website (4 modules, no lessons listed on the page); details and purchase on the school site.
 - **Говорить (RU):** На 21.12.2026 курс «Протоколы связи и телеметрия» продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы.
 - **Replaces:** `communication-protocols.public-catalog-entry-2026-12-21@2026-12-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

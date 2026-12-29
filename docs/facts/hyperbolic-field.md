@@ -17,7 +17,7 @@ The field results are published in a self-published article, DOI 10.66082/asrp-2
 - **Say (EN):** ASRP's hyperbolic-field results are published in a self-published article of June 2026 (DOI 10.66082/asrp-2026-003). Its authors call the conclusions preliminary and say that an outside group cannot reproduce the work from the published data. For the blood-plasma part the article says that no independent multi-laboratory reproduction exists yet.
 - **Говорить (RU):** Результаты ASRP по гиперболическому полю изданы в самоопубликованной статье за июнь 2026 г. (DOI 10.66082/asrp-2026-003). Авторы называют выводы предварительными и пишут, что по опубликованным данным внешняя группа не может воспроизвести работу. О части с плазмой крови в статье сказано, что независимого воспроизведения в нескольких лабораториях пока нет.
 - **Replaces:** `hyperbolic-field.no-independent-replication@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-field.osf-jgt3h-live-2026-11-20"></a>
 <a id="hyperbolic-field.osf-jgt3h-live-2026-11-20"></a>
@@ -35,7 +35,7 @@ Not for outside use (status: open): Checked through the public OSF API on 20 Nov
 - **Say (EN):** Not for outside use (status: open): Checked through the public OSF API on 20 November 2026: jgt3h is a public OSF project of the yeast study, not a registration; the record of vxkum is not publicly readable; m9h6g is a user account. None of the three identifiers shows a publicly readable registration.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Проверка через открытый API OSF 20 ноября 2026 года: jgt3h — публичный проект OSF исследования дрожжей, а не регистрация; запись vxkum публично не читается; m9h6g — учётная запись пользователя. Ни один из трёх идентификаторов не является регистрацией, которую можно открыть публично.
 - **Replaces:** `hyperbolic-field.osf-jgt3h-live-2026-11-20@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-field.plasma-yeast-dependency"></a>
 <a id="hyperbolic-field.plasma-yeast-dependency"></a>
@@ -50,7 +50,7 @@ Wording differs: the yeast README says the yeast study depends on the plasma stu
 - **Say (EN):** The README of ASRP's yeast study says it depends on the blood plasma study for the meaning of channels 19 and 21 of the hyperbolic-field emitter. The README of the plasma study says the studies are siblings and no code or data from one is imported into another. Both can hold: the first is about what the channels mean, the second about code and data.
 - **Говорить (RU):** В README исследования дрожжей ASRP сказано, что оно зависит от исследования плазмы крови в том, что означают каналы 19 и 21 излучателя гиперболического поля. В README исследования плазмы сказано, что эти исследования родственные и ни код, ни данные одного не импортируются в другое. Оба утверждения могут быть верны: первое — о значении каналов, второе — о коде и данных.
 - **Replaces:** `hyperbolic-field.plasma-yeast-dependency@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-field.zafar-doi-not-asrp"></a>
 <a id="hyperbolic-field.zafar-doi-not-asrp"></a>
@@ -68,4 +68,4 @@ DOI 10.3390/bios13060595 (Zafar & Iatsunskyi, 'Evaluating Hyperbolic Dispersion 
 - **Say (EN):** The Zafar & Iatsunskyi hyperbolic-dispersion paper (10.3390/bios13060595) is external literature, not an ASRP publication.
 - **Говорить (RU):** Статья Zafar и Iatsunskyi о гиперболических дисперсионных материалах (10.3390/bios13060595) — внешняя литература, не публикация ASRP.
 - **Replaces:** `hyperbolic-field.zafar-doi-not-asrp@2026-12-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

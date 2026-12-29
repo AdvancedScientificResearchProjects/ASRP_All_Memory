@@ -17,7 +17,7 @@
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L1
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L51> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.en.md#L83> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/metadata.yaml#L9>
 - **Заменяет:** `school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2025-10-16`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -36,7 +36,7 @@
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L5
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L1>
 - **Заменяет:** `school-hub-tech-and-research-articles-2025-2026.docling-asrp-science@2026-07-09`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -57,7 +57,7 @@ The Docling article says the tool was explored while &quot;automating academic s
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L11
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L55>
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -87,7 +87,7 @@ Not for outside use (status: stated): Docling is a general document-conversion t
   </details>
 
 - **Заменяет:** `school-hub-tech-and-research-articles-2025-2026.electronics-lessons@2025-08-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -105,7 +105,7 @@ Five Russian beginner texts on electronics (RS latch, I2C bus, communication pro
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 21 октября 2025 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/voice-ai-systems-based-on-jambonz-from-telephony-to-human-machine-dialogue/content.en.md#L9
 - **Заменяет:** `school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams@2025-10-21`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -132,7 +132,7 @@ The Jambonz article, by ASRP&#x27;s CTO, says that ASRP conducts applied researc
   </details>
 
 - **Заменяет:** `school-hub-tech-and-research-articles-2025-2026.kapustin-authored@2026-07-09`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -152,7 +152,7 @@ Articles on Google ADK integration, LM Studio, agent infrastructure and Jambonz 
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md#L372
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -174,7 +174,7 @@ Not for outside use (status: stated): The cited NVIDIA figures for Gemma 2 27B o
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md#L35
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/biologically-harmonized-neurointerfaces-from-invasive-electrodes-to-autologous-organoids/content.en.md#L53>
 - **Заменяет:** `school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review@2026-07-09`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -195,7 +195,7 @@ Not for outside use (status: stated): The cited NVIDIA figures for Gemma 2 27B o
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L12
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L21> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L36> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L55> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L57> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L74>
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -226,7 +226,7 @@ Not for outside use (status: stated): The &quot;time as medicine&quot; article i
   </details>
 
 - **Заменяет:** `school-hub-tech-and-research-articles-2025-2026.what-it-is@2026-07-09`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

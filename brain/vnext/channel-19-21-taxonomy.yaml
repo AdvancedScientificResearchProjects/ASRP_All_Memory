@@ -7,6 +7,84 @@ order:
 metadata:
   entity: channel-19-21-taxonomy
   visibility: public
-sources: {}
-statements: []
-checksum: 4be07b4bec11f41825b0cddec713179f74b37d1b4cd7479bedcd574983f641d9
+sources:
+  s-c176f9ed4b85142ae203c8a479890047fa8376bbdbef42008d7a94f688467b55: owner:2026-12-29
+  s-04331d03cb42cbeb0d25099bf844ba7f88c4c6df8cef37a5a3f901833a30b6bc: sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p16
+  s-96cb9c1c2876e9848be32410750e8fff49bb3b333cb775d7018c0fd69287c226: sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p17
+  s-a6e1cd20033879bf5b8e69e2bbdc3994d3771fcad6fcaac991562fb1bde9e800: https://doi.org/10.66082/asrp-2026-002
+statements:
+- id: channel-19-21-taxonomy.tree-of-life-numbers-owner-2026-12-29
+  revision: 41b35eea775e84e6185701c181ab44d1417183a5ec38c14a1268dbb5e7d39bcb
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: 'Owner statement of 2026-12-29: the emitter channel numbers 17, 19 and 21 are taken from the channels of the Tree
+      of Life described in ASRP article 002. Figure 1 of the article (p. 16) numbers those channels, 17, 19 and 21 among them;
+      its text (p. 17) gives 18 and 19 as acceleration and 20 and 21 as slowing, in a section marked speculative. This is
+      a naming scheme, not a physical claim.'
+    status: stated
+    external: caveat
+    say_en: ASRP says the numbers of its emitter channels 17, 19 and 21 come from the numbered channels of the Tree of Life
+      described in its article 002. It is ASRP's own naming scheme, not a physical property of the channels.
+    say_ru: По словам ASRP, номера каналов излучателя 17, 19 и 21 взяты из пронумерованных каналов Древа жизни, описанных
+      в её статье 002. Это собственная схема названий ASRP, а не физическое свойство каналов.
+  qualifiers:
+    as_of: '2026-12-29'
+    checked: '2026-12-29'
+  provenance:
+    origin: owner:2026-12-29
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-c176f9ed4b85142ae203c8a479890047fa8376bbdbef42008d7a94f688467b55
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-04331d03cb42cbeb0d25099bf844ba7f88c4c6df8cef37a5a3f901833a30b6bc
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-96cb9c1c2876e9848be32410750e8fff49bb3b333cb775d7018c0fd69287c226
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-a6e1cd20033879bf5b8e69e2bbdc3994d3771fcad6fcaac991562fb1bde9e800
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: Mykhailo Kapustin (CTO of ASRP)
+      publisher: unknown
+      archive: unknown
+    note: The article (May 2026) is later than the plasma sessions and the yeast work that use these numbers, so it describes
+      the scheme and cannot be its first source; numbered channels appear in the school texts of 2020 (curated link to era-2020-school,
+      owner 2026-11-20). The text found in the article assigns no meaning to channel 17 and does not mention the emitter.
+      Article 003 calls the channel names software identifiers. Channel 14 is not covered by the statement.
+checksum: 328cd33e1af5c33fd2c37a3c98b959a7a7247d7060224af841cf165b4edf11e9

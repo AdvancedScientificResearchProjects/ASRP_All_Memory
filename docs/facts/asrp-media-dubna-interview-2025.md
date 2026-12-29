@@ -20,7 +20,7 @@ Not for outside use (status: stated): Do not reuse: the editorial note reads cha
 - **Say (EN):** Not for outside use (status: stated): Do not reuse: the editorial note reads changes in the interviewee's speech as confirmation of involvement in reverse engineering and suggests classified work. The interviewee did not say this; the answer was only that practical application is not yet possible. It is an insinuation about a named institute.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не использовать: редакционная вставка трактует изменения в речи собеседника как подтверждение вовлечённости в реверс-инженерию и предполагает закрытые работы. Сам собеседник этого не говорил; ответ был лишь о том, что о практическом применении пока речи быть не может. Это намёк в адрес названного института.
 - **Replaces:** `asrp-media-dubna-interview-2025.editorial-psycholinguistic-note@2025-12-09`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-dubna-interview-2025.intro-errors"></a>
 <a id="asrp-media-dubna-interview-2025.intro-errors"></a>
@@ -38,7 +38,7 @@ Not for outside use (status: stated): Page correction: element 115 was first syn
 - **Say (EN):** Not for outside use (status: stated): Page correction: element 115 was first synthesised in 2003 (reported 2004), not 2010; "155th element" is a typo for 115th.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Правка страницы: 115-й элемент впервые синтезирован в 2003 году (публикация 2004), а не в 2010; «155-й элемент» — опечатка.
 - **Replaces:** `asrp-media-dubna-interview-2025.intro-errors@2025-12-09`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-dubna-interview-2025.no-practical-use"></a>
 <a id="asrp-media-dubna-interview-2025.no-practical-use"></a>
@@ -56,7 +56,7 @@ In an interview recorded on 28 September 2021 and published by ASRP.media in Dec
 - **Say (EN):** In an interview recorded in September 2021 and published by ASRP.media in December 2025, an unnamed representative of the Joint Institute for Nuclear Research in Dubna said there will be no practical application for the superheavy elements themselves: "We obtain single atoms that live for fractions of a second." Asked about element 115 as spacecraft fuel, the representative said practical application "is not yet possible".
 - **Говорить (RU):** В интервью, записанном в сентябре 2021 года и опубликованном ASRP.media в декабре 2025 года, неназванный представитель Объединённого института ядерных исследований в Дубне сказал, что практического применения у самих сверхтяжёлых элементов не будет: «Мы получаем единичные атомы, живущие доли секунды». На вопрос о 115-м элементе как топливе для космических кораблей он ответил, что о практическом применении «пока что речи быть не может».
 - **Replaces:** `asrp-media-dubna-interview-2025.no-practical-use@2021-09-28`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-dubna-interview-2025.physics-content"></a>
 <a id="asrp-media-dubna-interview-2025.physics-content"></a>
@@ -74,7 +74,7 @@ The interviewee's statements: elements 114 to 118 were discovered at JINR in exp
 - **Say (EN):** An unnamed JINR representative told ASRP.media, in an interview the editors date to 28 September 2021, that the first experiment at the Superheavy Element Factory produced about 70 moscovium atoms in 40 days, with interruptions. This is the interviewee's figure; the publication's own summary says 65.
 - **Говорить (RU):** Неназванный представитель ОИЯИ сказал ASRP.media в интервью, которое редакция датирует 28 сентября 2021 года, что в первом эксперименте на Фабрике сверхтяжёлых элементов за 40 дней с перерывами получено около 70 атомов московия. Это цифра собеседника; в аннотации самой публикации указано 65.
 - **Replaces:** `asrp-media-dubna-interview-2025.physics-content@2021-09-28`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-dubna-interview-2025.seventy-atoms-figure"></a>
 <a id="asrp-media-dubna-interview-2025.seventy-atoms-figure"></a>
@@ -92,7 +92,7 @@ The study repeats the JINR (Dubna) interviewee's 2021 figure "approximately 70 a
 - **Say (EN):** In an interview recorded in 2021, a JINR (Dubna) interviewee said the first experiment of the Superheavy Element Factory gave about 70 atoms of moscovium (element 115) in 40 days, with interruptions. The published paper (Phys. Rev. C 106, L031301, 2022) reports 55 decay chains of 288Mc and 6 assigned to 289Mc; its abstract does not give the length of the run.
 - **Говорить (RU):** В интервью, записанном в 2021 году, собеседник из ОИЯИ (Дубна) сказал, что первый эксперимент на Фабрике сверхтяжёлых элементов дал около 70 атомов московия (115-й элемент) за 40 дней, с перерывами. В опубликованной статье (Phys. Rev. C 106, L031301, 2022) указаны 55 цепочек распада 288Mc и 6, отнесённых к 289Mc; длительность сеанса в аннотации не указана.
 - **Replaces:** `asrp-media-dubna-interview-2025.seventy-atoms-figure@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-dubna-interview-2025.what"></a>
 <a id="asrp-media-dubna-interview-2025.what"></a>
@@ -107,4 +107,4 @@ Article with publication_date 2025-12-09, topic "UAP and Cosmology": an intervie
 - **Say (EN):** In December 2025 ASRP.media published an interview about superheavy elements with an unnamed representative of the Joint Institute for Nuclear Research in Dubna; according to the editors, it was recorded on 28 September 2021.
 - **Говорить (RU):** В декабре 2025 года ASRP.media опубликовало интервью о сверхтяжёлых элементах с неназванным представителем Объединённого института ядерных исследований в Дубне; по словам редакции, оно записано 28 сентября 2021 года.
 - **Replaces:** `asrp-media-dubna-interview-2025.what@2025-12-09`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

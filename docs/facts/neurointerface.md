@@ -20,4 +20,4 @@ In the 2025 GMS/GFS paper (J Invest Bank Finance, vol. 3, issue 1) the ASRP auth
 - **Say (EN):** In their 2025 GMS/GFS paper, ASRP's authors chose the word 'neurointerface' as the closest to their research goal: seeking technology to transfer states of consciousness from one subject to another. That is an aim of research, not a working technology; elsewhere in the same paper the word has its ordinary meaning, a device linking the brain with external devices.
 - **Говорить (RU):** В статье 2025 года о GMS/GFS авторы из ASRP выбрали слово «нейроинтерфейс» как самое близкое к цели своего исследования: поиску технологий переноса состояний сознания от одного субъекта к другому. Это цель исследования, а не работающая технология; в другом месте той же статьи слово употреблено в обычном смысле: устройство, связывающее мозг с внешними устройствами.
 - **Replaces:** `neurointerface.definition@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

@@ -19,7 +19,7 @@
 - **Архив:** не указан
 - **Источник:** https://publicrecords.copyright.gov/detailed-record/30414706
 - **Также:** <https://publicrecords.copyright.gov/detailed-record/30445851> · <https://publicrecords.copyright.gov/detailed-record/30533452> · <https://publicrecords.copyright.gov/detailed-record/VAu001586295>
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -38,7 +38,7 @@ Four US Copyright Office public records relate to ASRP works: TXu002114560 (Glob
 - **Значение:** 3 count
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/copyrights/README.md#L11
 - **Заменяет:** `us-copyrights.hub-three-related@2026-12-21`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -58,7 +58,7 @@ TXu002116250 — US-копирайт на произведение, не пат�
 - **Издатель:** publicrecords.copyright.gov
 - **Архив:** не указан
 - **Источник:** https://publicrecords.copyright.gov/detailed-record/30445851
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

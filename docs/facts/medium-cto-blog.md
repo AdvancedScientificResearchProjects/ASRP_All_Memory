@@ -16,4 +16,4 @@ Activity not established: the public memory records no address for this blog.
 - **Say (EN):** Activity of the ASRP CTO's engineering blog on Medium is not established: as of 24 December 2026, the public ASRP memory records no address for it.
 - **Говорить (RU):** Активность инженерного блога CTO ASRP на Medium не установлена: по состоянию на 24 декабря 2026 года его адрес в публичной памяти ASRP не записан.
 - **Replaces:** `medium-cto-blog.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23

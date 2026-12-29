@@ -14,7 +14,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Flows](README.md) › **Flow: media, school and journal**
 
-> Neuron `media-to-school-to-journal` · kind `flow` · 1 public fact (0 documented, 1 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/media-to-school-to-journal.yaml`](../../brain/facts/media-to-school-to-journal.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `media-to-school-to-journal` · kind `flow` · 1 public fact (0 documented, 1 stated, 0 open, 0 refuted), as of 2026-12-29, in [`brain/facts/media-to-school-to-journal.yaml`](../../brain/facts/media-to-school-to-journal.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 

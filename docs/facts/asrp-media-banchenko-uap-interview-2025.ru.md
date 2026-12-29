@@ -20,7 +20,7 @@
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L286
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.ru.md#L286> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L11>
 - **Заменяет:** `asrp-media-banchenko-uap-interview-2025.art-civilisation-quote@2025-08-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -41,7 +41,7 @@ He says: &quot;It is precisely by the surviving works of art that we assess how 
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L226-L288
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml#L33>
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -62,7 +62,7 @@ Not for outside use (status: stated): Risky money framing for ASRP.art (art as i
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L190-L331
 - **Заменяет:** `asrp-media-banchenko-uap-interview-2025.et-claims-as-fact@2025-08-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -84,7 +84,7 @@ Not for outside use (status: stated): Risky: the 2025 interview asserts extrater
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L290-L307
 - **Также:** <https://arxiv.org/abs/1105.3456> · <https://doi.org/10.3390/universe7110451>
 - **Заменяет:** `asrp-media-banchenko-uap-interview-2025.gem-physics@2025-08-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -105,7 +105,7 @@ On gravity he presents gravitoelectromagnetism (the weak-field analogy with elec
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L129-L136
 - **Заменяет:** `asrp-media-banchenko-uap-interview-2025.medicine-psionic@2025-08-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -127,7 +127,7 @@ Not for outside use (status: stated): Risky health framing (extrasensory compete
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L258-L272
 - **Также:** <https://en.wikipedia.org/wiki/EG%26G>
 - **Заменяет:** `asrp-media-banchenko-uap-interview-2025.named-companies@2025-08-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -149,7 +149,7 @@ Not for outside use (status: stated): Do not repeat statements that named compan
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L63-L65
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L11>
 - **Заменяет:** `asrp-media-banchenko-uap-interview-2025.own-memes-method@2025-08-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -169,7 +169,7 @@ Speaking of the article on dream synchronisation, he says &quot;we try to use th
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L82-L248
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -189,7 +189,7 @@ Checkable public events it cites: the US House Oversight hearing of 2023-07-26 w
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L46-L60
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -208,7 +208,7 @@ Not for outside use (status: stated): Short-video figures (15-45 s, ~40% memory)
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L1-L331
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L5-L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/README.md#L129>
 - **Заменяет:** `asrp-media-banchenko-uap-interview-2025.what@2025-08-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -230,7 +230,7 @@ Long first-person interview with publication_date 2025-08-10 (topic tag &quot;Lu
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L33-L35
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L11>
 - **Заменяет:** `asrp-media-banchenko-uap-interview-2025.why-own-media@2025-08-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

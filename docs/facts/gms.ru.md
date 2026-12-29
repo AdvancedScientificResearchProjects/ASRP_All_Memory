@@ -19,7 +19,7 @@
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L166
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L172> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L200>
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -37,7 +37,7 @@ Research Hub описывает GMS как предложенную концеп
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 24 декабря 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/gms.md#L34
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/gms.md#L26> · <https://asrp.tech/en/researches>
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
+- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -59,7 +59,7 @@ GMS (Global Mental System) — проект ASRP; публичная карта 
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L109-L110>
 - **Заменяет:** `gms.definition@2026-11-19`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -81,10 +81,49 @@ GMS - Global Mental System: synchronisation of cognitive processes (the focus gi
 - **Источник:** https://doi.org/10.33140/JIBF.03.01.03
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L518>
 - **Заменяет:** `gms.k-3-whitepaper-mechanism@2026-12-07`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
 Not for outside use (status: stated): The GMS/GFS white paper proposes assigning a Mental Object an identifier and letting the user store it or offer a rights transfer or licence through a token. Its diagrams describe tracking rights in the creator’s account and fulfilling buyer requests through ASRP.exchange. The diagrams outline a proposed workflow and leave pricing and the legal effect of the tokens unspecified.
+
+</details>
+
+<a id="f-gms.paper-2025-network-with-subprojects"></a>
+<a id="gms.paper-2025-network-with-subprojects"></a>
+
+### `gms.paper-2025-network-with-subprojects`
+
+В статье ASRP от января 2025 года Global Mental System (GMS) описана как глобальная сеть участников, а Global Forecasting System (GFS) названа одним из её подпроектов. Это описание концепции, а не работающей системы.
+
+- **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 23 января 2025 г. · **проверено:** 29 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf
+- **Также:** <https://doi.org/10.33140/JIBF.03.01.03>
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+
+<details><summary>Формулировка записи (на английском)</summary>
+
+The GMS/GFS paper of January 2025 (p. 13) calls the Global Mental System a &quot;global network&quot; with participants, &quot;with specific cases or subprojects of which include the Global Forecasting System and others&quot;.
+
+</details>
+
+<a id="f-gms.umbrella-over-gfs-owner-2026-12-29"></a>
+<a id="gms.umbrella-over-gfs-owner-2026-12-29"></a>
+
+### `gms.umbrella-over-gfs-owner-2026-12-29`
+
+По определению самой ASRP, Global Mental System (GMS) — общая концепция, а Global Forecasting System (GFS) — один из её подпроектов. Ни одна из систем не развёрнута.
+
+- **Статус:** заявлено · **поддержка источников:** не проверено · **дата факта:** 29 декабря 2026 г. · **проверено:** 29 декабря 2026 г. · **внешнее использование:** с оговоркой
+- **Автор:** Mykhailo Kapustin (CTO of ASRP)
+- **Издатель:** не указан
+- **Архив:** не указан
+- **Источник:** решение владельца от 29 декабря 2026 г.
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L128>
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+
+<details><summary>Формулировка записи (на английском)</summary>
+
+Owner ruling of 2026-12-29 on two opposite readings in this memory: GMS is the umbrella network and GFS is one of its subprojects, as the January 2025 paper words it. The other reading (GMS as a layer beneath the projects, with GFS as its consumer) is superseded as a statement of which is part of which. Neither system is deployed.
 
 </details>

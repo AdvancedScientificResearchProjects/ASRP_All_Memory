@@ -30,7 +30,7 @@ The Consciousness Library (consciousnesslibrary.org) has records of four journal
 - **State of the source** https://consciousnesslibrary.org/research?q=Banchenko&preprints=1: not checked automatically
 - **Say (EN):** The Consciousness Library, an online library of 72,130 articles, has records of four journal papers and two preprints by the ASRP team (as of 26 December 2026). Its record of the 2024 dream-synchronisation paper gives 8 participants and the finding that synchronisation influences dream content but does not increase the frequency of lucid dreams. The library collects records from PubMed, OpenAlex and other databases and extracts the descriptions from abstracts by machine, so this is a catalogue entry, not an expert assessment.
 - **Говорить (RU):** В онлайн-библиотеке The Consciousness Library, где собрано 72 130 статей, есть карточки четырёх журнальных статей и двух препринтов команды ASRP (на 26 декабря 2026 года). В карточке статьи 2024 года о синхронизации сновидений указаны 8 участников и вывод: синхронизация влияет на содержание снов, но не повышает частоту осознанных сновидений. Библиотека собирает записи из PubMed, OpenAlex и других баз, а описания извлекает из аннотаций автоматически, поэтому это запись в каталоге, а не экспертная оценка.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-26
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-26
 
 <a id="f-pub-dream-synchronisation.doi"></a>
 <a id="pub-dream-synchronisation.doi"></a>
@@ -44,7 +44,7 @@ Dream synchronisation journal article 10.33140/IIMJ.02.01.06 and OSF preprint 10
 - **Also / Также:** <https://api.osf.io/v2/preprints/mgpxn/> · <https://api.crossref.org/works/10.31219/osf.io/mgpxn> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L565>
 - **Say (EN):** Dream synchronisation journal DOI 10.33140/IIMJ.02.01.06. Crossref links the OSF preprint 10.31219/osf.io/mgpxn to 10.17605/OSF.IO/BKFHX. A version link to the journal article remains unverified.
 - **Говорить (RU):** Синхронизация сновидений. DOI журнальной статьи — 10.33140/IIMJ.02.01.06. В Crossref препринт OSF 10.31219/osf.io/mgpxn связан с 10.17605/OSF.IO/BKFHX. Что он является версией журнальной статьи, не подтверждено.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-dream-synchronisation.emotion-reporting-fell"></a>
 <a id="pub-dream-synchronisation.emotion-reporting-fell"></a>
@@ -59,7 +59,7 @@ In the paper's table of dream elements (eight participants) the number of dreams
 - **Say (EN):** Not everything moved one way: in the 30 days after the joint viewing began, the paper counted fewer dreams with joy, fear or surprise than in the 30 days before, but more with anger or irritation. Two of the eight participants had negative dreams more often, which the authors say might be related to personal experiences.
 - **Говорить (RU):** Не всё изменилось в одну сторону: за 30 дней после начала совместного просмотра в статье насчитано меньше снов с радостью, страхом или удивлением, чем за 30 дней до него, но больше снов с гневом или раздражением. У двоих из восьми участников негативные сны стали чаще; по словам авторов, это может быть связано с личными переживаниями.
 - **Replaces:** `pub-dream-synchronisation.emotion-reporting-fell@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-dream-synchronisation.funding-coi-limitation"></a>
 <a id="pub-dream-synchronisation.funding-coi-limitation"></a>
@@ -74,7 +74,7 @@ End matter of the paper: 'Limitations: There is a limitation of the study due to
 - **Say (EN):** The 2024 dream-synchronisation paper states that it received no funding; its 'Limitations' section names one limitation, the number of subjects (eight participants).
 - **Говорить (RU):** В статье 2024 года о синхронизации снов указано, что финансирования не было; в её разделе «Ограничения» (Limitations) названо одно ограничение — число участников (их было восемь).
 - **Replaces:** `pub-dream-synchronisation.funding-coi-limitation@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-dream-synchronisation.licence-cc-by"></a>
 <a id="pub-dream-synchronisation.licence-cc-by"></a>
@@ -89,7 +89,7 @@ The article is open access under the Creative Commons Attribution License, copyr
 - **Say (EN):** The 2024 dream-synchronisation paper is open access under a Creative Commons Attribution licence.
 - **Говорить (RU):** Статья 2024 года о синхронизации снов опубликована в открытом доступе по лицензии Creative Commons Attribution.
 - **Replaces:** `pub-dream-synchronisation.licence-cc-by@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-dream-synchronisation.lucid-dreams-did-not-rise"></a>
 <a id="pub-dream-synchronisation.lucid-dreams-did-not-rise"></a>
@@ -104,7 +104,7 @@ The paper's own finding is negative for lucidity: lucid dreams 62 before and 48 
 - **Say (EN):** The paper counts 62 lucid dreams among 164 recorded dreams in the 30 days before the shared viewing began and 48 among 202 in the first 30 days after it began, and itself concludes that synchronization does not increase their number. Its abstract describes the frequency as stable.
 - **Говорить (RU):** В статье 62 осознанных сна из 164 записанных за 30 дней до начала совместного просмотра и 48 из 202 за первые 30 дней после его начала; сами авторы делают вывод, что синхронизация не увеличивает их число. В аннотации частота названа стабильной.
 - **Replaces:** `pub-dream-synchronisation.lucid-dreams-did-not-rise@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-dream-synchronisation.mechanism-is-hypothesis-only"></a>
 <a id="pub-dream-synchronisation.mechanism-is-hypothesis-only"></a>
@@ -119,7 +119,7 @@ Not for outside use (status: documented): The study measured dream reports only;
 - **Say (EN):** Not for outside use (status: documented): The study measured dream reports only; how minds might synchronise is offered as a hypothesis, not a finding.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В исследовании измерялись только отчёты о снах; механизм синхронизации предложен как гипотеза, а не результат.
 - **Replaces:** `pub-dream-synchronisation.mechanism-is-hypothesis-only@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-dream-synchronisation.model-limits-stated"></a>
 <a id="pub-dream-synchronisation.model-limits-stated"></a>
@@ -133,7 +133,7 @@ On the matching model the paper concludes that it 'demonstrated high efficacy in
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf>
 - **Say (EN):** The 2023 software counted objects in dream texts and people checked its output by hand; the paper reports no accuracy figure.
 - **Говорить (RU):** Программа 2023 года считала предметы в текстах снов, люди проверяли результат вручную; показателя точности в статье нет.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-dream-synchronisation.own-alternative-explanation"></a>
 <a id="pub-dream-synchronisation.own-alternative-explanation"></a>
@@ -147,7 +147,7 @@ The Results section names the alternative itself: 'the potential impact of dream
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf>
 - **Say (EN):** The authors say themselves that keeping a journal for longer may explain part of the change; there was no comparison group.
 - **Говорить (RU):** Авторы сами пишут, что часть изменений может объясняться более долгим ведением дневника; группы сравнения не было.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-11-21
 
 <a id="f-pub-dream-synchronisation.published-2024"></a>
 <a id="pub-dream-synchronisation.published-2024"></a>
@@ -164,7 +164,7 @@ Publication #6 (dream-synchronisation), OSF mgpxn, 2024; reports the 2023 experi
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/metadata.yaml#L36> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf>
 - **Say (EN):** The dream-synchronisation article was published in 2024.
 - **Говорить (RU):** Статья о синхронизации снов опубликована в 2024 г.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-dream-synchronisation.submit-accept-publish-2024"></a>
 <a id="pub-dream-synchronisation.submit-accept-publish-2024"></a>
@@ -181,7 +181,7 @@ Article submitted 2023-12-20, accepted 2024-01-09, published 2024-01-29; Interna
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L565>
 - **Say (EN):** The dream-synchronisation article was submitted on 20 December 2023 and published on 29 January 2024.
 - **Говорить (RU):** Статья о синхронизации снов подана 20 декабря 2023 и опубликована 29 января 2024.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-dream-synchronisation.tag-meme-table"></a>
 <a id="pub-dream-synchronisation.tag-meme-table"></a>
@@ -196,7 +196,7 @@ Table 1 of the paper counts dream elements in two periods, the 30 days before th
 - **Say (EN):** In Table 1 of the 2024 dream-synchronisation paper (eight participants), doors appear in 5 of 164 dreams recorded in the 30 days before synchronisation started and in 10 of 202 recorded in the 30 days from its start; trees in 4 and 8.
 - **Говорить (RU):** В таблице 1 статьи 2024 года о синхронизации снов (восемь участников) двери встречаются в 5 из 164 снов, записанных за 30 дней до начала синхронизации, и в 10 из 202 снов, записанных за 30 дней с её начала; деревья — в 4 и 8.
 - **Replaces:** `pub-dream-synchronisation.tag-meme-table@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-dream-synchronisation.train-example"></a>
 <a id="pub-dream-synchronisation.train-example"></a>
@@ -211,7 +211,7 @@ The paper notes that trains were neither in the series nor in the participants' 
 - **Say (EN):** In this study of eight people, trains appeared in 1 of the 164 dreams recorded in the 30 days before the synchronisation started and in 7 of the 202 dreams, from four people, recorded in the 30 days after the start. The paper notes that shortly before the start one member had a vivid experience related to a train.
 - **Говорить (RU):** В этом исследовании с восемью участниками поезд встретился в 1 из 164 снов, записанных за 30 дней до начала синхронизации, и в 7 из 202 снов, у четырёх человек, записанных за 30 дней после её начала. В статье отмечено, что незадолго до начала у одного участника было яркое переживание, связанное с поездом.
 - **Replaces:** `pub-dream-synchronisation.train-example@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-dream-synchronisation.venue-status-2026-11-20"></a>
 <a id="pub-dream-synchronisation.venue-status-2026-11-20"></a>
@@ -235,7 +235,7 @@ Web check 2026-11-20: the DOI is registered in Crossref by Opast Group LLC ('Int
 - **Say (EN):** Published in 2024 in the 'International Internal Medicine Journal' (Opast); a preprint is on OSF. On 20 November 2026 the journal was not found in DOAJ or the NLM Catalog.
 - **Говорить (RU):** Опубликовано в 2024 году в «International Internal Medicine Journal» (Opast); препринт размещён на OSF. При проверке 20.11.2026 журнал не найден в DOAJ и NLM Catalog.
 - **Replaces:** `pub-dream-synchronisation.venue-status-2026-11-20@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23
 
 <a id="f-pub-dream-synchronisation.voss-abstract-first-person"></a>
 <a id="pub-dream-synchronisation.voss-abstract-first-person"></a>
@@ -250,4 +250,4 @@ Not for outside use (status: documented): The gamma-stimulation result quoted in
 - **Say (EN):** Not for outside use (status: documented): The gamma-stimulation result quoted in the paper belongs to Voss et al. 2014 (Nature Neuroscience), not to ASRP.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Результат о гамма-стимуляции, приведённый в статье, принадлежит Voss et al. 2014 (Nature Neuroscience), а не ASRP.
 - **Replaces:** `pub-dream-synchronisation.voss-abstract-first-person@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25

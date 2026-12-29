@@ -14,7 +14,7 @@ visibility: public
 
 [ASRP memory map](../README.md) › **ASRP — the company as a whole**
 
-> Neuron `asrp` · kind `company` · 6 public facts (0 documented, 5 stated, 1 open, 0 refuted), as of 2026-12-26, in [`brain/facts/asrp.yaml`](../brain/facts/asrp.yaml) · Russian views: [`views/ru/`](../views/ru/catalog.md)
+> Neuron `asrp` · kind `company` · 6 public facts (0 documented, 5 stated, 1 open, 0 refuted), as of 2026-12-29, in [`brain/facts/asrp.yaml`](../brain/facts/asrp.yaml) · Russian views: [`views/ru/`](../views/ru/catalog.md)
 
 > Also: [definition](definitions.md#asrp--asrp)
 
@@ -100,7 +100,7 @@ The company's own map groups everything into six clusters [f:asrp-ecosystem-map.
   4. The hyperbolic-field platform and the FBHFS application are the base of studies (plasma, yeast, agricultural) and of products (DAAT Crystal, ASRP.fashion and one called HFAS). Documented: the studies are small and preliminary [f:hyperbolic-field.no-independent-replication](../docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication); the agricultural study's planned randomised trial has no results, its pilot data are preliminary [f:hyperbolic-agricultural.current-status](../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.current-status), and the study does not mention HFAS [f:hyperbolic-agricultural.c21-no-results](../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-no-results).
   5. Inspira-X is the respiratory biosensor of the DAAT stack [f:asrp-ecosystem-map.inspira-in-daat-stack](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.inspira-in-daat-stack).
   6. The journal and publications give legitimacy and media distribute: the media lists the journal as a channel [f:asrp-media.journal-listed-as-channel](../docs/facts/asrp-media.md#asrp-media.journal-listed-as-channel); journals do cite media interviews [f:asrp-media.journal-cites-media](../docs/facts/asrp-media.md#asrp-media.journal-cites-media); the journal is self-published; peer review is stated but not documented [f:asrp-science.self-published-journal](../docs/facts/asrp-science.md#asrp-science.self-published-journal).
-- **GMS as umbrella:** the map binds GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money into one "consciousness economy" [f:asrp-ecosystem-map.gms-meta-cluster](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.gms-meta-cluster); GMS itself is a concept [f:gms.definition](../docs/facts/gms.md#gms.definition).
+- **GMS as umbrella:** the map binds GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money into one "consciousness economy" [f:asrp-ecosystem-map.gms-meta-cluster](../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.gms-meta-cluster); GMS itself is a concept [f:gms.definition](../docs/facts/gms.md#gms.definition), and GFS is one of its subprojects [f:gms.umbrella-over-gfs-owner-2026-12-29](../docs/facts/gms.md#gms.umbrella-over-gfs-owner-2026-12-29).
 - Reading rule: the flow is **designed or claimed**; what is **documented as working** is the school catalogue, the media archive, the journal site, the bot code, a points balance and small study data sets.
 
 ## Directions

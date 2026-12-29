@@ -18,7 +18,7 @@ The account shows 22 videos; the newest is from 2026-04-20 (date derived from th
 - **Source:** https://www.tiktok.com/@asrp.tech
 - **Say (EN):** The account shows 22 videos; the newest is from 2026-04-20 (date derived from the video ID).
 - **Говорить (RU):** В аккаунте 22 видео; самое новое — от 2026-04-20 (дата получена из ID видео).
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-22
 
 <a id="f-tiktok-asrp-tech.main-reach"></a>
 <a id="tiktok-asrp-tech.main-reach"></a>
@@ -36,7 +36,7 @@ TikTok @asrp.tech is the main TikTok account; 6 014 followers / 51.4K likes (sta
 - **Say (EN):** ASRP's main TikTok account reports about 6,000 followers (self-reported, 2026-Q2).
 - **Говорить (RU):** Основной TikTok ASRP заявляет около 6 тыс. подписчиков (самоотчёт, 2026-Q2).
 - **Replaces:** `tiktok-asrp-tech.main-reach@2026-06-30`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-tiktok-asrp-tech.same-brand-as-asrptech"></a>
 <a id="tiktok-asrp-tech.same-brand-as-asrptech"></a>
@@ -50,4 +50,4 @@ Dedup rule: @asrp.tech (TikTok) = @ASRPtech (YouTube/TG/X) — one brand under d
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L184>
 - **Say (EN):** The same brand uses different handles on different platforms.
 - **Говорить (RU):** Один бренд использует разные хэндлы на разных платформах.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

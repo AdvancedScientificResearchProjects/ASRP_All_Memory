@@ -14,7 +14,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP.drift (PlayOne)**
 
-> Neuron `asrp-drift` · kind `project` · 2 public facts (2 documented, 0 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/asrp-drift.yaml`](../../brain/facts/asrp-drift.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `asrp-drift` · kind `project` · 2 public facts (2 documented, 0 stated, 0 open, 0 refuted), as of 2026-12-29, in [`brain/facts/asrp-drift.yaml`](../../brain/facts/asrp-drift.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#asrpdrift-playone--asrp-drift)
 

@@ -20,4 +20,4 @@ Ecosystem map claims all sub-products reinforce each other: the bot feeds the fo
 - **Say (EN):** In its ecosystem map ASRP says its sub-products reinforce each other: the bot feeds the forecasting system, the journal links to project repositories, and the media turns research into mass content. This is the project's own description; the page says its statements have not been independently re-verified.
 - **Говорить (RU):** В карте экосистемы ASRP говорится, что её продукты усиливают друг друга: бот передаёт данные системе прогнозирования, журнал ссылается на репозитории проектов, медиа превращает исследования в массовый контент. Это собственное описание проекта; на странице указано, что независимой перепроверки не было.
 - **Replaces:** `media-to-school-to-journal.reinforce-claim@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

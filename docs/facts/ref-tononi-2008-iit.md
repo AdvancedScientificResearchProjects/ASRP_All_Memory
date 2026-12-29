@@ -16,7 +16,7 @@ Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol
 - **Say (EN):** External reference: Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008, DOI 10.2307/25470707.
 - **Говорить (RU):** Внешняя работа: Tononi, "Consciousness as Integrated Information: a Provisional Manifesto", Biol. Bull., 2008, DOI 10.2307/25470707.
 - **Replaces:** `ref-tononi-2008-iit.doi@2026-07-14`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-tononi-2008-iit.record-2026-11-20"></a>
 <a id="ref-tononi-2008-iit.record-2026-11-20"></a>
@@ -29,4 +29,4 @@ Crossref rechecked on 2026-11-20: The Biological Bulletin 215(3):216-242, Dec 20
 - **Source:** https://doi.org/10.2307/25470707
 - **Say (EN):** Integrated information theory (Tononi, 2008) is a theory, and a disputed one.
 - **Говорить (RU):** Теория интегрированной информации (Tononi, 2008) — теория, и спорная.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-11-21

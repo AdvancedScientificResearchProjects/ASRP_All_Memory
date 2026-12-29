@@ -88,6 +88,12 @@ sources:
   s-70fd8d6bb5c799ef71626de4c2d4adb9c8c16eeaa07a8ead506ae12d04d32b80: ext/ASRP_Courses_Catalog/CHANGELOG.md:21-24
   s-666c39ef61923bdfec912a2c9b73381341134deb425096bbc5d2c20639ab8e2e: ext/ASRP_Courses_Catalog/CHANGELOG.md:31-34
   s-a608fe5cb26e5e73f53649adf058a8ce6605b981719c8b19ff805b58284e4581: ext/ASRP_Courses_Catalog/docs/courses/breathing-practices.md:11-12
+  s-c176f9ed4b85142ae203c8a479890047fa8376bbdbef42008d7a94f688467b55: owner:2026-12-29
+  s-3bf0825a124f51b817e1eca6019d81c416d49582fc8e04c945676b66cf13b07f: sources/ecosystem-map/docs/MONEY_ENGINE_TZ.ru.md:30-32
+  s-dee837470a47f8bbc7414efd692b69d01c0e7334b32a09fdeebfb52dc73e27f5: sources/ecosystem-map/docs/MONEY_ENGINE_TZ.ru.md:41-46
+  s-a09607e8da7ca8cb8dde746a756a7d4082d99cae0d09cf0997b6ab62f88aef65: sources/ecosystem-map/docs/MONEY_ENGINE_TZ.ru.md:30-33
+  s-35e9d20b0e034c6cfb867d07113cb11fd5de36ec1e9fb86056b081fce24a23f4: sources/ecosystem-map/docs/ECOSYSTEM.ru.md:131
+  s-fced421c280c0b6dfee7dfb46f77dfd4f2310ec8dbf839ff35df047dab43bd0c: https://asrp.tech/en/projects/asrp.art
 statements:
 - id: arcanum12th-education.cto-says-llm-agents-in-platform
   revision: 0a423cfc4958b7f7c7c66d7c12f7aae6a3bc7e4c7d92a42b0bc04efe899e71de
@@ -1532,4 +1538,132 @@ statements:
   repetitions: []
   disputes: []
   extensions: {}
-checksum: 8e5c66f62e2ace86bbe48720f7d7b343dbdbce024f2e7d380e8ef2624cf5c34e
+- id: arcanum12th-education.oq-certified-operator-course
+  revision: a5b874f0a1d8488a4d5facfde23c7ea91e047330f8d592af0f96e1e2af5e92cf
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'Open question of 2026-12-29: which school course prepares the planned certified operator (the person who is to
+      check each DAAT crystal), Extrasensory Perception or Artifacts. The owner says it is not decided. The founder''s model
+      of 1 December 2026 says only that these people are trained and certified by ASRP and that a buyer becomes one by taking
+      a course; it names no course.'
+    status: open
+    external: 'no'
+    say_en: It is not decided which school course prepares the planned certified operator. Nobody can take the role today.
+    say_ru: Какой курс школы готовит будущего сертифицированного оператора, не решено. Сегодня эту роль получить нельзя.
+  qualifiers:
+    as_of: '2026-12-29'
+    checked: '2026-12-29'
+  provenance:
+    origin: owner:2026-12-29
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-c176f9ed4b85142ae203c8a479890047fa8376bbdbef42008d7a94f688467b55
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-3bf0825a124f51b817e1eca6019d81c416d49582fc8e04c945676b66cf13b07f
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-dee837470a47f8bbc7414efd692b69d01c0e7334b32a09fdeebfb52dc73e27f5
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: Mykhailo Kapustin (CTO of ASRP)
+      publisher: unknown
+      archive: unknown
+- id: arcanum12th-education.oq-one-role-or-several
+  revision: 70e07ea436a63bd8d46920749e536cc746c513d0f2059edc7e8b9096eb69fa5f
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: 'Open question of 2026-12-29: whether the certified operator (the founder''s first word is "censor"), the ASRP.art
+      expert (the project page calls these people "certified censors") and the "consciousness specialist" of the ecosystem
+      map are one role or several. No source says.'
+    status: open
+    external: 'no'
+    say_en: It is not settled whether the certified operator, the ASRP.art expert and the consciousness specialist are one
+      role.
+    say_ru: Не установлено, одна ли это роль — сертифицированный оператор, эксперт ASRP.art и специалист сознания.
+  qualifiers:
+    as_of: '2026-12-29'
+    checked: '2026-12-29'
+  provenance:
+    origin: owner:2026-12-29
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-c176f9ed4b85142ae203c8a479890047fa8376bbdbef42008d7a94f688467b55
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-a09607e8da7ca8cb8dde746a756a7d4082d99cae0d09cf0997b6ab62f88aef65
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-35e9d20b0e034c6cfb867d07113cb11fd5de36ec1e9fb86056b081fce24a23f4
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    - source_id: s-fced421c280c0b6dfee7dfb46f77dfd4f2310ec8dbf839ff35df047dab43bd0c
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: Mykhailo Kapustin (CTO of ASRP)
+      publisher: unknown
+      archive: unknown
+checksum: b7bf4df122424fa69bc8330240650059be0fc23d1e8d8015a024efa59b1bf9b6

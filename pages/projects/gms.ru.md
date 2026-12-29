@@ -15,7 +15,7 @@ lang: ru
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Глобальная ментальная система (GMS)**
 
-> Нейрон `gms` · вид `project` · публичных фактов: 4 (1 задокументировано, 3 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/gms.ru.md) · [Справки на русском](../../views/ru/catalog.md)
+> Нейрон `gms` · вид `project` · публичных фактов: 6 (2 задокументировано, 4 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-29 · [карточка фактов](../../docs/facts/gms.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#global-mental-system-gms--gms) · научный контекст: [Концепции Global Mental System и Mental Object](../context/global-mind-mental-object.ru.md)
 
@@ -27,7 +27,7 @@ lang: ru
 
 ## Что это
 
-GMS (Глобальная ментальная система) — концепция ASRP по синхронизации когнитивных процессов между людьми [f:gms.definition](../../docs/facts/gms.ru.md#gms.definition). Карта экосистемы ASRP описывает GMS как общую группу из пяти проектов: GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money. В ней также указана база ментальных объектов, для которой запланирован подраздел /stock [f:asrp-ecosystem-map.gms-meta-cluster](../../docs/facts/asrp-ecosystem-map.ru.md#asrp-ecosystem-map.gms-meta-cluster). Опубликована концептуальная статья GMS/GFS 2025 года [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.ru.md#pub-gms-gfs-whitepaper.published-2025-01).
+GMS (Глобальная ментальная система) — общая концепция ASRP, её направление — синхронизация когнитивных процессов [f:gms.definition](../../docs/facts/gms.ru.md#gms.definition). Статья ASRP от января 2025 года называет GMS глобальной сетью участников, а GFS — одним из её подпроектов [f:gms.paper-2025-network-with-subprojects](../../docs/facts/gms.ru.md#gms.paper-2025-network-with-subprojects). Владелец подтвердил это 29 декабря 2026 года. Прежняя проектная заметка, где GMS стояла под остальными проектами, как описание структуры больше не действует [f:gms.umbrella-over-gfs-owner-2026-12-29](../../docs/facts/gms.ru.md#gms.umbrella-over-gfs-owner-2026-12-29). Карта экосистемы ASRP описывает GMS как общую группу из пяти проектов: GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money. В ней также указана база ментальных объектов, для которой запланирован подраздел /stock [f:asrp-ecosystem-map.gms-meta-cluster](../../docs/facts/asrp-ecosystem-map.ru.md#asrp-ecosystem-map.gms-meta-cluster). Опубликована концептуальная статья GMS/GFS 2025 года [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.ru.md#pub-gms-gfs-whitepaper.published-2025-01).
 
 ## Карточка исследования
 
@@ -73,4 +73,5 @@ GMS (Глобальная ментальная система) — концеп�
 
 ## К чему ведёт
 
+- [[gfs]], [[asrp-exchange]], [[asrp-art]], [[kapusta-money]], [[arcanum12th-education]]
 - [[asrp-media-you-have-match-interview-2024]]

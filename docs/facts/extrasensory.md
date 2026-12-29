@@ -27,4 +27,4 @@ ASRP_Courses_Catalog lists the course "Neuroengineering: extrasensory perception
 - **Say (EN):** As of 21 Dec 2026 the extrasensory perception course of the Arcanum12th school is on sale on the school website (9 modules); details and purchase on the school site. The ASRP course catalog describes it as practice and the school's author's approach, not a scientifically confirmed method; it is not medical advice.
 - **Говорить (RU):** На 21.12.2026 курс экстрасенсорного восприятия школы Arcanum12th продаётся на сайте школы (9 модулей); подробности и покупка — на сайте школы. Каталог курсов ASRP описывает его как практику и авторский подход школы, а не научно подтверждённый метод; это не медицинская рекомендация.
 - **Replaces:** `extrasensory.public-catalog-entry-2026-12-21@2026-12-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

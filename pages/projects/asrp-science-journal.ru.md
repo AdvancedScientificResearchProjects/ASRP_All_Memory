@@ -15,7 +15,7 @@ lang: ru
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Журнал ASRP.science (самоиздание)**
 
-> Нейрон `asrp-science` · вид `project` · публичных фактов: 15 (5 задокументировано, 7 заявлено, 3 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/asrp-science.ru.md) · [Справки на русском](../../views/ru/catalog.md)
+> Нейрон `asrp-science` · вид `project` · публичных фактов: 15 (5 задокументировано, 7 заявлено, 3 открыто, 0 опровергнуто) · данные на 2026-12-29 · [карточка фактов](../../docs/facts/asrp-science.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#asrpscience--asrp-science) · [хронология](../chronology.ru.md) (событий с датой: 2)
 
@@ -31,7 +31,7 @@ lang: ru
 
 ## На чём основано
 
-- Исследование Inspira-X (статья 001) [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-3). Работа о гиперболическом поле, плазме, дрожжах и растениях (003) [f:asrp-science.s-jrn-4](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-4) с участием группы школы за апрель 2026 года в опыте с дрожжами [f:asrp-science.003-uses-school-cohort](../../docs/facts/asrp-science.ru.md#asrp-science.003-uses-school-cohort). Междисциплинарная теоретическая работа (002) [f:asrp-science.s-jrn-5](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-5).
+- Исследование Inspira-X (статья 001) [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-3). Работа о гиперболическом поле, плазме, дрожжах и растениях (003) [f:asrp-science.s-jrn-4](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-4): опыт с дрожжами статья называет лабораторным исследованием на базе arcanum12th.education, группа апреля 2026 года [f:asrp-science.003-uses-school-cohort](../../docs/facts/asrp-science.ru.md#asrp-science.003-uses-school-cohort). Междисциплинарная теоретическая работа (002) [f:asrp-science.s-jrn-5](../../docs/facts/asrp-science.ru.md#asrp-science.s-jrn-5).
 
 ## К чему ведёт
 

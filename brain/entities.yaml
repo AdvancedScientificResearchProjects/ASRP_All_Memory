@@ -1345,8 +1345,8 @@
   - pinterest-hourly-automation
   visibility: public
 - id: portfolio
-  name: ASRP project portfolio (the 18 projects on asrp.tech/projects)
-  name_ru: Портфолио проектов ASRP (18 проектов на asrp.tech/projects)
+  name: ASRP project portfolio (the projects listed on asrp.tech/projects)
+  name_ru: Портфолио проектов ASRP (проекты, перечисленные на asrp.tech/projects)
   aliases:
   - ASRP projects
   - project portfolio

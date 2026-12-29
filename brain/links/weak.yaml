@@ -4,7 +4,8 @@
   weight: 0.567
   confidence: medium
   why: The name DAAT (an auctioned artifact "Daat or Artificial Sephira") appears in 2020 school materials; the 2026 study
-    of the DAAT crystal uses the same name. The 2020 text does not say it is the same object.
+    of the DAAT crystal uses the same name. The 2020 text does not say it is the same object; the owner says they are one line
+    (curated link, 2026-11-20).
   evidence:
   - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134
   - closed ASRP materials
@@ -405,7 +406,7 @@
   weight: 0.35
   confidence: low
   why: The first documented 'DAAT' commerce is the 2020 artifact auction under the same name on a personal profile, with courses
-    priced in gold. The 2026 'DAAT crystal' sales claim reuses the name for a new object; no text links them.
+    priced in gold. The 2026 'DAAT crystal' sales claim reuses the name; no text links them, the owner says they are one line (curated link hyperbolic-daat-crystal to era-2020-school).
   evidence:
   - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134
   - sources/ecosystem-map/graph/MONEY_FLOW.md:32
@@ -2305,12 +2306,25 @@
   kind: semantic
   weight: 0.45
   confidence: high
-  why: 'Design decision R1/R2: GMS is a rights-registrar layer beneath the portfolio and GFS a consumer of registered dreams
-    (reverses the older reading of GFS as a part of GMS); design, not built.'
+  why: 'Superseded 2026-12-29 as a reading of which is part of which (owner: GMS is the umbrella, GFS one of its subprojects;
+    fact gms.umbrella-over-gfs-owner-2026-12-29). Kept as history: design decision R1/R2 put GMS as a rights-registrar layer
+    beneath the portfolio and GFS as a consumer of registered dreams. Its data flow, GMS registers and GFS reads, does not
+    conflict with the ruling; design, not built.'
   evidence:
   - closed ASRP materials
   found_by: agent:fable
   found_at: '2026-11-20'
+- from: tarot
+  to: asrp-exchange
+  kind: semantic
+  weight: 0.3
+  confidence: medium
+  why: The school teaches Tarot reading, and Tarot readings are a category of the planned exchange (owner, 2026-12-29); no
+    document says that course graduates would sell there.
+  evidence:
+  - https://asrp.tech/en/projects/asrp.exchange
+  found_by: agent:owner-rulings
+  found_at: '2026-12-29'
 - from: arcanum12th-bot
   to: gms
   kind: semantic

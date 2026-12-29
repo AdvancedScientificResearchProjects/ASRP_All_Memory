@@ -20,7 +20,7 @@ Two organisers of the BlockJam hackathon in Berlin say it ran five days: Siamon 
 - **Say (EN):** ASRP.media interviewed two organisers of a five-day hackathon in Berlin in 2025; the questions and answers do not mention ASRP's own project or result, although the page descriptions name ASRP's dream data.
 - **Говорить (RU):** ASRP.media взяло интервью у двух организаторов пятидневного хакатона в Берлине в 2025 году; в вопросах и ответах не упоминается ни проект ASRP, ни его результат, хотя в описаниях страниц названы данные о сновидениях ASRP.
 - **Replaces:** `asrp-media-blockjam-interviews-2025.five-days-incubator@2025-10-07`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-blockjam-interviews-2025.what"></a>
 <a id="asrp-media-blockjam-interviews-2025.what"></a>
@@ -35,4 +35,4 @@ Two short interviews recorded for ASRP.media at the THETA EuroCon conference and
 - **Say (EN):** ASRP.media published two short interviews with the organisers of the Berlin BlockJam hackathon in autumn 2025.
 - **Говорить (RU):** Осенью 2025 года ASRP.media опубликовало два коротких интервью с организаторами берлинского хакатона BlockJam.
 - **Replaces:** `asrp-media-blockjam-interviews-2025.what@2025-10-07`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

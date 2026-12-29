@@ -18,7 +18,7 @@
 - **Также:** <https://www.skeptic.org.uk/?p=40532>
 - **Состояние источника** https://www.skeptic.org.uk/?p=40532: Материал перенесён на https://www.skeptic.org.uk/2021/04/romance-in-the-stones-the-power-of-crystals-vs-the-power-of-suggestion/ (проверено 2026-12-24)
 - **Заменяет:** `ref-french-2001-crystal-power.finding@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -37,7 +37,7 @@ As described by the first author: 80 volunteers per study held a crystal for fiv
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://www.skeptic.org.uk/?p=40532>
 - **Состояние источника** https://www.skeptic.org.uk/?p=40532: Материал перенесён на https://www.skeptic.org.uk/2021/04/romance-in-the-stones-the-power-of-crystals-vs-the-power-of-suggestion/ (проверено 2026-12-24)
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

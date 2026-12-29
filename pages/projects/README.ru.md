@@ -31,12 +31,12 @@ generated: tools/build_public.py
 | Нейрон | Фактов | По статусам |
 |---|--:|---|
 | Arcanum12th BOT — дневник снов · [факты](../../docs/facts/arcanum12th-bot.ru.md)<br>действует | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
-| Arcanum12th.education — образовательная платформа · [факты](../../docs/facts/arcanum12th-education.ru.md)<br>действует | 21 | ■ 19 · □ 2 · ┄ 0 · ✕ 0 |
+| Arcanum12th.education — образовательная платформа · [факты](../../docs/facts/arcanum12th-education.ru.md)<br>действует | 23 | ■ 19 · □ 2 · ┄ 2 · ✕ 0 |
 | Портфолио проектов ASRP · [факты](../../docs/facts/portfolio.ru.md)<br>действует | 9 | ■ 6 · □ 3 · ┄ 0 · ✕ 0 |
 | Хаб исследований ASRP · [факты](../../docs/facts/research-hub.ru.md)<br>действует | 25 | ■ 8 · □ 17 · ┄ 0 · ✕ 0 |
 | [ASRP.art — нейрофизиологическая оценка искусства](asrp-art.ru.md) · [факты](../../docs/facts/asrp-art.ru.md)<br>действует | 3 | ■ 0 · □ 3 · ┄ 0 · ✕ 0 |
 | [ASRP.drift (PlayOne)](asrp-drift.ru.md) · [факты](../../docs/facts/asrp-drift.ru.md)<br>запланировано | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
-| ASRP.exchange / ASRP Market · [факты](../../docs/facts/asrp-exchange.ru.md)<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| ASRP.exchange / ASRP Market · [факты](../../docs/facts/asrp-exchange.ru.md)<br>запланировано | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
 | ASRP.fashion · [факты](../../docs/facts/asrp-fashion.ru.md)<br>запланировано | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | [ASRP.media — официальное СМИ](asrp-media.ru.md) · [факты](../../docs/facts/asrp-media.ru.md)<br>затихло | 47 | ■ 8 · □ 38 · ┄ 1 · ✕ 0 |
 | [ASRP.science — собственный журнал ASRP (собственный импринт ASRP)](asrp-science-journal.ru.md) · [факты](../../docs/facts/asrp-science.ru.md)<br>действует | 15 | ■ 5 · □ 7 · ┄ 3 · ✕ 0 |
@@ -46,7 +46,7 @@ generated: tools/build_public.py
 | Body Food System · [факты](../../docs/facts/body-food-system.ru.md)<br>запланировано | 3 | ■ 2 · □ 1 · ┄ 0 · ✕ 0 |
 | DAAT Crystal · [факты](../../docs/facts/daat-crystal.ru.md)<br>не установлено | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | GFS — Глобальная система прогнозирования · [факты](../../docs/facts/gfs.ru.md)<br>запланировано | 8 | ■ 5 · □ 2 · ┄ 0 · ✕ 1 |
-| [Global Mental System](gms.ru.md) · [факты](../../docs/facts/gms.ru.md)<br>запланировано | 4 | ■ 1 · □ 3 · ┄ 0 · ✕ 0 |
+| [Global Mental System](gms.ru.md) · [факты](../../docs/facts/gms.ru.md)<br>запланировано | 6 | ■ 2 · □ 4 · ┄ 0 · ✕ 0 |
 | [Hyperbolic Field Agricultural Study — агро-исследование](hyperbolic-agricultural.ru.md) · [факты](../../docs/facts/hyperbolic-agricultural.ru.md)<br>запланировано | 41 | ■ 18 · □ 18 · ┄ 4 · ✕ 1 |
 | [Hyperbolic Field BloodPlasma Study — исследование плазмы крови](hyperbolic-blood-plasma.ru.md) · [факты](../../docs/facts/hyperbolic-blood-plasma.ru.md)<br>действует | 42 | ■ 18 · □ 17 · ┄ 6 · ✕ 1 |
 | [Hyperbolic Field DAAT Crystal Study — исследование кристалла](hyperbolic-daat-crystal.ru.md) · [факты](../../docs/facts/hyperbolic-daat-crystal.ru.md)<br>не установлено | 3 | ■ 1 · □ 0 · ┄ 1 · ✕ 1 |
@@ -109,6 +109,6 @@ generated: tools/build_public.py
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-26**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-29**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

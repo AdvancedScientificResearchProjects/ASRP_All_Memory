@@ -34,7 +34,7 @@
     "ASRP"
    ],
    "isAccessibleForFree": true,
-   "temporalCoverage": "2017/2026-12-26",
+   "temporalCoverage": "2017/2026-12-29",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory",
    "inLanguage": [
     "en",
@@ -47,7 +47,7 @@
     "@id": "https://ror.org/03v7hjb52"
    },
    "license": "https://creativecommons.org/licenses/by/4.0/",
-   "dateModified": "2026-12-26",
+   "dateModified": "2026-12-29",
    "version": "2026.12",
    "distribution": [
     {
@@ -65,7 +65,7 @@
     {
      "@type": "PropertyValue",
      "propertyID": "review_as_of",
-     "value": "2026-12-26"
+     "value": "2026-12-29"
     },
     {
      "@type": "PropertyValue",
@@ -592,6 +592,22 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.lessons-zero-8-of-14"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.oq-certified-operator-course"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.oq-one-role-or-several"
      },
      "value": "unverifiable"
     },
@@ -1455,6 +1471,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.vision-gfs-contact-forecast"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-exchange.current-status"
      },
      "value": "current"
@@ -1466,6 +1490,14 @@
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-exchange.current-status"
      },
      "value": "2027-06-23"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-exchange.tarot-category"
+     },
+     "value": "unverifiable"
     },
     {
      "@type": "PropertyValue",
@@ -3503,6 +3535,14 @@
      "@type": "PropertyValue",
      "propertyID": "review_status",
      "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-channel-19-21-taxonomy.tree-of-life-numbers-owner-2026-12-29"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-communication-protocols.catalogue-card-2026-07-09"
      },
      "value": "unverifiable"
@@ -4296,6 +4336,22 @@
      "propertyID": "review_status",
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-gms.k-3-whitepaper-mechanism"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-gms.paper-2025-network-with-subprojects"
+     },
+     "value": "unverifiable"
+    },
+    {
+     "@type": "PropertyValue",
+     "propertyID": "review_status",
+     "valueReference": {
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-gms.umbrella-over-gfs-owner-2026-12-29"
      },
      "value": "unverifiable"
     },
@@ -13023,7 +13079,7 @@
    ],
    "name": "ASRP.drift patent application (Kazakhstan)",
    "additionalType": "patent application",
-   "description": "Patent application, not a granted patent; stage not recorded here; not confirmed after 2026-12-26."
+   "description": "Patent application, not a granted patent; stage not recorded here; not confirmed after 2026-12-29."
   },
   {
    "@type": "Thing",
@@ -13207,7 +13263,7 @@
    ],
    "name": "GFS — Global Forecasting System (Kazpatent)",
    "additionalType": "patent application",
-   "description": "Patent application, not a granted patent; stage not recorded here; not confirmed after 2026-12-26."
+   "description": "Patent application, not a granted patent; stage not recorded here; not confirmed after 2026-12-29."
   },
   {
    "@type": "Thing",
@@ -13703,11 +13759,11 @@
    "@type": "Thing",
    "alternateName": [
     "asrp:entity/portfolio",
-    "Портфолио проектов ASRP (18 проектов на asrp.tech/projects)"
+    "Портфолио проектов ASRP (проекты, перечисленные на asrp.tech/projects)"
    ],
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-portfolio",
    "identifier": "portfolio",
-   "name": "ASRP project portfolio (the 18 projects on asrp.tech/projects)",
+   "name": "ASRP project portfolio (the projects listed on asrp.tech/projects)",
    "additionalType": "project"
   },
   {
@@ -16858,6 +16914,58 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.oq-certified-operator-course",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/arcanum12th-education.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.oq-certified-operator-course"
+   },
+   "identifier": "arcanum12th-education.oq-certified-operator-course",
+   "text": "Not for outside use (status: open): It is not decided which school course prepares the planned certified operator. Nobody can take the role today.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "alternateName": "asrp:fact/arcanum12th-education.oq-certified-operator-course",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: open",
+    "source support: not checked",
+    "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.oq-one-role-or-several",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/arcanum12th-education.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/arcanum12th-education.md#arcanum12th-education.oq-one-role-or-several"
+   },
+   "identifier": "arcanum12th-education.oq-one-role-or-several",
+   "text": "Not for outside use (status: open): It is not settled whether the certified operator, the ASRP.art expert and the consciousness specialist are one role.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-arcanum12th-education"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "alternateName": "asrp:fact/arcanum12th-education.oq-one-role-or-several",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: open",
+    "source support: not checked",
+    "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-arcanum12th-education.site-course-cards-dream-tarot-artifacts",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/arcanum12th-education.yaml",
    "subjectOf": {
@@ -19562,6 +19670,32 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-ecosystem-map.vision-gfs-contact-forecast",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-ecosystem-map.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.vision-gfs-contact-forecast"
+   },
+   "identifier": "asrp-ecosystem-map.vision-gfs-contact-forecast",
+   "text": "Not for outside use (status: stated): Long-term vision only; no forecast, data or product connects GFS with UAP research.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-ecosystem-map"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/whitepaper/README.md#L162",
+   "dateCreated": "2026-12-24",
+   "dateModified": "2026-12-29",
+   "alternateName": "asrp:fact/asrp-ecosystem-map.vision-gfs-contact-forecast",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-exchange.current-status",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-exchange.yaml",
    "subjectOf": {
@@ -19583,6 +19717,32 @@
    "keywords": [
     "status: stated",
     "source support: supports in part",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-asrp-exchange.tarot-category",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/asrp-exchange.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-exchange.md#asrp-exchange.tarot-category"
+   },
+   "identifier": "asrp-exchange.tarot-category",
+   "text": "Tarot readings are a category of the planned ASRP.exchange (owner statement of 2026-12-29). The project page on asrp.tech places predictions obtained with Tarot cards in the category \"Predictive Content\". The exchange is not built.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-asrp-exchange"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "alternateName": "asrp:fact/asrp-exchange.tarot-category",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
     "external use: caveat"
    ]
   },
@@ -25958,6 +26118,32 @@
   },
   {
    "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-channel-19-21-taxonomy.tree-of-life-numbers-owner-2026-12-29",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/channel-19-21-taxonomy.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/channel-19-21-taxonomy.md#channel-19-21-taxonomy.tree-of-life-numbers-owner-2026-12-29"
+   },
+   "identifier": "channel-19-21-taxonomy.tree-of-life-numbers-owner-2026-12-29",
+   "text": "Owner statement of 2026-12-29: the emitter channel numbers 17, 19 and 21 are taken from the channels of the Tree of Life described in ASRP article 002. Figure 1 of the article (p. 16) numbers those channels, 17, 19 and 21 among them; its text (p. 17) gives 18 and 19 as acceleration and 20 and 21 as slowing, in a section marked speculative. This is a naming scheme, not a physical claim.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-channel-19-21-taxonomy"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "alternateName": "asrp:fact/channel-19-21-taxonomy.tree-of-life-numbers-owner-2026-12-29",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-communication-protocols.catalogue-card-2026-07-09",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/communication-protocols.yaml",
    "subjectOf": {
@@ -28424,6 +28610,58 @@
     "status: stated",
     "source support: not checked",
     "external use: no"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-gms.paper-2025-network-with-subprojects",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/gms.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/gms.md#gms.paper-2025-network-with-subprojects"
+   },
+   "identifier": "gms.paper-2025-network-with-subprojects",
+   "text": "The GMS/GFS paper of January 2025 (p. 13) calls the Global Mental System a \"global network\" with participants, \"with specific cases or subprojects of which include the Global Forecasting System and others\".",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gms"
+   },
+   "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf",
+   "dateCreated": "2025-01-23",
+   "dateModified": "2026-12-29",
+   "alternateName": "asrp:fact/gms.paper-2025-network-with-subprojects",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: documented",
+    "source support: not checked",
+    "external use: caveat"
+   ]
+  },
+  {
+   "@type": "Claim",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-gms.umbrella-over-gfs-owner-2026-12-29",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/brain/facts/gms.yaml",
+   "subjectOf": {
+    "@type": "WebPage",
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/gms.md#gms.umbrella-over-gfs-owner-2026-12-29"
+   },
+   "identifier": "gms.umbrella-over-gfs-owner-2026-12-29",
+   "text": "Owner ruling of 2026-12-29 on two opposite readings in this memory: GMS is the umbrella network and GFS is one of its subprojects, as the January 2025 paper words it. The other reading (GMS as a layer beneath the projects, with GFS as its consumer) is superseded as a statement of which is part of which. Neither system is deployed.",
+   "about": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-gms"
+   },
+   "citation": "source held in a closed ASRP repository",
+   "dateCreated": "2026-12-29",
+   "dateModified": "2026-12-29",
+   "alternateName": "asrp:fact/gms.umbrella-over-gfs-owner-2026-12-29",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
+   },
+   "keywords": [
+    "status: stated",
+    "source support: not checked",
+    "external use: caveat"
    ]
   },
   {
@@ -31373,21 +31611,21 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19"
    },
    "identifier": "hyperbolic-saccharomyces.imaging-2026-04-19",
-   "text": "Yeast imaging 2026-04-19..04-22 (198 of 990 images dated).",
+   "text": "The photo manifest of the yeast study dates 198 of 990 images, 2026-04-19 to 04-22. The study's data guide says this does not match the camera data: the EXIF of all 972 JPEG previews gives 8 April (182) or 9 April 2026 (790), and the repository does not explain the difference. The imaging days are therefore not settled.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/README.md#L159",
    "dateCreated": "2026-04-19",
-   "dateModified": "2026-12-24",
+   "dateModified": "2026-12-29",
    "alternateName": "asrp:fact/hyperbolic-saccharomyces.imaging-2026-04-19",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: documented",
-    "source support: supports",
-    "external use: ok"
+    "source support: not checked",
+    "external use: caveat"
    ]
   },
   {
@@ -32283,20 +32521,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-7"
    },
    "identifier": "hyperbolic-saccharomyces.s-sac-7",
-   "text": "Image set: 990 files (972 HEIC + 18 PNG), only 198 dated (2026-04-19..04-22), 792 undated; one sample (cycle 2, control, nutrient medium, replica 1) excluded; recomputed by tools/facts.py.",
+   "text": "Image set: 990 files (972 HEIC + 18 PNG); the photo list dates only 198 (2026-04-19..04-22) and leaves 792 without a date (camera dates differ, see hyperbolic-saccharomyces.imaging-2026-04-19); one sample (cycle 2, control, nutrient medium, replica 1) excluded; recomputed by tools/facts.py.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L36",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-12-25",
+   "dateModified": "2026-12-29",
    "alternateName": "asrp:fact/hyperbolic-saccharomyces.s-sac-7",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: ok"
    ]
   },

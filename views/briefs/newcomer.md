@@ -53,7 +53,7 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 </details>
 
-<details><summary><b>ASRP project portfolio (the 18 projects on asrp.tech/projects)</b> (9)</summary>
+<details><summary><b>ASRP project portfolio (the projects listed on asrp.tech/projects)</b> (9)</summary>
 
 - The project page of asrp.tech opened at the check on 25 December 2026; it lists the projects with short descriptions and does not show the state of each one. (caveat) <sub>[portfolio.current-status](../../docs/facts/portfolio.md#portfolio.current-status)</sub>
 - In the projects list on asrp.tech (as of 25 December 2026) DAAT Crystal appears only as a study, not as a separate product. (caveat) <sub>[portfolio.daat-product-not-a-row](../../docs/facts/portfolio.md#portfolio.daat-product-not-a-row)</sub>
@@ -507,11 +507,13 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 </details>
 
-<details><summary><b>Global Mental System (GMS)</b> (3)</summary>
+<details><summary><b>Global Mental System (GMS)</b> (5)</summary>
 
 - The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second quarter of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through the bot is stated by the project; the later steps are marked as concept, in development, planned or target. The same document elsewhere says that all five GMS components are live or in active development, which was not re-checked. (caveat) <sub>[gms.concept-flow-only-entry-runs](../../docs/facts/gms.md#gms.concept-flow-only-entry-runs)</sub>
 - The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it Development. (caveat) <sub>[gms.current-status](../../docs/facts/gms.md#gms.current-status)</sub>
 - GMS (Global Mental System) is an ASRP project; ASRP's public ecosystem map gives its focus as cognitive process synchronisation. (caveat) <sub>[gms.definition](../../docs/facts/gms.md#gms.definition)</sub>
+- ASRP's January 2025 paper describes the Global Mental System (GMS) as a global network of participants and names the Global Forecasting System (GFS) among its subprojects. It is a description of a concept, not of a running system. (caveat) <sub>[gms.paper-2025-network-with-subprojects](../../docs/facts/gms.md#gms.paper-2025-network-with-subprojects)</sub>
+- By ASRP's own definition, the Global Mental System (GMS) is the umbrella concept and the Global Forecasting System (GFS) is one of its subprojects. Neither is deployed. (caveat) <sub>[gms.umbrella-over-gfs-owner-2026-12-29](../../docs/facts/gms.md#gms.umbrella-over-gfs-owner-2026-12-29)</sub>
 
 </details>
 
@@ -614,6 +616,12 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 - According to the article series "How I found my way home or events that change us forever", Bob Lazar went public in 1989 through journalist George Knapp on the Las Vegas TV channel KLAS; the series names November 1989 in one place and both May and November 1989 in another. (caveat) <sub>[bob-lazar.1989-interview](../../docs/facts/bob-lazar.md#bob-lazar.1989-interview)</sub>
 - An Arcanum12th school text published on 20 June 2021 says that for a long time no one could even think Area 51 might be connected with extraterrestrial civilizations or ancient advanced civilizations of Earth, and that “everything changed” with Bob Lazar. (caveat) <sub>[bob-lazar.author-turning-point](../../docs/facts/bob-lazar.md#bob-lazar.author-turning-point)</sub>
+
+</details>
+
+<details><summary><b>Channel-19 / Channel-21 taxonomy</b> (1)</summary>
+
+- ASRP says the numbers of its emitter channels 17, 19 and 21 come from the numbered channels of the Tree of Life described in its article 002. It is ASRP's own naming scheme, not a physical property of the channels. (caveat) <sub>[channel-19-21-taxonomy.tree-of-life-numbers-owner-2026-12-29](../../docs/facts/channel-19-21-taxonomy.md#channel-19-21-taxonomy.tree-of-life-numbers-owner-2026-12-29)</sub>
 
 </details>
 
@@ -752,7 +760,7 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 - The yeast study log identifies 48 dishes, including one spilled control sample in cycle 2. (caveat) <sub>[hyperbolic-saccharomyces.dishes-48](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.dishes-48)</sub>
 - In the yeast study, software counted cells in 398 of the 972 eyepiece photos: only those taken at 100x, all from cycles 2 and 3. Occupancy was computed for all 972 photos, and a blinded language model scored 920. (caveat) <sub>[hyperbolic-saccharomyces.field-counts-by-measure](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.field-counts-by-measure)</sub>
 - In the June 2026 image analysis of ASRP's yeast study, photos of samples from emitter channel 17 showed on average 83% more cells per 100× photo than control photos (205 against 112), in cycles 2 and 3 with both media pooled. This is preliminary: a later recount puts the excess almost entirely in the neutral medium (279 against 124), with little in the nutrient one (102 against 92). Cycle 1 has no cell counts, and by the share of the image covered by cells channel 21, not 17, was the densest there. (caveat) <sub>[hyperbolic-saccharomyces.group2-correction](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.group2-correction)</sub>
-- 198 of 990 yeast images are dated, 19-22 April 2026. <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
+- The photo list of the yeast study dates 198 of 990 images, 19-22 April 2026; the camera data gives 8-9 April, and the study does not explain the difference. (caveat) <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
 - The yeast pilot cited almost no literature; a literature base was built afterwards. (caveat) <sub>[hyperbolic-saccharomyces.literature-base-40](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.literature-base-40)</sub>
 - The yeast study repository is public on GitHub (as of 2026-12-21). (caveat) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
 - In the yeast study, an automatic cell count and the estimates of a blind AI model ranked 376 photographed fields at 100× in a similar order (Spearman correlation 0.81, by field). Both used the same photographs, so an influence of the imaging is not excluded. (caveat) <sub>[hyperbolic-saccharomyces.llm-median-crosscheck](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.llm-median-crosscheck)</sub>
@@ -774,7 +782,7 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 - The ASRP yeast study's own report calls its cell-density result 'not yet a reproducible effect'. The predicted faster division on channel CH19 was not supported on the analysed image batch, and the study repository gives no source for its statement that channel CH17 was 'found in blue whale research'. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-4](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-4)</sub>
 - In the yeast study, the preregistration file kept in the repository was first committed on 10 June 2026, after the dated photographs (19–22 April 2026; 198 of 990 files carry a date) and the report of 9 June, and it already contains a result, so this file does not show registration before the data. It names an OSF registration of 4 April 2026 whose text is not in the repository, so whether the hypotheses were registered before the data is not settled; the registration DOI is "TBD - pending". Only scoring was blind, and the data lack the CH17+CH19 group. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-5](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-5)</sub>
 - The first analysed batch of yeast microscopy photos (report of 9 June 2026) was not stained, as the researcher confirmed, so its data show cell density, not viability. (caveat) <sub>[hyperbolic-saccharomyces.s-sac-6](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-6)</sub>
-- The yeast image set has 990 files of which only 198 are dated. <sub>[hyperbolic-saccharomyces.s-sac-7](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-7)</sub>
+- The yeast photo list dates 198 of its 990 files. <sub>[hyperbolic-saccharomyces.s-sac-7](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-7)</sub>
 
 </details>
 
@@ -1468,9 +1476,10 @@ Every line links to its fact card: source, date and status. A line marked (cavea
 
 </details>
 
-<details><summary><b>ASRP.exchange / ASRP Market</b> (1)</summary>
+<details><summary><b>ASRP.exchange / ASRP Market</b> (2)</summary>
 
 - In the project's own component list (dated Q2 2026) ASRP.exchange is under active development and its /stock database is planned, technical launch pending; the project's valuation page (as of 24 December 2026) says that no exchange is live. (caveat) <sub>[asrp-exchange.current-status](../../docs/facts/asrp-exchange.md#asrp-exchange.current-status)</sub>
+- In ASRP's concept of the planned ASRP.exchange, Tarot readings are one of the content categories. No exchange is live, and a reading is not a way to know the future. (caveat) <sub>[asrp-exchange.tarot-category](../../docs/facts/asrp-exchange.md#asrp-exchange.tarot-category)</sub>
 
 </details>
 

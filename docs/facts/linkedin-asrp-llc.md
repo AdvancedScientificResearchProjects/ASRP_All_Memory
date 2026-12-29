@@ -20,7 +20,7 @@ ASRP's ecosystem map (figures as of 2026-Q2) lists a LinkedIn company page 'ADVA
 - **Say (EN):** By its own account, ASRP has a LinkedIn company page with 50+ followers (figure as of the second quarter of 2026, not verified).
 - **Говорить (RU):** По собственным данным ASRP, у неё есть страница компании в LinkedIn, 50+ подписчиков (данные на второй квартал 2026 года, не проверены).
 - **Replaces:** `linkedin-asrp-llc.company-page@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-linkedin-asrp-llc.current-status"></a>
 <a id="linkedin-asrp-llc.current-status"></a>
@@ -35,4 +35,4 @@ Current activity of ASRP's LinkedIn company page is not established: the channel
 - **Say (EN):** Current activity of ASRP's LinkedIn company page is not established: the channel inventory names the page but gives no address. The ASRP press archive records one post of the page, dated about 14 September 2025; whether anything newer was posted was not checked.
 - **Говорить (RU):** Текущая активность страницы компании ASRP в LinkedIn не установлена: перечень каналов называет страницу, но адреса не даёт. В архиве прессы ASRP записана одна публикация этой страницы, примерно от 14 сентября 2025 года; есть ли записи новее, не проверялось.
 - **Replaces:** `linkedin-asrp-llc.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23

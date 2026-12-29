@@ -16,7 +16,7 @@ The About page describes Arcanum12th as integrating "cutting-edge scientific res
 - **Also / Также:** <https://arcanum12th.education/en/about> · <https://arcanum12th.education/en>
 - **Say (EN):** The school describes itself as presenting practices once considered mystical in the light of scientific data.
 - **Говорить (RU):** Школа описывает себя как подачу практик, прежде считавшихся мистическими, в свете научных данных.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.breathing-catalogue-safety"></a>
 <a id="arcanum12th-education.breathing-catalogue-safety"></a>
@@ -29,7 +29,7 @@ According to the catalogue, the breathing course has its own safety file. It war
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/docs/courses/breathing-practices.md#L11-L12
 - **Say (EN):** According to the catalogue, the breathing course has its own safety file. It warns against breath holds, hyperventilation and intensive breathing during pregnancy, with cardiovascular or neurological risk, in panic states or without a doctor’s approval. The catalogue reports no clinical risk assessment. It says the educational material cannot replace medical care and advises checking contraindications with a qualified professional before starting.
 - **Говорить (RU):** По данным каталога, у курса дыхательных практик есть собственная памятка. Она предостерегает от задержек дыхания, гипервентиляции и интенсивных практик при беременности, сердечно-сосудистых или неврологических рисках, панических состояниях либо без разрешения врача. Каталог не приводит клинической оценки рисков. В нём сказано, что учебный материал не заменяет врача и перед началом занятий следует обсудить противопоказания с квалифицированным специалистом.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.catalogue-14-courses"></a>
 <a id="arcanum12th-education.catalogue-14-courses"></a>
@@ -43,7 +43,7 @@ The live catalogue of arcanum12th.education returned exactly 14 courses at the 2
 - **Say (EN):** The catalogue showed 14 courses on 9 July 2026.
 - **Говорить (RU):** 09.07.2026 каталог показывал 14 курсов.
 - **Replaces:** `arcanum12th-education.catalogue-14-courses@2026-07-09`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.catalogue-lessons-62-of-14"></a>
 <a id="arcanum12th-education.catalogue-lessons-62-of-14"></a>
@@ -57,7 +57,7 @@ The 14 public catalogue cards (crawl 2026-07-09) showed 62 lessons in total: luc
 - **Say (EN):** On 9 July 2026 the 14 course cards in the public catalogue of the Arcanum12th school showed 62 lessons in total; 58 of them were in the lucid dreaming and tarot courses.
 - **Говорить (RU):** 09.07.2026 на 14 карточках публичного каталога школы Arcanum12th было указано всего 62 урока, из них 58 — в курсах по осознанным снам и таро.
 - **Replaces:** `arcanum12th-education.catalogue-lessons-62-of-14@2026-07-09`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.catalogue-programme-revisions"></a>
 <a id="arcanum12th-education.catalogue-programme-revisions"></a>
@@ -71,7 +71,7 @@ Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draf
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L31-L34>
 - **Say (EN):** Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draft topics for Artifacts and Breathing Practices with the school's published lists, one introductory module each. The catalogue marked both published programmes as in development. On the same date the catalogue also records replacing draft syllabuses with the school's published module lists for seven courses.
 - **Говорить (RU):** В версии каталога 1.1.1 от 21 декабря 2026 года черновые темы «Артефактов» и «Дыхательных практик» заменили опубликованными школой списками. В опубликованной программе каждой карточки указан один вводный модуль. Обе карточки помечены «в разработке». В тот же день каталог зафиксировал замену черновых программ семи курсов опубликованными школой списками модулей.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.catalogue-technical-course-details"></a>
 <a id="arcanum12th-education.catalogue-technical-course-details"></a>
@@ -85,7 +85,7 @@ In the 21 December 2026 check, the course catalogue recorded 52 advertised lesso
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/docs/courses/robotics.md#L40-L61>
 - **Say (EN):** In the 21 December 2026 check, the course catalogue recorded 52 advertised lessons for Programming of Embedded Systems and 26 for AI Agents. The Robotics page's lesson counter showed zero, while its published syllabus named four modules: mechanics and drives, navigation and sensing, communication and coordination, and human interfaces. The catalogue did not list individual lessons for Robotics.
 - **Говорить (RU):** При сверке 21 декабря 2026 года каталог указал 52 заявленных урока в курсе «Программирование встраиваемых систем» и 26 в курсе «ИИ-агенты». На странице курса «Робототехника» счётчик показывал ноль уроков, а опубликованная программа называла четыре модуля: механика и приводы, навигация и датчики, связь и координация, интерфейсы взаимодействия с человеком. Отдельные уроки по робототехнике в каталоге не перечислены.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.courses-catalog-15-courses-2026-12-21"></a>
 <a id="arcanum12th-education.courses-catalog-15-courses-2026-12-21"></a>
@@ -101,7 +101,7 @@ ASRP_Courses_Catalog describes 15 courses: 14 on sale on the Arcanum12th school 
 - **Say (EN):** As of 21 Dec 2026 the Arcanum12th school sells 14 courses; a 15th (UAP Reverse Engineering) is in development and not on sale.
 - **Говорить (RU):** На 21.12.2026 школа Arcanum12th продаёт 14 курсов; 15-й (реверс-инжиниринг UAP) в разработке и не продаётся.
 - **Replaces:** `arcanum12th-education.courses-catalog-15-courses-2026-12-21@2026-12-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.courses-catalog-editorial-rules"></a>
 <a id="arcanum12th-education.courses-catalog-editorial-rules"></a>
@@ -125,7 +125,7 @@ The catalog's rules: no prices, currency, student counts, reviews, ratings or in
 - **Say (EN):** The ASRP course catalog's own rule is to show no prices or student counts, and an ASRP study linked there does not confirm a course's claims.
 - **Говорить (RU):** По собственным правилам каталога курсов ASRP в нём нет цен и числа студентов, а ссылка в нём на исследование ASRP не подтверждает утверждений курса.
 - **Replaces:** `arcanum12th-education.courses-catalog-editorial-rules@2026-12-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.courses-catalog-frames"></a>
 <a id="arcanum12th-education.courses-catalog-frames"></a>
@@ -140,7 +140,7 @@ Every catalog card carries a frame under its title: esoteric = practice, traditi
 - **Say (EN):** Esoteric courses are presented as practice and tradition, not as a scientifically confirmed method; health courses are educational, not medical advice; research courses treat the claims they study as hypotheses to be tested.
 - **Говорить (RU):** Эзотерические курсы подаются как практика и традиция, а не научно подтверждённый метод; курсы о здоровье — образовательные, не медицинская рекомендация; исследовательские курсы разбирают утверждения как гипотезы для проверки.
 - **Replaces:** `arcanum12th-education.courses-catalog-frames@2026-12-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.courses-catalog-from-courses-hub"></a>
 <a id="arcanum12th-education.courses-catalog-from-courses-hub"></a>
@@ -162,7 +162,7 @@ Release 1.0.0 of ASRP_Courses_Catalog (2026-12-19) turned the internal course hu
 
 - **Say (EN):** The public course catalog grew out of ASRP's internal course hub in December 2026; course materials stay closed.
 - **Говорить (RU):** Открытый каталог курсов вырос из внутреннего хаба курсов ASRP в декабре 2026 года; материалы курсов остаются закрытыми.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.courses-catalog-groups"></a>
 <a id="arcanum12th-education.courses-catalog-groups"></a>
@@ -185,7 +185,7 @@ The catalog groups the 15 courses into six groups: engineering stack 6 (microele
 
 - **Say (EN):** The school's courses fall into six groups, from an engineering stack and AI to body practice, consciousness practice and UAP studies.
 - **Говорить (RU):** Курсы школы делятся на шесть групп: от инженерного стека и ИИ до телесных практик, практик сознания и исследований UAP.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.courses-catalog-licence"></a>
 <a id="arcanum12th-education.courses-catalog-licence"></a>
@@ -200,7 +200,7 @@ ASRP_Courses_Catalog licenses its own text, data and figures under CC BY 4.0 and
 - **Say (EN):** In the public ASRP_Courses_Catalog repository the text, data and figures are under CC BY 4.0 and the code in tools/ and tests/ is under MIT. These licences do not cover the courses themselves, which are a commercial product of the Arcanum12th school.
 - **Говорить (RU):** В открытом репозитории ASRP_Courses_Catalog тексты, данные и рисунки — под CC BY 4.0, код в tools/ и tests/ — под MIT. На сами курсы эти лицензии не распространяются: курсы — коммерческий продукт школы Arcanum12th.
 - **Replaces:** `arcanum12th-education.courses-catalog-licence@2026-12-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.courses-catalog-open-gaps"></a>
 <a id="arcanum12th-education.courses-catalog-open-gaps"></a>
@@ -216,7 +216,7 @@ Not for outside use (status: documented): Internal: the catalog's checks are run
 - **Say (EN):** Not for outside use (status: documented): Internal: the catalog's checks are run by hand; no CI.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Внутреннее: проверки каталога запускаются вручную; CI нет.
 - **Replaces:** `arcanum12th-education.courses-catalog-open-gaps@2026-12-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.courses-catalog-repo-public"></a>
 <a id="arcanum12th-education.courses-catalog-repo-public"></a>
@@ -242,7 +242,7 @@ The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is
 - **Say (EN):** ASRP publishes a public catalog of the Arcanum12th school courses on GitHub (ASRP_Courses_Catalog); it describes the courses and links to the school website.
 - **Говорить (RU):** ASRP публикует на GitHub открытый каталог курсов школы Arcanum12th (ASRP_Courses_Catalog); он описывает курсы и ведёт на сайт школы.
 - **Replaces:** `arcanum12th-education.courses-catalog-repo-public@2026-12-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.cto-says-llm-agents-in-platform"></a>
 <a id="arcanum12th-education.cto-says-llm-agents-in-platform"></a>
@@ -259,7 +259,7 @@ In an article of 1 September 2025 ASRP's CTO says that LLM agents already help A
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/meta.yaml#L5>
 - **Say (EN):** In an article of 1 September 2025 ASRP's CTO says that LLM agents already help Arcanum12th students with assignments, tests and dialogues. The article gives no launch date, number of students or evaluation.
 - **Говорить (RU):** В статье от 1 сентября 2025 года технический директор ASRP пишет, что LLM-агенты уже помогают студентам Arcanum12th с заданиями, тестами и диалогами. Даты запуска, числа студентов и оценки результата в статье нет.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.current-status"></a>
 <a id="arcanum12th-education.current-status"></a>
@@ -275,7 +275,7 @@ The school site is online; its course page counts 14 courses, and three of the f
 - **Source:** https://arcanum12th.education/en/courses
 - **Say (EN):** The school site is online; its course page counts 14 courses, and three of the four cards shown first have no lessons.
 - **Говорить (RU):** Сайт школы открыт; счётчик на странице курсов показывает 14 курсов, у трёх из четырёх первых карточек уроков нет.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-22
 
 <a id="f-arcanum12th-education.hub-article-counts-disagree"></a>
 <a id="arcanum12th-education.hub-article-counts-disagree"></a>
@@ -298,7 +298,7 @@ The school archive metadata dated 2026-12-19 lists 68 articles. The summary in d
 - **Say (EN):** As of 19 December 2026 the public document archive of the Arcanum12th school lists 68 articles in its metadata and article table. The summary above the table still says 67.
 - **Говорить (RU):** На 19.12.2026 в метаданных и таблице открытого архива документов школы Arcanum12th 68 статей. В сводке над таблицей по-прежнему указано 67.
 - **Replaces:** `arcanum12th-education.hub-article-counts-disagree@2026-12-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.hub-layers"></a>
 <a id="arcanum12th-education.hub-layers"></a>
@@ -313,7 +313,7 @@ By content the 68 hub articles fall into five layers: course lessons and fragmen
 - **Say (EN):** The 68 texts of the school archive are, roughly: fragments of its esoteric courses (mostly 2020-2021), personal and worldview essays, an 11-part memoir series that also deals with UFOs, two texts of a hypothesis about crystals (no data), and technical articles with one or two research-style essays, most of this group undated.
 - **Говорить (RU):** 68 текстов архива школы — это примерно: фрагменты её эзотерических курсов (в основном 2020-2021 годов), личные и мировоззренческие эссе, мемуарная серия из 11 частей, где речь идёт и об НЛО, два текста гипотезы о кристаллах (без данных) и технические статьи с одним-двумя эссе в исследовательском стиле, большей частью без даты.
 - **Replaces:** `arcanum12th-education.hub-layers@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.landing-cross-promotes-media"></a>
 <a id="arcanum12th-education.landing-cross-promotes-media"></a>
@@ -327,7 +327,7 @@ The school landing links to ASRP.media ('experts worldwide', 'read in 13 languag
 - **Also / Также:** <https://arcanum12th.education/en>
 - **Say (EN):** The school landing promotes ASRP.media.
 - **Говорить (RU):** Лендинг школы продвигает ASRP.media.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.lessons-zero-8-of-14"></a>
 <a id="arcanum12th-education.lessons-zero-8-of-14"></a>
@@ -341,7 +341,41 @@ In the crawl of 9 July 2026, 8 of the 14 catalogue courses show lessonsCount 0; 
 - **Say (EN):** On 9 July 2026, 8 of the 14 courses in the public catalogue of the Arcanum12th school showed zero lessons.
 - **Говорить (RU):** 09.07.2026 в публичном каталоге школы Arcanum12th у 8 из 14 курсов было указано 0 уроков.
 - **Replaces:** `arcanum12th-education.lessons-zero-8-of-14@2026-07-09`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+
+<a id="f-arcanum12th-education.oq-certified-operator-course"></a>
+<a id="arcanum12th-education.oq-certified-operator-course"></a>
+
+### `arcanum12th-education.oq-certified-operator-course`
+
+Not for outside use (status: open): It is not decided which school course prepares the planned certified operator. Nobody can take the role today.
+
+- **Status:** open · **source support:** not checked · **as of** 2026-12-29 · checked 2026-12-29 · external: no
+- **Author:** Mykhailo Kapustin (CTO of ASRP)
+- **Publisher:** unknown
+- **Archive:** unknown
+- **Source:** owner ruling 2026-12-29
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MONEY_ENGINE_TZ.ru.md#L30-L32> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MONEY_ENGINE_TZ.ru.md#L41-L46>
+- **Say (EN):** Not for outside use (status: open): It is not decided which school course prepares the planned certified operator. Nobody can take the role today.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Какой курс школы готовит будущего сертифицированного оператора, не решено. Сегодня эту роль получить нельзя.
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+
+<a id="f-arcanum12th-education.oq-one-role-or-several"></a>
+<a id="arcanum12th-education.oq-one-role-or-several"></a>
+
+### `arcanum12th-education.oq-one-role-or-several`
+
+Not for outside use (status: open): It is not settled whether the certified operator, the ASRP.art expert and the consciousness specialist are one role.
+
+- **Status:** open · **source support:** not checked · **as of** 2026-12-29 · checked 2026-12-29 · external: no
+- **Author:** Mykhailo Kapustin (CTO of ASRP)
+- **Publisher:** unknown
+- **Archive:** unknown
+- **Source:** owner ruling 2026-12-29
+- **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MONEY_ENGINE_TZ.ru.md#L30-L33> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.ru.md#L131> · <https://asrp.tech/en/projects/asrp.art>
+- **Say (EN):** Not for outside use (status: open): It is not settled whether the certified operator, the ASRP.art expert and the consciousness specialist are one role.
+- **Говорить (RU):** Не для внешнего использования (статус: открыто): Не установлено, одна ли это роль — сертифицированный оператор, эксперт ASRP.art и специалист сознания.
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-education.site-course-cards-dream-tarot-artifacts"></a>
 <a id="arcanum12th-education.site-course-cards-dream-tarot-artifacts"></a>
@@ -356,4 +390,4 @@ At the 2026-07-09 crawl the site showed for the lucid-dreams course 33 lessons (
 - **Say (EN):** On 9 July 2026 the site listed 33 lucid dreaming lessons and 25 tarot lessons; on 25 December 2026 the lucid dreaming page gave 33 lessons in its programme but 56 in its header.
 - **Говорить (RU):** 09.07.2026 сайт показывал 33 урока по осознанным снам и 25 по таро; 25.12.2026 на странице курса о снах в программе стояло 33 урока, а в шапке — 56.
 - **Replaces:** `arcanum12th-education.site-course-cards-dream-tarot-artifacts@2026-07-09`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

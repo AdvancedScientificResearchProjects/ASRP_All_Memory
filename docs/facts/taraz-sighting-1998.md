@@ -20,7 +20,7 @@ The author reports that the day after the sighting of April 21-22, 1998 near Tar
 - **Say (EN):** In a first-person article, the author reports that the day after the author and a friend saw an unusual object in the sky in Taraz in April 1998, they and an acquaintance calculated the object's parameters.
 - **Говорить (RU):** В статье от первого лица автор сообщает, что на следующий день после того, как в апреле 1998 года вместе с другом увидел в небе над Таразом необычный объект, они со знакомым рассчитали параметры этого объекта.
 - **Replaces:** `taraz-sighting-1998.calculation-next-day@1998-04-22`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
 
 <a id="f-taraz-sighting-1998.date-place"></a>
 <a id="taraz-sighting-1998.date-place"></a>
@@ -38,7 +38,7 @@ The author reports that on April 21-22, 1998 he and a friend saw an unusual obje
 - **Say (EN):** In a first-person article, the author reports that in April 1998, in Taraz (Kazakhstan), the author and a friend saw an unusual object in the sky.
 - **Говорить (RU):** В статье от первого лица автор сообщает, что в апреле 1998 года в Таразе (Казахстан) вместе с другом увидел в небе необычный объект.
 - **Replaces:** `taraz-sighting-1998.date-place@1998-04-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
 
 <a id="f-taraz-sighting-1998.object-behaviour"></a>
 <a id="taraz-sighting-1998.object-behaviour"></a>
@@ -56,7 +56,7 @@ Not for outside use (status: stated): He describes a fast object shaped like an 
 - **Say (EN):** Not for outside use (status: stated): He describes a fast object shaped like an incomplete bagel that periodically paused and rotated.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Он описывает быстрый объект в форме неполного бублика, который периодически останавливался и вращался.
 - **Replaces:** `taraz-sighting-1998.object-behaviour@1998-04-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
 
 <a id="f-taraz-sighting-1998.secondhand-army-account"></a>
 <a id="taraz-sighting-1998.secondhand-army-account"></a>
@@ -72,7 +72,7 @@ Not for outside use (status: stated): The author relays a second-hand account th
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L33
 - **Say (EN):** Not for outside use (status: stated): The author relays a second-hand account that he links to Lazar's.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Автор передаёт чужой рассказ, который связывает с рассказом Лазара.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
 
 <a id="f-taraz-sighting-1998.soviet-discs-claim"></a>
 <a id="taraz-sighting-1998.soviet-discs-claim"></a>
@@ -89,4 +89,4 @@ Not for outside use (status: stated): The article repeats press claims about Sov
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L39> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L49>
 - **Say (EN):** Not for outside use (status: stated): The article repeats press claims about Soviet disc aircraft.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья повторяет газетные утверждения о советских дисколётах.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —

@@ -1010,14 +1010,14 @@
   to: asrp
   source: closed ASRP materials
   status: proven
-  note: the 18-project list shown on the company site
+  note: the project list shown on the company site (19 cards on 2026-12-25)
   origin: agent:2026-11-20
 - from: engineering-portfolio
   type: describes
   to: asrp
   source: sources/engineering-portfolio/README.md:7
   status: stated
-  note: anonymized cases of delivered software; separate from the 18-project list (portfolio)
+  note: anonymized cases of delivered software; separate from the project list (portfolio)
   origin: agent:2026-12-24
 - from: channel-19-21-taxonomy
   type: grew_out_of
@@ -1033,6 +1033,48 @@
   status: stated
   origin: owner:2026-11-20
   note: the 2020 "Daat or Artificial Sephira" artifact and the 2026 crystal are one line (owner)
+- from: channel-19-21-taxonomy
+  type: built_on
+  to: pub-reincarnation
+  source: owner:2026-12-29
+  status: stated
+  origin: owner:2026-12-29
+  note: numbers 17, 19 and 21 follow the Tree of Life channels described in article 002 (owner); a naming scheme, not a physical claim
+- from: gfs
+  type: part_of
+  to: gms
+  source: sources/research-hub/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf:p13
+  status: proven
+  origin: agent:2026-12-29
+  note: "proven = the paper says so: GFS is named among the subprojects of GMS; confirmed by the owner 2026-12-29; neither is deployed"
+- from: arcanum12th-education
+  type: part_of
+  to: gms
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:128
+  status: stated
+  origin: agent:2026-12-29
+  note: the ecosystem map calls GMS the umbrella that binds it; a design, not a running integration
+- from: asrp-exchange
+  type: part_of
+  to: gms
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:128
+  status: stated
+  origin: agent:2026-12-29
+  note: the ecosystem map calls GMS the umbrella that binds it; a design, not a running integration
+- from: asrp-art
+  type: part_of
+  to: gms
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:128
+  status: stated
+  origin: agent:2026-12-29
+  note: the ecosystem map calls GMS the umbrella that binds it; a design, not a running integration
+- from: kapusta-money
+  type: part_of
+  to: gms
+  source: sources/ecosystem-map/docs/ECOSYSTEM.md:128
+  status: stated
+  origin: agent:2026-12-29
+  note: the ecosystem map calls GMS the umbrella that binds it; a design, not a running integration
 - from: drift-patent
   type: protects
   to: asrp-drift

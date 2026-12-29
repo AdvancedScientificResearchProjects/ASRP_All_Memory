@@ -19,7 +19,7 @@
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L290-L294
 - **Заменяет:** `asrp-media-grivtsova-stress-interview-2024.link-to-induction@2024-12-26`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -41,7 +41,7 @@ In an ASRP.media interview Irina Grivtsova says that stress management is an imp
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L272-L282
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L21>
 - **Заменяет:** `asrp-media-grivtsova-stress-interview-2024.method-described@2024-12-26`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -63,7 +63,7 @@ Not for outside use (status: stated): The stress method is individually selected
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L21
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L198> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/stress-kills-how-to-bring-the-brain-back-to-normal-life/content.en.md#L204>
 - **Заменяет:** `asrp-media-grivtsova-stress-interview-2024.sleep-phase-errors@2024-12-26`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
+- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -90,7 +90,7 @@ Not for outside use (status: stated): This interview has two statements that con
   </details>
 
 - **Заменяет:** `asrp-media-grivtsova-stress-interview-2024.what@2024-12-26`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

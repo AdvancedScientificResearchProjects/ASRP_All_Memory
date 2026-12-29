@@ -20,7 +20,7 @@ The paper gives the X-ray crystal structure of copper sulphate pentahydrate (CuS
 - **Say (EN):** Copper sulphate pentahydrate (CuSO4·5H2O) is triclinic and centrosymmetric (class -1; structure by Beevers and Lipson, 1934), so by symmetry it has no bulk linear piezoelectric or pyroelectric effect.
 - **Говорить (RU):** Пентагидрат сульфата меди (CuSO4·5H2O) триклинный и центросимметричный (класс −1; структура — Beevers, Lipson, 1934), поэтому по симметрии у него нет объёмного линейного пьезо- и пироэффекта.
 - **Replaces:** `ref-beevers-lipson-1934-cuso4.reading@2026-12-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-21
 
 <a id="f-ref-beevers-lipson-1934-cuso4.record"></a>
 <a id="ref-beevers-lipson-1934-cuso4.record"></a>
@@ -35,4 +35,4 @@ Crossref: Proceedings of the Royal Society of London A 146(858):570-582, 1 Oct 1
 - **Say (EN):** External reference: Beevers & Lipson 1934, Proc. R. Soc. A 146:570.
 - **Говорить (RU):** Внешняя работа: Beevers & Lipson, 1934, Proc. R. Soc. A 146:570.
 - **Replaces:** `ref-beevers-lipson-1934-cuso4.record@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25

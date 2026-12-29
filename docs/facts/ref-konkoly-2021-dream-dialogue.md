@@ -19,7 +19,7 @@ Listed in the course reading list per the dreams dossier (dreams-A-science.md:10
 - **Say (EN):** The study by Konkoly et al. (2021) showed two-way communication between experimenters and people who were asleep and having a lucid dream. It does not show communication between two sleeping people.
 - **Говорить (RU):** Исследование Konkoly и соавторов (2021) показало двустороннюю связь между экспериментаторами и людьми, которые спали и видели осознанный сон. Связи между двумя спящими оно не показывает.
 - **Replaces:** `ref-konkoly-2021-dream-dialogue.asrp-use@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-konkoly-2021-dream-dialogue.finding"></a>
 <a id="ref-konkoly-2021-dream-dialogue.finding"></a>
@@ -34,7 +34,7 @@ The abstract reports that procedures for two-way communication were used during 
 - **Say (EN):** Konkoly et al. (2021) tried two-way communication during verified REM sleep with 36 people. Six of them answered questions correctly from a lucid dream with eye or facial-muscle signals, 29 times in all; of 158 attempts made during signal-verified lucid dreams, 18.4% got a correct answer and most got no response.
 - **Говорить (RU):** Konkoly и др. (2021) пробовали двустороннее общение во время подтверждённого REM-сна с 36 людьми. Шестеро из них в осознанном сне правильно ответили на вопросы сигналами глаз или мышц лица, всего 29 раз; из 158 попыток во время осознанных снов, подтверждённых сигналом, правильный ответ получен в 18,4 %, а чаще всего ответа не было.
 - **Replaces:** `ref-konkoly-2021-dream-dialogue.finding@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-konkoly-2021-dream-dialogue.record"></a>
 <a id="ref-konkoly-2021-dream-dialogue.record"></a>
@@ -49,4 +49,4 @@ Crossref and PubMed (PMID 33607035): Current Biology 31(7):1417-1427.e6, April 2
 - **Say (EN):** External reference: Konkoly et al. 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026.
 - **Говорить (RU):** Внешняя работа: Konkoly и др., 2021, Curr. Biol. 31:1417, DOI 10.1016/j.cub.2021.01.026.
 - **Replaces:** `ref-konkoly-2021-dream-dialogue.record@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25

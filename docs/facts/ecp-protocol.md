@@ -20,4 +20,4 @@ Not for outside use (status: stated): ECP is a perception protocol whose result 
 - **Say (EN):** Not for outside use (status: stated): ECP is a perception protocol whose result has no random baseline.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Внутреннее: ECP — протокол восприятия, результат без случайного baseline.
 - **Replaces:** `ecp-protocol.definition@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

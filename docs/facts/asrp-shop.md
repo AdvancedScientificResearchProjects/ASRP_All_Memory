@@ -20,4 +20,4 @@ As of 24 December 2026, the ASRP ecosystem map lists the ASRPshop store as plann
 - **Say (EN):** As of 24 December 2026, the ASRP ecosystem map lists the ASRPshop store as planned, with its technical launch pending.
 - **Говорить (RU):** По состоянию на 24 декабря 2026 года карта экосистемы ASRP числит магазин ASRPshop запланированным, технический запуск впереди.
 - **Replaces:** `asrp-shop.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23

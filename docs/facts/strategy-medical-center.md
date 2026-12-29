@@ -20,4 +20,4 @@ Medical Center 'Strategy' (stress diagnostics) is presented as a partner on the 
 - **Say (EN):** ASRP presents Medical Center 'Strategy' as a partner on its own collaborations page (asrp.tech, as of 25 December 2026); this is ASRP's statement, and the page carries no confirmation from the centre.
 - **Говорить (RU):** ASRP представляет медицинский центр «Стратегия» партнёром на своей странице коллабораций (asrp.tech, на 25.12.2026); это утверждение ASRP, подтверждения от центра на странице нет.
 - **Replaces:** `strategy-medical-center.partner-collaborations-page@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

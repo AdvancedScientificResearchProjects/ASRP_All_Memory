@@ -18,7 +18,7 @@ Whether the ASRP lab page on ResearchGate is currently active is not established
 - **Say (EN):** Whether the ASRP lab page on ResearchGate is currently active is not established: the live page refused automated requests (HTTP 403) on 17 November and 25 December 2026. An archived copy of 4 May 2026 shows a lab description and a "Featured research (15)" section, of which five items are listed in the copy.
 - **Говорить (RU):** Активна ли сейчас страница лаборатории ASRP на ResearchGate, не установлено: сама страница отклонила автоматические запросы (HTTP 403) 17 ноября и 25 декабря 2026 года. В архивной копии от 4 мая 2026 года видны описание лаборатории и раздел «Featured research (15)» («Избранные исследования»), из которого в копии перечислены пять работ.
 - **Replaces:** `researchgate-lab.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23
 
 <a id="f-researchgate-lab.profiles"></a>
 <a id="researchgate-lab.profiles"></a>
@@ -36,4 +36,4 @@ ASRP's public pages link a ResearchGate lab page (reach: academic) and a founder
 - **Say (EN):** ASRP lists a ResearchGate lab profile; its page could not be checked automatically (as of 17 Nov 2026).
 - **Говорить (RU):** ASRP указывает профиль лаборатории на ResearchGate; автоматически проверить страницу не удалось (на 17.11.2026).
 - **Replaces:** `researchgate-lab.profiles@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

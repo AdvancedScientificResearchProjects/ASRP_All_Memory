@@ -20,4 +20,4 @@ Not for outside use (status: stated): No evidence supports the claim that DoE/LA
 - **Say (EN):** Not for outside use (status: stated): No evidence supports the claim that DoE/LANL was a first reader of the repo.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Подтверждений того, что DoE/LANL был первым читателем репо, нет.
 - **Replaces:** `doe-los-alamos.c22-first-reader@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —

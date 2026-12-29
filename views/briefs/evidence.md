@@ -13,7 +13,7 @@ Published research with a DOI on each topic, next to what ASRP states: [Research
 
 ## [Evidence map](../evidence-map.md)
 
-Counts as of 2026-12-26.
+Counts as of 2026-12-29.
 
 Selected public facts on the topics in the table only; other ASRP studies are not counted here. Series count distinct datasets, including indirect or negative results. A series count gives no measure of confirmation. External repeats require a separate study of the same outcome. Zero means none documented here.
 
@@ -52,14 +52,14 @@ Ladder: claimed (someone says so) -> documented (a primary document shows it) ->
 | direction | claimed (stated) | documented | replicated | open | refuted |
 |---|---|---|---|---|---|
 | Consciousness and dreams | 44 | 16 | 0 | 0 | 0 |
-| Consciousness | 10 | 5 | 0 | 1 | 0 |
+| Consciousness | 11 | 6 | 0 | 1 | 0 |
 | Hyperbolic field | 6 | 8 | 0 | 1 | 2 |
-| Research and development | 66 | 104 | 0 | 5 | 3 |
+| Research and development | 67 | 104 | 0 | 5 | 3 |
 | Science | 15 | 25 | 0 | 1 | 1 |
 | Education | 19 | 70 | 0 | 2 | 0 |
 | Media | 54 | 11 | 0 | 5 | 0 |
 | School, media and journal | 27 | 17 | 0 | 2 | 2 |
-| Commerce | 9 | 4 | 0 | 0 | 0 |
+| Commerce | 10 | 4 | 0 | 0 | 0 |
 | Business and IP | 20 | 1 | 0 | 0 | 0 |
 
 ## Consciousness and dreams
@@ -99,14 +99,14 @@ Deposit of raw data in a data archive (Zenodo, Figshare, OSF, Dryad): not docume
 No fact documents independent replication.
 
 
-### documented (5)
+### documented (6)
 
-5 facts; the text of each is in the [newcomer brief](newcomer.md#consciousness), under the same heading.
+6 facts; the text of each is in the [newcomer brief](newcomer.md#consciousness), under the same heading.
 
 
-### claimed (stated) (10)
+### claimed (stated) (11)
 
-10 facts; the text of each is in the [newcomer brief](newcomer.md#consciousness), under the same heading.
+11 facts; the text of each is in the [newcomer brief](newcomer.md#consciousness), under the same heading.
 
 
 ### open (1)
@@ -186,9 +186,9 @@ No fact documents independent replication.
 104 facts; the text of each is in the [newcomer brief](newcomer.md#research-and-development), under the same heading.
 
 
-### claimed (stated) (66)
+### claimed (stated) (67)
 
-66 facts; the text of each is in the [newcomer brief](newcomer.md#research-and-development), under the same heading.
+67 facts; the text of each is in the [newcomer brief](newcomer.md#research-and-development), under the same heading.
 
 
 ### open (5)
@@ -492,9 +492,9 @@ No fact documents independent replication.
 4 facts; the text of each is in the [newcomer brief](newcomer.md#commerce), under the same heading.
 
 
-### claimed (stated) (9)
+### claimed (stated) (10)
 
-9 facts; the text of each is in the [newcomer brief](newcomer.md#commerce), under the same heading.
+10 facts; the text of each is in the [newcomer brief](newcomer.md#commerce), under the same heading.
 
 
 ### open (0)

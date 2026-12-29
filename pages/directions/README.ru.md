@@ -27,11 +27,11 @@ generated: tools/build_public.py
 
 ## Факты по меткам направлений
 
-<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="../../docs/assets/visuals/evidence-strip.ru.svg" width="100%" alt="Статус 1274 фактов по направлениям: 462 задокументировано, 698 заявлено, 88 открыто, 26 опровергнуто; 2026-12-26"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="../../docs/assets/visuals/evidence-strip.ru.svg" width="100%" alt="Статус 1281 фактов по направлениям: 463 задокументировано, 702 заявлено, 90 открыто, 26 опровергнуто; 2026-12-29"></picture>
 
 <details><summary>Описание рисунка</summary>
 
-1274 публичных факта по статусам, направлениям и меткам. задокументировано = так написано в документе (путь:строка); это не вердикт, что утверждение верно. заявлено = так кто-то говорит. Каждая полоса — 100 % своей строки; все числа подписаны. Все факты: 462 задокументировано · 698 заявлено · 88 открыто · 26 опровергнуто; Нейроны-направления (факты нейронов с меткой направления): Направление «сознание и сновидения»: 16 задокументировано · 71 заявлено · 0 открыто · 0 опровергнуто; Гиперболическое поле: 11 задокументировано · 8 заявлено · 1 открыто · 2 опровергнуто; Направление: школа, медиа, журнал: 21 задокументировано · 147 заявлено · 36 открыто · 6 опровергнуто; Направление UAP: 7 задокументировано · 0 заявлено · 2 открыто · 3 опровергнуто; Другие метки направлений (без своего нейрона-направления): метка: business-ip: 2 задокументировано · 53 заявлено · 1 открыто · 1 опровергнуто; метка: commerce: 4 задокументировано · 11 заявлено · 0 открыто · 0 опровергнуто; метка: consciousness: 5 задокументировано · 11 заявлено · 1 открыто · 0 опровергнуто; метка: education: 97 задокументировано · 37 заявлено · 2 открыто · 1 опровергнуто; метка: media: 15 задокументировано · 63 заявлено · 6 открыто · 0 опровергнуто; метка: rnd: 114 задокументировано · 128 заявлено · 26 открыто · 8 опровергнуто; метка: science: 27 задокументировано · 30 заявлено · 4 открыто · 1 опровергнуто; без метки направления: 143 задокументировано · 139 заявлено · 9 открыто · 4 опровергнуто.
+1281 публичный факт по статусам, направлениям и меткам. задокументировано = так написано в документе (путь:строка); это не вердикт, что утверждение верно. заявлено = так кто-то говорит. Каждая полоса — 100 % своей строки; все числа подписаны. Все факты: 463 задокументировано · 702 заявлено · 90 открыто · 26 опровергнуто; Нейроны-направления (факты нейронов с меткой направления): Направление «сознание и сновидения»: 16 задокументировано · 71 заявлено · 0 открыто · 0 опровергнуто; Гиперболическое поле: 11 задокументировано · 8 заявлено · 1 открыто · 2 опровергнуто; Направление: школа, медиа, журнал: 21 задокументировано · 147 заявлено · 36 открыто · 6 опровергнуто; Направление UAP: 7 задокументировано · 0 заявлено · 2 открыто · 3 опровергнуто; Другие метки направлений (без своего нейрона-направления): метка: business-ip: 2 задокументировано · 54 заявлено · 1 открыто · 1 опровергнуто; метка: commerce: 4 задокументировано · 12 заявлено · 0 открыто · 0 опровергнуто; метка: consciousness: 6 задокументировано · 12 заявлено · 1 открыто · 0 опровергнуто; метка: education: 97 задокументировано · 37 заявлено · 4 открыто · 1 опровергнуто; метка: media: 15 задокументировано · 63 заявлено · 6 открыто · 0 опровергнуто; метка: rnd: 114 задокументировано · 129 заявлено · 26 открыто · 8 опровергнуто; метка: science: 27 задокументировано · 30 заявлено · 4 открыто · 1 опровергнуто; без метки направления: 143 задокументировано · 139 заявлено · 9 открыто · 4 опровергнуто.
 
 </details>
 
@@ -43,12 +43,12 @@ generated: tools/build_public.py
 | Гиперболическое поле | 8 | ■ 11 · □ 8 · ┄ 1 · ✕ 2 |
 | Направление: школа, медиа, журнал | 14 | ■ 21 · □ 147 · ┄ 36 · ✕ 6 |
 | Направление UAP | 1 | ■ 7 · □ 0 · ┄ 2 · ✕ 3 |
-| метка: business-ip | 2 | ■ 2 · □ 53 · ┄ 1 · ✕ 1 |
-| метка: commerce | 10 | ■ 4 · □ 11 · ┄ 0 · ✕ 0 |
-| метка: consciousness | 9 | ■ 5 · □ 11 · ┄ 1 · ✕ 0 |
-| метка: education | 31 | ■ 97 · □ 37 · ┄ 2 · ✕ 1 |
+| метка: business-ip | 2 | ■ 2 · □ 54 · ┄ 1 · ✕ 1 |
+| метка: commerce | 10 | ■ 4 · □ 12 · ┄ 0 · ✕ 0 |
+| метка: consciousness | 9 | ■ 6 · □ 12 · ┄ 1 · ✕ 0 |
+| метка: education | 31 | ■ 97 · □ 37 · ┄ 4 · ✕ 1 |
 | метка: media | 21 | ■ 15 · □ 63 · ┄ 6 · ✕ 0 |
-| метка: rnd | 33 | ■ 114 · □ 128 · ┄ 26 · ✕ 8 |
+| метка: rnd | 33 | ■ 114 · □ 129 · ┄ 26 · ✕ 8 |
 | метка: science | 15 | ■ 27 · □ 30 · ┄ 4 · ✕ 1 |
 | без метки направления | 82 | ■ 143 · □ 139 · ┄ 9 · ✕ 4 |
 
@@ -67,6 +67,6 @@ generated: tools/build_public.py
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-26**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-29**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

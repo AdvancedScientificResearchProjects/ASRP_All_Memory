@@ -293,6 +293,27 @@ facts:
   note: 'New version 2026-12-25: "On paper" / «на бумаге» removed (the page does not say it) and replaced by the page''s own
     reservation; GMS spelled out and the five projects named; ECOSYSTEM.md:116 added, the line that names the Mental Objects
     DB, and :11 for the reservation.'
+- id: asrp-ecosystem-map.vision-gfs-contact-forecast
+  claim: 'The whitepaper page of the ecosystem map has a section "Long-term civilizational vision" in which GFS "carries the
+    forecast of humanity''s contact with higher / extraterrestrial civilisations". The page keeps the section out of commercial
+    documents. It is the only stated tie between GFS and the UAP theme located in this memory; no shared data or method is
+    documented.'
+  status: stated
+  provenance:
+    author: ASRP
+    publisher: ASRP
+    archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
+  source: sources/ecosystem-map/whitepaper/README.md:162
+  also:
+  - sources/ecosystem-map/whitepaper/README.md:142-144
+  as_of: '2026-12-24'
+  checked: '2026-12-29'
+  external: 'no'
+  say_en: Long-term vision only; no forecast, data or product connects GFS with UAP research.
+  say_ru: Только долгосрочное видение; ни прогноза, ни данных, ни продукта, которые связывали бы GFS с исследованием UAP,
+    нет.
+  supersedes: null
+  origin: agent:2026-12-29
 - id: asrp-ecosystem-map.one-account-claim
   claim: The map claims one account gives access to every service (media, journal, school, bot, marketplace layer); its evidence
     table marks this NOT VERIFIED.

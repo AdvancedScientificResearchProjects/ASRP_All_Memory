@@ -20,7 +20,7 @@ He says: "It is precisely by the surviving works of art that we assess how far a
 - **Say (EN):** In an interview published by ASRP.media on 10 August 2025, Denis Banchenko said: "It is precisely by the surviving works of art that we assess how far a civilization has actually progressed."
 - **Говорить (RU):** В интервью, опубликованном ASRP.media 10 августа 2025 года, Денис Банченко сказал: «Именно по уцелевшим произведениям искусства мы и оцениваем до какого уровня реально дошла цивилизация».
 - **Replaces:** `asrp-media-banchenko-uap-interview-2025.art-civilisation-quote@2025-08-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-banchenko-uap-interview-2025.asrp-art-interstellar"></a>
 <a id="asrp-media-banchenko-uap-interview-2025.asrp-art-interstellar"></a>
@@ -37,7 +37,7 @@ Not for outside use (status: stated): Risky money framing for ASRP.art (art as i
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/metadata.yaml#L33>
 - **Say (EN):** Not for outside use (status: stated): Risky money framing for ASRP.art (art as interstellar currency). For a campaign say only: ASRP.art studies how artworks affect viewers and treats art as a record of a civilisation's level.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованная денежная рамка ASRP.art (искусство как межзвёздная валюта). Для кампании говорить только: ASRP.art изучает воздействие произведений на зрителя и рассматривает искусство как свидетельство уровня цивилизации.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-banchenko-uap-interview-2025.et-claims-as-fact"></a>
 <a id="asrp-media-banchenko-uap-interview-2025.et-claims-as-fact"></a>
@@ -54,7 +54,7 @@ Not for outside use (status: stated): Risky: the 2025 interview asserts extrater
 - **Say (EN):** Not for outside use (status: stated): Risky: the 2025 interview asserts extraterrestrial contact, hidden bases and a secret artefact market as fact, with no evidence. Never quote on a campaign page.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Риск: интервью 2025 года подаёт как факт контакт с внеземными цивилизациями, скрытые базы и тайный рынок артефактов — без доказательств. На странице кампании не цитировать.
 - **Replaces:** `asrp-media-banchenko-uap-interview-2025.et-claims-as-fact@2025-08-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-banchenko-uap-interview-2025.gem-physics"></a>
 <a id="asrp-media-banchenko-uap-interview-2025.gem-physics"></a>
@@ -72,7 +72,7 @@ On gravity he presents gravitoelectromagnetism (the weak-field analogy with elec
 - **Say (EN):** Frame dragging by the rotating Earth was measured by Gravity Probe B: -37.2 ± 7.2 milliarcseconds per year against -39.2 predicted by general relativity. The statement in a 2025 ASRP.media interview that "official science hides this topic" does not hold for gravitoelectromagnetism: it is discussed in openly published papers.
 - **Говорить (RU):** Увлечение систем отсчёта вращающейся Землёй измерено спутником Gravity Probe B: −37,2 ± 7,2 угловой миллисекунды в год при предсказании общей теории относительности −39,2. Слова из интервью ASRP.media 2025 года о том, что «официальная наука скрывает эту тему», для гравитоэлектромагнетизма неверны: он обсуждается в открыто опубликованных статьях.
 - **Replaces:** `asrp-media-banchenko-uap-interview-2025.gem-physics@2025-08-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-banchenko-uap-interview-2025.medicine-psionic"></a>
 <a id="asrp-media-banchenko-uap-interview-2025.medicine-psionic"></a>
@@ -89,7 +89,7 @@ Not for outside use (status: stated): Risky health framing (extrasensory compete
 - **Say (EN):** Not for outside use (status: stated): Risky health framing (extrasensory competence in medicine); keep out of campaigns.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованная медицинская рамка (экстрасенсорная компетентность в медицине); в кампании не брать.
 - **Replaces:** `asrp-media-banchenko-uap-interview-2025.medicine-psionic@2025-08-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-banchenko-uap-interview-2025.named-companies"></a>
 <a id="asrp-media-banchenko-uap-interview-2025.named-companies"></a>
@@ -107,7 +107,7 @@ Not for outside use (status: stated): Do not repeat statements that named compan
 - **Say (EN):** Not for outside use (status: stated): Do not repeat statements that named companies conduct UAP reverse engineering; only the public corporate lineage of EG&G is safe.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не повторять утверждения, что названные компании ведут реверс-инжиниринг UAP; безопасна только публичная корпоративная история EG&G.
 - **Replaces:** `asrp-media-banchenko-uap-interview-2025.named-companies@2025-08-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-banchenko-uap-interview-2025.own-memes-method"></a>
 <a id="asrp-media-banchenko-uap-interview-2025.own-memes-method"></a>
@@ -125,7 +125,7 @@ Speaking of the article on dream synchronisation, he says "we try to use the sci
 - **Say (EN):** In a 2025 ASRP.media interview Denis Banchenko said that for the dream-synchronisation work the group did not take existing memes: in closed groups it came up with its own jokes and short phrases and took little-known works of art.
 - **Говорить (RU):** В интервью ASRP.media 2025 года Денис Банченко сказал, что для работы по синхронизации сновидений группа не брала готовые мемы: в закрытых группах придумывали свои шутки и короткие фразы и брали малоизвестные произведения искусства.
 - **Replaces:** `asrp-media-banchenko-uap-interview-2025.own-memes-method@2025-08-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-banchenko-uap-interview-2025.public-events-cited"></a>
 <a id="asrp-media-banchenko-uap-interview-2025.public-events-cited"></a>
@@ -141,7 +141,7 @@ Checkable public events it cites: the US House Oversight hearing of 2023-07-26 w
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L82-L248
 - **Say (EN):** Safe anchors for a UAP archive page: the 26 July 2023 congressional hearing (Grusch testimony under oath) and the Galileo Project (2021, privately funded). The Silurian hypothesis paper is a thought experiment, not confirmation.
 - **Говорить (RU):** Безопасные опоры для страницы архива UAP: слушания в Конгрессе 26 июля 2023 года (показания Граша под присягой) и проект «Галилео» (2021, частное финансирование). Статья о «силурийской гипотезе» — мысленный эксперимент, а не подтверждение.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-banchenko-uap-interview-2025.short-video-claims"></a>
 <a id="asrp-media-banchenko-uap-interview-2025.short-video-claims"></a>
@@ -157,7 +157,7 @@ Not for outside use (status: stated): Short-video figures (15-45 s, ~40% memory)
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md#L46-L60
 - **Say (EN):** Not for outside use (status: stated): Short-video figures (15-45 s, ~40% memory) need checking against the cited sources before any reuse.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Цифры о коротких видео (15–45 с, ~40% памяти) перед использованием нужно проверить по указанным источникам.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-banchenko-uap-interview-2025.what"></a>
 <a id="asrp-media-banchenko-uap-interview-2025.what"></a>
@@ -172,7 +172,7 @@ Long first-person interview with publication_date 2025-08-10 (topic tag "Lucid D
 - **Say (EN):** In August 2025 ASRP.media, ASRP's own media outlet, published a long interview with ASRP's founder on attention, UAP and art.
 - **Говорить (RU):** В августе 2025 года ASRP.media, собственное медиа ASRP, опубликовало большое интервью основателя ASRP о внимании, UAP и искусстве.
 - **Replaces:** `asrp-media-banchenko-uap-interview-2025.what@2025-08-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-banchenko-uap-interview-2025.why-own-media"></a>
 <a id="asrp-media-banchenko-uap-interview-2025.why-own-media"></a>
@@ -190,4 +190,4 @@ He explains why ASRP built its own media: journalists may not write about intere
 - **Say (EN):** In an interview published by ASRP.media in August 2025, Denis Banchenko says that the ASRP alliance created its own media system "to give a voice to everyone who has something to say".
 - **Говорить (RU):** В интервью, опубликованном ASRP.media в августе 2025 года, Денис Банченко говорит, что альянс ASRP создал свою систему СМИ, «чтобы дать высказаться всем, кому есть что сказать».
 - **Replaces:** `asrp-media-banchenko-uap-interview-2025.why-own-media@2025-08-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

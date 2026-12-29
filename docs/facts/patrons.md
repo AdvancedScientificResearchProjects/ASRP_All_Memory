@@ -20,7 +20,7 @@ Founder-disclosed figure: the funding page gives patron community support of abo
 - **Say (EN):** ASRP's public funding page gives patron gifts of about $165k from 22 named patrons (its itemised list adds up to $164.1k). The figure is self-reported by the company and not independently verified.
 - **Говорить (RU):** На открытой странице ASRP о финансировании указаны пожертвования патронов: около $165k от 22 названных по имени патронов (сумма по списку — $164,1k). Это данные самой компании, независимо не проверенные.
 - **Replaces:** `patrons.c4-165k@2026-12-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-patrons.payments-not-documented"></a>
 <a id="patrons.payments-not-documented"></a>
@@ -37,7 +37,7 @@ Not for outside use (status: stated): Patron contributions are founder-disclosed
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/FUNDING.md#L97>
 - **Say (EN):** Not for outside use (status: stated): Patron contributions are founder-disclosed; payment records are not in the corpus.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Взносы патронов раскрыты основателем; платёжных документов в корпусе нет.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-patrons.table-sums-164k"></a>
 <a id="patrons.table-sums-164k"></a>
@@ -50,4 +50,4 @@ The public patron table on the ecosystem funding page re-adds to $164.1k over 22
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/FUNDING.md#L95
 - **Say (EN):** The patron figure is the sum of the public list on the company site.
 - **Говорить (RU):** Цифра по патронам - сумма публичного списка.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

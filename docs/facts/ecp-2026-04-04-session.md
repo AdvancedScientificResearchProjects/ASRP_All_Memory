@@ -19,7 +19,7 @@ Not for outside use (status: stated): The label is used inconsistently.
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L41> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/14a742395cf05788f942ffc6d973f85edfda8610/analysis/ecp_validation_report.md#L20> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/ded36517f8a183cbd6ae678f7f79256fb402de7b/ADVANCED_SCIENTIFIC_RESEARCH_PROJECTS/Hyperbolic_Field_BloodPlasma_Study/original_research/data/README.md#L24>
 - **Say (EN):** Not for outside use (status: stated): The label is used inconsistently.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Внутреннее: метка используется непоследовательно.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
 
 <a id="f-ecp-2026-04-04-session.session-2026-04-04"></a>
 <a id="ecp-2026-04-04-session.session-2026-04-04"></a>
@@ -34,4 +34,4 @@ Not for outside use (status: open): The ECP-2026-04-04 label is used inconsisten
 - **Say (EN):** Not for outside use (status: open): The ECP-2026-04-04 label is used inconsistently across sources.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Метка ECP-2026-04-04 используется в источниках непоследовательно.
 - **Replaces:** `ecp-2026-04-04-session.session-2026-04-04@2026-04-04`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —

@@ -19,4 +19,4 @@ Woolf University is listed on the ASRP collaborations page, which describes it a
 - **Say (EN):** The ASRP collaborations page lists Woolf University and says that ASRP has collaborated with it in educational and research initiatives (page read on 25 December 2026). This is ASRP's own statement.
 - **Говорить (RU):** На странице коллабораций ASRP указан Woolf University и сказано, что ASRP взаимодействовала с ним в образовательных и исследовательских инициативах (страница прочитана 25 декабря 2026 года). Это заявление самой ASRP.
 - **Replaces:** `woolf-university.partner-collaborations-page@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

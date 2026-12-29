@@ -20,7 +20,7 @@ Historical references in the essay: an 1867 French book on dreams and how to dir
 - **Say (EN):** The essay names van Eeden (1913), Freud (1900) and an 1867 French book on directing dreams (without naming its author, Hervey de Saint-Denys), and cites two papers only as links, without giving their authors or years: LaBerge et al. 2018 (galantamine) and Konkoly et al. 2021 (dialogue with dreamers).
 - **Говорить (RU):** В эссе названы ван Эден (1913), Фрейд (1900) и французская книга 1867 года об управлении снами (без имени её автора, Эрве де Сен-Дени), а две статьи даны только ссылками, без указания авторов и годов: ЛаБерж и соавт. (2018, галантамин) и Конколи и соавт. (2021, диалог со спящими).
 - **Replaces:** `press-2022-01-25-fund-lucid-dream-research.history-refs@2022-01-25`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2022-01-25-fund-lucid-dream-research.ihna-joint-project"></a>
 <a id="press-2022-01-25-fund-lucid-dream-research.ihna-joint-project"></a>
@@ -38,7 +38,7 @@ Not for outside use (status: stated): A 2022 essay announced a joint lucid-dream
 - **Say (EN):** Not for outside use (status: stated): A 2022 essay announced a joint lucid-dream study with a RAS institute; its completion is not documented in the press archive.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Эссе 2022 года объявляло о совместном исследовании осознанных снов с институтом РАН; его завершение в пресс-архиве не задокументировано.
 - **Replaces:** `press-2022-01-25-fund-lucid-dream-research.ihna-joint-project@2022-01-25`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2022-01-25-fund-lucid-dream-research.nft-investor-wording"></a>
 <a id="press-2022-01-25-fund-lucid-dream-research.nft-investor-wording"></a>
@@ -55,7 +55,7 @@ Not for outside use (status: stated): Risky wording: the 2022 essay told NFT buy
 - **Say (EN):** Not for outside use (status: stated): Risky wording: the 2022 essay told NFT buyers they could expect a significant rise in the token price. Not to be repeated; a reward campaign must not promise financial return.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованная формулировка: эссе 2022 года говорило покупателям NFT, что они могут рассчитывать на значительный рост цены токена. Не повторять; кампания с наградами не обещает финансовой отдачи.
 - **Replaces:** `press-2022-01-25-fund-lucid-dream-research.nft-investor-wording@2022-01-25`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2022-01-25-fund-lucid-dream-research.obe-claim"></a>
 <a id="press-2022-01-25-fund-lucid-dream-research.obe-claim"></a>
@@ -72,7 +72,7 @@ Not for outside use (status: stated): Unreferenced out-of-body verification clai
 - **Say (EN):** Not for outside use (status: stated): Unreferenced out-of-body verification claim in the 2022 essay; do not repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждение о проверенном «выходе из тела» в эссе 2022 года дано без ссылки; не повторять.
 - **Replaces:** `press-2022-01-25-fund-lucid-dream-research.obe-claim@2022-01-25`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2022-01-25-fund-lucid-dream-research.what"></a>
 <a id="press-2022-01-25-fund-lucid-dream-research.what"></a>
@@ -87,4 +87,4 @@ Essay by Denis Banchenko published on digital-report.ru on 2022-01-25 (the archi
 - **Say (EN):** In January 2022 Denis Banchenko published an essay on lucid-dream research funding on digital-report.ru.
 - **Говорить (RU):** В январе 2022 года Денис Банченко опубликовал на digital-report.ru эссе о финансировании исследований осознанных снов.
 - **Replaces:** `press-2022-01-25-fund-lucid-dream-research.what@2026-07-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

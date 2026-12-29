@@ -1,3 +1,31 @@
 entity: channel-19-21-taxonomy
 visibility: public
-facts: []
+facts:
+- id: channel-19-21-taxonomy.tree-of-life-numbers-owner-2026-12-29
+  claim: 'Owner statement of 2026-12-29: the emitter channel numbers 17, 19 and 21 are taken from the channels of the Tree
+    of Life described in ASRP article 002. Figure 1 of the article (p. 16) numbers those channels, 17, 19 and 21 among them;
+    its text (p. 17) gives 18 and 19 as acceleration and 20 and 21 as slowing, in a section marked speculative. This is a
+    naming scheme, not a physical claim.'
+  status: stated
+  provenance:
+    author: Mykhailo Kapustin (CTO of ASRP)
+    publisher: unknown
+    archive: unknown
+  source: owner:2026-12-29
+  also:
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p16
+  - sources/science-documents/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf:p17
+  - https://doi.org/10.66082/asrp-2026-002
+  as_of: '2026-12-29'
+  checked: '2026-12-29'
+  external: caveat
+  say_en: ASRP says the numbers of its emitter channels 17, 19 and 21 come from the numbered channels of the Tree of Life described
+    in its article 002. It is ASRP's own naming scheme, not a physical property of the channels.
+  say_ru: По словам ASRP, номера каналов излучателя 17, 19 и 21 взяты из пронумерованных каналов Древа жизни, описанных в
+    её статье 002. Это собственная схема названий ASRP, а не физическое свойство каналов.
+  supersedes: null
+  origin: owner:2026-12-29
+  note: 'The article (May 2026) is later than the plasma sessions and the yeast work that use these numbers, so it describes
+    the scheme and cannot be its first source; numbered channels appear in the school texts of 2020 (curated link to era-2020-school,
+    owner 2026-11-20). The text found in the article assigns no meaning to channel 17 and does not mention the emitter. Article 003
+    calls the channel names software identifiers. Channel 14 is not covered by the statement.'

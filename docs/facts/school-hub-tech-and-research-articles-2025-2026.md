@@ -17,7 +17,7 @@ Around these facts: [chronology](../../pages/chronology.md) (1 dated event) · c
 - **Say (EN):** According to an article in the document hub of the Arcanum12th school (record dated 16 October 2025), ASRP tested Google ADK in educational scenarios and was building a prototype knowledge-assessment system, and LLM agents were by then already supporting students on the Arcanum12th platform.
 - **Говорить (RU):** По словам автора статьи из хаба документов школы Arcanum12th (запись от 16 октября 2025 года), ASRP испытывала Google ADK в образовательных сценариях и создавала прототип системы оценки знаний, а LLM-агенты к тому времени уже помогали ученикам на платформе Arcanum12th.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.adk-agent-course@2025-10-16`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.docling-asrp-science"></a>
 <a id="school-hub-tech-and-research-articles-2025-2026.docling-asrp-science"></a>
@@ -32,7 +32,7 @@ The Docling article says the tool was explored while "automating academic submis
 - **Say (EN):** A school article says Docling was explored while automating manuscript submissions for ASRP.science.
 - **Говорить (RU):** По статье на сайте школы, Docling изучали при автоматизации подачи рукописей в ASRP.science.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.docling-asrp-science@2026-07-09`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph"></a>
 <a id="school-hub-tech-and-research-articles-2025-2026.docling-scope-and-graph"></a>
@@ -49,7 +49,7 @@ Not for outside use (status: stated): Docling is a general document-conversion t
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/docling-in-working-with-texts-languages-and-knowledge/content.en.md#L55>
 - **Say (EN):** Not for outside use (status: stated): Docling is a general document-conversion toolkit with a tree-shaped document model, not a tool made for linguists.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Docling — общий инструмент конвертации документов с древовидной моделью документа, а не инструмент для лингвистов.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.electronics-lessons"></a>
 <a id="school-hub-tech-and-research-articles-2025-2026.electronics-lessons"></a>
@@ -75,7 +75,7 @@ Five Russian beginner texts on electronics (RS latch, I2C bus, communication pro
 - **Say (EN):** The school has beginner lessons on digital electronics in Russian.
 - **Говорить (RU):** У школы есть уроки для начинающих по цифровой электронике на русском языке.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.electronics-lessons@2025-08-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams"></a>
 <a id="school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams"></a>
@@ -89,7 +89,7 @@ The Jambonz article, by ASRP's CTO, says that ASRP conducts applied research in 
 - **Say (EN):** A 2025 ASRP engineering article on voice AI names dream analysis among ASRP's research fields.
 - **Говорить (RU):** Инженерная статья ASRP о голосовом ИИ (2025 год) называет анализ снов среди направлений исследований ASRP.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.jambonz-mentions-dreams@2025-10-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.kapustin-authored"></a>
 <a id="school-hub-tech-and-research-articles-2025-2026.kapustin-authored"></a>
@@ -112,7 +112,7 @@ Articles on Google ADK integration, LM Studio, agent infrastructure and Jambonz 
 - **Say (EN):** ASRP's CTO publishes practical engineering articles on the school site.
 - **Говорить (RU):** Технический директор ASRP публикует на сайте школы практические инженерные статьи.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.kapustin-authored@2026-07-09`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.lm-studio-27b-speed-row"></a>
 <a id="school-hub-tech-and-research-articles-2025-2026.lm-studio-27b-speed-row"></a>
@@ -128,7 +128,7 @@ Not for outside use (status: stated): The cited NVIDIA figures for Gemma 2 27B o
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-to-run-llms-locally-with-lm-studio-complete-guide-2026/content.en.md#L372
 - **Say (EN):** Not for outside use (status: stated): The cited NVIDIA figures for Gemma 2 27B on an RTX 4090 are 8.2 tokens/s (90% offload) and 39 tokens/s (full offload).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Приводимые NVIDIA цифры для Gemma 2 27B на RTX 4090: 8,2 токена/с (90% на GPU) и 39 токенов/с (полностью на GPU).
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review"></a>
 <a id="school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review"></a>
@@ -146,7 +146,7 @@ Not for outside use (status: stated): The cited NVIDIA figures for Gemma 2 27B o
 - **Say (EN):** A review on the school site proposes, as a future direction, biohybrid interfaces using organoids grown from a person's own cells. It reports no ASRP experiment.
 - **Говорить (RU):** Обзор на сайте школы предлагает как направление на будущее биогибридные интерфейсы на основе органоидов из собственных клеток человека. Экспериментов ASRP в нём нет.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.neurointerfaces-review@2026-07-09`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims"></a>
 <a id="school-hub-tech-and-research-articles-2025-2026.time-as-medicine-claims"></a>
@@ -163,7 +163,7 @@ Not for outside use (status: stated): The "time as medicine" article is a statem
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L21> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L36> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L55> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L57> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/time-as-medicine-prospective-asrp-research-in-biomedicine/content.en.md#L74>
 - **Say (EN):** Not for outside use (status: stated): The "time as medicine" article is a statement of intent without data; its medical promises must not be used in any campaign.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Статья «Время как лекарство» - заявление о намерениях без данных; её медицинские обещания нельзя использовать ни в одной кампании.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-school-hub-tech-and-research-articles-2025-2026.what-it-is"></a>
 <a id="school-hub-tech-and-research-articles-2025-2026.what-it-is"></a>
@@ -190,4 +190,4 @@ A collection neuron for 21 hub items outside the esoteric layer (18 with record 
 - **Say (EN):** The public document hub of the Arcanum12th school also holds engineering lessons and articles on electronics, AI agents and telephony, most of them with record dates of 2025-2026.
 - **Говорить (RU):** В открытом хабе документов школы Arcanum12th есть и инженерные уроки и статьи по электронике, ИИ-агентам и телефонии; у большинства из них даты записей — 2025–2026 годы.
 - **Replaces:** `school-hub-tech-and-research-articles-2025-2026.what-it-is@2026-07-09`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

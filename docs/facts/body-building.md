@@ -16,7 +16,7 @@ Not for outside use (status: documented): The course has a card in the school ca
 - **Also / Также:** <https://arcanum12th.education/en/courses/5d4b7b47-7d8f-49b5-ae99-cac0de3596e2>
 - **Say (EN):** Not for outside use (status: documented): The course has a card in the school catalogue.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У курса есть карточка в каталоге школы.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-body-building.public-catalog-entry-2026-12-21"></a>
 <a id="body-building.public-catalog-entry-2026-12-21"></a>
@@ -31,4 +31,4 @@ ASRP_Courses_Catalog lists the course "Bodybuilding for Women: A Comprehensive A
 - **Say (EN):** As of 21 Dec 2026 the course "Bodybuilding for Women: A Comprehensive Approach" is on sale on the Arcanum12th school website (6 modules, no lessons listed on the page); details and purchase on the school site. Educational content, not medical advice.
 - **Говорить (RU):** На 21.12.2026 курс «Бодибилдинг для женщин: комплексный подход» продаётся на сайте школы Arcanum12th (6 модулей, уроки на странице не перечислены); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация.
 - **Replaces:** `body-building.public-catalog-entry-2026-12-21@2026-12-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

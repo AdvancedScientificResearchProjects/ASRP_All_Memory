@@ -19,4 +19,4 @@ NeuroSputnik (described there as a "laboratory of neuroresearch and prototyping 
 - **Say (EN):** NeuroSputnik is listed as a collaboration partner on the ASRP site.
 - **Говорить (RU):** NeuroSputnik указан на сайте ASRP как партнёр по совместной работе.
 - **Replaces:** `neurosputnik.partner-collaborations-page@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

@@ -20,7 +20,7 @@ Around these facts: research context: [QTDSA oscillator-array concept](../../pag
 - **Say (EN):** Three-Dimensional Time is an external theory by Kletetschka (World Scientific, 2025), not an ASRP result.
 - **Говорить (RU):** Трёхмерное время — внешняя теория Клетечки (World Scientific, 2025), не результат ASRP.
 - **Replaces:** `three-dimensional-time.definition@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-three-dimensional-time.kletetschka-doi"></a>
 <a id="three-dimensional-time.kletetschka-doi"></a>
@@ -33,7 +33,7 @@ Kletetschka, 'Three-Dimensional Time: A Mathematical Framework for Fundamental P
 - **Source:** https://doi.org/10.1142/S2424942425500045
 - **Say (EN):** External reference: Kletetschka 2025, DOI 10.1142/S2424942425500045.
 - **Говорить (RU):** Внешняя работа: Kletetschka 2025, DOI 10.1142/S2424942425500045.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-three-dimensional-time.kletetschka-reception"></a>
 <a id="three-dimensional-time.kletetschka-reception"></a>
@@ -47,7 +47,7 @@ A web search on 2026-11-20 found press releases and popular coverage (university
 - **Say (EN):** A search on 20 November 2026 found no published replication or independent confirmation of the particle-mass claims of the single-author "three-dimensional time" proposal.
 - **Говорить (RU):** Поиск 20.11.2026 не выявил опубликованной репликации или независимого подтверждения расчётов масс частиц в модели «трёхмерного времени» одного автора.
 - **Replaces:** `three-dimensional-time.kletetschka-reception@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-three-dimensional-time.kletetschka-record-2026-11-20"></a>
 <a id="three-dimensional-time.kletetschka-record-2026-11-20"></a>
@@ -60,4 +60,4 @@ Crossref on 2026-11-20: G. Kletetschka, "Three-Dimensional Time: A Mathematical 
 - **Source:** https://doi.org/10.1142/S2424942425500045
 - **Say (EN):** External reference: Kletetschka 2025, Rep. Adv. Phys. Sci. 9:2550004.
 - **Говорить (RU):** Внешняя работа: Kletetschka, 2025, Rep. Adv. Phys. Sci. 9:2550004.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

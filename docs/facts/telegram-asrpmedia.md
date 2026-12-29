@@ -19,4 +19,4 @@ The ASRP.media Telegram channel is open; at the check on 2026-12-24 its last pos
 - **Say (EN):** The ASRP.media Telegram channel is open; at the check on 2026-12-24 its last post was dated 2025-08-10, more than a year earlier.
 - **Говорить (RU):** Telegram-канал ASRP.media открыт; при проверке 2026-12-24 его последняя запись была датирована 2025-08-10, больше года назад.
 - **Replaces:** `telegram-asrpmedia.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23

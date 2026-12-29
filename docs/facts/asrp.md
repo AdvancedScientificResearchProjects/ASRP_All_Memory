@@ -19,7 +19,7 @@ ROR record 03v7hjb52 was created on 2025-12-15 and lists Advanced Scientific Res
 - **Also / Также:** <https://ror.org/03v7hjb52> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/data/registry.jsonld#L16>
 - **Say (EN):** ROR record 03v7hjb52, created on 15 December 2025, lists ASRP in Baikonur, Kazakhstan. This entry does not establish legal identity.
 - **Говорить (RU):** Запись ROR 03v7hjb52 создана 15 декабря 2025 года. В ней для ASRP указан Байконур, Казахстан. Запись не устанавливает тождество юридических лиц.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp.ror-location-review"></a>
 <a id="asrp.ror-location-review"></a>
@@ -34,7 +34,7 @@ ROR lists Baikonur, Kazakhstan. CITATION.cff names the LLC identified in LICENSE
 - **Say (EN):** The Research Organization Registry (ROR) gives Baikonur, Kazakhstan as the location of Advanced Scientific Research Projects. The CITATION.cff file of the ASRP memory repository names Advanced Scientific Research Projects LLC, and its LICENSE file gives that company as the rights holder, in Florida, USA. Whether to request a change to the ROR record is for the owner to decide.
 - **Говорить (RU):** Реестр исследовательских организаций ROR указывает для Advanced Scientific Research Projects место: Байконур, Казахстан. В файле CITATION.cff репозитория памяти ASRP названа компания Advanced Scientific Research Projects LLC, а в файле LICENSE она указана как правообладатель из Флориды, США. Просить ли ROR изменить запись, решает владелец.
 - **Replaces:** `asrp.ror-location-review@2026-12-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp.team-cbe-cofounder"></a>
 <a id="asrp.team-cbe-cofounder"></a>
@@ -52,7 +52,7 @@ The ecosystem team table lists Valeria Ovseannicova as Founder and CBE (Chief Bi
 - **Say (EN):** Valeria Ovseannicova is the Founder of ASRP and its Chief Biomedical Engineer (the project's own team page).
 - **Говорить (RU):** Валерия Овсянникова — основатель ASRP и главный биомедицинский инженер (по странице команды проекта).
 - **Replaces:** `asrp.team-cbe-cofounder@2026-11-17`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp.team-roles-stated"></a>
 <a id="asrp.team-roles-stated"></a>
@@ -69,7 +69,7 @@ Not for outside use (status: stated): The public team page names founders and fi
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L42>
 - **Say (EN):** Not for outside use (status: stated): The public team page names founders and five lead engineers and scientists.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Публичная страница команды называет основателей и пятерых ведущих специалистов.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp.three-cores"></a>
 <a id="asrp.three-cores"></a>
@@ -86,7 +86,7 @@ Memory synthesis, owner-confirmed 2026-11-19 (not a company statement): ASRP wor
 - **Say (EN):** An internal summary, not a company statement, groups the work of ASRP into three idea cores: consciousness and dreams, a hyperbolic-field hypothesis, and dreams as a possible signal about the future; all are research hypotheses.
 - **Говорить (RU):** Внутреннее обобщение, а не заявление компании, сводит работу ASRP к трём основным идеям: сознание и сны, гипотеза гиперболического поля, сны как возможный сигнал о будущем; всё это исследовательские гипотезы.
 - **Replaces:** `asrp.three-cores@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp.whitepaper-seven-coauthors"></a>
 <a id="asrp.whitepaper-seven-coauthors"></a>
@@ -102,4 +102,4 @@ Not for outside use (status: stated): The flagship whitepaper has seven credited
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L21
 - **Say (EN):** Not for outside use (status: stated): The flagship whitepaper has seven credited authors, not only the founders.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): У флагманского whitepaper семь указанных авторов, не только основатели.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

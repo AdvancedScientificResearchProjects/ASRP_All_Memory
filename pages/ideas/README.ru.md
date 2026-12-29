@@ -29,7 +29,7 @@ generated: tools/build_public.py
 | Версия «ответа на Аресибо» · [факты](../../docs/facts/arecibo-response-claim.ru.md)<br>не установлено | 5 | ■ 0 · □ 5 · ┄ 0 · ✕ 0 |
 | [Алгоритм Банченко](../projects/banchenko-dream-research.ru.md) · [факты](../../docs/facts/banchenko-algorithm.ru.md)<br>не установлено | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
 | Концепция «ячейки сновидений» Блохина · [факты](../../docs/facts/blokhin-dreaming-cell.ru.md)<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Классификация каналов 19 и 21<br>не установлено | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Классификация каналов 19 и 21 · [факты](../../docs/facts/channel-19-21-taxonomy.ru.md)<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Метод диагностики и коррекции стресса Гривцовой · [факты](../../docs/facts/grivtsova-method.ru.md)<br>не установлено | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Теория гиперболического поля · [факты](../../docs/facts/hyperbolic-field-theory.ru.md)<br>не установлено | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
 | Гипотеза «мозг как антенна H-поля»<br>действует | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
@@ -68,6 +68,6 @@ generated: tools/build_public.py
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-26**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-29**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

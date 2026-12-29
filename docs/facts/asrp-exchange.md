@@ -28,4 +28,21 @@ ASRP.exchange: the project's own component list, dated 2026-Q2, has the exchange
 - **Say (EN):** In the project's own component list (dated Q2 2026) ASRP.exchange is under active development and its /stock database is planned, technical launch pending; the project's valuation page (as of 24 December 2026) says that no exchange is live.
 - **Говорить (RU):** В собственном списке компонентов проекта (II квартал 2026 года) ASRP.exchange стоит в активной разработке, а её база /stock — в планах, технический запуск впереди; на странице оценки проекта (на 24 декабря 2026 года) сказано, что действующей биржи нет.
 - **Replaces:** `asrp-exchange.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23
+
+<a id="f-asrp-exchange.tarot-category"></a>
+<a id="asrp-exchange.tarot-category"></a>
+
+### `asrp-exchange.tarot-category`
+
+Tarot readings are a category of the planned ASRP.exchange (owner statement of 2026-12-29). The project page on asrp.tech places predictions obtained with Tarot cards in the category "Predictive Content". The exchange is not built.
+
+- **Status:** stated · **source support:** not checked · **as of** 2026-12-29 · checked 2026-12-29 · external: caveat
+- **Author:** Mykhailo Kapustin (CTO of ASRP)
+- **Publisher:** unknown
+- **Archive:** unknown
+- **Source:** owner ruling 2026-12-29
+- **Also / Также:** <https://asrp.tech/en/projects/asrp.exchange>
+- **Say (EN):** In ASRP's concept of the planned ASRP.exchange, Tarot readings are one of the content categories. No exchange is live, and a reading is not a way to know the future.
+- **Говорить (RU):** В концепции планируемой ASRP.exchange расклады Таро — одна из категорий содержания. Действующей биржи нет, а расклад не является способом узнать будущее.
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —

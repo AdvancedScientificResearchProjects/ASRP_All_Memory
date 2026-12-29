@@ -19,4 +19,4 @@ The Telegram channel @ASRPtech has a public web page; as read there on 2026-12-2
 - **Say (EN):** On the public web page of the Telegram channel @ASRPtech, read on 24 December 2026, the last post was dated 26 November 2025, more than a year earlier.
 - **Говорить (RU):** На публичной странице Telegram-канала @ASRPtech, прочитанной 24 декабря 2026 года, последняя запись датирована 26 ноября 2025 года, то есть больше чем за год до проверки.
 - **Replaces:** `telegram-asrptech.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23

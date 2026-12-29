@@ -14,7 +14,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Directions](README.md) › **Hyperbolic field**
 
-> Neuron `hyperbolic-field` · kind `direction` · 4 public facts (1 documented, 1 stated, 2 open, 0 refuted), as of 2026-12-26, in [`brain/facts/hyperbolic-field.yaml`](../../brain/facts/hyperbolic-field.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `hyperbolic-field` · kind `direction` · 4 public facts (1 documented, 1 stated, 2 open, 0 refuted), as of 2026-12-29, in [`brain/facts/hyperbolic-field.yaml`](../../brain/facts/hyperbolic-field.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#hyperbolic-field-research-direction--hyperbolic-field) · [research context](#research-context)
 
@@ -70,7 +70,7 @@ Rule: documented = a document exists that supports the claim as worded.
 
 ## Not documented
 - Direct clotting measurements: clotting parameters are not measured [f:hyperbolic-blood-plasma.current-status](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.current-status); according to the study repository (copy of 2026-12-19), clotting time and the biochemical panel are not done, and it holds no data for them [f:hyperbolic-blood-plasma.s-blp-8](../../docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.s-blp-8).
-- Emitter design, field strength or frequency, and a physical measurement of the field: no public fact; the emitter is given only by observable parameters [f:hyperbolic-saccharomyces.protocol-emitter-observable](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-emitter-observable). The article says the channel names "are software identifiers, not physics" [f:pub-chrono-regulatory.scale-gap-radical-pair](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.scale-gap-radical-pair); what each number sets in the device is not documented.
+- Emitter design, field strength or frequency, and a physical measurement of the field: no public fact; the emitter is given only by observable parameters [f:hyperbolic-saccharomyces.protocol-emitter-observable](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-emitter-observable). The article says the channel names "are software identifiers, not physics" [f:pub-chrono-regulatory.scale-gap-radical-pair](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.scale-gap-radical-pair); what each number sets in the device is not documented. The owner says the numbers 17, 19 and 21 follow the numbered channels of the Tree of Life in article 002: a naming scheme, not a physical claim [f:channel-19-21-taxonomy.tree-of-life-numbers-owner-2026-12-29](../../docs/facts/channel-19-21-taxonomy.md#channel-19-21-taxonomy.tree-of-life-numbers-owner-2026-12-29).
 - What the control dishes experienced (place, distance, device state): not stated [f:hyperbolic-saccharomyces.protocol-exposure-conditions](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.protocol-exposure-conditions).
 - Donor consent and ethics approval: the article says none is on record [f:pub-chrono-regulatory.caveat-no-ethics](../../docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-no-ethics).
 - Plant protocol text and the identity of the crystal in the crystal arm [f:hyperbolic-agricultural.s-agr-4](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-4) [f:hyperbolic-agricultural.s-agr-5](../../docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-5).
