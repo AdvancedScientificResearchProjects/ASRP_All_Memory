@@ -10,6 +10,8 @@ ASRP (Advanced Scientific Research Projects) is a research group. It works on th
 
 **Quick links:** [Group overview](views/briefs/newcomer.md) · [What works today](views/current-state.md) · [Null and negative results](views/briefs/evidence.md#null-results) · [Dream studies](pages/directions/consciousness-dreams.md) · [Inspira-X](pages/projects/inspira-x.md) · [Found an error?](views/briefs/factcheck.md#how-to-report-an-error) · [Contact](#contact)
 
+<a href="views/current-state.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="One path through a branching network leads to three layers of records."></picture></a>
+
 <details><summary>Record counts and evidence status</summary>
 
 **The ASRP memory map is the public record of Advanced Scientific Research Projects (ASRP): 245 entries ("neurons": projects, works, people, ideas), 1274 facts (462 documented, 698 stated, 88 open, 26 refuted), 420 curated links and 219 suggested links.** Every fact names its source document (path:line) and its status, and every story page links each number to the fact it comes from. Counts as of 2026-12-26.
@@ -17,9 +19,17 @@ ASRP (Advanced Scientific Research Projects) is a research group. It works on th
 > **How to read it.** *documented* means a primary document says so (path:line = file and line number in that source), not that the claim is true. *stated* = the source reports the claim. A *fact* is one statement with its source, date and status; a *page* explains a topic and links to its facts.
 > Suggested links are weak links: hints where to look, not evidence. Patents are applications, not grants. asrp.science is ASRP's own imprint; the journal states it is peer-reviewed; no review records are documented.
 
-</details>
+<div align="center">
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP memory map: 245 neurons; 1274 facts (462 documented, 698 stated, 88 open, 26 refuted); 420 links, 219 suggested links; 2026-12-26"></picture>
 
-<a href="views/current-state.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="One path through a branching network leads to three layers of records."></picture></a>
+<details><summary>Figure description</summary>
+
+ASRP memory map. Who ASRP is, what it did and where each fact comes from. 245 neurons, 1274 facts (documented — a document says so (path:line): 462; stated — someone says so: 698; open — not settled: 88; refuted — a document contradicts it: 26); 420 curated links; 219 suggested links. A side view of a brain with the memory's connectome inside. Lobes are directions: at layout time more neurons gave a larger lobe, small lobes have a minimum; neurons without a direction tag (company, people and general) are in the cerebellum. A dot is a neuron: its area grows with its public facts (the smallest share one size), shape and colour show the most frequent status of its facts, a tie goes to the first in this order: cyan disc documented, white ring stated, grey dashed ring open, red diamond refuted; a small grey dot has no public facts. Violet lines are curated links, grey dashed lines are suggested links; several links of one pair are one line. Below, one synapse: a fact and the line of its source: 198 of 990 yeast images are dated, 19-22 April 2026 (hyperbolic-saccharomyces.imaging-2026-04-19) — sources/research-hub/studies/hyperbolic-saccharomyces/README.md:159. Research and development: 33 neurons, 276 facts; Business, IP and UAP: 3 neurons, 69 facts; Education and courses: 31 neurons, 137 facts; Commerce: 10 neurons, 15 facts; Media and channels: 21 neurons, 84 facts; Hyperbolic field: 8 neurons, 22 facts; Consciousness and dreams: 28 neurons, 104 facts; Science and publications: 15 neurons, 62 facts; School, media, journal: 14 neurons, 210 facts; Company, people and general: 82 neurons, 295 facts. As of 2026-12-26.
+
+</details>
+</div>
+
+</details>
 
 <!-- asrp.memory:passport -->
 > **Passport:** `ASRP_All_Memory` · status `active` · visibility `public` · machine-readable: [`docs/data/memory.jsonld`](docs/data/memory.jsonld) · [`docs/data/memory.json`](docs/data/memory.json) · [`llms.txt`](llms.txt)
@@ -82,18 +92,6 @@ ASRP (Advanced Scientific Research Projects) is a research group. It works on th
 - **Curated links** (420): typed synapses from a closed vocabulary in [`brain/links/strong.yaml`](brain/links/strong.yaml).
 - **Suggested links** (219): weak links with a weight and a reason in [`brain/links/weak.yaml`](brain/links/weak.yaml); hints where to look, never evidence.
 - **Story pages** (39): [`pages/`](pages) explain and connect; each number on them cites its fact as `[f:<id>]`. Reference pages: [glossary](pages/glossary.md), [chronology](pages/chronology.md), [definitions](pages/definitions.md), [research context](pages/context/README.md).
-
-**Records by subject**
-
-<div align="center">
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP memory map: 245 neurons; 1274 facts (462 documented, 698 stated, 88 open, 26 refuted); 420 links, 219 suggested links; 2026-12-26"></picture>
-
-<details><summary>Figure description</summary>
-
-ASRP memory map. Who ASRP is, what it did and where each fact comes from. 245 neurons, 1274 facts (documented — a document says so (path:line): 462; stated — someone says so: 698; open — not settled: 88; refuted — a document contradicts it: 26); 420 curated links; 219 suggested links. A side view of a brain with the memory's connectome inside. Lobes are directions: at layout time more neurons gave a larger lobe, small lobes have a minimum; neurons without a direction tag (company, people and general) are in the cerebellum. A dot is a neuron: its area grows with its public facts (the smallest share one size), shape and colour show the most frequent status of its facts, a tie goes to the first in this order: cyan disc documented, white ring stated, grey dashed ring open, red diamond refuted; a small grey dot has no public facts. Violet lines are curated links, grey dashed lines are suggested links; several links of one pair are one line. Below, one synapse: a fact and the line of its source: 198 of 990 yeast images are dated, 19-22 April 2026 (hyperbolic-saccharomyces.imaging-2026-04-19) — sources/research-hub/studies/hyperbolic-saccharomyces/README.md:159. Research and development: 33 neurons, 276 facts; Business, IP and UAP: 3 neurons, 69 facts; Education and courses: 31 neurons, 137 facts; Commerce: 10 neurons, 15 facts; Media and channels: 21 neurons, 84 facts; Hyperbolic field: 8 neurons, 22 facts; Consciousness and dreams: 28 neurons, 104 facts; Science and publications: 15 neurons, 62 facts; School, media, journal: 14 neurons, 210 facts; Company, people and general: 82 neurons, 295 facts. As of 2026-12-26.
-
-</details>
-</div>
 
 ## Find an answer
 

@@ -663,6 +663,8 @@ def readme(D: dict, lang: str) -> str:
               f"гипотеза гиперболического поля, сны как возможный сигнал о будущем. Всё это исследовательские гипотезы.{fref(D['F'].get('asrp.three-cores'), frm)}"
               "\n\n**Быстрые ссылки:** [Обзор работы группы](views/ru/briefs/newcomer.md) · [Что работает сегодня](views/ru/current-state.md) · [Нулевые и отрицательные результаты](views/ru/briefs/evidence.md#null-results) · "
               "[Исследования снов](pages/directions/consciousness-dreams.ru.md) · [Inspira-X](pages/projects/inspira-x.ru.md) · [Нашли ошибку?](views/ru/briefs/factcheck.md#как-сообщить-об-ошибке) · [Контакты](#контакты)"), ""]
+    out += [('<a href="views/current-state.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="One path through a branching network leads to three layers of records."></picture></a>' if lang == "en" else
+         '<a href="views/ru/current-state.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Разветвлённая сеть переходит в три слоя записей. Свет выделяет один путь к источнику."></picture></a>'), ""]
     out += [T("<details><summary>Record counts and evidence status</summary>",
               "<details><summary>Состав памяти и статусы источников</summary>"), ""]
     out.append(T(
@@ -681,9 +683,8 @@ def readme(D: dict, lang: str) -> str:
         "> **Статусы источников.** *задокументировано* значит, что так написано в первичном документе (путь:строка — файл и номер строки в этом источнике), а не что "
         "утверждение верно. *заявлено* — сведения приведены со слов источника. *Факт* — одно утверждение с источником, датой и статусом; *страница* объясняет тему и ссылается на факты.\n"
         f"> Предполагаемые связи — подсказки, где искать, а не доказательства. Патенты — это заявки, а не выданные патенты. asrp.science — собственный импринт ASRP; {JOURNAL_HEAD_RU}."), ""]
+    out += ['<div align="center">', picture(frm, "hero-banner", lang, alt_main(D, lang), D), "</div>", ""]
     out += ["</details>", ""]
-    out += [('<a href="views/current-state.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="One path through a branching network leads to three layers of records."></picture></a>' if lang == "en" else
-         '<a href="views/ru/current-state.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Разветвлённая сеть переходит в три слоя записей. Свет выделяет один путь к источнику."></picture></a>'), ""]
     out.append("<!-- asrp.memory:passport -->")
     out.append(T(
         f"> **Passport:** `{REPO}` · status `active` · visibility `public` · machine-readable: "
@@ -766,8 +767,6 @@ def readme(D: dict, lang: str) -> str:
         f"- **Предполагаемые связи** ({n['weak']}): слабые, с весом и причиной в [`brain/links/weak.yaml`](brain/links/weak.yaml); подсказки, где искать, но не доказательства.\n"
         f"- **Страницы-рассказы** ({n['pages']}): [`pages/`](pages) объясняют и связывают; каждое число на них ссылается на свой факт `[f:<id>]`. "
         f"Справочные страницы: [глоссарий](pages/glossary.ru.md), [хронология](pages/chronology.ru.md), [определения](pages/definitions.ru.md), [научный контекст](pages/context/README.ru.md)."), ""]
-    out += [T("**Records by subject**", "**Распределение записей по направлениям**"), ""]
-    out += ['<div align="center">', picture(frm, "hero-banner", lang, alt_main(D, lang), D), "</div>", ""]
     out += [T("## Find an answer", "## Как найти ответ"), "",
             T("One route: question → page → fact.", "Один маршрут: вопрос → страница → факт."), "", *route_md(lang), ""]
     out += [T('<a href="docs/facts/inspira-x.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="Which claims can I cite? Each Inspira-X record gives terms for external use."></picture></a>',
