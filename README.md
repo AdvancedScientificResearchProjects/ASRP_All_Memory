@@ -10,14 +10,14 @@ ASRP (Advanced Scientific Research Projects) is a research group. It works on th
 
 **Quick links:** [Group overview](views/briefs/newcomer.md) · [What works today](views/current-state.md) · [Null and negative results](views/briefs/evidence.md#null-results) · [Dream studies](pages/directions/consciousness-dreams.md) · [Inspira-X](pages/projects/inspira-x.md) · [Found an error?](views/briefs/factcheck.md#how-to-report-an-error) · [Contact](#contact)
 
-<a href="views/current-state.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="One path through a branching network leads to three layers of records."></picture></a>
-
-<details><summary>Record counts and evidence status</summary>
-
-**The ASRP memory map is the public record of Advanced Scientific Research Projects (ASRP): 245 entries ("neurons": projects, works, people, ideas), 1274 facts (462 documented, 698 stated, 88 open, 26 refuted), 420 curated links and 219 suggested links.** Every fact names its source document (path:line) and its status, and every story page links each number to the fact it comes from. Counts as of 2026-12-26.
-
 > **How to read it.** *documented* means a primary document says so (path:line = file and line number in that source), not that the claim is true. *stated* = the source reports the claim. A *fact* is one statement with its source, date and status; a *page* explains a topic and links to its facts.
 > Suggested links are weak links: hints where to look, not evidence. Patents are applications, not grants. asrp.science is ASRP's own imprint; the journal states it is peer-reviewed; no review records are documented.
+
+<a href="views/current-state.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="One path through a branching network leads to three layers of records."></picture></a>
+
+<details><summary>Record counts and memory map</summary>
+
+**The ASRP memory map is the public record of Advanced Scientific Research Projects (ASRP): 245 entries ("neurons": projects, works, people, ideas), 1274 facts (462 documented, 698 stated, 88 open, 26 refuted), 420 curated links and 219 suggested links.** Every fact names its source document (path:line) and its status, and every story page links each number to the fact it comes from. Counts as of 2026-12-26.
 
 <div align="center">
 <picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP memory map: 245 neurons; 1274 facts (462 documented, 698 stated, 88 open, 26 refuted); 420 links, 219 suggested links; 2026-12-26"></picture>

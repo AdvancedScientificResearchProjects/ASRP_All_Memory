@@ -663,10 +663,17 @@ def readme(D: dict, lang: str) -> str:
               f"гипотеза гиперболического поля, сны как возможный сигнал о будущем. Всё это исследовательские гипотезы.{fref(D['F'].get('asrp.three-cores'), frm)}"
               "\n\n**Быстрые ссылки:** [Обзор работы группы](views/ru/briefs/newcomer.md) · [Что работает сегодня](views/ru/current-state.md) · [Нулевые и отрицательные результаты](views/ru/briefs/evidence.md#null-results) · "
               "[Исследования снов](pages/directions/consciousness-dreams.ru.md) · [Inspira-X](pages/projects/inspira-x.ru.md) · [Нашли ошибку?](views/ru/briefs/factcheck.md#как-сообщить-об-ошибке) · [Контакты](#контакты)"), ""]
+    out += [T(
+        "> **How to read it.** *documented* means a primary document says so (path:line = file and line number in that source), not that the claim is true. "
+        "*stated* = the source reports the claim. A *fact* is one statement with its source, date and status; a *page* explains a topic and links to its facts.\n"
+        f"> Suggested links are weak links: hints where to look, not evidence. Patents are applications, not grants. asrp.science is ASRP's own imprint; {JOURNAL_HEAD_EN}.",
+        "> **Статусы источников.** *задокументировано* значит, что так написано в первичном документе (путь:строка — файл и номер строки в этом источнике), а не что "
+        "утверждение верно. *заявлено* — сведения приведены со слов источника. *Факт* — одно утверждение с источником, датой и статусом; *страница* объясняет тему и ссылается на факты.\n"
+        f"> Предполагаемые связи — подсказки, где искать, а не доказательства. Патенты — это заявки, а не выданные патенты. asrp.science — собственный импринт ASRP; {JOURNAL_HEAD_RU}."), ""]
     out += [('<a href="views/current-state.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="One path through a branching network leads to three layers of records."></picture></a>' if lang == "en" else
          '<a href="views/ru/current-state.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Разветвлённая сеть переходит в три слоя записей. Свет выделяет один путь к источнику."></picture></a>'), ""]
-    out += [T("<details><summary>Record counts and evidence status</summary>",
-              "<details><summary>Состав памяти и статусы источников</summary>"), ""]
+    out += [T("<details><summary>Record counts and memory map</summary>",
+              "<details><summary>Состав и карта памяти</summary>"), ""]
     out.append(T(
         f"**The ASRP memory map is the public record of Advanced Scientific Research Projects (ASRP): {n['neurons']} entries (\"neurons\": projects, works, people, ideas), "
         f"{n['facts']} facts ({n['proven']} documented, {n['stated']} stated, {n['open']} open, {n['refuted']} refuted), "
@@ -676,13 +683,7 @@ def readme(D: dict, lang: str) -> str:
         f"записей {n['neurons']} («нейроны»: проекты, работы, люди, идеи), фактов {n['facts']} (задокументировано {n['proven']}, заявлено {n['stated']}, открыто {n['open']}, "
         f"опровергнуто {n['refuted']}), курируемых связей {n['strong']} и предполагаемых связей {n['weak']}.** У каждого факта есть "
         f"документ-источник (путь:строка) и статус, а каждая страница-рассказ ссылается на факт за каждым числом. Числа на {D['as_of']}."))
-    out += ["", T(
-        "> **How to read it.** *documented* means a primary document says so (path:line = file and line number in that source), not that the claim is true. "
-        "*stated* = the source reports the claim. A *fact* is one statement with its source, date and status; a *page* explains a topic and links to its facts.\n"
-        f"> Suggested links are weak links: hints where to look, not evidence. Patents are applications, not grants. asrp.science is ASRP's own imprint; {JOURNAL_HEAD_EN}.",
-        "> **Статусы источников.** *задокументировано* значит, что так написано в первичном документе (путь:строка — файл и номер строки в этом источнике), а не что "
-        "утверждение верно. *заявлено* — сведения приведены со слов источника. *Факт* — одно утверждение с источником, датой и статусом; *страница* объясняет тему и ссылается на факты.\n"
-        f"> Предполагаемые связи — подсказки, где искать, а не доказательства. Патенты — это заявки, а не выданные патенты. asrp.science — собственный импринт ASRP; {JOURNAL_HEAD_RU}."), ""]
+    out.append("")
     out += ['<div align="center">', picture(frm, "hero-banner", lang, alt_main(D, lang), D), "</div>", ""]
     out += ["</details>", ""]
     out.append("<!-- asrp.memory:passport -->")
