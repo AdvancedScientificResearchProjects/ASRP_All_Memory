@@ -17,7 +17,7 @@
 - **Источник:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Также:** <https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf>
 - **Заменяет:** `pub-banchenko-market.device-comparison-table@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -36,7 +36,7 @@ DOI 10.55186/2413046X_2023_8_8_414.
 - **Источник:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L577> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-market-nft-funding/metadata.yaml#L11> · <https://kpfu.ru//staff_files/F_252725086/Nomer_10_2023_Arhiv.pdf>
 - **Заменяет:** `pub-banchenko-market.doi@2026-11-19`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -54,7 +54,7 @@ Banchenko-Market (funding) DOI is 10.55186/2413046X_2023_8_8_414 (Moscow Economi
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 20 ноября 2026 г. · **проверено:** 21 ноября 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L577>
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 21 ноября 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 21 ноября 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -73,7 +73,7 @@ Not for outside use (status: documented): Never present prescription drugs as pa
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf> · <https://doi.org/10.55186/2413046X_2023_8_8_414> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-market-nft-funding/README.md#L11-L15>
 - **Заменяет:** `pub-banchenko-market.full-text-located@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -93,7 +93,7 @@ The full text of the article (English body, English and Russian abstracts, 48 re
 - **Также:** <https://bmjopen.bmj.com/content/3/5/e002800> · <https://pmc.ncbi.nlm.nih.gov/articles/PMC3664356/>
 - **Состояние источника** https://bmjopen.bmj.com/content/3/5/e002800: Автоматическая проверка не выполнена (последняя проверка 2026-12-24)
 - **Заменяет:** `pub-banchenko-market.grant-time-statistic@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -112,7 +112,7 @@ For the case that researchers need other funding routes the article cites Herber
 - **Источник:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L577> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf>
 - **Заменяет:** `pub-banchenko-market.induction-result-as-restated@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 24 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 24 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -131,7 +131,7 @@ The article restates the 2023 induction pilot as: &#x27;out of 18 participants, 
 - **Источник:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Также:** <https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-mustathmir-ma-hi-tabi-at-al-nashat-wa-kayfiat-istithmar-ra-s-al-mal-li-tahqiq-al-rubh/article.ru.md#L99>
 - **Заменяет:** `pub-banchenko-market.investment-and-military-wording@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -153,7 +153,7 @@ Not for outside use (status: documented): Never quote the article&#x27;s investm
 - **Источник:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Также:** <https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-market-nft-funding/README.md#L24-L27>
 - **Заменяет:** `pub-banchenko-market.nft-partial-funding-claim@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -175,7 +175,7 @@ Not for outside use (status: stated): Not for outside use: an unverified stateme
 - **Источник:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Также:** <https://api.crossref.org/works/10.55186/2413046X_2023_8_8_414>
 - **Заменяет:** `pub-banchenko-market.published-2023-08@2023-08`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -193,7 +193,7 @@ The article &#x27;Banchenko Market&#x27; (on a proposed NFT-based way to fund re
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 20 ноября 2026 г. · **проверено:** 21 ноября 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L577>
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 21 ноября 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 21 ноября 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -212,7 +212,7 @@ Not for outside use (status: documented): The 2023 article names ASRP&#x27;s own
 - **Источник:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Также:** <https://api.crossref.org/works/10.55186/2413046X_2023_8_8_414> · <https://qje.su/> · <https://api.openalex.org/sources/issn:2413-046X>
 - **Заменяет:** `pub-banchenko-market.venue-status-2026-11-20@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -231,7 +231,7 @@ Web check 2026-11-20: the DOI is registered in Crossref by &#x27;Electronic Scie
 - **Источник:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Также:** <https://ecience.ru/en/nauka/publications/article/6a9c158532807fdbab86b939/funding-for-fundamental-science-research-based-on-blockchain-technologies-banchenko-market-lucid-dreams-and-other-trnscendental-states-of-consciousness-market/pdf>
 - **Заменяет:** `pub-banchenko-market.weak-citations-herbs-foods@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -250,7 +250,7 @@ Not for outside use (status: documented): Do not reuse the article&#x27;s statem
 - **Источник:** https://doi.org/10.55186/2413046X_2023_8_8_414
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L577> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/banchenko-market-nft-funding/README.md#L28-L30>
 - **Заменяет:** `pub-banchenko-market.what-it-is@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 24 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 24 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 

@@ -17,7 +17,7 @@ Not for outside use (status: documented): The course has a card in the school ca
 - **Say (EN):** Not for outside use (status: documented): The course has a card in the school catalogue.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У курса есть карточка в каталоге школы.
 - **Replaces:** `breathing-practices.catalogue-card-2026-07-09@2026-07-09`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-breathing-practices.public-catalog-entry-2026-12-21"></a>
 <a id="breathing-practices.public-catalog-entry-2026-12-21"></a>
@@ -45,4 +45,4 @@ ASRP_Courses_Catalog lists the course "Breathing Practices" as on sale on the Ar
 - **Say (EN):** As of 21 Dec 2026 the course “Breathing Practices” is on sale on the Arcanum12th school website (an introductory lesson: 1 module, 1 lesson; programme in development); details and purchase on the school site. Educational content, not medical advice.
 - **Говорить (RU):** На 21.12.2026 курс «Дыхательные практики» продаётся на сайте школы Arcanum12th (вводный урок: 1 модуль, 1 урок; программа в разработке); подробности и покупка — на сайте школы. Образовательный материал, не медицинская рекомендация.
 - **Replaces:** `breathing-practices.public-catalog-entry-2026-12-21@2026-12-21`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

@@ -20,7 +20,7 @@ Not for outside use (status: stated): Risky: the 2024 interview says a share-pri
 - **Say (EN):** Not for outside use (status: stated): Risky: the 2024 interview says a share-price rise and cocoa futures followed ASRP's article, and that the group confirmed its hypothesis that cacao affects lucid-dream induction; no data is given. Never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Риск: в интервью 2024 года сказано, что за статьёй ASRP последовал рост акций и фьючерсов на какао и что группа подтвердила гипотезу о влиянии какао на индукцию осознанных снов; данных не приведено. Не повторять.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.cocoa-shares-claim@2026-11-21`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-06-10-economy-of-dreams.dual-use-and-personal"></a>
 <a id="press-2024-06-10-economy-of-dreams.dual-use-and-personal"></a>
@@ -38,7 +38,7 @@ Not for outside use (status: stated): Dual-use framing contradicts Blokhin's own
 - **Say (EN):** Not for outside use (status: stated): Dual-use framing contradicts Blokhin's own 2023 answer ("More likely no than yes"); it and the "combat parapsychology" framing should stay out of campaigns.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рамка «двойного назначения» противоречит ответу самого Блохина 2023 года («скорее нет, чем да»); её и рамку «боевой парапсихологии» в кампаниях не используем.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.dual-use-and-personal@2024-06-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-06-10-economy-of-dreams.four-countries"></a>
 <a id="press-2024-06-10-economy-of-dreams.four-countries"></a>
@@ -55,7 +55,7 @@ Banchenko says the group tried to publish the market concept "in four countries:
 - **Say (EN):** In a June 2024 interview with AiF Samara, Denis Banchenko said that the group had tried to publish its dream-market concept in four countries and that only a Russian economic publication accepted it.
 - **Говорить (RU):** В интервью «АиФ-Самара» в июне 2024 года Денис Банченко сказал, что группа пыталась опубликовать свою концепцию рынка сновидений в четырёх странах и что приняло её только российское экономическое издание.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.four-countries@2024-06-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-06-10-economy-of-dreams.padova-contact"></a>
 <a id="press-2024-06-10-economy-of-dreams.padova-contact"></a>
@@ -72,7 +72,7 @@ Not for outside use (status: stated): Contact with a University of Padova group 
 - **Say (EN):** Not for outside use (status: stated): Contact with a University of Padova group is stated by one side only; not a partnership.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Контакт с группой Университета Падуи заявлен одной стороной; это не партнёрство.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.padova-contact@2024-06-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-06-10-economy-of-dreams.prophetic-dreambooks"></a>
 <a id="press-2024-06-10-economy-of-dreams.prophetic-dreambooks"></a>
@@ -90,7 +90,7 @@ Not for outside use (status: stated): Prediction-accuracy and drug-free treatmen
 - **Say (EN):** Not for outside use (status: stated): Prediction-accuracy and drug-free treatment forecasts from the 2024 interview are unproven; do not repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Прогнозы о «высокой точности» сонников и лечении без лекарств из интервью 2024 года не доказаны; не повторять.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.prophetic-dreambooks@2024-06-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-06-10-economy-of-dreams.seven-person-sync"></a>
 <a id="press-2024-06-10-economy-of-dreams.seven-person-sync"></a>
@@ -107,7 +107,7 @@ Not for outside use (status: stated): In a 2024 interview Banchenko said AI iden
 - **Say (EN):** Not for outside use (status: stated): In a 2024 interview Banchenko said AI identified common elements in the dreams of a group of seven. This is the interviewee's statement; the press text describes no control group.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В интервью 2024 года Банченко заявил, что ИИ выявил общие элементы в снах группы из семи человек. Это слова собеседника; контрольная группа в тексте прессы не описана.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.seven-person-sync@2024-06-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-06-10-economy-of-dreams.stress-collab"></a>
 <a id="press-2024-06-10-economy-of-dreams.stress-collab"></a>
@@ -124,7 +124,7 @@ Not for outside use (status: stated): Stress-and-dreams result is announced in t
 - **Say (EN):** Not for outside use (status: stated): Stress-and-dreams result is announced in the interview, not shown; cite the published paper instead if needed.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Результат о стрессе и снах в интервью лишь анонсирован; при необходимости ссылаться на опубликованную работу.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.stress-collab@2024-06-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-06-10-economy-of-dreams.tdi-advertising"></a>
 <a id="press-2024-06-10-economy-of-dreams.tdi-advertising"></a>
@@ -142,7 +142,7 @@ The interview cites an essay by sleep scientists from MIT, Harvard and the Unive
 - **Say (EN):** The AiF Samara interview of 10 June 2024 cites an essay by sleep scientists saying that marketers are looking for ways to invade dreams, and an American company's test in which, according to the brand's own representatives, 5 of 18 test subjects dreamed of the advertised product; the interview names neither the company nor a publication of the test.
 - **Говорить (RU):** В интервью «АиФ-Самара» от 10.06.2024 приведены эссе учёных-сомнологов о том, что маркетологи ищут способы вторгаться в сны, и тест американской компании, где, по словам представителей самого бренда, рекламируемый продукт приснился 5 из 18 испытуемых; ни компания, ни публикация о тесте в интервью не названы.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.tdi-advertising@2026-12-24`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-06-10-economy-of-dreams.what"></a>
 <a id="press-2024-06-10-economy-of-dreams.what"></a>
@@ -157,4 +157,4 @@ Interview with Denis Banchenko, "The Economy of Dreams. How do our dreams influe
 - **Say (EN):** AiF Samara published an interview with Denis Banchenko on the "economy of dreams" in June 2024; the page was live in July 2026.
 - **Говорить (RU):** В июне 2024 года «АиФ-Самара» опубликовала интервью с Денисом Банченко об «экономике сновидений»; страница была доступна в июле 2026 года.
 - **Replaces:** `press-2024-06-10-economy-of-dreams.what@2026-07-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

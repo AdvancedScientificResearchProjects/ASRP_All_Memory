@@ -19,7 +19,7 @@
 - **Архив:** не указан
 - **Источник:** решение владельца от 29 декабря 2026 г.
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/reincarnation-interdisciplinary-research/pdf/reincarnation-interdisciplinary-research.ru.pdf> · <https://doi.org/10.66082/asrp-2026-002>
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

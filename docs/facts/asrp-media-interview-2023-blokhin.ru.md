@@ -19,7 +19,7 @@
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L87
 - **Заменяет:** `asrp-media-interview-2023-blokhin.afterimage-experiment@2023-04-26`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -39,7 +39,7 @@ Blokhin proposes a home observation: look at a light source inside a dream, wake
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L43
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -60,7 +60,7 @@ Blokhin says cell-to-cell electromagnetic signalling could exist only in the far
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L15-L19
 - **Заменяет:** `asrp-media-interview-2023-blokhin.not-dual-use@2023-04-26`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -80,7 +80,7 @@ Asked whether lucid dreams can be a dual-use technology, Blokhin answers &quot;M
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L7-L9
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -102,7 +102,7 @@ Blokhin says the annual growth in scientific publications on lucid dreaming exce
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L53-L67
 - **Также:** <https://api.datacite.org/dois/10.11588/ijodr.2021.2.78599>
 - **Заменяет:** `asrp-media-interview-2023-blokhin.raduga-ufo-rem@2023-04-26`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -124,7 +124,7 @@ Blokhin cites Raduga, Shashkov, Zhunusova, &quot;Emulating alien and UFO encount
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L33
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.ru.md#L33>
 - **Заменяет:** `asrp-media-interview-2023-blokhin.reports-not-data@2023-04-26`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -144,7 +144,7 @@ Blokhin says dream reports &quot;cannot be considered scientific data&quot; beca
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L43
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -163,7 +163,7 @@ Not for outside use (status: stated): The Sleep Cube is an outside device descri
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L1-L91
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/metadata.yaml#L11>
 - **Заменяет:** `asrp-media-interview-2023-blokhin.what@2023-04-26`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

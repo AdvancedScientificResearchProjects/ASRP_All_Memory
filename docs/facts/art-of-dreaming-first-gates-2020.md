@@ -15,7 +15,7 @@ Not for outside use (status: documented): One 2020 lecture on the school hub rep
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/content.en.md#L201
 - **Say (EN):** Not for outside use (status: documented): One 2020 lecture on the school hub repeats a child-blood conspiracy story; campaigns must never link to it, and the owner should decide whether it stays published.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Одна лекция 2020 года в хабе школы повторяет конспирологический сюжет о детской крови; кампании не должны на неё ссылаться, а владельцу стоит решить, оставлять ли её опубликованной.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.adrenochrome-lecture"></a>
 <a id="art-of-dreaming-first-gates-2020.adrenochrome-lecture"></a>
@@ -33,7 +33,7 @@ Not for outside use (status: stated): The 2020 lecture on adrenochrome names fou
 - **Say (EN):** Not for outside use (status: stated): The 2020 lecture on adrenochrome names four states: waking, sleep, lucid dreaming and a "magical" one. Its adrenochrome biochemistry is unsupported; do not repeat it.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Лекция 2020 года об адренохроме называет четыре состояния: бодрствование, сон, осознанный сон и «магическое». Её биохимия адренохрома не подтверждена, не повторять.
 - **Replaces:** `art-of-dreaming-first-gates-2020.adrenochrome-lecture@2020-09-25`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.assembly-point-castaneda"></a>
 <a id="art-of-dreaming-first-gates-2020.assembly-point-castaneda"></a>
@@ -57,7 +57,7 @@ Not for outside use (status: documented): Two lectures of the dreaming course qu
 - **Say (EN):** Not for outside use (status: documented): Two lectures of the dreaming course quote Castaneda's books and refer to him when they introduce the assembly point and the cocoon.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Две лекции курса по сновидениям цитируют книги Кастанеды и ссылаются на него, когда вводят «точку сборки» и «кокон».
 - **Replaces:** `art-of-dreaming-first-gates-2020.assembly-point-castaneda@2020-11-07`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.assembly-point-degrees"></a>
 <a id="art-of-dreaming-first-gates-2020.assembly-point-degrees"></a>
@@ -83,7 +83,7 @@ The lecture "Assembly Point" (course "The Art of Dreaming", "First Gates", hub d
 - **Say (EN):** The 2020 Arcanum12th school lecture "Assembly Point" treats everyday changes of viewpoint and altered states as degrees of one "shift" of the assembly point.
 - **Говорить (RU):** Лекция школы Arcanum12th «Точка сборки» (2020) рассматривает повседневную смену точки зрения и изменённые состояния как степени одного «смещения» точки сборки.
 - **Replaces:** `art-of-dreaming-first-gates-2020.assembly-point-degrees@2020-11-07`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.assembly-point-fragmentarity"></a>
 <a id="art-of-dreaming-first-gates-2020.assembly-point-fragmentarity"></a>
@@ -98,7 +98,7 @@ The lecture names "fragmentarity": after a strong shift the previous world and p
 - **Say (EN):** A 2020 lecture says that after a strong "assembly point" shift even memories of the previous world may be gone if memory is not trained enough.
 - **Говорить (RU):** По лекции 2020 года, после сильного сдвига «точки сборки» от прежнего мира может не остаться даже воспоминаний, если память недостаточно тренирована.
 - **Replaces:** `art-of-dreaming-first-gates-2020.assembly-point-fragmentarity@2020-11-07`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.assembly-point-physics-analogy"></a>
 <a id="art-of-dreaming-first-gates-2020.assembly-point-physics-analogy"></a>
@@ -123,7 +123,7 @@ About half of the lecture is a Wikipedia-linked tour of the camera obscura in hi
 - **Say (EN):** The lecture "Assembly point" from the course "The Art of Dreaming" compares its "assembly point" with the hole of a camera obscura and with a gravitating mass, and retells the physics of extra dimensions alongside; these are analogies, not a derivation.
 - **Говорить (RU):** Лекция «Точка сборки» из курса «Искусство сновидения» сравнивает «точку сборки» с отверстием камеры-обскуры и с гравитационной массой и попутно пересказывает физику дополнительных измерений; это аналогии, а не вывод.
 - **Replaces:** `art-of-dreaming-first-gates-2020.assembly-point-physics-analogy@2020-11-07`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.assembly-point-substances"></a>
 <a id="art-of-dreaming-first-gates-2020.assembly-point-substances"></a>
@@ -141,7 +141,7 @@ Not for outside use (status: stated): The lecture links psychoactive substances 
 - **Say (EN):** Not for outside use (status: stated): The lecture links psychoactive substances to shifts of the “assembly point”. These are the lecture's unreferenced claims, not medical advice. Do not use these passages in campaigns.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В лекции психоактивные вещества связываются со смещением «точки сборки». Это утверждения лекции без ссылок на источники, а не медицинская рекомендация. Эти фрагменты нельзя использовать в кампаниях.
 - **Replaces:** `art-of-dreaming-first-gates-2020.assembly-point-substances@2020-11-07`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.assembly-point-thesis"></a>
 <a id="art-of-dreaming-first-gates-2020.assembly-point-thesis"></a>
@@ -156,7 +156,7 @@ The lecture "Assembly point" explains the term through the camera obscura: perce
 - **Say (EN):** The school's lecture "Assembly point" compares the "assembly point" to the hole of a camera obscura: by its account, a person sees only the part of reality that the position of this point lets through.
 - **Говорить (RU):** Лекция школы «Точка сборки» сравнивает «точку сборки» с отверстием камеры-обскуры: согласно лекции, человек видит лишь ту часть реальности, которую пропускает положение этой точки.
 - **Replaces:** `art-of-dreaming-first-gates-2020.assembly-point-thesis@2020-11-07`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.cocoon-channels"></a>
 <a id="art-of-dreaming-first-gates-2020.cocoon-channels"></a>
@@ -170,7 +170,7 @@ Not for outside use (status: documented): In the school's teaching each of 22 nu
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L45>
 - **Say (EN):** Not for outside use (status: documented): In the school's teaching each of 22 numbered channels corresponds to one Major Arcanum.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В учении школы каждый из 22 нумерованных каналов соответствует одному Старшему аркану.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.cocoon-seven-bodies"></a>
 <a id="art-of-dreaming-first-gates-2020.cocoon-seven-bodies"></a>
@@ -185,7 +185,7 @@ The cocoon lecture says a person is "seven subtle-multidimensional bodies" (six 
 - **Say (EN):** The lecture "What is Cocoon" from the course "The Art of Dreaming" describes a person as seven "subtle-multidimensional bodies", one of them the physical body, and refers to the author's tarot course on Udemy for the same model.
 - **Говорить (RU):** Лекция «Что такое Кокон» из курса «Искусство сновидения» описывает человека как семь «тонких-многомерных тел», одно из которых физическое, и ссылается на ту же модель в курсе автора по таро на Udemy.
 - **Replaces:** `art-of-dreaming-first-gates-2020.cocoon-seven-bodies@2021-03-15`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.cocoon-thesis"></a>
 <a id="art-of-dreaming-first-gates-2020.cocoon-thesis"></a>
@@ -203,7 +203,7 @@ The lecture "What is Cocoon" says every object has an egg-shaped energy structur
 - **Say (EN):** The lecture "What is Cocoon" (text of 2021-03-15, from the school's dreaming course) teaches that the world consists of unevenly distributed information and that a living being differs from an inanimate object by a mobile "cocoon" with an "assembly point".
 - **Говорить (RU):** Лекция «Что такое Кокон» (текст от 15.03.2021, из курса школы по сновидениям) учит, что мир состоит из неравномерно распределённой информации, а живое отличается от неживого подвижным «коконом» с «точкой сборки».
 - **Replaces:** `art-of-dreaming-first-gates-2020.cocoon-thesis@2021-03-15`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.consciousness-ans-lecture"></a>
 <a id="art-of-dreaming-first-gates-2020.consciousness-ans-lecture"></a>
@@ -220,7 +220,7 @@ The lecture "Consciousness, access to the subconscious and direct control of the
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md#L9> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md#L23> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/consciousness-access-to-the-subconscious-and-direct-control-of-the-body-autonomous-nervous-system-course-fragm/content.en.md#L69>
 - **Say (EN):** The lecture cites a paper by Kox and colleagues on the sympathetic nervous system and the innate immune response in humans.
 - **Говорить (RU):** В лекции дана ссылка на статью Кокса и соавторов о симпатической нервной системе и врождённом иммунном ответе у человека.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.course-shape"></a>
 <a id="art-of-dreaming-first-gates-2020.course-shape"></a>
@@ -244,7 +244,7 @@ The course "The Art of Dreaming - The First Gates" is described in its lecture f
 - **Say (EN):** Fragments of the 2020 dreaming course describe six weeks of weekend classes with lectures and practice; the school's article of 9 October 2020 counts six cycles, one per weekend.
 - **Говорить (RU):** Фрагменты курса по сновидениям 2020 года описывают шесть недель занятий по выходным, с лекциями и практикой; статья школы от 9 октября 2020 года насчитывает шесть циклов, по одному на выходные.
 - **Replaces:** `art-of-dreaming-first-gates-2020.course-shape@2020-11-14`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.dreams-lecture-network-claim"></a>
 <a id="art-of-dreaming-first-gates-2020.dreams-lecture-network-claim"></a>
@@ -262,7 +262,7 @@ The lecture "What are dreams" opens with the author's claim that during REM slee
 - **Say (EN):** In a 2020 lecture the author claims that sleepers in REM sleep join one network; the lecture offers no measurement of it in humans.
 - **Говорить (RU):** В лекции 2020 года автор утверждает, что люди в фазе REM объединяются в единую сеть; измерений такой сети у людей в лекции нет.
 - **Replaces:** `art-of-dreaming-first-gates-2020.dreams-lecture-network-claim@2020-11-14`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits"></a>
 <a id="art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits"></a>
@@ -280,7 +280,7 @@ Not for outside use (status: stated): The 2020 lecture leans on Soviet animal ex
 - **Say (EN):** Not for outside use (status: stated): The 2020 lecture leans on Soviet animal experiments as it retells them; the original publications were not opened. They are history of the idea, not evidence ASRP can vouch for.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Лекция 2020 года опирается на советские опыты на животных в собственном пересказе; исходные публикации не открывались. Это история идеи, а не доказательство, за которое ASRP может поручиться.
 - **Replaces:** `art-of-dreaming-first-gates-2020.dreams-lecture-perov-rabbits@2020-11-14`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.dreams-lecture-sources"></a>
 <a id="art-of-dreaming-first-gates-2020.dreams-lecture-sources"></a>
@@ -304,7 +304,7 @@ Not for outside use (status: documented): The lecture draws on popular and parap
 - **Say (EN):** Not for outside use (status: documented): The lecture draws on popular and parapsychology books, a 1981 book on ultra-weak emissions in intercellular interactions and a 2011 TV programme.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Лекция опирается на популярные и парапсихологические книги, книгу 1981 года о сверхслабых излучениях в межклеточных взаимодействиях и телепередачу 2011 года.
 - **Replaces:** `art-of-dreaming-first-gates-2020.dreams-lecture-sources@2020-11-14`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.eleven-dimensions-dmt"></a>
 <a id="art-of-dreaming-first-gates-2020.eleven-dimensions-dmt"></a>
@@ -321,7 +321,7 @@ Not for outside use (status: stated): DMT passages of the 2020 lecture are not u
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L468> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L524> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.en.md#L538>
 - **Say (EN):** Not for outside use (status: stated): DMT passages of the 2020 lecture are not usable outside.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Фрагменты лекции 2020 года о ДМТ наружу не выносятся.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims"></a>
 <a id="art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims"></a>
@@ -343,7 +343,7 @@ Not for outside use (status: documented): ASRP materials state this; it is not s
 
 - **Say (EN):** Not for outside use (status: documented): ASRP materials state this; it is not supported by clinical evidence and is not medical advice. The pineal "cleansing" section of the 2020 lecture is medical misinformation by today's standard and is excluded from all campaigns.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Так утверждают материалы ASRP; клинических доказательств нет, это не медицинская рекомендация. Раздел лекции 2020 года об «очищении» эпифиза по нынешним меркам является медицинской дезинформацией и исключён из всех кампаний.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology"></a>
 <a id="art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology"></a>
@@ -361,7 +361,7 @@ The lecture gives a long textbook-style account of the pineal gland: size not ab
 - **Say (EN):** A 2020 school lecture on the pineal gland says a brief light pulse is enough to interrupt melatonin production.
 - **Говорить (RU):** Лекция школы 2020 года о шишковидной железе утверждает, что короткой вспышки света достаточно, чтобы прервать выработку мелатонина.
 - **Replaces:** `art-of-dreaming-first-gates-2020.eleven-dimensions-melatonin-physiology@2020-09-28`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.eleven-dimensions-thesis"></a>
 <a id="art-of-dreaming-first-gates-2020.eleven-dimensions-thesis"></a>
@@ -388,7 +388,7 @@ The lecture "Eleven or all twelve dimensions of your consciousness" (hub date 20
 - **Say (EN):** The 2020 Arcanum12th school lecture "Eleven or all twelve dimensions of your consciousness" starts from a brain-network paper and reports an assumption that links dreams to the pineal gland; the paper it cites is about connectivity, not about extra dimensions of space.
 - **Говорить (RU):** Лекция школы Arcanum12th 2020 года «Одиннадцать или всё двенадцать измерений Вашего сознания» начинает с работы о сетях нейронов мозга и пересказывает предположение, связывающее сны с эпифизом; цитируемая работа — о связности, а не о дополнительных измерениях пространства.
 - **Replaces:** `art-of-dreaming-first-gates-2020.eleven-dimensions-thesis@2020-09-28`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-art-of-dreaming-first-gates-2020.fragments-on-hub"></a>
 <a id="art-of-dreaming-first-gates-2020.fragments-on-hub"></a>
@@ -411,4 +411,4 @@ Six lessons on the school hub carry the course id aac1c47f-...: "What are dreams
 - **Say (EN):** Six lecture fragments of the 2020 dreaming course are published on the school site.
 - **Говорить (RU):** На сайте школы опубликованы шесть фрагментов лекций курса по сновидениям 2020 года.
 - **Replaces:** `art-of-dreaming-first-gates-2020.fragments-on-hub@2021-03-15`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

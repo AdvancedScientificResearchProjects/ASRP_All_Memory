@@ -17,7 +17,7 @@ For the Hyperbolic Field Plants Study only a plan is documented: an OSF pre-regi
 - **Say (EN):** For ASRP's Hyperbolic Field Plants Study, the Research Hub and the ecosystem map show only a plan as of 24 December 2026: an OSF pre-registration was planned for 22 April 2026, and the Research Hub does not record whether it was made.
 - **Говорить (RU):** По исследованию растений ASRP (Hyperbolic Field Plants Study) в Research Hub и на карте экосистемы на 24 декабря 2026 г. есть только план: предрегистрация на OSF намечалась на 22 апреля 2026 г., и Research Hub не записывает, состоялась ли она.
 - **Replaces:** `hyperbolic-plants.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23
 
 <a id="f-hyperbolic-plants.osf-prereg-jgt3h"></a>
 <a id="hyperbolic-plants.osf-prereg-jgt3h"></a>
@@ -33,7 +33,7 @@ Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is a
 - **Say (EN):** Original claim refuted. Correction — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) is an OSF project, not a registration, and is titled as the yeast fermentation study. As of 25 December 2026 it had 0 registrations attached, and no registration identifier for the plants study is documented: none for plants appears in the public OSF lists of its six listed contributors, and ASRP's ecosystem map mentions one for plants only as planned for 22 April 2026.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — osf.io/Jgt3h (10.17605/OSF.IO/JGT3H) — проект OSF, а не регистрация, и назван как исследование брожения дрожжей. Идентификатор регистрации для исследования растений не задокументирован: на 25 декабря 2026 года к проекту не приложено ни одной, в открытых списках OSF шести указанных в нём участников исследование растений не названо, а карта экосистемы ASRP упоминает её для растений только как запланированную на 22 апреля 2026 года.
 - **Replaces:** `hyperbolic-plants.osf-prereg-jgt3h@2026-04-22`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-plants.pilot-data-lives-in-agricultural"></a>
 <a id="hyperbolic-plants.pilot-data-lives-in-agricultural"></a>
@@ -51,4 +51,4 @@ The plant photographs and microscopy found in the memory on 2026-11-20 (tray pho
 - **Say (EN):** The ASRP plant photographs and microscopy found as of 20 November 2026 (tray photos, a radish frame, germination experiment 29, broccoli microscopy) are in the repository of the Hyperbolic Field Agricultural Study. The kale and radish harvest biomass is reported separately, in a published ASRP article. Whether that study and the "Hyperbolic Field Plants Study" are the same remains open.
 - **Говорить (RU):** Фотографии и микроскопия растений ASRP, найденные на 20 ноября 2026 года (фото лотков, кадр с редисом, эксперимент 29 по проращиванию, микроскопия брокколи), лежат в репозитории аграрного исследования Hyperbolic Field Agricultural Study. Биомасса урожая кейла и редиса приведена отдельно, в опубликованной статье ASRP. Одно ли это исследование с «Hyperbolic Field Plants Study», не установлено.
 - **Replaces:** `hyperbolic-plants.pilot-data-lives-in-agricultural@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

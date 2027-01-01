@@ -19,7 +19,7 @@ The channel inventory lists Instagram @asrp.media as active (login-gated preview
 - **Say (EN):** ASRP has an Instagram account meant for cross-posting; whether it is active is not established.
 - **Говорить (RU):** У ASRP есть аккаунт в Instagram для кросс-постинга; активен ли он, не установлено.
 - **Replaces:** `instagram-asrp-media.crosspost@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-instagram-asrp-media.current-status"></a>
 <a id="instagram-asrp-media.current-status"></a>
@@ -35,4 +35,4 @@ Current activity not established: the channel inventory lists the account as act
 - **Say (EN):** Whether the Instagram account @asrp.media is currently active is not established: the ASRP channel inventory lists it as active, and the public page showed a counter of 22 posts on 25 December 2026, but no post dates.
 - **Говорить (RU):** Активен ли сейчас аккаунт @asrp.media в Instagram, не установлено: в перечне каналов ASRP стоит пометка Active, а публичная страница на 25 декабря 2026 года показывала счётчик в 22 публикации, но не их даты.
 - **Replaces:** `instagram-asrp-media.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23

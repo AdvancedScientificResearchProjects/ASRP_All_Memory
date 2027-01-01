@@ -17,7 +17,7 @@ The current state of the Udemy profile of Denis Banchenko is not established: on
 - **Say (EN):** The current state of the Udemy profile of Denis Banchenko is not established: on 2026-12-24 the page refused an automated request (403). When last read, on 2026-11-19, it listed two courses.
 - **Говорить (RU):** Текущее состояние профиля Дениса Банченко на Udemy не установлено: 2026-12-24 страница отклонила автоматический запрос (403). При последнем прочтении, 2026-11-19, в нём было два курса.
 - **Replaces:** `udemy-denis-banchenko.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23
 
 <a id="f-udemy-denis-banchenko.profile"></a>
 <a id="udemy-denis-banchenko.profile"></a>
@@ -36,4 +36,4 @@ Udemy udemy.com/user/denis-banchenko: 180 students, 2 courses, rating 4.7 (35 re
 - **Say (EN):** Banchenko's Udemy profile was recorded as listing two courses on 19 November 2026; archived copies of August and December 2025 list one.
 - **Говорить (RU):** По записи от 19 ноября 2026 г., в профиле Банченко на Udemy было два курса; в архивных копиях за август и декабрь 2025 г. указан один.
 - **Replaces:** `udemy-denis-banchenko.profile@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

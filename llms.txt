@@ -132,7 +132,7 @@ Paths are relative to this file; keep the branch, tag or commit you fetched it f
 - Works with DOI prefix 10.66082 appear in asrp.science, ASRP's own imprint; the journal is self-published; no peer review is documented.
 - No claim here is clinically validated; nothing is medical advice.
 - License: CC BY 4.0 for texts and data, MIT for code in tools/ and the viewer; see LICENSE, LICENSE-CODE, NOTICE.
-- Last updated: 2026-12-29.
+- Last updated: 2027-01-01.
 
 ## Fact dates
 

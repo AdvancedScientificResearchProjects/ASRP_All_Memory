@@ -17,7 +17,7 @@
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/metadata.yaml#L11
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/metadata.yaml#L11>
 - **Заменяет:** `era-2023-dream-publications.media-chronology@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -34,7 +34,7 @@ Of 29 media articles with a publication_date, 20 are dated 2023 (lucid-dreaming 
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 20 ноября 2026 г. · **проверено:** 20 ноября 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/metadata.yaml#L11
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

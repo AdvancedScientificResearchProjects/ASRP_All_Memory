@@ -19,7 +19,7 @@
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L286
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L284>
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -38,7 +38,7 @@ The ecosystem map lists the bot among services that are live, and its Telegram p
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/dream-dictionary-of-the-21st-century-artificial-intelligence-and-dream-interpretation-how-ai-reveals-the-meaning-of-drea/content.en.md#L27
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/the-banchenko-algorithm-a-method-for-stimulating-lucid-dreaming-that-has-a-positive-impact-on-health/content.en.md#L8>
 - **Заменяет:** `arcanum12th-bot.media-chain@2023`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -58,7 +58,7 @@ Media chain research to article to bot: the Banchenko-algorithm article refers r
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md#L69
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

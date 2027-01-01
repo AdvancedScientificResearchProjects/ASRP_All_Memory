@@ -19,7 +19,7 @@
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MEDIA_AND_CHANNELS.md#L185
 - **Заменяет:** `instagram-asrp-media.crosspost@2026-11-19`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -39,7 +39,7 @@ The channel inventory lists Instagram @asrp.media as active (login-gated preview
 - **Также:** <https://www.instagram.com/asrp.media/>
 - **Состояние источника** https://www.instagram.com/asrp.media/: Автоматическая проверка не выполнена
 - **Заменяет:** `instagram-asrp-media.current-status@2026-12-24`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 

@@ -19,7 +19,7 @@ The ecosystem map draws the path from GMS to the planned Banchenko-Market as eig
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L172> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L200>
 - **Say (EN):** The ecosystem map draws the path from GMS to the planned Banchenko-Market as eight steps (state of the second quarter of 2026) and says that only the entry, a user in the Arcanum12th bot, runs today. Collecting dreams through the bot is stated by the project; the later steps are marked as concept, in development, planned or target. The same document elsewhere says that all five GMS components are live or in active development, which was not re-checked.
 - **Говорить (RU):** Карта экосистемы рисует путь от GMS к планируемому Banchenko-Market как восемь шагов (на второй квартал 2026 года) и пишет, что сегодня работает только вход — пользователь в боте Arcanum12th. Сбор снов через бота заявлен проектом; дальнейшие шаги помечены как концепция, разработка, план или цель. В другом месте тот же документ говорит, что все пять компонентов GMS работают или активно разрабатываются; это не перепроверяли.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-gms.current-status"></a>
 <a id="gms.current-status"></a>
@@ -33,7 +33,7 @@ The Research Hub lists GMS as proposed and conceptual, not deployed, with no res
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/gms.md#L26> · <https://asrp.tech/en/researches>
 - **Say (EN):** The Research Hub lists GMS as proposed and conceptual, not deployed, with no results claimed; the site labels it Development.
 - **Говорить (RU):** Research Hub описывает GMS как предложенную концепцию, не развёрнутую и без заявленных результатов; сайт ставит метку Development.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-22
 
 <a id="f-gms.definition"></a>
 <a id="gms.definition"></a>
@@ -51,7 +51,7 @@ GMS - Global Mental System: synchronisation of cognitive processes (the focus gi
 - **Say (EN):** GMS (Global Mental System) is an ASRP project; ASRP's public ecosystem map gives its focus as cognitive process synchronisation.
 - **Говорить (RU):** GMS (Global Mental System) — проект ASRP; публичная карта экосистемы ASRP называет его фокусом синхронизацию когнитивных процессов.
 - **Replaces:** `gms.definition@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-gms.k-3-whitepaper-mechanism"></a>
 <a id="gms.k-3-whitepaper-mechanism"></a>
@@ -69,7 +69,7 @@ Not for outside use (status: stated): The GMS/GFS white paper proposes assigning
 - **Say (EN):** Not for outside use (status: stated): The GMS/GFS white paper proposes assigning a Mental Object an identifier and letting the user store it or offer a rights transfer or licence through a token. Its diagrams describe tracking rights in the creator’s account and fulfilling buyer requests through ASRP.exchange. The diagrams outline a proposed workflow and leave pricing and the legal effect of the tokens unspecified.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Белая книга (white paper) GMS/GFS предлагает присваивать ментальному объекту (Mental Object) идентификатор и давать пользователю возможность сохранить его либо предложить передачу прав или выдачу лицензии через токен. Схемы описывают учёт прав в аккаунте создателя и обработку запросов покупателей через ASRP.exchange. Схемы показывают предлагаемый порядок работы и не определяют ценообразование или юридическую силу токенов.
 - **Replaces:** `gms.k-3-whitepaper-mechanism@2026-12-07`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-gms.paper-2025-network-with-subprojects"></a>
 <a id="gms.paper-2025-network-with-subprojects"></a>
@@ -83,7 +83,7 @@ The GMS/GFS paper of January 2025 (p. 13) calls the Global Mental System a "glob
 - **Also / Также:** <https://doi.org/10.33140/JIBF.03.01.03>
 - **Say (EN):** ASRP's January 2025 paper describes the Global Mental System (GMS) as a global network of participants and names the Global Forecasting System (GFS) among its subprojects. It is a description of a concept, not of a running system.
 - **Говорить (RU):** В статье ASRP от января 2025 года Global Mental System (GMS) описана как глобальная сеть участников, а Global Forecasting System (GFS) названа одним из её подпроектов. Это описание концепции, а не работающей системы.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-gms.umbrella-over-gfs-owner-2026-12-29"></a>
 <a id="gms.umbrella-over-gfs-owner-2026-12-29"></a>
@@ -100,4 +100,4 @@ Owner ruling of 2026-12-29 on two opposite readings in this memory: GMS is the u
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L128>
 - **Say (EN):** By ASRP's own definition, the Global Mental System (GMS) is the umbrella concept and the Global Forecasting System (GFS) is one of its subprojects. Neither is deployed.
 - **Говорить (RU):** По определению самой ASRP, Global Mental System (GMS) — общая концепция, а Global Forecasting System (GFS) — один из её подпроектов. Ни одна из систем не развёрнута.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

@@ -16,7 +16,7 @@ Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks,
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L490>
 - **Say (EN):** The Inspira-X article (self-published by ASRP, DOI 10.66082/asrp-2026-001) reports a four-week before-and-after pilot with 77 participants. It describes neither a comparison group nor a statistical test.
 - **Говорить (RU):** В статье об Inspira-X (опубликована ASRP самостоятельно, DOI 10.66082/asrp-2026-001) приведены результаты до и после четырёхнедельного пилотного исследования с 77 участниками. Группа сравнения и статистический тест не описаны.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-inspira-x-validation.c18-percent"></a>
 <a id="pub-inspira-x-validation.c18-percent"></a>
@@ -39,7 +39,7 @@ Article 10.66082/asrp-2026-001: pilot observational before/after, N=77, 4 weeks,
 - **Say (EN):** In the Inspira-X article, 5 of 12 percentages checked in its tables do not recompute from the value before: four of them match another base (the midpoint of before and after), one fits neither, and the article does not name the base it uses.
 - **Говорить (RU):** В статье об Inspira-X 5 из 12 проверенных процентов в таблицах не сходятся при пересчёте от значения «до»: четыре из них соответствуют другой базе (середине между «до» и «после»), один не подходит ни к той, ни к другой, а сама статья базу расчёта не называет.
 - **Replaces:** `pub-inspira-x-validation.c18-percent@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-inspira-x-validation.c18-validated"></a>
 <a id="pub-inspira-x-validation.c18-validated"></a>
@@ -54,7 +54,7 @@ Original claim refuted. Correction — The ASRP Science article on Inspira-X des
 - **Say (EN):** Original claim refuted. Correction — The ASRP Science article on Inspira-X describes a before-and-after pilot; no comparison group is described. It does not establish regulatory validation of the device.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В статье ASRP Science об Inspira-X описан пилот до и после; группа сравнения не описана. Публикация не устанавливает регуляторную валидацию устройства.
 - **Replaces:** `pub-inspira-x-validation.c18-validated@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-inspira-x-validation.doi"></a>
 <a id="pub-inspira-x-validation.doi"></a>
@@ -72,7 +72,7 @@ Original claim refuted. Correction — The ASRP Science article on Inspira-X des
 - **Say (EN):** The article “Clinical Validation of the Inspira-X System” is self-published by ASRP (DOI 10.66082/asrp-2026-001); despite its title, it is not an independent clinical validation.
 - **Говорить (RU):** Статья «Clinical Validation of the Inspira-X System» опубликована ASRP самостоятельно (DOI 10.66082/asrp-2026-001); несмотря на название, это не независимая клиническая валидация.
 - **Replaces:** `pub-inspira-x-validation.doi@2026-04-11`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-inspira-x-validation.journal-record-2026-04-11"></a>
 <a id="pub-inspira-x-validation.journal-record-2026-04-11"></a>
@@ -89,7 +89,7 @@ The header of article 001 (Inspira-X) is dated 13 September 2025, while its DOI 
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L5>
 - **Say (EN):** The Inspira-X article is dated 13 September 2025 in its header; its DOI carries the year 2026.
 - **Говорить (RU):** Статья по Inspira-X датирована 13 сентября 2025 г. в шапке; её DOI несёт год 2026.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-inspira-x-validation.no-device-signal-in-article"></a>
 <a id="pub-inspira-x-validation.no-device-signal-in-article"></a>
@@ -104,7 +104,7 @@ The article reports no output identified as coming from the Inspira-X device its
 - **Say (EN):** The pilot article on Inspira-X reports no output identified as coming from the device itself and does not say which devices its physiological readings were measured with.
 - **Говорить (RU):** В статье о пилотном исследовании Inspira-X нет данных, обозначенных как полученные с самого устройства, и не указано, какими приборами измерены физиологические показатели.
 - **Replaces:** `pub-inspira-x-validation.no-device-signal-in-article@2025-09-13`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-inspira-x-validation.percent-columns-two-formulas"></a>
 <a id="pub-inspira-x-validation.percent-columns-two-formulas"></a>
@@ -118,7 +118,7 @@ Not for outside use (status: documented): The article computes its percent chang
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L490> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L63> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L97> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L98> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L101>
 - **Say (EN):** Not for outside use (status: documented): The article computes its percent changes two different ways in two tables.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье проценты изменений в двух таблицах посчитаны двумя разными способами.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-inspira-x-validation.rg-id"></a>
 <a id="pub-inspira-x-validation.rg-id"></a>
@@ -137,7 +137,7 @@ ASRP's public publication list gives ResearchGate publication id 404163473 for t
 - **Say (EN):** ASRP's publication list gives ResearchGate id 404163473 for its self-published article “Clinical Validation of the Inspira-X System”; the ResearchGate page itself could not be opened for checking (HTTP 403 on 2026-12-25).
 - **Говорить (RU):** В списке публикаций ASRP у её самостоятельно изданной статьи «Clinical Validation of the Inspira-X System» указан номер ResearchGate 404163473; саму страницу ResearchGate для проверки открыть не удалось (HTTP 403 на 2026-12-25).
 - **Replaces:** `pub-inspira-x-validation.rg-id@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-inspira-x-validation.sample-composition"></a>
 <a id="pub-inspira-x-validation.sample-composition"></a>
@@ -151,7 +151,7 @@ Not for outside use (status: documented): The pilot sample was 77 people of mixe
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L27-L33> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/pdf/inspira-x.en.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L490>
 - **Say (EN):** Not for outside use (status: documented): The pilot sample was 77 people of mixed age, including five children; the article has no ethics or consent statement.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Выборка пилота — 77 человек разного возраста, включая пятерых детей; в статье нет заявления об этике и согласии.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-pub-inspira-x-validation.text-table-mismatches"></a>
 <a id="pub-inspira-x-validation.text-table-mismatches"></a>
@@ -165,7 +165,7 @@ Not for outside use (status: documented): The pilot article contradicts itself i
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L490>
 - **Say (EN):** Not for outside use (status: documented): The pilot article contradicts itself in several places; its comparison table has no described comparison groups.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Статья о пилоте противоречит себе в нескольких местах; у сравнительной таблицы нет описанных групп сравнения.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-11-20
 
 <a id="f-pub-inspira-x-validation.training-protocol"></a>
 <a id="pub-inspira-x-validation.training-protocol"></a>
@@ -179,4 +179,4 @@ Protocol of the pilot as the article states it: 4 weeks, 6-7 sessions per week o
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L490>
 - **Say (EN):** The pilot ran 4 weeks with 6-7 short sessions a week in three breathing modes, with measurements before and after.
 - **Говорить (RU):** Пилот длился 4 недели, 6–7 коротких занятий в неделю в трёх режимах дыхания, с измерениями до и после.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-11-20

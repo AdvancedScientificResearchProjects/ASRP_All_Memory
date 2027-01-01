@@ -19,7 +19,7 @@ Not for outside use (status: stated): The induction method is described publicly
 - **Say (EN):** Not for outside use (status: stated): The induction method is described publicly as seven components (daily routine, diet, breathing, movement, hand and visual exercises, dream diary, reality checks). The health-benefit wording in the title is not evidenced.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Метод индукции публично описан как семь компонентов (режим дня, питание, дыхание, движение, упражнения для рук и зрения, дневник снов, проверки реальности). Слова о пользе для здоровья в заголовке не подтверждены.
 - **Replaces:** `asrp-media-2023-lucid-wave.algorithm-explainer@2023-09-15`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.aristotle-partly-wrong"></a>
 <a id="asrp-media-2023-lucid-wave.aristotle-partly-wrong"></a>
@@ -34,7 +34,7 @@ Not for outside use (status: open): Safe to say: Aristotle noted that a sleeper 
 - **Say (EN):** Not for outside use (status: open): Safe to say: Aristotle noted that a sleeper can be aware that what he sees is a dream (On Dreams). Do not reuse the rest of the explainer.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Можно говорить: Аристотель отмечал, что спящий может сознавать, что видит сон («О сновидениях»). Остальное из статьи не использовать.
 - **Replaces:** `asrp-media-2023-lucid-wave.aristotle-partly-wrong@2023-09-17`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.bylines"></a>
 <a id="asrp-media-2023-lucid-wave.bylines"></a>
@@ -49,7 +49,7 @@ Public bylines of the 2023 wave: several named ASRP authors and Denis Banchenko 
 - **Say (EN):** In the English texts of the 20 ASRP.media pieces dated 2023, 18 credit Mykhailo Kapustin for translation and editing, the Raduga interview spells the name Mikhail Kapustin, and the dream-dictionary article has no translator credit.
 - **Говорить (RU):** В английских версиях 20 материалов ASRP.media 2023 года перевод и редактура в 18 случаях подписаны Mykhailo Kapustin, в интервью Радуги имя написано как Mikhail Kapustin, а в статье о соннике подписи переводчика нет.
 - **Replaces:** `asrp-media-2023-lucid-wave.bylines@2023-11-06`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.composition"></a>
 <a id="asrp-media-2023-lucid-wave.composition"></a>
@@ -64,7 +64,7 @@ Read in full on 2026-11-20: the 2023 wave is 20 articles, of which 10 are interv
 - **Say (EN):** In 2023 ASRP.media published twenty lucid-dream pieces: ten interviews, seven of them with outside researchers, and ten short explainers.
 - **Говорить (RU):** В 2023 году ASRP.media опубликовало двадцать материалов об осознанных снах: десять интервью, из них семь со сторонними исследователями, и десять коротких объяснительных статей.
 - **Replaces:** `asrp-media-2023-lucid-wave.composition@2023-11-06`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.dream-dictionary-bot"></a>
 <a id="asrp-media-2023-lucid-wave.dream-dictionary-bot"></a>
@@ -82,7 +82,7 @@ The dream-dictionary explainer presents the Arcanum12th Telegram bot as an elect
 - **Say (EN):** According to two 2023 articles on ASRP.media, ASRP's own outlet, the Arcanum12th Telegram bot, which ASRP released in 2023, stores users' dreams and shows symbols shared across users.
 - **Говорить (RU):** По двум статьям 2023 года на ASRP.media, собственной площадке ASRP, Telegram-бот Arcanum12th, выпущенный ASRP в 2023 году, хранит сны пользователей и показывает общие символы в снах разных людей.
 - **Replaces:** `asrp-media-2023-lucid-wave.dream-dictionary-bot@2023-09-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.fan-tan-contamination"></a>
 <a id="asrp-media-2023-lucid-wave.fan-tan-contamination"></a>
@@ -97,7 +97,7 @@ Not for outside use (status: documented): Internal: a paragraph printed as the a
 - **Say (EN):** Not for outside use (status: documented): Internal: a paragraph printed as the answer of Fan and Tan is nearly the same as a course participant's answer in another ASRP.media interview; probably an editing error, the cause is not stated. Do not use it as evidence that the Chinese researchers worked under Denis Banchenko's guidance.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Внутреннее: абзац, напечатанный как ответ Фань и Тань, почти совпадает с ответом участницы курса в другом интервью ASRP.media; вероятно, это ошибка редактирования, причина в источниках не указана. Не использовать его как доказательство того, что китайские исследователи работали под руководством Дениса Банченко.
 - **Replaces:** `asrp-media-2023-lucid-wave.fan-tan-contamination@2023-06-01`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.fan-tan-interview"></a>
 <a id="asrp-media-2023-lucid-wave.fan-tan-interview"></a>
@@ -115,7 +115,7 @@ Interview "In the future, dreams will be prescribed as medicine" (2023-06-01, by
 - **Say (EN):** Two Chinese researchers told ASRP.media in 2023 that the main obstacle in lucid-dream research is how hard lucidity is to induce and keep, which keeps samples small. The headline about dreams as medicine is not their statement.
 - **Говорить (RU):** Двое китайских исследователей сказали ASRP.media в 2023 году, что главная трудность — вызвать и удержать осознанность, из-за чего выборки малы. Заголовок о снах как лекарстве — не их слова.
 - **Replaces:** `asrp-media-2023-lucid-wave.fan-tan-interview@2023-06-01`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.history-explainers"></a>
 <a id="asrp-media-2023-lucid-wave.history-explainers"></a>
@@ -141,7 +141,7 @@ Four history explainers of September 2023 on ASRP.media: Freud and LaBerge ("The
 - **Say (EN):** In September 2023 ASRP.media published four short history pieces: on Freud and LaBerge, on Aristotle, on Ibn al-Haytham and on Stephen LaBerge. The LaBerge piece says sleepers could "freely communicate" with researchers; the abstract of the 1981 paper by LaBerge and co-authors reports only signals agreed before sleep, from 5 selected subjects.
 - **Говорить (RU):** В сентябре 2023 года ASRP.media опубликовало четыре коротких исторических текста: о Фрейде и ЛаБерже, об Аристотеле, об Ибн аль-Хайсаме и о Стивене ЛаБерже. В тексте о ЛаБерже сказано, что спящие могли «свободно общаться» с исследователями; в аннотации статьи ЛаБержа с соавторами 1981 года речь только об условленных до сна сигналах пяти отобранных участников.
 - **Replaces:** `asrp-media-2023-lucid-wave.history-explainers@2023-09-27`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.ibn-al-haytham-unverified"></a>
 <a id="asrp-media-2023-lucid-wave.ibn-al-haytham-unverified"></a>
@@ -155,7 +155,7 @@ Not for outside use (status: open): Do not reuse the claim that Ibn al-Haytham d
 - **Say (EN):** Not for outside use (status: open): Do not reuse the claim that Ibn al-Haytham described lucid dreams: the explainer gives no reference, and no such section of the Book of Optics is known in the scholarly literature.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не использовать утверждение, что Ибн аль-Хайсам описал осознанные сны: статья не даёт ссылки, а такой раздел «Книги оптики» в научной литературе не известен.
 - **Replaces:** `asrp-media-2023-lucid-wave.ibn-al-haytham-unverified@2023-09-21`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.market-explainer"></a>
 <a id="asrp-media-2023-lucid-wave.market-explainer"></a>
@@ -171,7 +171,7 @@ Explainer "Blockchain, NFTs and science..." (2023-10-04) summarises the Moscow E
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/blockchain-nfts-and-science-the-growing-interest-in-the-topic-of-lucid-dreaming-and-the-formation-of-the-banchenko-marke/content.en.md#L1-L53
 - **Say (EN):** A 2023 economics-journal paper by the group describes a "lucid-dream market" and proposes NFTs as a way to fund research.
 - **Говорить (RU):** Статья группы в экономическом журнале (2023) описывает «рынок осознанных снов» и предлагает NFT как способ финансировать исследования.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.methods-explainer"></a>
 <a id="asrp-media-2023-lucid-wave.methods-explainer"></a>
@@ -189,7 +189,7 @@ Not for outside use (status: stated): The methods explainer has no references; c
 - **Say (EN):** Not for outside use (status: stated): The methods explainer has no references; cite the primary studies instead.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В статье о методах нет ссылок; цитировать первичные исследования.
 - **Replaces:** `asrp-media-2023-lucid-wave.methods-explainer@2023-10-09`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.nelin-interview"></a>
 <a id="asrp-media-2023-lucid-wave.nelin-interview"></a>
@@ -207,7 +207,7 @@ Not for outside use (status: stated): A 2023 interview with a lucid-dream fictio
 - **Say (EN):** Not for outside use (status: stated): A 2023 interview with a lucid-dream fiction author describes dream-map folklore; both the English and the Russian versions mislabel the speaker. Practitioner lore, not research.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Интервью 2023 года с автором книг об осознанных снах описывает фольклор «карт сновидений»; и в английской, и в русской версии перепутано имя отвечающего. Это практика, не исследование.
 - **Replaces:** `asrp-media-2023-lucid-wave.nelin-interview@2023-05-18`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.participant-interview"></a>
 <a id="asrp-media-2023-lucid-wave.participant-interview"></a>
@@ -223,7 +223,7 @@ Not for outside use (status: stated): A participant of the 2022 induction study 
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/its-as-if-you-become-a-superhuman-with-super-vision-and-a-sense-of-the-world-an-unusual-dream-during-scientific-research/content.en.md#L7-L30
 - **Say (EN):** Not for outside use (status: stated): A participant of the 2022 induction study described her experience in a published interview (more vivid dreams; lucidity was hard to reach). Personal testimony; use only with her consent and without the name.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Участница исследования индукции 2022 года описала свой опыт в опубликованном интервью (сны ярче; осознанности достичь трудно). Личное свидетельство; использовать только с её согласия и без имени.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-2023-lucid-wave.prestigious-journal-wording"></a>
 <a id="asrp-media-2023-lucid-wave.prestigious-journal-wording"></a>
@@ -241,4 +241,4 @@ Not for outside use (status: stated): Say "published in the journal Brain and Ne
 - **Say (EN):** Not for outside use (status: stated): Say "published in the journal Brain and Nerves (OAText; Crossref issue year 2022)"; do not say "prestigious British journal".
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Говорить «опубликовано в журнале Brain and Nerves (OAText; год выпуска по Crossref — 2022)»; не говорить «престижный британский журнал».
 - **Replaces:** `asrp-media-2023-lucid-wave.prestigious-journal-wording@2023-09-11`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

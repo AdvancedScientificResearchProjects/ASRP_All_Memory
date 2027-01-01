@@ -19,4 +19,4 @@ Not for outside use (status: stated): A 2017 meta-analysis of laboratory dream-E
 - **Say (EN):** Not for outside use (status: stated): A 2017 meta-analysis of laboratory dream-ESP studies (telepathy, clairvoyance and precognition) reports a small pooled effect; it is a review of laboratory target-matching studies, not of forecasting real events from dreams.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Метаанализ 2017 года лабораторных исследований экстрасенсорного восприятия во сне (телепатия, ясновидение, предвидение) сообщает о небольшом суммарном эффекте; это обзор лабораторных опытов с мишенями, а не прогнозов реальных событий по снам.
 - **Replaces:** `ref-storm-2017-dream-esp-meta.pooled-effect@2017`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25

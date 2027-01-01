@@ -20,7 +20,7 @@
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/README.md#L130
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/README.md#L129> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L25> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/TEAM.md#L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/commit/bf6fbe2> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/commit/2276b63>
 - **Заменяет:** `valeria-ovseannicova.role-founder-cbe@2026-12-21`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

@@ -16,7 +16,7 @@ Not for outside use (status: documented): The course has a card in the school ca
 - **Also / Также:** <https://arcanum12th.education/en/courses/c9af9eab-e4cb-44d8-bb5f-03cfdba94e28>
 - **Say (EN):** Not for outside use (status: documented): The course has a card in the school catalogue.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У курса есть карточка в каталоге школы.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-microelectronics.public-catalog-entry-2026-12-21"></a>
 <a id="microelectronics.public-catalog-entry-2026-12-21"></a>
@@ -41,4 +41,4 @@ ASRP_Courses_Catalog lists the course "Fundamentals of Microelectronics and Digi
 - **Say (EN):** As of 21 Dec 2026 the course "Fundamentals of Microelectronics and Digital Logic" is on sale on the Arcanum12th school website (4 modules; the programme on the page names 1 lesson, although the counter at the top shows 0, checked 26 Dec 2026); details and purchase on the school site.
 - **Говорить (RU):** На 21.12.2026 курс «Основы микроэлектроники и цифровой логики» продаётся на сайте школы Arcanum12th (4 модуля; в программе на странице назван 1 урок, хотя счётчик вверху показывает 0, проверено 26.12.2026); подробности и покупка — на сайте школы.
 - **Replaces:** `microelectronics.public-catalog-entry-2026-12-21@2026-12-21`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

@@ -17,7 +17,7 @@ Original claim refuted. Correction — The archived QTDSA README describes a met
 - **Say (EN):** Original claim refuted. Correction — The archived QTDSA README describes a metrology concept, an instability detector for an oscillator array, and not a biochronal sensor line of the hyperbolic platform.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — В архивном README QTDSA описана метрологическая концепция детектора нестабильности массива осцилляторов, а не биохрональная сенсорная линия гиперболической платформы.
 - **Replaces:** `qtdsa.c24-biochronal@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.c24-readme-only"></a>
 <a id="qtdsa.c24-readme-only"></a>
@@ -32,7 +32,7 @@ At tag pre-showcase-2026-11, before the restructuring of 2026-11-19, the QTDSA r
 - **Say (EN):** QTDSA is a concept and specification: its README, as archived on 19 November 2026, says that no hardware has been built and that the project does not tie to any existing ASRP filing with Kazpatent, the patent office of Kazakhstan.
 - **Говорить (RU):** QTDSA — это концепция и спецификация: в README проекта, сохранённом в архиве 19 ноября 2026 года, сказано, что оборудование ещё не построено и что проект не привязан ни к одной из существующих заявок ASRP в Казпатенте, патентном ведомстве Казахстана.
 - **Replaces:** `qtdsa.c24-readme-only@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.current-status"></a>
 <a id="qtdsa.current-status"></a>
@@ -47,7 +47,7 @@ Concept and design stage: a specification and roadmap exist; no hardware, firmwa
 - **Say (EN):** QTDSA is at the concept and design stage: a specification and roadmap exist; no hardware, firmware or measurements (as of 2026-12-24).
 - **Говорить (RU):** QTDSA — на стадии концепции и проекта: есть спецификация и дорожная карта; оборудования, прошивки и измерений нет (на 2026-12-24).
 - **Replaces:** `qtdsa.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23
 
 <a id="f-qtdsa.definition"></a>
 <a id="qtdsa.definition"></a>
@@ -63,7 +63,7 @@ QTDSA - Quantum-Grade Time Deviation Sensor Array: a README spec of a metrologic
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** QTDSA is a specification for a time-deviation sensor array, not a biological sensor.
 - **Говорить (RU):** QTDSA — ТЗ метрологической сенсорной матрицы отклонения времени, не биологический сенсор.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.delay-model-three-terms-four-sources"></a>
 <a id="qtdsa.delay-model-three-terms-four-sources"></a>
@@ -77,7 +77,7 @@ Not for outside use (status: documented): The QTDSA delay formula leaves connect
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L153>
 - **Say (EN):** Not for outside use (status: documented): The QTDSA delay formula leaves connector delay without its own term.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В формуле задержек QTDSA у разъёмов нет своего слагаемого.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.design-components"></a>
 <a id="qtdsa.design-components"></a>
@@ -91,7 +91,7 @@ The specification lists as design values: sensors (quartz resonators 32 kHz to 5
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/DESIGN.md#L52> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/guide/DESIGN.md#L77>
 - **Say (EN):** QTDSA is a written design for comparing many oscillators against a reference; nothing has been built.
 - **Говорить (RU):** QTDSA — письменный проект сравнения многих осцилляторов с эталоном; ничего не построено.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.k-concept-stage"></a>
 <a id="qtdsa.k-concept-stage"></a>
@@ -108,7 +108,7 @@ Not for outside use (status: stated): The QTDSA record describes a concept and s
 - **Say (EN):** Not for outside use (status: stated): The QTDSA record describes a concept and specification. It lists the performance figures as design targets and reports no hardware, firmware or measurement data.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): QTDSA представлен как концепция и спецификация. Числа обозначают проектные цели. Согласно описанию, оборудование не изготовлено, прошивка не разработана, данных измерений нет.
 - **Replaces:** `qtdsa.k-concept-stage@2026-12-07`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-19
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-19
 
 <a id="f-qtdsa.k-context"></a>
 <a id="qtdsa.k-context"></a>
@@ -126,7 +126,7 @@ Not for outside use (status: stated): The search found no independent literature
 - **Say (EN):** Not for outside use (status: stated): The search found no independent literature that tests QTDSA itself or its claims; QTDSA is a concept with no hardware. Independent work supports the building blocks: the three-cornered-hat method for the stability of individual oscillators in a set, and FPGA time-to-digital converters with 3-26 ps precision and multi-channel designs. Independent work against the thesis is limited to known weak points of those blocks (a lack of reliable confidence intervals for the three-cornered hat at long integration times; divergence of the conventional Kalman filter covariance in mixed-clock ensembles) and does not refute the concept; the preprints that name these weak points also propose methods to overcome them (arXiv:1904.05849, arXiv:2605.24419). The literature was found by a keyword search of arXiv on 2026-12-07 (OpenAlex refused requests because its free daily budget was used up), so it is a sample of preprints, not a systematic review.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Поиск не нашёл независимой литературы, проверяющей сам QTDSA или его утверждения; QTDSA — концепция без оборудования. Независимые работы поддерживают отдельные блоки: метод «трёх шапок» для оценки стабильности отдельных генераторов в наборе, а также TDC на FPGA с точностью 3-26 пс и многоканальные конструкции. Независимые работы «против» ограничиваются известными слабыми местами этих блоков (нехватка надёжных доверительных интервалов для метода «трёх шапок» на больших временах усреднения; расходимость ковариации обычного фильтра Калмана в ансамблях разнородных часов) и концепцию не опровергают; препринты, где названы эти слабые места, предлагают и способы их преодолеть (arXiv:1904.05849, arXiv:2605.24419). Литература найдена по ключевым словам в arXiv 2026-12-07 (OpenAlex отказал: исчерпан бесплатный дневной лимит), поэтому это выборка препринтов, а не систематический обзор.
 - **Replaces:** `qtdsa.k-context@2026-12-07`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.k-delay-compensation"></a>
 <a id="qtdsa.k-delay-compensation"></a>
@@ -144,7 +144,7 @@ Not for outside use (status: stated): The QTDSA concept assumes that cable, hard
 - **Say (EN):** Not for outside use (status: stated): The QTDSA concept assumes that cable, hardware and communication delays can be compensated for so that the remaining timing variation reflects oscillator instability. The cited record contains no instrument measurements validating the assumption.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Концепция QTDSA предполагает, что задержки в кабелях, оборудовании и каналах связи можно компенсировать так, чтобы остаточные вариации времени отражали нестабильность генераторов. В цитируемой записи нет измерений прибора, подтверждающих это допущение.
 - **Replaces:** `qtdsa.k-delay-compensation@2026-12-07`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.k-evidence"></a>
 <a id="qtdsa.k-evidence"></a>
@@ -161,7 +161,7 @@ Not for outside use (status: stated): Knowledge corner qtdsa: 49 findings (E0 17
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L23-L157>
 - **Say (EN):** Not for outside use (status: stated): Knowledge corner qtdsa: 49 findings (E0 17, E1 32, E2 0, E3 0, E4 0); 5 critical premises, 5 of them rest only on E0–E1; core 20 (15 on the source's own text); 10 failed the strict check.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Уголок знаний qtdsa: 49 выводов (E0 17, E1 32, E2 0, E3 0, E4 0); критичных посылок 5, из них 5 держатся только на E0–E1; ядро 20 (на тексте источника 15); строгую проверку не прошли 10.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.k-heterogeneous-array"></a>
 <a id="qtdsa.k-heterogeneous-array"></a>
@@ -179,7 +179,7 @@ Not for outside use (status: stated): The QTDSA concept assumes that an array of
 - **Say (EN):** Not for outside use (status: stated): The QTDSA concept assumes that an array of different oscillator types can yield independent instability readings for estimating time deviation. The cited record supplies no instrument test of that independence.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Концепция QTDSA предполагает, что массив генераторов разных типов может давать независимые данные о нестабильности для оценки отклонения времени. В цитируемой записи нет испытаний прибора, проверяющих эту независимость.
 - **Replaces:** `qtdsa.k-heterogeneous-array@2026-12-07`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.k-measurement-core"></a>
 <a id="qtdsa.k-measurement-core"></a>
@@ -196,7 +196,7 @@ Not for outside use (status: stated): The QTDSA design proposes a measurement sy
 - **Say (EN):** Not for outside use (status: stated): The QTDSA design proposes a measurement system intended to reach a target timing resolution and report standard stability metrics. The cited record contains no measured performance from a built instrument.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Проект QTDSA описывает измерительную систему, рассчитанную на достижение целевого временного разрешения и выдачу стандартных показателей стабильности. В цитируемой записи нет измеренных характеристик собранного прибора.
 - **Replaces:** `qtdsa.k-measurement-core@2026-12-07`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.k-principle"></a>
 <a id="qtdsa.k-principle"></a>
@@ -213,7 +213,7 @@ Not for outside use (status: stated): The QTDSA concept proposes detecting insta
 - **Say (EN):** Not for outside use (status: stated): The QTDSA concept proposes detecting instability and indirectly estimating time deviation from phase and frequency variations across independent oscillators. The reference for time deviation has yet to be defined.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Концепция QTDSA предлагает выявлять нестабильность и косвенно оценивать отклонение времени по вариациям фазы и частоты независимых генераторов. Эталон для определения отклонения времени пока не задан.
 - **Replaces:** `qtdsa.k-principle@2026-12-07`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.k-sources"></a>
 <a id="qtdsa.k-sources"></a>
@@ -229,7 +229,7 @@ Not for outside use (status: stated): Core of qtdsa rests on 3 sources, 3 of the
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/sources.yaml#L1
 - **Say (EN):** Not for outside use (status: stated): Core of qtdsa rests on 3 sources, 3 of them ASRP's own; appraised 3 (read: full-text 3; source level: E0 3; citation fidelity: matches 3); follow-up: none.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Ядро qtdsa опирается на 3 источников, из них собственных ASRP 3; оценено 3 (прочитано: full-text 3; уровень источников: E0 3; верность цитирования: matches 3); судьба источников: none.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.k-thesis"></a>
 <a id="qtdsa.k-thesis"></a>
@@ -245,7 +245,7 @@ Not for outside use (status: stated): QTDSA is a concept and specification only,
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/knowledge/argument.yaml#L4
 - **Say (EN):** Not for outside use (status: stated): QTDSA is a concept and specification only, with no hardware, firmware or data: an instrument that infers time deviation from phase and frequency instability across a heterogeneous oscillator array with delay compensation. It is a detector of instability, not a clock, and all its numbers are design targets, not results.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): QTDSA — только концепция и спецификация, без оборудования, прошивки и данных: прибор, выводящий отклонение времени из нестабильности фазы и частоты разнородного массива генераторов с компенсацией задержек. Это детектор нестабильности, а не часы, и все его числа — проектные цели, а не результаты.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.oq-qtd-1"></a>
 <a id="qtdsa.oq-qtd-1"></a>
@@ -260,7 +260,7 @@ Not for outside use (status: open): The documents of QTDSA (a design for a time-
 - **Say (EN):** Not for outside use (status: open): The documents of QTDSA (a design for a time-deviation sensor array; no hardware built) disagree. Channels: the specification sets a minimum of 8, Phase 1 plans 4-8. Resolution: ≤10-50 ps in the specification, ≤50 ps in the issue template. Time reference: Phase 4 plans atomic clocks, while the reference system lists GPSDO, a rubidium standard and OCXO. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Документы QTDSA (проект массива датчиков отклонения времени; оборудование не построено) расходятся. Каналы: в спецификации минимум 8, в фазе 1 — 4–8. Разрешение: ≤10–50 пс в спецификации, ≤50 пс в шаблоне задачи. Эталон времени: в фазе 4 — атомные часы, а в составе эталонной системы названы GPSDO, рубидиевый эталон и OCXO. Не устранено; эти данные приводить только с этой оговоркой.
 - **Replaces:** `qtdsa.oq-qtd-1@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.oq-qtd-2"></a>
 <a id="qtdsa.oq-qtd-2"></a>
@@ -275,7 +275,7 @@ Not for outside use (status: open): The QTDSA repository defines four security l
 - **Say (EN):** Not for outside use (status: open): The QTDSA repository defines four security levels but does not say which one applies to itself; its team composition is marked "TBD", and the investment contact reads "pending", with no URL. Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): В репозитории QTDSA описаны четыре уровня безопасности, но не сказано, какой относится к нему самому; состав команды помечен «TBD», а вместо контакта для инвесторов стоит «pending», без ссылки. Не устранено; эти данные приводить только с этой оговоркой.
 - **Replaces:** `qtdsa.oq-qtd-2@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23
 
 <a id="f-qtdsa.oq-qtd-3"></a>
 <a id="qtdsa.oq-qtd-3"></a>
@@ -290,7 +290,7 @@ Not for outside use (status: open): The planned files of the QTDSA repository (`
 - **Say (EN):** Not for outside use (status: open): The planned files of the QTDSA repository (`metadata.yaml` and three documents in `docs/`) have not been created, and no creation date is given. The repository also has no separate pages for open questions or figures (OPEN, FIGURES). Unresolved; cite these data only with this caveat.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Запланированные файлы репозитория QTDSA (`metadata.yaml` и три документа в `docs/`) не созданы, срок их создания не указан. Отдельных страниц об открытых вопросах и о рисунках (OPEN, FIGURES) в репозитории тоже нет. Не устранено; эти данные приводить только с оговоркой.
 - **Replaces:** `qtdsa.oq-qtd-3@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.reanalysis-readout"></a>
 <a id="qtdsa.reanalysis-readout"></a>
@@ -308,7 +308,7 @@ The QTDSA snapshot provides design targets but no measurement series. The propos
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L63>
 - **Say (EN):** The QTDSA snapshot provides design targets but no measurement series. The proposed resolution cannot be checked against readings.
 - **Говорить (RU):** В снимке QTDSA есть проектные цели. Измерительные ряды отсутствуют, проверить заявленное разрешение по показаниям невозможно.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.s-qtd-1"></a>
 <a id="qtdsa.s-qtd-1"></a>
@@ -326,7 +326,7 @@ At tag pre-showcase-2026-11 (the state before the restructuring of 2026-11-19) t
 - **Say (EN):** QTDSA is at the concept and design stage: its README, as archived on 19 November 2026, says that no hardware has been built, no firmware written, no measurement data collected and that there is no patent filing yet.
 - **Говорить (RU):** QTDSA находится на стадии концепции и проектирования: в README проекта, сохранённом в архиве 19 ноября 2026 года, сказано, что оборудование не построено, прошивка не написана, измерительные данные не собраны, а патентной заявки пока нет.
 - **Replaces:** `qtdsa.s-qtd-1@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.s-qtd-2"></a>
 <a id="qtdsa.s-qtd-2"></a>
@@ -344,7 +344,7 @@ Claim: minimum 8 channels (target 16-64); resolution ≤ 10-50 ps; delay model T
 - **Say (EN):** QTDSA lists design targets. There is no hardware or measurement data, the formula is unvalidated and no phase has started.
 - **Говорить (RU):** В QTDSA заявлены проектные цели. Аппаратуры и измерений нет, формула не проверена, этапы не начаты.
 - **Replaces:** `qtdsa.s-qtd-2@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.s-qtd-3"></a>
 <a id="qtdsa.s-qtd-3"></a>
@@ -361,7 +361,7 @@ Claim: the term 'Quantum-Grade' in the name. It is not defined in the text.
 - **Say (EN):** The QTDSA document does not define Quantum-Grade.
 - **Говорить (RU):** В документе QTDSA не определён термин Quantum-Grade.
 - **Replaces:** `qtdsa.s-qtd-3@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.s-qtd-4"></a>
 <a id="qtdsa.s-qtd-4"></a>
@@ -376,7 +376,7 @@ Not done: status 'concept and design stage'; planned structure (hardware/firmwar
 - **Say (EN):** QTDSA is at concept and design stage; the planned repository structure was not created and the team composition is not published.
 - **Говорить (RU):** QTDSA находится на стадии концепции и проекта; запланированная структура репозитория не создана, состав команды не опубликован.
 - **Replaces:** `qtdsa.s-qtd-4@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.self-stated-limits"></a>
 <a id="qtdsa.self-stated-limits"></a>
@@ -390,7 +390,7 @@ The specification states its own limits: 'Quartz is not absolute time. MCU is no
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA/blob/df2be4b88955a92d80228e1badf597e897c7d40c/archive/README_2026-11-19_pre-showcase.md#L71>
 - **Say (EN):** The QTDSA design describes a detector of oscillator instability, not a clock.
 - **Говорить (RU):** Проект QTDSA описывает детектор нестабильности осцилляторов, а не часы.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-qtdsa.seven-inconsistencies-self-listed"></a>
 <a id="qtdsa.seven-inconsistencies-self-listed"></a>
@@ -405,7 +405,7 @@ Not for outside use (status: documented): The QTDSA guide lists seven repository
 - **Say (EN):** Not for outside use (status: documented): The QTDSA guide lists seven repository inconsistencies and says they remain unresolved in the source.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Руководство QTDSA перечисляет семь расхождений в репозитории и сообщает, что в источнике они не устранены.
 - **Replaces:** `qtdsa.seven-inconsistencies-self-listed@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-22
 
 <a id="f-qtdsa.showcase-files-2026-11"></a>
 <a id="qtdsa.showcase-files-2026-11"></a>
@@ -420,4 +420,4 @@ After the showcase restructuring of 2026-11-19 the public QTDSA repository holds
 - **Say (EN):** As of 20 November 2026 the public QTDSA repository held documentation, diagrams, the scripts that build and check them, and a test file; it held no hardware, firmware or measurement data.
 - **Говорить (RU):** По состоянию на 20 ноября 2026 года в публичном репозитории QTDSA были документация, схемы, скрипты для их сборки и проверки и файл с тестами; оборудования, прошивки и измерительных данных в нём не было.
 - **Replaces:** `qtdsa.showcase-files-2026-11@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

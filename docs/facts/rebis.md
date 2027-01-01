@@ -19,4 +19,4 @@ Rebis (rebis.site; neurointerface / consciousness research) is listed as a partn
 - **Say (EN):** Rebis is listed as a collaboration partner on the ASRP site.
 - **Говорить (RU):** Rebis указан как партнёр на сайте ASRP.
 - **Replaces:** `rebis.partner-collaborations-page@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

@@ -13,7 +13,7 @@ Published research with a DOI on each topic, next to what ASRP states: [Research
 
 ## [Evidence map](../evidence-map.md)
 
-Counts as of 2026-12-29.
+Counts as of 2027-01-01.
 
 Selected public facts on the topics in the table only; other ASRP studies are not counted here. Series count distinct datasets, including indirect or negative results. A series count gives no measure of confirmation. External repeats require a separate study of the same outcome. Zero means none documented here.
 

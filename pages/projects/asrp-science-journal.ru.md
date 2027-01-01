@@ -15,7 +15,7 @@ lang: ru
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Журнал ASRP.science (самоиздание)**
 
-> Нейрон `asrp-science` · вид `project` · публичных фактов: 15 (5 задокументировано, 7 заявлено, 3 открыто, 0 опровергнуто) · данные на 2026-12-29 · [карточка фактов](../../docs/facts/asrp-science.ru.md) · [Справки на русском](../../views/ru/catalog.md)
+> Нейрон `asrp-science` · вид `project` · публичных фактов: 15 (5 задокументировано, 7 заявлено, 3 открыто, 0 опровергнуто) · данные на 2027-01-01 · [карточка фактов](../../docs/facts/asrp-science.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#asrpscience--asrp-science) · [хронология](../chronology.ru.md) (событий с датой: 2)
 

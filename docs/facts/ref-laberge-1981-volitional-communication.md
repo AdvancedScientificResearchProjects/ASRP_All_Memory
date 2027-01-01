@@ -20,7 +20,7 @@ La Berge et al. 1981 reports that lucid dreaming was verified for 5 selected sub
 - **Say (EN):** For the statement that lucid dreaming was verified by signals given during REM sleep, cite La Berge et al. 1981 (5 selected subjects).
 - **Говорить (RU):** Для утверждения, что осознанные сновидения подтверждены сигналами, поданными во время REM-сна, ссылаться на La Berge и др., 1981 (5 отобранных испытуемых).
 - **Replaces:** `ref-laberge-1981-volitional-communication.asrp-use@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-26
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-26
 
 <a id="f-ref-laberge-1981-volitional-communication.record"></a>
 <a id="ref-laberge-1981-volitional-communication.record"></a>
@@ -34,4 +34,4 @@ Crossref: Perceptual and Motor Skills 52(3):727-732, June 1981 (author spelled "
 - **Say (EN):** External reference: LaBerge et al. 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727.
 - **Говорить (RU):** Внешняя работа: LaBerge и др., 1981, Percept. Mot. Skills 52:727, DOI 10.2466/pms.1981.52.3.727.
 - **Replaces:** `ref-laberge-1981-volitional-communication.record@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25

@@ -19,7 +19,7 @@ DOI журнальной статьи GMS/GFS — 10.33140/JIBF.03.01.03. В Cro
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.33140/JIBF.03.01.03
 - **Также:** <https://api.crossref.org/works/10.31219/osf.io/yq5wt> · <https://api.osf.io/v2/preprints/yq5wt/> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L518> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L520>
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -50,7 +50,7 @@ GMS/GFS whitepaper journal DOI is 10.33140/JIBF.03.01.03 (Opast); ResearchGate 3
   </details>
 
 - **Заменяет:** `pub-gms-gfs-whitepaper.marketing-date-oct-2024@2026-12-24`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -69,7 +69,7 @@ Not for outside use (status: stated): The GMS/GFS whitepaper was published as a 
 - **Источник:** https://api.osf.io/v2/guids/p9khu/
 - **Также:** <https://api.datacite.org/dois/10.17605/osf.io/p9khu> · <https://api.crossref.org/works/10.33140/JIBF.03.01.03> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/RESEARCH_AND_IP.md#L90> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/gms-gfs-architectural-whitepaper/README.md#L45-L47>
 - **Заменяет:** `pub-gms-gfs-whitepaper.p9khu-not-article-doi@2026-12-21`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -91,7 +91,7 @@ Original claim refuted. Correction — 10.17605/OSF.IO/P9KHU is the DOI of an OS
 - **Источник:** https://doi.org/10.33140/JIBF.03.01.03
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf>
 - **Заменяет:** `pub-gms-gfs-whitepaper.published-2025-01@2025-01`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 21 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 21 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -113,7 +113,7 @@ Whitepaper GMS/GFS подан 11 декабря 2024 и принят 13 янва
 - **Источник:** https://doi.org/10.33140/JIBF.03.01.03
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L521>
 - **Заменяет:** `pub-gms-gfs-whitepaper.submit-accept-2024-12@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 

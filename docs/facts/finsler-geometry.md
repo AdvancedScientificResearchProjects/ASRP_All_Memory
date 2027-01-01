@@ -17,7 +17,7 @@ Not for outside use (status: documented): The course has a card in the school ca
 - **Say (EN):** Not for outside use (status: documented): The course has a card in the school catalogue.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У курса есть карточка в каталоге школы.
 - **Replaces:** `finsler-geometry.catalogue-card-2026-07-09@2026-07-09`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-finsler-geometry.public-catalog-entry-2026-12-21"></a>
 <a id="finsler-geometry.public-catalog-entry-2026-12-21"></a>
@@ -32,4 +32,4 @@ ASRP_Courses_Catalog lists the course "Foundations of Finsler Geometry and Its A
 - **Say (EN):** As of 21 Dec 2026 the course "Foundations of Finsler Geometry and Its Applications in Physics" is on sale on the Arcanum12th school website (3 modules, no lessons listed on the page); details and purchase on the school site.
 - **Говорить (RU):** На 21.12.2026 курс «Основы финслеровой геометрии и ее приложения в физике» продаётся на сайте школы Arcanum12th (3 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы.
 - **Replaces:** `finsler-geometry.public-catalog-entry-2026-12-21@2026-12-21`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

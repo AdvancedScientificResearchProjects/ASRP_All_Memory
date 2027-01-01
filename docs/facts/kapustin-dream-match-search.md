@@ -20,7 +20,7 @@ Kapustin Dream Match Search AI Model: AI model for dream matching/search (author
 - **Say (EN):** An AI model for matching dreams, authored by M. Kapustin.
 - **Говорить (RU):** AI-модель сопоставления снов, автор М. Капустин.
 - **Replaces:** `kapustin-dream-match-search.definition@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-kapustin-dream-match-search.stage4-in-2024-paper"></a>
 <a id="kapustin-dream-match-search.stage4-in-2024-paper"></a>
@@ -38,4 +38,4 @@ In the 2024 paper "Forecasting Social, Geopolitical, and Economic Events Using t
 - **Say (EN):** The 2024 paper on forecasting with the 'Banchenko-Technology' describes how dreams are compared with news in stage 4 of its method: the Kapustin Markers algorithm extracts elements such as places, people and company names from dreams and other data, and, if several markers are similar, Kapustin's AI Dream Matching Model compares the dream with real news and calculates a similarity index. This is the authors' description of their method, not a test of its accuracy.
 - **Говорить (RU):** В статье 2024 года о прогнозировании по «Banchenko-Technology» описано, как на четвёртом этапе метода сны сопоставляют с новостями: алгоритм маркеров Капустина выделяет из снов и других данных элементы, например места, людей и названия компаний, а если похожих маркеров несколько, ИИ-модель сопоставления снов Капустина сравнивает сон с реальными новостями и вычисляет индекс сходства. Это описание метода самими авторами, а не проверка его точности.
 - **Replaces:** `kapustin-dream-match-search.stage4-in-2024-paper@2024-07-04`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

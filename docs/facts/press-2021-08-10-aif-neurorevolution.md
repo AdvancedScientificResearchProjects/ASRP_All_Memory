@@ -20,7 +20,7 @@ The interview describes a parabolic mirror craft pushed by air micro-explosions 
 - **Say (EN):** In a 2021 AiF Samara interview Denis Banchenko describes a craft driven by a laser beam from the ground as a launch idea that needs no fuel, and refers to a 2008 article on the subject on the OSTI site of the US Department of Energy.
 - **Говорить (RU):** В интервью «АиФ-Самара» 2021 года Денис Банченко описывает аппарат, который движется в луче лазера с Земли, как идею запуска без топлива и ссылается на статью 2008 года на сайте OSTI Министерства энергетики США.
 - **Replaces:** `press-2021-08-10-aif-neurorevolution.laser-lightcraft@2021-08-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-08-10-aif-neurorevolution.risky-claims"></a>
 <a id="press-2021-08-10-aif-neurorevolution.risky-claims"></a>
@@ -37,7 +37,7 @@ Not for outside use (status: stated): Risky 2021 press wording (Atlantis artefac
 - **Say (EN):** Not for outside use (status: stated): Risky 2021 press wording (Atlantis artefact, meta-contact, Mars civilisation); keep out of campaign texts.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Рискованные формулировки прессы 2021 года (артефакт Атлантиды, мета-контакт, цивилизация на Марсе); в тексты кампаний не брать.
 - **Replaces:** `press-2021-08-10-aif-neurorevolution.risky-claims@2021-08-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs"></a>
 <a id="press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs"></a>
@@ -55,7 +55,7 @@ The interview cites Kaznacheev & Mikhailova, "Ultraweak Radiations in Intercellu
 - **Say (EN):** Asked by ASRP.media in 2023 about Soviet work on "biological communication", the researcher Ilya Blokhin answered that electromagnetic communication between cells is very weak and does not go beyond the body, so it gives no ground to speak of "telepathic" processes; he did not comment on the Soviet rabbit experiments themselves.
 - **Говорить (RU):** На вопрос ASRP.media в 2023 году о советских работах по «биологической связи» исследователь Илья Блохин ответил, что электромагнитное сообщение между клетками очень слабое и не выходит за пределы организма, поэтому говорить на его основе о «телепатических» процессах не приходится; сами советские опыты на кроликах он не комментировал.
 - **Replaces:** `press-2021-08-10-aif-neurorevolution.soviet-bio-comm-refs@2021-08-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-08-10-aif-neurorevolution.uap-pat-term"></a>
 <a id="press-2021-08-10-aif-neurorevolution.uap-pat-term"></a>
@@ -69,7 +69,7 @@ The interview uses the term "progressive aerospace transport (UAPTF)" in 2021, t
 - **Say (EN):** The phrase "progressive aerospace transport" appears in press as early as August 2021.
 - **Говорить (RU):** Выражение «прогрессивный аэрокосмический транспорт» встречается в прессе уже в августе 2021 года.
 - **Replaces:** `press-2021-08-10-aif-neurorevolution.uap-pat-term@2021-08-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2021-08-10-aif-neurorevolution.what"></a>
 <a id="press-2021-08-10-aif-neurorevolution.what"></a>
@@ -84,4 +84,4 @@ AiF Samara interview of 2021-08-10 by Marina Kutsina; archive status live on 202
 - **Say (EN):** The earliest dated item in the ASRP press archive is an August 2021 AiF Samara interview on space technology and neurointerfaces.
 - **Говорить (RU):** Самый ранний из датированных материалов пресс-архива ASRP — интервью «АиФ-Самара» в августе 2021 года о космических технологиях и нейроинтерфейсах.
 - **Replaces:** `press-2021-08-10-aif-neurorevolution.what@2026-07-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

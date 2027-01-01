@@ -31,7 +31,7 @@
   </details>
 
 - **Заменяет:** `school-essays-magic-worldview-2020-2023.caste-series-2020@2020-11-03`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -50,7 +50,7 @@ Not for outside use (status: stated): The caste doctrine of the 2020 essays rank
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L131
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L135> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L147>
 - **Заменяет:** `school-essays-magic-worldview-2020-2023.covid-essay-2020@2026-11-21`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -83,7 +83,7 @@ Not for outside use (status: documented): The 2020 Covid essay is the author&#x2
   </details>
 
 - **Заменяет:** `school-essays-magic-worldview-2020-2023.does-magic-exist-2023@2023-02-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -119,7 +119,7 @@ Not for outside use (status: documented): The 2020 Covid essay is the author&#x2
   </details>
 
 - **Заменяет:** `school-essays-magic-worldview-2020-2023.evp-2020@2020-11-03`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -147,7 +147,7 @@ Not for outside use (status: stated): Two 2020-2021 essays survey fringe &quot;t
   </details>
 
 - **Заменяет:** `school-essays-magic-worldview-2020-2023.memoir-pieces@2023-06-30`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -179,7 +179,7 @@ Memoir texts: &quot;When everything fell into place&quot; (2021-05-04, RU) tells
   </details>
 
 - **Заменяет:** `school-essays-magic-worldview-2020-2023.psychokinesis-2021@2021-10-19`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -209,7 +209,7 @@ Not for outside use (status: stated): The &quot;single network of sleepers&quot;
   </details>
 
 - **Заменяет:** `school-essays-magic-worldview-2020-2023.reincarnation-vision-essays@2020-12-03`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -228,7 +228,7 @@ Not for outside use (status: stated): Two 2020 essays on reincarnation and &quot
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md#L249
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md#L236> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md#L241> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/content.en.md#L109> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/secret-spell-known-to-all-ussr-citizens-from-tv-screens/metadata.yaml#L8>
 - **Заменяет:** `school-essays-magic-worldview-2020-2023.secret-spell-dream-diary@2021-04-30`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -256,7 +256,7 @@ Not for outside use (status: stated): Two 2020 essays on reincarnation and &quot
   </details>
 
 - **Заменяет:** `school-essays-magic-worldview-2020-2023.service-and-donation-texts@2021-01-22`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -275,7 +275,7 @@ Not for outside use (status: documented): Two texts of the Arcanum12th Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/know-your-caste/content.ru.md#L53
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/know-your-caste/content.ru.md#L57>
 - **Заменяет:** `school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact@2020-11-03`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -308,7 +308,7 @@ Not for outside use (status: documented): Two texts of the Arcanum12th Documents
   </details>
 
 - **Заменяет:** `school-essays-magic-worldview-2020-2023.totem-2021@2021-03-13`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -330,7 +330,7 @@ Not for outside use (status: documented): Two texts of the Arcanum12th Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/why-am-i-so-complicated/metadata.yaml#L8
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/hard-in-learning-easy-in-space/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/does-magic-exist/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/why-am-i-so-complicated/metadata.yaml#L15> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/README.md#L8-L11>
 - **Заменяет:** `school-essays-magic-worldview-2020-2023.what-it-is@2023-06-30`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

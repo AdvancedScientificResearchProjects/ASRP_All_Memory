@@ -8,7 +8,7 @@
 
 # Карта связей
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/link-map-mobile.ru.svg"><img src="../assets/visuals/link-map.ru.svg" width="100%" alt="Карта связей: нейронов 210, курируемых связей 373, предполагаемых связей 177, на 2026-12-29"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/link-map-mobile.ru.svg"><img src="../assets/visuals/link-map.ru.svg" width="100%" alt="Карта связей: нейронов 210, курируемых связей 373, предполагаемых связей 177, на 2027-01-01"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -24,16 +24,16 @@
 
 ## Связи по видам
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/memory-overview-mobile.ru.svg"><img src="../assets/visuals/memory-overview.ru.svg" width="100%" alt="Связи между видами нейронов: курируемых связей 426, данные на 2026-12-29"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/memory-overview-mobile.ru.svg"><img src="../assets/visuals/memory-overview.ru.svg" width="100%" alt="Связи между видами нейронов: курируемых связей 426, данные на 2027-01-01"></picture>
 
 <details><summary>Описание рисунка</summary>
 
-426 курируемых связей между 7 видами нейронов. Компания → Компания 2, Контекст 1; Направления и идеи → Компания 3, Направления и идеи 9, Проекты 3, Работы 4, Контекст 1; Проекты → Компания 2, Направления и идеи 30, Проекты 155, Работы 40, Люди (роли) 2, Заявки и ИС 1, Контекст 2; Работы → Компания 2, Направления и идеи 15, Проекты 38, Работы 67, Люди (роли) 12, Контекст 13; Люди (роли) → Компания 4, Контекст 1; Заявки и ИС → Проекты 2, Люди (роли) 4; Контекст → Компания 6, Направления и идеи 1, Проекты 1, Контекст 5. Предполагаемые связи (слабые, 220) здесь не нарисованы; на карте связей есть те из них, у которых на ней оба конца.
+426 курируемых связей между 7 видами нейронов. Компания → Компания 2, Контекст 1; Направления и идеи → Компания 3, Направления и идеи 9, Проекты 3, Работы 3, Контекст 1; Проекты → Компания 2, Направления и идеи 30, Проекты 155, Работы 40, Люди (роли) 2, Заявки и ИС 1, Контекст 2; Работы → Компания 2, Направления и идеи 16, Проекты 38, Работы 67, Люди (роли) 12, Контекст 13; Люди (роли) → Компания 4, Контекст 1; Заявки и ИС → Проекты 2, Люди (роли) 4; Контекст → Компания 6, Направления и идеи 1, Проекты 1, Контекст 5. Предполагаемые связи (слабые, 220) здесь не нарисованы; на карте связей есть те из них, у которых на ней оба конца.
 
 </details>
 
 ---
 
-**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2026-12-29**
+**Лицензия:** CC BY 4.0 для текстов и данных, MIT для кода ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Цитировать:** [`CITATION.cff`](../../CITATION.cff) · **Экосистема ASRP:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Контакты:** info@asrp.tech · **Обновлено: 2027-01-01**
 
 **Поддержка:** если эта работа вам полезна — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

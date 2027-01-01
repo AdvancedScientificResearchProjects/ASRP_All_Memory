@@ -20,7 +20,7 @@ In the interview Schredl defines dreams as "a subjective experience that occurs 
 - **Say (EN):** Michael Schredl, in an interview with ASRP.media, defines dreams as a subjective experience that occurs during sleep; as a psychologist he does not think they are a separate reality, but calls them a real experience, because the dreamer almost always thinks they are awake. This is an ASRP.media interview, not an endorsement of ASRP.
 - **Говорить (RU):** Михаэль Шредль в интервью ASRP.media определяет сны как субъективный опыт, возникающий во время сна; как психолог он не думает, что это отдельная реальность, но называет их реальным опытом, потому что сновидец почти всегда думает, что бодрствует. Это интервью ASRP.media, а не поддержка ASRP.
 - **Replaces:** `asrp-media-interview-2023-schredl.dream-is-real-experience@2023-03-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-schredl.nightmare-methods-wording"></a>
 <a id="asrp-media-interview-2023-schredl.nightmare-methods-wording"></a>
@@ -36,7 +36,7 @@ Not for outside use (status: stated): Do not present nightmare-relief wording fr
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-a-real-experience-professor-michael-schredl-talked-about-the-areas-in-which-studying-lucid-dreams-can-help/content.en.md#L25-L32
 - **Say (EN):** Not for outside use (status: stated): Do not present nightmare-relief wording from this interview as an ASRP claim.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Формулировки о лечении кошмаров из интервью нельзя подавать как утверждение ASRP.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-schredl.no-food-substance-advice"></a>
 <a id="asrp-media-interview-2023-schredl.no-food-substance-advice"></a>
@@ -54,7 +54,7 @@ Asked about a lucid-dream market, pharmacology and special menus, Schredl answer
 - **Say (EN):** Schredl told ASRP.media that evidence on substances and foods for lucid dreaming is inconclusive and he gives no recommendations. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Шредль сказал ASRP.media, что научные данные о влиянии веществ и еды на осознанные сны неоднозначны, рекомендаций он не даёт. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 - **Replaces:** `asrp-media-interview-2023-schredl.no-food-substance-advice@2023-03-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-schredl.two-key-works"></a>
 <a id="asrp-media-interview-2023-schredl.two-key-works"></a>
@@ -72,7 +72,7 @@ Schredl names two key works: the 2021 study "Real-time dialogue between experime
 - **Say (EN):** In the interview Schredl points to the 2021 real-time dialogue study (Konkoly et al., Current Biology) and to his own 2021 one-session imagery-rehearsal study for nightmares.
 - **Говорить (RU):** В интервью Шредль называет две работы: исследование 2021 года о диалоге со спящим в реальном времени во время REM-сна (Konkoly et al., Current Biology) и своё исследование 2021 года об одной сессии терапии репетиции образов при кошмарах.
 - **Replaces:** `asrp-media-interview-2023-schredl.two-key-works@2023-03-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-schredl.what"></a>
 <a id="asrp-media-interview-2023-schredl.what"></a>
@@ -87,4 +87,4 @@ Short Q&A interview (3 questions) with dream researcher Michael Schredl, publish
 - **Say (EN):** ASRP.media published a short interview with dream researcher Michael Schredl in March 2023.
 - **Говорить (RU):** ASRP.media опубликовало короткое интервью с исследователем сновидений Михаэлем Шредлем в марте 2023 года.
 - **Replaces:** `asrp-media-interview-2023-schredl.what@2023-03-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

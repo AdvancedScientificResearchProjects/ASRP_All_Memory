@@ -17,7 +17,7 @@
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-daat-crystal.md#L34
 - **Также:** <https://asrp.tech/en/researches> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/docs/studies/hyperbolic-daat-crystal.md#L26>
 - **Заменяет:** `hyperbolic-daat-crystal.current-status@2026-12-24`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -45,7 +45,7 @@ Two public pages do not show the stage of the Hyperbolic Field DAAT Crystal Stud
   </details>
 
 - **Заменяет:** `hyperbolic-daat-crystal.first-appearance-crystal-chakras@2025-09-29`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -63,7 +63,7 @@ The crystal-and-centres line has dated texts: the Artifacts-course article on cr
 - **Статус:** опровергнуто · **поддержка источников:** не проверено · **дата факта:** март 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://api.osf.io/v2/guids/m9h6g/
 - **Заменяет:** `hyperbolic-daat-crystal.osf-m9h6g@2026-12-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

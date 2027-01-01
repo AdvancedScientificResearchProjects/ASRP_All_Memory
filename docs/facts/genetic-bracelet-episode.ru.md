@@ -18,7 +18,7 @@
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L29
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -38,7 +38,7 @@ Not for outside use (status: stated): The author claims such technologies are tr
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L9
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -60,7 +60,7 @@ Not for outside use (status: stated): He describes the bracelet as a high-tech s
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L33
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L37> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L43>
 - **Заменяет:** `genetic-bracelet-episode.films-and-hollywood@2021-06-23`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -81,7 +81,7 @@ The author says he could not tie the stories of the series into one picture unti
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L9
 - **Заменяет:** `genetic-bracelet-episode.origin-circumstances@2021-06-23`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -102,7 +102,7 @@ Not for outside use (status: stated): He says he was given a device called a gen
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L21
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L29>
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -122,7 +122,7 @@ Not for outside use (status: stated): The bracelet&#x27;s stated purpose was act
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L29
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -143,7 +143,7 @@ Not for outside use (status: stated): He says he wore the bracelet for about a y
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L15
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-nine/content.en.md#L21>
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

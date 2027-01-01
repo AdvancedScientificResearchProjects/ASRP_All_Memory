@@ -19,7 +19,7 @@
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.66082/asrp-2026-003
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L615>
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -41,7 +41,7 @@ Not for outside use (status: stated): Say &#x27;patent application filed by the 
 - **Источник:** https://doi.org/10.66082/asrp-2026-003
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L615>
 - **Заменяет:** `asrp-science.003-uses-school-cohort@2026-04-30`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -60,7 +60,7 @@ Article 003 Methods describes the yeast arm as &#x27;a laboratory study at arcan
 - **Источник:** https://doi.org/10.66082/asrp-2026-003
 - **Также:** <https://api.crossref.org/works/10.66082/asrp-2026-003> · <https://api.crossref.org/prefixes/10.66082> · <https://api.crossref.org/works/10.66082/asrp-2026-001> · <https://api.crossref.org/works/10.66082/asrp-2026-002>
 - **Заменяет:** `asrp-science.crossref-records-typed-dataset@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -80,7 +80,7 @@ Web check 2026-11-20: Crossref prefix 10.66082 belongs to member &#x27;Advanced 
 - **Издатель:** asrp.science
 - **Архив:** не указан
 - **Источник:** https://asrp.science/en
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -99,7 +99,7 @@ The site of ASRP&#x27;s own journal is online with three articles; the newest is
 - **Источник:** https://doi.org/10.33140/JIBF.03.01.03
 - **Также:** <https://api.crossref.org/works/10.33140/JIBF.03.01.03> · <https://api.openalex.org/sources/issn:2997-2256> · <https://qje.su/>
 - **Заменяет:** `asrp-science.external-venues-summary-2026-11-20@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -118,7 +118,7 @@ Web check 2026-11-20 of the venues of the six ASRP-authored papers published out
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L490> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/metadata.yaml#L7>
 - **Заменяет:** `asrp-science.header-date-2025-09-13@2025-09-13`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -137,7 +137,7 @@ The header of article 001 (Inspira-X, DOI 10.66082/asrp-2026-001) reads &quot;Is
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L83> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L98-L101> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/EVIDENCE.md#L52-L62> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/OPEN.md#L15-L20>
 - **Заменяет:** `asrp-science.oq-jrn-1@2026-12-24`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -156,7 +156,7 @@ Not for outside use (status: open): Article 001: 5 of the 12 percentages checked
 - **Источник:** https://doi.org/10.66082/asrp-2026-003
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/OPEN.md#L30-L35> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L21> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L53> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L121> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/chrono-regulatory-hyperbolic-field/content.en.md#L153-L155>
 - **Заменяет:** `asrp-science.oq-jrn-3@2026-12-24`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -178,7 +178,7 @@ Not for outside use (status: open): Article 003 says &#x27;confirmed&#x27; altho
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/inspira-x/content.en.md#L53-L129> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/EVIDENCE.md#L48-L60>
 - **Заменяет:** `asrp-science.s-jrn-3@2026-11-19`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -213,7 +213,7 @@ Claim: article 001 (Inspira-X): statistically significant positive effect; for t
   </details>
 
 - **Заменяет:** `asrp-science.s-jrn-4@2026-11-19`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -234,7 +234,7 @@ Claim: article 003 (hyperbolic field): &#x27;confirmed, though preliminary, empi
 - **Архив:** не указан
 - **Источник:** https://doi.org/10.66082/asrp-2026-002
 - **Заменяет:** `asrp-science.s-jrn-5@2026-11-19`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -256,7 +256,7 @@ ASRP.science — собственный журнал ASRP: организаци�
 - **Источник:** https://doi.org/10.66082/asrp-2026-001
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/JOURNAL.md#L9> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/JOURNAL.md#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/JOURNAL.md#L16> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/JOURNAL.md#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/guide/JOURNAL.md#L18>
 - **Заменяет:** `asrp-science.self-published-journal@2026-11-19`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -274,7 +274,7 @@ ASRP.science (ASRP Journal of Ontology &amp; Complex Systems) is ASRP&#x27;s own
 - **Статус:** открыто · **поддержка источников:** подтверждает частично · **дата факта:** 21 ноября 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** https://asrp.science/
 - **Заменяет:** `asrp-science.site-counters-2026-11-21@2026-11-21`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -292,7 +292,7 @@ Not for outside use (status: open): Do not quote the journal&#x27;s counters unt
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 9 июля 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Заменяет:** `asrp-science.site-no-editorial-pages@2026-07-09`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -310,7 +310,7 @@ The 2026-07-09 crawl of asrp.science found a 4-5 item navigation, no editorial b
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 20 ноября 2026 г. · **проверено:** 20 ноября 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L490
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L600> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L615> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/6d4a74a73119ea17d97bc8d1cb9e710b491e0136/documents/README.md#L13-L15>
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

@@ -8,7 +8,7 @@
 
 # Link map
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/link-map-mobile.en.svg"><img src="../assets/visuals/link-map.en.svg" width="100%" alt="Link map: 210 neurons, 373 curated links and 177 suggested links, as of 2026-12-29"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/link-map-mobile.en.svg"><img src="../assets/visuals/link-map.en.svg" width="100%" alt="Link map: 210 neurons, 373 curated links and 177 suggested links, as of 2027-01-01"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -24,16 +24,16 @@
 
 ## Links by kind
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/memory-overview-mobile.en.svg"><img src="../assets/visuals/memory-overview.en.svg" width="100%" alt="Links between kinds of neuron: 426 curated links, as of 2026-12-29"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/memory-overview-mobile.en.svg"><img src="../assets/visuals/memory-overview.en.svg" width="100%" alt="Links between kinds of neuron: 426 curated links, as of 2027-01-01"></picture>
 
 <details><summary>Figure description</summary>
 
-426 curated links between 7 kinds of neuron. Company → Company 2, Context 1; Directions & ideas → Company 3, Directions & ideas 9, Projects 3, Works 4, Context 1; Projects → Company 2, Directions & ideas 30, Projects 155, Works 40, People (roles) 2, Applications & IP 1, Context 2; Works → Company 2, Directions & ideas 15, Projects 38, Works 67, People (roles) 12, Context 13; People (roles) → Company 4, Context 1; Applications & IP → Projects 2, People (roles) 4; Context → Company 6, Directions & ideas 1, Projects 1, Context 5. Suggested links (weak, 220) are not drawn here; the link map draws those whose two ends are on it.
+426 curated links between 7 kinds of neuron. Company → Company 2, Context 1; Directions & ideas → Company 3, Directions & ideas 9, Projects 3, Works 3, Context 1; Projects → Company 2, Directions & ideas 30, Projects 155, Works 40, People (roles) 2, Applications & IP 1, Context 2; Works → Company 2, Directions & ideas 16, Projects 38, Works 67, People (roles) 12, Context 13; People (roles) → Company 4, Context 1; Applications & IP → Projects 2, People (roles) 4; Context → Company 6, Directions & ideas 1, Projects 1, Context 5. Suggested links (weak, 220) are not drawn here; the link map draws those whose two ends are on it.
 
 </details>
 
 ---
 
-**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-29**
+**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2027-01-01**
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

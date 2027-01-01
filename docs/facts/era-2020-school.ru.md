@@ -17,7 +17,7 @@
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L135
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L133> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8>
 - **Заменяет:** `era-2020-school.channels-17-15-daat-artifact@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -36,7 +36,7 @@ Not for outside use (status: documented): A 2020 article by the school&#x27;s fo
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L161
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L165>
 - **Заменяет:** `era-2020-school.course-format-and-price@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -55,7 +55,7 @@ Not for outside use (status: documented): The 2020 courses were short weekend co
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/why-am-i-so-complicated/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/adrenochrome-or-how-to-become-a-superhuman-fragment-of-the-course-the-art-of-dreaming-the-first-gate/metadata.yaml#L8>
 - **Заменяет:** `era-2020-school.covid-article-published-2020-10-09@2020-10-09`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -77,7 +77,7 @@ The article about Covid-19 and creating courses, which describes the 2020 course
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md#L133
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/metadata.yaml#L8>
 - **Заменяет:** `era-2020-school.daat-artifact-auction-2020@2020-10-09`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -98,7 +98,7 @@ Not for outside use (status: stated): The earliest use of the name DAAT found in
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/content.ru.md#L123
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/metadata.yaml#L8>
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -116,7 +116,7 @@ A school text whose metadata gives the date 3 December 2020 (approximate, becaus
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 8 августа 2020 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L139
 - **Заменяет:** `era-2020-school.first-gates-course-2020@2020-08-08`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -135,7 +135,7 @@ The course &quot;The Art of Dreaming - The First Gates&quot; ran from 2020-06-27
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/content.ru.md#L130
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-are-dreams-a-fragment-of-the-course-the-art-of-dreaming-first-gates-first-lecture-first-cycle-part-one-bi/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/tochka-sborki-fragment-kursa-iskusstvo-snovideniy-pervye-vrata-vtoraya-lektsiya-vtorogo-tsikla-chast-vtoraya-m/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/artifacts-amulets-manufacturing-and-usage-technologies-course-fragment/content.ru.md#L233> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.ru.md#L285> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/eleven-or-all-twelve-dimensions-of-your-consciousness-fragment-of-the-course-the-art-of-lucid-dreaming-the-fir/content.ru.md#L564>
 - **Заменяет:** `era-2020-school.first-published-on-medium-facebook@2020-11-14`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -168,7 +168,7 @@ One 2020 lesson (&quot;What are dreams&quot;) states that it was first published
   </details>
 
 - **Заменяет:** `era-2020-school.press-mentions-2021-2024@2024-06-10`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -187,7 +187,7 @@ The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10. 
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L39
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/content.en.md#L45> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L207> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/content.en.md#L243> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/market-of-magical-forms-objects-and-technologies/metadata.yaml#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/what-is-cocoon-the-art-of-dreaming-first-gate/metadata.yaml#L8>
 - **Заменяет:** `era-2020-school.system-channels-are-arcana@2021-03-15`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -217,7 +217,7 @@ Not for outside use (status: documented): The numbered-channel idea is older tha
   </details>
 
 - **Заменяет:** `era-2020-school.thread-2020-to-2026@2026-01-11`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

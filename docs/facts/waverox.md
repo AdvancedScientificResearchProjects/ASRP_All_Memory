@@ -20,4 +20,4 @@ The ASRP collaborations page has one joint entry "Neiry / Waverox", described as
 - **Say (EN):** The ASRP site lists "Neiry / Waverox", which it describes as a group of companies specializing in neurointerfaces, among its collaborations (page read on 25 December 2026). This is ASRP's own statement.
 - **Говорить (RU):** Сайт ASRP указывает среди своих коллабораций «Neiry / Waverox» и описывает их как группу компаний, специализирующихся на нейроинтерфейсах (страница прочитана 25 декабря 2026 года). Это заявление самой ASRP.
 - **Replaces:** `waverox.partner-collaborations-page@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

@@ -19,7 +19,7 @@ The newest post in the account feed at the check was dated 2023-05-28.
 - **State of the source** https://medium.com/@lorddenisbanchenko: not checked automatically
 - **Say (EN):** The newest post in the account feed at the check was dated 2023-05-28.
 - **Говорить (RU):** Самая новая запись в ленте аккаунта при проверке датирована 2023-05-28.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-22
 
 <a id="f-medium-lorddenisbanchenko.profile"></a>
 <a id="medium-lorddenisbanchenko.profile"></a>
@@ -39,4 +39,4 @@ Not for outside use (status: stated): A dormant Medium mirror of interviews.
 - **Say (EN):** Not for outside use (status: stated): A dormant Medium mirror of interviews.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Неактивное зеркало интервью на Medium.
 - **Replaces:** `medium-lorddenisbanchenko.profile@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

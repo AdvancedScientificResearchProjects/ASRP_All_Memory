@@ -20,7 +20,7 @@ Banchenko's advice in the interview: night-sleep quality depends on daytime natu
 - **Say (EN):** The 2022 interview contains Banchenko's general sleep advice (daylight in autumn and winter, an earlier bedtime, seeing a general practitioner (a doctor) first for chronic problems); it is his own statement, not treatment or medical advice.
 - **Говорить (RU):** В интервью 2022 года есть общие советы Банченко о сне (дневной свет осенью и зимой, более ранний отход ко сну, при хронических проблемах - сначала к терапевту, то есть к врачу); это его собственное высказывание, не лечение и не медицинская рекомендация.
 - **Replaces:** `press-2022-12-21-mospravda-insomnia.daylight-advice@2022-12-21`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin"></a>
 <a id="press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin"></a>
@@ -38,7 +38,7 @@ Not for outside use (status: stated): Health claims in 2022-2024 press materials
 - **Say (EN):** Not for outside use (status: stated): Health claims in 2022-2024 press materials (LED damage to melatonin synthesis, pharmacy melatonin that can lead to cancer, pineal calcification as the main cause of sleep disturbance in relatively healthy elderly people) are unsupported; never repeat.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Утверждения о здоровье в материалах прессы 2022–2024 годов (вред LED для синтеза мелатонина, аптечный мелатонин может привести к раку, кальцификация эпифиза как главная причина нарушений сна у относительно здоровых пожилых людей) не подтверждены; не повторять.
 - **Replaces:** `press-2022-12-21-mospravda-insomnia.risky-lamps-melatonin@2022-12-21`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2022-12-21-mospravda-insomnia.sber-figures"></a>
 <a id="press-2022-12-21-mospravda-insomnia.sber-figures"></a>
@@ -55,7 +55,7 @@ The newspaper's lead cites a Sber EAPTEKA / SberHealth study: in November sales 
 - **Say (EN):** A study by the Sber EAPTEKA service and SberHealth, quoted by Moskovskaya Pravda in December 2022: sleeping-pill sales up 43% in November against the summer period (third-party figure).
 - **Говорить (RU):** Исследование сервиса «Сбер ЕАПТЕКА» и «СберЗдоровья», приведённое «Московской правдой» в декабре 2022 года: продажи снотворных в ноябре выросли на 43% по сравнению с летним периодом (сторонняя цифра).
 - **Replaces:** `press-2022-12-21-mospravda-insomnia.sber-figures@2022-12-21`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2022-12-21-mospravda-insomnia.spcn-2022"></a>
 <a id="press-2022-12-21-mospravda-insomnia.spcn-2022"></a>
@@ -72,7 +72,7 @@ Not for outside use (status: stated): A conference report at SPCN 2022 is stated
 - **Say (EN):** Not for outside use (status: stated): A conference report at SPCN 2022 is stated in the interview; the disease-prediction wording is not for outside use.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Доклад на конференции SPCN 2022 заявлен в интервью; формулировка о предсказании болезней — не для внешнего использования.
 - **Replaces:** `press-2022-12-21-mospravda-insomnia.spcn-2022@2022-12-21`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2022-12-21-mospravda-insomnia.what"></a>
 <a id="press-2022-12-21-mospravda-insomnia.what"></a>
@@ -87,4 +87,4 @@ Interview in Moskovskaya Pravda (mospravda.ru), 2022-12-21, conducted by Alena B
 - **Say (EN):** In December 2022 Moskovskaya Pravda published an interview with Denis Banchenko about sleep and insomnia.
 - **Говорить (RU):** В декабре 2022 года «Московская правда» опубликовала интервью с Денисом Банченко о сне и бессоннице.
 - **Replaces:** `press-2022-12-21-mospravda-insomnia.what@2026-07-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

@@ -17,7 +17,7 @@ Not for outside use (status: documented): A 2020 article by the school's founder
 - **Say (EN):** Not for outside use (status: documented): A 2020 article by the school's founder says, in his own words, that his Daat artifact contains the frequencies of two numbered channels (17 and 15).
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В статье 2020 года основатель школы пишет от своего имени, что его артефакт Даат содержит частоты двух нумерованных каналов (17 и 15).
 - **Replaces:** `era-2020-school.channels-17-15-daat-artifact@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.course-format-and-price"></a>
 <a id="era-2020-school.course-format-and-price"></a>
@@ -32,7 +32,7 @@ Not for outside use (status: documented): The 2020 courses were short weekend co
 - **Say (EN):** Not for outside use (status: documented): The 2020 courses were short weekend courses; the article states their prices in troy ounces of gold with a pound-sterling equivalent.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Курсы 2020 года - короткие курсы выходного дня; в статье цены указаны в тройских унциях золота с эквивалентом в фунтах стерлингов.
 - **Replaces:** `era-2020-school.course-format-and-price@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.covid-article-published-2020-10-09"></a>
 <a id="era-2020-school.covid-article-published-2020-10-09"></a>
@@ -47,7 +47,7 @@ The article about Covid-19 and creating courses, which describes the 2020 course
 - **Say (EN):** The article about Covid-19 and creating courses is dated 9 October 2020 in the metadata of the Arcanum12th document archive. The earliest date in that metadata is 18 September 2020; some texts there have no date.
 - **Говорить (RU):** Статья о Covid-19 и создании курсов датирована в метаданных архива документов Arcanum12th 9 октября 2020 года. Самая ранняя дата в этих метаданных — 18 сентября 2020 года; у части текстов даты нет.
 - **Replaces:** `era-2020-school.covid-article-published-2020-10-09@2020-10-09`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.daat-artifact-auction-2020"></a>
 <a id="era-2020-school.daat-artifact-auction-2020"></a>
@@ -65,7 +65,7 @@ Not for outside use (status: stated): The earliest use of the name DAAT found in
 - **Say (EN):** Not for outside use (status: stated): The earliest use of the name DAAT found in the memory's sources is an auction linked in a school-archive article dated 9 October 2020; that article does not identify the artifact with the later DAAT Crystal product.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Самое раннее найденное в источниках памяти употребление названия DAAT - аукцион, на который ссылается статья из архива школы от 9 октября 2020 года; эта статья не отождествляет артефакт с более поздним продуктом DAAT Crystal.
 - **Replaces:** `era-2020-school.daat-artifact-auction-2020@2020-10-09`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.extrasensory-course-february-2020"></a>
 <a id="era-2020-school.extrasensory-course-february-2020"></a>
@@ -82,7 +82,7 @@ A school text whose metadata gives the date 3 December 2020 (approximate, becaus
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/i-see-you-is-an-ancient-greeting-among-one-of-the-african-peoples-namely-the-zulus/metadata.yaml#L8>
 - **Say (EN):** A school text whose metadata gives the date 3 December 2020 (approximate, because of a bulk import) lists a past course, "Fundamentals of extrasensory perception", held on 7-9 February 2020. It is the earliest dated school event found in this memory so far.
 - **Говорить (RU):** Текст школы, в метаданных которого стоит 3 декабря 2020 года (дата приблизительная из-за массового импорта), называет прошедший курс «Основы экстрасенсорного восприятия» 7–9 февраля 2020 года. Это самое раннее датированное мероприятие школы, найденное пока в этой памяти.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.first-gates-course-2020"></a>
 <a id="era-2020-school.first-gates-course-2020"></a>
@@ -96,7 +96,7 @@ The course "The Art of Dreaming - The First Gates" ran from 2020-06-27 to 2020-0
 - **Say (EN):** Later articles date The Art of Dreaming course to 27 June–8 August 2020.
 - **Говорить (RU):** По позднейшим статьям, курс «Искусство сновидения» проходил с 27 июня по 8 августа 2020 года.
 - **Replaces:** `era-2020-school.first-gates-course-2020@2020-08-08`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.first-published-on-medium-facebook"></a>
 <a id="era-2020-school.first-published-on-medium-facebook"></a>
@@ -111,7 +111,7 @@ One 2020 lesson ("What are dreams") states that it was first published on Medium
 - **Say (EN):** One 2020 lesson says it was first published on Medium on 14 November 2020, the same day as its hub date. Some of the other 2020 texts name the author's Medium or Facebook page as the source to credit; none states when it was first published.
 - **Говорить (RU):** Один из уроков 2020 года сообщает, что впервые вышел на Medium 14 ноября 2020 года; дата в хабе та же. Часть остальных текстов 2020 года называет источником страницу автора в Medium или Facebook; когда они впервые опубликованы, в них не сказано.
 - **Replaces:** `era-2020-school.first-published-on-medium-facebook@2020-11-14`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.press-mentions-2021-2024"></a>
 <a id="era-2020-school.press-mentions-2021-2024"></a>
@@ -140,7 +140,7 @@ The original press archive lists 29 press items dated 2021-08-10 to 2024-06-10. 
 - **Say (EN):** ASRP's original press archive lists 29 items dated August 2021 to June 2024. They are not 29 independent reports: at least eight were written or co-written by ASRP people.
 - **Говорить (RU):** В исходном пресс-архиве ASRP 29 материалов с августа 2021 по июнь 2024 года. Это не 29 независимых публикаций: не менее восьми из них написаны людьми ASRP или при их участии.
 - **Replaces:** `era-2020-school.press-mentions-2021-2024@2024-06-10`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.system-channels-are-arcana"></a>
 <a id="era-2020-school.system-channels-are-arcana"></a>
@@ -155,7 +155,7 @@ Not for outside use (status: documented): The numbered-channel idea is older tha
 - **Say (EN):** Not for outside use (status: documented): The numbered-channel idea is older than the field experiments: it appears in the school articles of 2020.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Идея нумерованных каналов старше полевых экспериментов: она есть в статьях школы 2020 года.
 - **Replaces:** `era-2020-school.system-channels-are-arcana@2021-03-15`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next —
 
 <a id="f-era-2020-school.thread-2020-to-2026"></a>
 <a id="era-2020-school.thread-2020-to-2026"></a>
@@ -181,4 +181,4 @@ Four similar ideas can be found in the 2020 school texts and in later ASRP texts
 - **Say (EN):** Several ideas in ASRP's 2025-2026 crystal texts resemble ideas already present in the 2020 school texts. The 2025-2026 texts call some of their statements hypotheses or ask for further validation, but state others strongly.
 - **Говорить (RU):** Несколько идей из текстов ASRP о кристаллах 2025-2026 годов похожи на идеи, которые уже были в текстах школы 2020 года. Тексты 2025-2026 годов называют часть своих утверждений гипотезами или говорят о необходимости дальнейшей проверки, но другие утверждения формулируют категорично.
 - **Replaces:** `era-2020-school.thread-2020-to-2026@2026-01-11`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next —

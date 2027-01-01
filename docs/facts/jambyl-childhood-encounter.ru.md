@@ -19,7 +19,7 @@
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L45
 - **Заменяет:** `jambyl-childhood-encounter.aftermath@2021-06-18`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -40,7 +40,7 @@ He says that he ran into the house shouting while the object was drifting away t
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L39-L43
 - **Заменяет:** `jambyl-childhood-encounter.classification-p1@2021-06-18`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -60,7 +60,7 @@ Not for outside use (status: stated): He says the object was closest in shape to
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L3
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -82,7 +82,7 @@ Not for outside use (status: stated): The article equates the childhood object w
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L21
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L39>
 - **Заменяет:** `jambyl-childhood-encounter.life-divider@2021-06-18`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -104,7 +104,7 @@ The author says the roughly 15-minute event divided his life into before and aft
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L39
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L27> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L45> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.ru.md#L47>
 - **Заменяет:** `jambyl-childhood-encounter.object-description@2021-06-18`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -125,7 +125,7 @@ Not for outside use (status: stated): He describes a silent silver disc-stack ob
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L45
 - **Заменяет:** `jambyl-childhood-encounter.rational-explanation-search@2021-06-18`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -145,7 +145,7 @@ The author says that while writing he tried to find the most rational earthly or
 - **Издатель:** не указан
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-five/content.en.md#L9
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

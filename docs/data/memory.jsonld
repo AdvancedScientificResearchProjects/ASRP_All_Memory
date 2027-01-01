@@ -34,7 +34,7 @@
     "ASRP"
    ],
    "isAccessibleForFree": true,
-   "temporalCoverage": "2017/2026-12-29",
+   "temporalCoverage": "2017/2027-01-01",
    "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory",
    "inLanguage": [
     "en",
@@ -47,8 +47,8 @@
     "@id": "https://ror.org/03v7hjb52"
    },
    "license": "https://creativecommons.org/licenses/by/4.0/",
-   "dateModified": "2026-12-29",
-   "version": "2026.12",
+   "dateModified": "2027-01-01",
+   "version": "2027.01",
    "distribution": [
     {
      "@type": "DataDownload",
@@ -65,7 +65,7 @@
     {
      "@type": "PropertyValue",
      "propertyID": "review_as_of",
-     "value": "2026-12-29"
+     "value": "2027-01-01"
     },
     {
      "@type": "PropertyValue",
@@ -5273,7 +5273,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-saccharomyces.c20-prereg"
      },
-     "value": "2027-06-23"
+     "value": "2027-06-30"
     },
     {
      "@type": "PropertyValue",
@@ -5641,7 +5641,7 @@
      "valueReference": {
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#f-hyperbolic-saccharomyces.s-sac-5"
      },
-     "value": "2027-06-23"
+     "value": "2027-06-30"
     },
     {
      "@type": "PropertyValue",
@@ -13079,7 +13079,7 @@
    ],
    "name": "ASRP.drift patent application (Kazakhstan)",
    "additionalType": "patent application",
-   "description": "Patent application, not a granted patent; stage not recorded here; not confirmed after 2026-12-29."
+   "description": "Patent application, not a granted patent; stage not recorded here; not confirmed after 2027-01-01."
   },
   {
    "@type": "Thing",
@@ -13263,7 +13263,7 @@
    ],
    "name": "GFS — Global Forecasting System (Kazpatent)",
    "additionalType": "patent application",
-   "description": "Patent application, not a granted patent; stage not recorded here; not confirmed after 2026-12-29."
+   "description": "Patent application, not a granted patent; stage not recorded here; not confirmed after 2027-01-01."
   },
   {
    "@type": "Thing",
@@ -31377,20 +31377,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-prereg"
    },
    "identifier": "hyperbolic-saccharomyces.c20-prereg",
-   "text": "OSF_PREREGISTRATION.md was first committed 2026-06-10, after the data (dated photos 2026-04-19..04-22) and the 06-09 report, and contains the obtained result; registration DOI 'TBD - pending'; the text of the OSF page is not in the repository, so what was registered there before the data cannot be settled from it; the earlier README (archived) says 'reproducible', the report 'not yet a reproducible effect'; the CH17+CH19 group is absent from data.",
+   "text": "OSF_PREREGISTRATION.md was first committed 2026-06-10, after the data (photo list dates 2026-04-19..04-22) and the 06-09 report, and contains the obtained result; registration DOI 'TBD - pending'; the text of the OSF page is not in the repository, so what was registered there before the data cannot be settled from it; the earlier README (archived) says 'reproducible', the report 'not yet a reproducible effect'; the CH17+CH19 group is absent from data.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L31",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-12-25",
+   "dateModified": "2027-01-01",
    "alternateName": "asrp:fact/hyperbolic-saccharomyces.c20-prereg",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: documented",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: ok"
    ]
   },
@@ -32469,20 +32469,20 @@
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-5"
    },
    "identifier": "hyperbolic-saccharomyces.s-sac-5",
-   "text": "Claim: 11 hypotheses preregistered before data collection; RCT, double-blind, N=25-50, five groups. The repository file OSF_PREREGISTRATION.md was first committed 2026-06-10, after the dated photographs (2026-04-19..22; 198 of 990 files carry a date) and the report of 06-09, and contains the result; registration DOI 'TBD - pending'. The file names an OSF registration of 2026-04-04 (osf.io/vxkum) whose text is not in the repository, so whether the channel hypotheses were on OSF before the data is not settled. Blinding only at scoring; the CH17+CH19 group is absent from data.",
+   "text": "Claim: 11 hypotheses preregistered before data collection; RCT, double-blind, N=25-50, five groups. The repository file OSF_PREREGISTRATION.md was first committed 2026-06-10, after the dates in the photo list (2026-04-19..22 for 198 of 990 entries) and the report of 06-09, and contains the result; registration DOI 'TBD - pending'. The file names an OSF registration of 2026-04-04 (osf.io/vxkum) whose text is not in the repository, so whether the channel hypotheses were on OSF before the data is not settled. Blinding only at scoring; the CH17+CH19 group is absent from data.",
    "about": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#n-hyperbolic-saccharomyces"
    },
    "citation": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/ed9d059569a8ead0122d44e25c430f5781bfa598/guide/EVIDENCE.md#L31",
    "dateCreated": "2026-11-19",
-   "dateModified": "2026-12-25",
+   "dateModified": "2027-01-01",
    "alternateName": "asrp:fact/hyperbolic-saccharomyces.s-sac-5",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory#memory-map"
    },
    "keywords": [
     "status: stated",
-    "source support: supports in part",
+    "source support: not checked",
     "external use: caveat"
    ]
   },

@@ -17,4 +17,4 @@ The Banchenko Algorithm is first documented in the paper in Brain and Nerves, wh
 - **Say (EN):** The Banchenko Algorithm was published in a paper the publisher dates 24 March 2023; Crossref lists the issue under 2022.
 - **Говорить (RU):** Алгоритм Банченко опубликован в статье, которую издатель датирует 24 марта 2023 года; в Crossref выпуск отнесён к 2022 году.
 - **Replaces:** `banchenko-algorithm.first-appearance@2023-03-24`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

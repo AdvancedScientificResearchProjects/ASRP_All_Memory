@@ -16,4 +16,4 @@ The Crossref DOI prefix 10.66082 is registered to Advanced Scientific Research P
 - **Also / Также:** <https://api.crossref.org/prefixes/10.66082>
 - **Say (EN):** DOIs under prefix 10.66082 are ASRP self-published.
 - **Говорить (RU):** DOI с префиксом 10.66082 — самоиздание ASRP.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

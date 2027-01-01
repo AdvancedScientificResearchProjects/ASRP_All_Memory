@@ -15,7 +15,7 @@ lang: ru
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Глобальная ментальная система (GMS)**
 
-> Нейрон `gms` · вид `project` · публичных фактов: 6 (2 задокументировано, 4 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-29 · [карточка фактов](../../docs/facts/gms.ru.md) · [Справки на русском](../../views/ru/catalog.md)
+> Нейрон `gms` · вид `project` · публичных фактов: 6 (2 задокументировано, 4 заявлено, 0 открыто, 0 опровергнуто) · данные на 2027-01-01 · [карточка фактов](../../docs/facts/gms.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#global-mental-system-gms--gms) · научный контекст: [Концепции Global Mental System и Mental Object](../context/global-mind-mental-object.ru.md)
 

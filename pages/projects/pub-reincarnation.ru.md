@@ -15,7 +15,7 @@ visibility: public
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Реинкарнация как объект междисциплинарного исследования**
 
-> Нейрон `pub-reincarnation` · вид `work` · публичных фактов: 8 (6 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-29 · [карточка фактов](../../docs/facts/pub-reincarnation.ru.md) · [Справки на русском](../../views/ru/catalog.md)
+> Нейрон `pub-reincarnation` · вид `work` · публичных фактов: 8 (6 задокументировано, 2 заявлено, 0 открыто, 0 опровергнуто) · данные на 2027-01-01 · [карточка фактов](../../docs/facts/pub-reincarnation.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#статья-о-реинкарнации-asrpscience-002--pub-reincarnation) · [хронология](../chronology.ru.md) (событий с датой: 1) · научный контекст: [Реинкарнация](../context/reincarnation-cases.ru.md)
 

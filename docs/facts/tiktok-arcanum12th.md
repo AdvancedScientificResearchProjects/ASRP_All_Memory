@@ -19,4 +19,4 @@ The account exists; it showed no videos at the check.
 - **Say (EN):** The TikTok account @arcanum12th exists; it showed no videos when checked on 2026-12-24.
 - **Говорить (RU):** Аккаунт @arcanum12th в TikTok существует; при проверке 24.12.2026 видео в нём не было.
 - **Replaces:** `tiktok-arcanum12th.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23

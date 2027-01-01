@@ -20,7 +20,7 @@ The project page of the site is online and opened at the check on 2026-12-25; it
 - **Say (EN):** The project page of asrp.tech opened at the check on 25 December 2026; it lists the projects with short descriptions and does not show the state of each one.
 - **Говорить (RU):** Страница проектов asrp.tech открылась при проверке 25 декабря 2026 года; на ней перечислены проекты с краткими описаниями, состояние каждого не указано.
 - **Replaces:** `portfolio.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23
 
 <a id="f-portfolio.daat-product-not-a-row"></a>
 <a id="portfolio.daat-product-not-a-row"></a>
@@ -35,7 +35,7 @@ The projects list has no separate row for the DAAT Crystal product (only the DAA
 - **Say (EN):** In the projects list on asrp.tech (as of 25 December 2026) DAAT Crystal appears only as a study, not as a separate product.
 - **Говорить (RU):** В списке проектов на asrp.tech (на 25 декабря 2026 года) DAAT Crystal представлен только исследованием, отдельной строки для продукта нет.
 - **Replaces:** `portfolio.daat-product-not-a-row@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-portfolio.dance-no-study"></a>
 <a id="portfolio.dance-no-study"></a>
@@ -53,7 +53,7 @@ ASRP.dance is described by the ecosystem map (statuses as of 2026-Q2) as being a
 - **Say (EN):** The ASRP ecosystem map (statuses as of the second quarter of 2026) describes ASRP.dance as being at the research-project stage, with no published study yet.
 - **Говорить (RU):** В карте экосистемы ASRP (статусы на второй квартал 2026 года) сказано, что ASRP.dance находится на стадии научно-исследовательского проекта и опубликованного исследования пока нет.
 - **Replaces:** `portfolio.dance-no-study@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-portfolio.fashion-listing-only"></a>
 <a id="portfolio.fashion-listing-only"></a>
@@ -71,7 +71,7 @@ ASRP.fashion appears on the ecosystem map as 'living biocompatible textiles grow
 - **Say (EN):** ASRP lists ASRP.fashion under Active Development and describes it as living textiles grown under hyperbolic and quantum fields. No record of an experiment or a prototype was found in the public ASRP repositories as of 25 December 2026.
 - **Говорить (RU):** ASRP относит ASRP.fashion к активной разработке и описывает как живые ткани, выращенные под гиперболическими и квантовыми полями. Записей об эксперименте или прототипе в открытых репозиториях ASRP на 25 декабря 2026 года не найдено.
 - **Replaces:** `portfolio.fashion-listing-only@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23
 
 <a id="f-portfolio.site-gfs-described-as-energy-flows"></a>
 <a id="portfolio.site-gfs-described-as-energy-flows"></a>
@@ -86,7 +86,7 @@ The project list of the site describes the Global Foresight (Forecasting) System
 - **Say (EN):** On 25 December 2026 the project list on asrp.tech described GFS in one line as monitoring and optimization of energy flows, while the GFS page of the same site described event forecasting that includes extracting events from dream narratives.
 - **Говорить (RU):** На 25 декабря 2026 года в списке проектов на asrp.tech система GFS описана одной строкой как мониторинг и оптимизация энергетических потоков, а страница GFS на том же сайте описывает прогнозирование событий, в том числе извлечение событий из записей снов.
 - **Replaces:** `portfolio.site-gfs-described-as-energy-flows@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-portfolio.site-lists-18-projects"></a>
 <a id="portfolio.site-lists-18-projects"></a>
@@ -101,7 +101,7 @@ The asrp.tech /en/projects page showed 19 project cards under the heading "Our P
 - **Say (EN):** The asrp.tech projects page listed 19 projects on 25 December 2026.
 - **Говорить (RU):** На 25 декабря 2026 года на странице проектов asrp.tech было перечислено 19 проектов.
 - **Replaces:** `portfolio.site-lists-18-projects@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-portfolio.site-no-label-nine"></a>
 <a id="portfolio.site-no-label-nine"></a>
@@ -116,7 +116,7 @@ On 2026-12-25 the asrp.tech projects page listed 19 projects, and ten of them we
 - **Say (EN):** On 25 December 2026, nine of the 19 projects listed on asrp.tech had no status label on its research page, because that page did not include them.
 - **Говорить (RU):** На 25 декабря 2026 года у девяти из 19 проектов, перечисленных на asrp.tech, не было ярлыка статуса на странице исследований: на этой странице их нет.
 - **Replaces:** `portfolio.site-no-label-nine@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-portfolio.site-order-products-then-studies"></a>
 <a id="portfolio.site-order-products-then-studies"></a>
@@ -131,7 +131,7 @@ The project cards on asrp.tech/en/projects have no group headings (19 cards, rea
 - **Say (EN):** On 25 December 2026 the asrp.tech projects page listed 13 products or platforms first, then five research studies, with the Fractal Biomedical Hyperbolic Field System between the fourth and the fifth.
 - **Говорить (RU):** На 25 декабря 2026 года страница проектов asrp.tech сначала перечисляла 13 продуктов и платформ, затем пять исследований, а между четвёртым и пятым из них — систему Fractal Biomedical Hyperbolic Field System.
 - **Replaces:** `portfolio.site-order-products-then-studies@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-portfolio.site-status-labels-nine"></a>
 <a id="portfolio.site-status-labels-nine"></a>
@@ -146,4 +146,4 @@ On 2026-12-25 the asrp.tech research page gave a status label to ten programmes:
 - **Say (EN):** On 25 December 2026 the asrp.tech research page marked seven programmes 'Active', two 'Development' and one 'Patented'. The last is the site's own label: ASRP's patents hub lists that system as an application (as of 14 July 2026), with no decision to grant documented.
 - **Говорить (RU):** На 25 декабря 2026 года страница исследований asrp.tech помечала семь программ как Active, две как Development и одну как Patented. Последнее — ярлык самого сайта: в патентном хабе ASRP эта система значится заявкой (на 14 июля 2026 года), решение о выдаче патента не задокументировано.
 - **Replaces:** `portfolio.site-status-labels-nine@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23

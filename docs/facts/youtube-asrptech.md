@@ -21,7 +21,7 @@ The YouTube channel @ASRPtech has published videos; at the check on 2026-12-24 t
 - **Say (EN):** The YouTube channel @ASRPtech has published videos; at the check on 2026-12-24 the newest one was dated 2026-06-07.
 - **Говорить (RU):** На YouTube-канале @ASRPtech опубликованы видео; при проверке 2026-12-24 самое новое было датировано 2026-06-07.
 - **Replaces:** `youtube-asrptech.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23
 
 <a id="f-youtube-asrptech.main-reach"></a>
 <a id="youtube-asrptech.main-reach"></a>
@@ -39,4 +39,4 @@ YouTube @ASRPtech is the main channel (since 01.2018): 447 subscribers, 22 video
 - **Say (EN):** ASRP's main YouTube channel reports 447 subscribers and 22 videos (self-reported, 2026-Q2).
 - **Говорить (RU):** Основной YouTube ASRP заявляет 447 подписчиков и 22 видео (самоотчёт, 2026-Q2).
 - **Replaces:** `youtube-asrptech.main-reach@2026-06-30`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

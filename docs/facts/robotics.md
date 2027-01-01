@@ -16,7 +16,7 @@ Not for outside use (status: documented): The course has a card in the school ca
 - **Also / Также:** <https://arcanum12th.education/en/courses/ec80c44e-93cc-482c-963e-48497f9c5418>
 - **Say (EN):** Not for outside use (status: documented): The course has a card in the school catalogue.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У курса есть карточка в каталоге школы.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-robotics.public-catalog-entry-2026-12-21"></a>
 <a id="robotics.public-catalog-entry-2026-12-21"></a>
@@ -31,4 +31,4 @@ ASRP_Courses_Catalog lists the course "Robotics" as on sale on the Arcanum12th s
 - **Say (EN):** As of 21 Dec 2026 the "Robotics" course is on sale on the Arcanum12th school website (4 modules, no lessons listed on the page); details and purchase on the school site.
 - **Говорить (RU):** На 21.12.2026 курс «Робототехника» продаётся на сайте школы Arcanum12th (4 модуля, уроки на странице не перечислены); подробности и покупка — на сайте школы.
 - **Replaces:** `robotics.public-catalog-entry-2026-12-21@2026-12-21`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

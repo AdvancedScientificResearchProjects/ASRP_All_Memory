@@ -20,7 +20,7 @@ Hyperbolic field (H-field): the name ASRP uses for the field whose action its sm
 - **Say (EN):** The 'hyperbolic field' is the name ASRP uses for a field whose effect on living systems is a hypothesis under study. ASRP's own combined report (June 2026) calls its results preliminary and "not proof", says that the plasma experiment has no independent multi-laboratory reproduction yet, and says that the physical parameters of the field are not disclosed.
 - **Говорить (RU):** «Гиперболическим полем» ASRP называет поле, действие которого на живые системы остаётся изучаемой гипотезой. В сводном отчёте самой ASRP (июнь 2026 года) результаты названы предварительными, «не доказательством»; там же сказано, что независимого многолабораторного воспроизведения опыта с плазмой пока нет и что физические параметры поля не раскрыты.
 - **Replaces:** `hyperbolic-field-theory.definition@2026-11-19`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-hyperbolic-field-theory.first-appearance-asrp-text"></a>
 <a id="hyperbolic-field-theory.first-appearance-asrp-text"></a>
@@ -45,4 +45,4 @@ The earliest public ASRP text found that discusses Pavlov and Kokarev hyperbolic
 - **Say (EN):** The earliest ASRP text on hyperbolic fields found in its public reports and documents (searched on 25 December 2026) is a forecasting paper published in July 2024.
 - **Говорить (RU):** Самый ранний текст ASRP о гиперболических полях, найденный в её открытых отчётах и документах (поиск 25 декабря 2026 года), — статья о прогнозировании, опубликованная в июле 2024 года.
 - **Replaces:** `hyperbolic-field-theory.first-appearance-asrp-text@2024-07-04`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

@@ -19,7 +19,7 @@ Not for outside use (status: stated): Not for citing: unvalidated HR-matching an
 - **Say (EN):** Not for outside use (status: stated): Not for citing: unvalidated HR-matching and state-transfer claims.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не цитировать: непроверенные заявления о подборе персонала и переносе состояний.
 - **Replaces:** `press-2024-12-05-tproger-hr-neurointerfaces.claims@2024-12-05`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2024-12-05-tproger-hr-neurointerfaces.what"></a>
 <a id="press-2024-12-05-tproger-hr-neurointerfaces.what"></a>
@@ -36,4 +36,4 @@ tproger.ru article "Нейроинтерфейсы в HR: как техноло�
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/metadata.yaml#L11> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/you-have-match/content.ru.md#L35>
 - **Say (EN):** A December 2024 tproger.ru article by ASRP's CTO and an outside co-author discusses neurointerfaces in recruitment.
 - **Говорить (RU):** Статья на tproger.ru (декабрь 2024) CTO ASRP с внешним соавтором о нейроинтерфейсах в найме.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

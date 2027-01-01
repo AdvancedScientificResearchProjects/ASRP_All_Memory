@@ -20,7 +20,7 @@ Kapusta.money is described on its site page as a means of settlement and a crypt
 - **Say (EN):** The Kapusta.money site page describes a means of settlement and a cryptocurrency, and the ASRP ecosystem map also describes a rating system; according to that map, as read on 25 December 2026, no token is issued and no exchange is live. What internal ASRP materials record as existing is an internal activity counter.
 - **Говорить (RU):** Страница Kapusta.money на сайте описывает средство расчётов и криптовалюту, а карта экосистемы ASRP — ещё и систему рейтинга; по данным этой карты на 25 декабря 2026 года, токен не выпущен и биржа не запущена. Во внутренних материалах ASRP как существующий записан внутренний счётчик активности.
 - **Replaces:** `kapusta-money.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23
 
 <a id="f-kapusta-money.definition"></a>
 <a id="kapusta-money.definition"></a>
@@ -36,4 +36,4 @@ Kapusta: an internal activity counter in ASRP services (code: integer balance, +
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Kapusta is an internal activity counter; it is not a cryptocurrency or ledger.
 - **Говорить (RU):** Kapusta — внутренний счётчик активности; не криптовалюта и не реестр.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

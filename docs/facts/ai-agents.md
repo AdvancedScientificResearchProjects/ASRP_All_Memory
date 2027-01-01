@@ -15,7 +15,7 @@ Not for outside use (status: documented): The course has a card in the school ca
 - **Source:** source held in a closed ASRP repository
 - **Say (EN):** Not for outside use (status: documented): The course has a card in the school catalogue.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): У курса есть карточка в каталоге школы.
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-ai-agents.public-catalog-entry-2026-12-21"></a>
 <a id="ai-agents.public-catalog-entry-2026-12-21"></a>
@@ -41,4 +41,4 @@ ASRP_Courses_Catalog lists the course "AI Agents — From Theory to Living Syste
 - **Say (EN):** As of 21 Dec 2026 the course is on sale on the Arcanum12th school website (7 modules; the Russian description says 8); details and purchase on the school site.
 - **Говорить (RU):** На 21.12.2026 курс продаётся на сайте школы Arcanum12th (7 модулей; в русском описании указано 8); подробности и покупка — на сайте школы.
 - **Replaces:** `ai-agents.public-catalog-entry-2026-12-21@2026-12-21`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

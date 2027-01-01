@@ -17,7 +17,7 @@ The abstract reports a two-group, three-week randomised trial at one centre with
 - **Say (EN):** The abstract of Kaptchuk et al. (2010) reports a three-week randomised trial of 80 patients with irritable bowel syndrome: mean global improvement scores at day 21 were 5.0 with open-label placebo and 3.9 without treatment.
 - **Говорить (RU):** По аннотации Kaptchuk и др. (2010), в трёхнедельном рандомизированном исследовании 80 пациентов с синдромом раздражённого кишечника на 21-й день средняя оценка общего улучшения была 5,0 при открытом плацебо и 3,9 без лечения.
 - **Replaces:** `ref-kaptchuk-2010-open-label-placebo.finding@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-24
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-24
 
 <a id="f-ref-kaptchuk-2010-open-label-placebo.reading"></a>
 <a id="ref-kaptchuk-2010-open-label-placebo.reading"></a>
@@ -34,7 +34,7 @@ The trial was run at one centre with 80 patients with irritable bowel syndrome o
 - **Say (EN):** In one small trial, open-label placebo improved self-reported IBS symptoms more than no treatment did (Kaptchuk et al., 2010); it is not a basis for health promises.
 - **Говорить (RU):** В одном малом исследовании открытое плацебо улучшило самооценку симптомов СРК больше, чем отсутствие лечения (Kaptchuk и др., 2010); это не основание для обещаний здоровья.
 - **Replaces:** `ref-kaptchuk-2010-open-label-placebo.reading@2026-12-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-kaptchuk-2010-open-label-placebo.record"></a>
 <a id="ref-kaptchuk-2010-open-label-placebo.record"></a>
@@ -49,4 +49,4 @@ Crossref and PubMed (PMID 21203519): PLoS ONE 5(12):e15591, 22 Dec 2010; registe
 - **Say (EN):** External reference: Kaptchuk et al. 2010, PLoS ONE 5(12):e15591.
 - **Говорить (RU):** Внешняя работа: Kaptchuk и др., 2010, PLoS ONE 5(12):e15591.
 - **Replaces:** `ref-kaptchuk-2010-open-label-placebo.record@2026-11-20`
-- **Review schedule** (snapshot 2026-12-29; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25

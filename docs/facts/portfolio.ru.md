@@ -20,7 +20,7 @@
 - **Источник:** https://asrp.tech/en/projects
 - **Также:** <https://asrp.tech/en/researches>
 - **Заменяет:** `portfolio.current-status@2026-12-24`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -39,7 +39,7 @@ The project page of the site is online and opened at the check on 2026-12-25; it
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L115
 - **Также:** <https://asrp.tech/en/projects>
 - **Заменяет:** `portfolio.daat-product-not-a-row@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -61,7 +61,7 @@ The projects list has no separate row for the DAAT Crystal product (only the DAA
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L108
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L190> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L11>
 - **Заменяет:** `portfolio.dance-no-study@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -83,7 +83,7 @@ ASRP относит ASRP.fashion к активной разработке и о�
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L114
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.md#L101> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L115> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L120> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PATHS_TO_MONEY_PRODUCTS.md#L191>
 - **Заменяет:** `portfolio.fashion-listing-only@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -102,7 +102,7 @@ ASRP.fashion appears on the ecosystem map as &#x27;living biocompatible textiles
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://asrp.tech/en/projects> · <https://asrp.tech/en/researches> · <https://asrp.tech/en/projects/global_foresight_system>
 - **Заменяет:** `portfolio.site-gfs-described-as-energy-flows@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -121,7 +121,7 @@ The project list of the site describes the Global Foresight (Forecasting) System
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://asrp.tech/en/projects> · <https://web.archive.org/web/20260807111243/https://asrp.tech/en/projects>
 - **Заменяет:** `portfolio.site-lists-18-projects@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -140,7 +140,7 @@ The asrp.tech /en/projects page showed 19 project cards under the heading &quot;
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://asrp.tech/en/projects> · <https://asrp.tech/en/researches>
 - **Заменяет:** `portfolio.site-no-label-nine@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -159,7 +159,7 @@ On 2026-12-25 the asrp.tech projects page listed 19 projects, and ten of them we
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://asrp.tech/en/projects> · <https://web.archive.org/web/20260807111243/https://asrp.tech/en/projects>
 - **Заменяет:** `portfolio.site-order-products-then-studies@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -178,7 +178,7 @@ The project cards on asrp.tech/en/projects have no group headings (19 cards, rea
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://asrp.tech/en/researches> · <https://web.archive.org/web/20260712093747/https://asrp.tech/en/researches> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L52> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md#L58>
 - **Заменяет:** `portfolio.site-status-labels-nine@2026-11-20`
-- **График проверки** (на 29 декабря 2026 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 23 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
