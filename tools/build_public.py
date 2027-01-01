@@ -663,7 +663,6 @@ def readme(D: dict, lang: str) -> str:
               f"гипотеза гиперболического поля, сны как возможный сигнал о будущем. Всё это исследовательские гипотезы.{fref(D['F'].get('asrp.three-cores'), frm)}"
               "\n\n**Быстрые ссылки:** [Обзор работы группы](views/ru/briefs/newcomer.md) · [Что работает сегодня](views/ru/current-state.md) · [Нулевые и отрицательные результаты](views/ru/briefs/evidence.md#null-results) · "
               "[Исследования снов](pages/directions/consciousness-dreams.ru.md) · [Inspira-X](pages/projects/inspira-x.ru.md) · [Нашли ошибку?](views/ru/briefs/factcheck.md#как-сообщить-об-ошибке) · [Контакты](#контакты)"), ""]
-    out += ['<div align="center">', picture(frm, "hero-banner", lang, alt_main(D, lang), D), "</div>", ""]
     out += [T("<details><summary>Record counts and evidence status</summary>",
               "<details><summary>Состав памяти и статусы источников</summary>"), ""]
     out.append(T(
@@ -674,7 +673,7 @@ def readme(D: dict, lang: str) -> str:
         f"**Карта памяти ASRP — публичная запись о ПНИР (Перспективные научно-исследовательские разработки, ASRP): "
         f"записей {n['neurons']} («нейроны»: проекты, работы, люди, идеи), фактов {n['facts']} (задокументировано {n['proven']}, заявлено {n['stated']}, открыто {n['open']}, "
         f"опровергнуто {n['refuted']}), курируемых связей {n['strong']} и предполагаемых связей {n['weak']}.** У каждого факта есть "
-        f"документ-источник (путь:строка) и статус, а числа на страницах проектов сопровождаются ссылками на эти записи. Числа на {D['as_of']}."))
+        f"документ-источник (путь:строка) и статус, а каждая страница-рассказ ссылается на факт за каждым числом. Числа на {D['as_of']}."))
     out += ["", T(
         "> **How to read it.** *documented* means a primary document says so (path:line = file and line number in that source), not that the claim is true. "
         "*stated* = the source reports the claim. A *fact* is one statement with its source, date and status; a *page* explains a topic and links to its facts.\n"
@@ -683,6 +682,7 @@ def readme(D: dict, lang: str) -> str:
         "утверждение верно. *заявлено* — сведения приведены со слов источника. *Факт* — одно утверждение с источником, датой и статусом; *страница* объясняет тему и ссылается на факты.\n"
         f"> Предполагаемые связи — подсказки, где искать, а не доказательства. Патенты — это заявки, а не выданные патенты. asrp.science — собственный импринт ASRP; {JOURNAL_HEAD_RU}."), ""]
     out += ["</details>", ""]
+    out += ['<div align="center">', picture(frm, "hero-banner", lang, alt_main(D, lang), D), "</div>", ""]
     out.append("<!-- asrp.memory:passport -->")
     out.append(T(
         f"> **Passport:** `{REPO}` · status `active` · visibility `public` · machine-readable: "
@@ -768,8 +768,8 @@ def readme(D: dict, lang: str) -> str:
     # Directions
     out += [T("## Find an answer", "## Как найти ответ"), "",
             T("One route: question → page → fact.", "Один маршрут: вопрос → страница → факт."), "", *route_md(lang), ""]
-    out += [T('<a href="docs/facts/inspira-x.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="Inspira-X sources"></picture></a>',
-              '<a href="docs/facts/inspira-x.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.ru.svg"><img src="assets/reading/feature.ru.svg" width="100%" alt="Источники сведений об Inspira-X"></picture></a>'), ""]
+    out += [T('<a href="docs/facts/inspira-x.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="Which claims can I cite? Each Inspira-X record gives terms for external use."></picture></a>',
+              '<a href="docs/facts/inspira-x.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.ru.svg"><img src="assets/reading/feature.ru.svg" width="100%" alt="Что можно цитировать? В каждой записи об Inspira-X указаны условия внешнего использования."></picture></a>'), ""]
     out += [T("## Directions", "## Направления"), ""]
     for i in sorted(i for i, e in E.items() if e["kind"] == "direction"):
         e = E[i]
