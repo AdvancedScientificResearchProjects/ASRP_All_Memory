@@ -14,7 +14,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Flows](README.md) › **Flow: studies to journal articles**
 
-> Neuron `research-to-journal` · kind `flow` · 0 public facts (0 documented, 0 stated, 0 open, 0 refuted), as of 2026-12-29, (no public fact file yet) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `research-to-journal` · kind `flow` · 0 public facts (0 documented, 0 stated, 0 open, 0 refuted), as of 2027-01-01, (no public fact file yet) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 
@@ -30,8 +30,7 @@ visibility: public
 
 ## How it came to be
 The first DOI articles appear in 2026 [f:asrp-science.three-doi-articles](../../docs/facts/asrp-science.md#asrp-science.three-doi-articles), although the header of article 001 says 2025-09-13
-[f:asrp-science.header-date-2025-09-13](../../docs/facts/asrp-science.md#asrp-science.header-date-2025-09-13). Article 003 reports the April 2026 yeast cycles
-[f:hyperbolic-saccharomyces.imaging-2026-04-19](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19).
+[f:asrp-science.header-date-2025-09-13](../../docs/facts/asrp-science.md#asrp-science.header-date-2025-09-13). Article 003 reports the April 2026 yeast cycles. The photo list and camera metadata disagree on the days [f:hyperbolic-saccharomyces.imaging-2026-04-19](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19).
 
 ## Built on
 - Inspira-X study [f:asrp-science.s-jrn-3](../../docs/facts/asrp-science.md#asrp-science.s-jrn-3); hyperbolic plasma, yeast and plant studies [f:asrp-science.s-jrn-4](../../docs/facts/asrp-science.md#asrp-science.s-jrn-4);

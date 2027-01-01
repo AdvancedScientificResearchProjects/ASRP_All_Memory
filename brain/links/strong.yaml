@@ -1033,9 +1033,9 @@
   status: stated
   origin: owner:2026-11-20
   note: the 2020 "Daat or Artificial Sephira" artifact and the 2026 crystal are one line (owner)
-- from: channel-19-21-taxonomy
-  type: built_on
-  to: pub-reincarnation
+- from: pub-reincarnation
+  type: describes
+  to: channel-19-21-taxonomy
   source: owner:2026-12-29
   status: stated
   origin: owner:2026-12-29

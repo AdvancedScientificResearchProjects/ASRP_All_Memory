@@ -649,16 +649,31 @@ def readme(D: dict, lang: str) -> str:
     n, E = D["n"], D["E"]
     T = (lambda a, b: a if en else b)
     out = [switch("README.md", "README.ru.md", lang), "", f"# {L[lang]['map']}", "", GEN, ""]
+    out += [T(
+        "**The public memory of ASRP connects project records, publications and their sources.** "
+        "To check a statement, follow its reference to the dated record. The status tells you what the source establishes.",
+        "**В открытой памяти ASRP собраны сведения о проектах, публикациях и связях между ними.** "
+        "Чтобы проверить утверждение, перейдите по ссылке рядом с ним. В карточке указаны источник, дата и основания для оценки."),
+        ""]
     out += [T("ASRP (Advanced Scientific Research Projects) is a research group. It works on three connected ideas: consciousness and dreams, "
-              f"a hyperbolic-field hypothesis, and dreams as a possible signal about the future. All three are research hypotheses.{fref(D['F'].get('asrp.three-cores'), frm)} "
-              "This repository is its public memory: what is recorded about its work, with a source for every statement."
-              "\n\n**Quick links:** [Newcomer brief](views/briefs/newcomer.md) · [What works today](views/current-state.md) · [Null and negative results](views/briefs/evidence.md#null-results) · "
+              f"a hyperbolic-field hypothesis, and dreams as a possible signal about the future. All three are research hypotheses.{fref(D['F'].get('asrp.three-cores'), frm)}"
+              "\n\n**Quick links:** [Group overview](views/briefs/newcomer.md) · [What works today](views/current-state.md) · [Null and negative results](views/briefs/evidence.md#null-results) · "
               "[Dream studies](pages/directions/consciousness-dreams.md) · [Inspira-X](pages/projects/inspira-x.md) · [Found an error?](views/briefs/factcheck.md#how-to-report-an-error) · [Contact](#contact)",
               "ПНИР (Перспективные научно-исследовательские разработки, ASRP) — исследовательская группа. Она работает над тремя связанными идеями: сознание и сны, "
-              f"гипотеза гиперболического поля, сны как возможный сигнал о будущем. Всё это исследовательские гипотезы.{fref(D['F'].get('asrp.three-cores'), frm)} "
-              "Этот репозиторий — её публичная память: что записано о работе группы, с источником у каждого утверждения."
-              "\n\n**Быстрые ссылки:** [Справка для новичка](views/ru/briefs/newcomer.md) · [Что работает сегодня](views/ru/current-state.md) · [Нулевые и отрицательные результаты](views/ru/briefs/evidence.md#null-results) · "
+              f"гипотеза гиперболического поля, сны как возможный сигнал о будущем. Всё это исследовательские гипотезы.{fref(D['F'].get('asrp.three-cores'), frm)}"
+              "\n\n**Быстрые ссылки:** [Обзор работы группы](views/ru/briefs/newcomer.md) · [Что работает сегодня](views/ru/current-state.md) · [Нулевые и отрицательные результаты](views/ru/briefs/evidence.md#null-results) · "
               "[Исследования снов](pages/directions/consciousness-dreams.ru.md) · [Inspira-X](pages/projects/inspira-x.ru.md) · [Нашли ошибку?](views/ru/briefs/factcheck.md#как-сообщить-об-ошибке) · [Контакты](#контакты)"), ""]
+    out += [T(
+        "> **How to read it.** *documented* means a primary document says so (path:line = file and line number in that source), not that the claim is true. "
+        "*stated* = the source reports the claim. A *fact* is one statement with its source, date and status; a *page* explains a topic and links to its facts.\n"
+        f"> Suggested links are weak links: hints where to look, not evidence. Patents are applications, not grants. asrp.science is ASRP's own imprint; {JOURNAL_HEAD_EN}.",
+        "> **Статусы источников.** *задокументировано* значит, что так написано в первичном документе (путь:строка — файл и номер строки в этом источнике), а не что "
+        "утверждение верно. *заявлено* — сведения приведены со слов источника. *Факт* — одно утверждение с источником, датой и статусом; *страница* объясняет тему и ссылается на факты.\n"
+        f"> Предполагаемые связи — подсказки, где искать, а не доказательства. Патенты — это заявки, а не выданные патенты. asrp.science — собственный импринт ASRP; {JOURNAL_HEAD_RU}."), ""]
+    out += [('<a href="views/current-state.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="One path through a branching network leads to three layers of records."></picture></a>' if lang == "en" else
+         '<a href="views/ru/current-state.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Разветвлённая сеть переходит в три слоя записей. Свет выделяет один путь к источнику."></picture></a>'), ""]
+    out += [T("<details><summary>Record counts and memory map</summary>",
+              "<details><summary>Состав и карта памяти</summary>"), ""]
     out.append(T(
         f"**The ASRP memory map is the public record of Advanced Scientific Research Projects (ASRP): {n['neurons']} entries (\"neurons\": projects, works, people, ideas), "
         f"{n['facts']} facts ({n['proven']} documented, {n['stated']} stated, {n['open']} open, {n['refuted']} refuted), "
@@ -668,14 +683,9 @@ def readme(D: dict, lang: str) -> str:
         f"записей {n['neurons']} («нейроны»: проекты, работы, люди, идеи), фактов {n['facts']} (задокументировано {n['proven']}, заявлено {n['stated']}, открыто {n['open']}, "
         f"опровергнуто {n['refuted']}), курируемых связей {n['strong']} и предполагаемых связей {n['weak']}.** У каждого факта есть "
         f"документ-источник (путь:строка) и статус, а каждая страница-рассказ ссылается на факт за каждым числом. Числа на {D['as_of']}."))
-    out += ["", T(
-        "> **How to read it.** *documented* means a primary document says so (path:line = file and line number in that source), not that the claim is true. "
-        "*stated* = someone says so. A *fact* is one statement with its source, date and status; a *page* explains a topic and links to its facts.\n"
-        f"> Suggested links are weak links: hints where to look, not evidence. Patents are applications, not grants. asrp.science is ASRP's own imprint; {JOURNAL_HEAD_EN}.",
-        "> **Как читать.** *задокументировано* значит, что так написано в первичном документе (путь:строка — файл и номер строки в этом источнике), а не что "
-        "утверждение верно. *заявлено* — так кто-то говорит. *Факт* — одно утверждение с источником, датой и статусом; *страница* объясняет тему и ссылается на факты.\n"
-        f"> Предполагаемые связи — подсказки, где искать, а не доказательства. Патенты — это заявки, а не выданные патенты. asrp.science — собственный импринт ASRP; {JOURNAL_HEAD_RU}."), ""]
+    out.append("")
     out += ['<div align="center">', picture(frm, "hero-banner", lang, alt_main(D, lang), D), "</div>", ""]
+    out += ["</details>", ""]
     out.append("<!-- asrp.memory:passport -->")
     out.append(T(
         f"> **Passport:** `{REPO}` · status `active` · visibility `public` · machine-readable: "
@@ -758,9 +768,10 @@ def readme(D: dict, lang: str) -> str:
         f"- **Предполагаемые связи** ({n['weak']}): слабые, с весом и причиной в [`brain/links/weak.yaml`](brain/links/weak.yaml); подсказки, где искать, но не доказательства.\n"
         f"- **Страницы-рассказы** ({n['pages']}): [`pages/`](pages) объясняют и связывают; каждое число на них ссылается на свой факт `[f:<id>]`. "
         f"Справочные страницы: [глоссарий](pages/glossary.ru.md), [хронология](pages/chronology.ru.md), [определения](pages/definitions.ru.md), [научный контекст](pages/context/README.ru.md)."), ""]
-    # Directions
     out += [T("## Find an answer", "## Как найти ответ"), "",
             T("One route: question → page → fact.", "Один маршрут: вопрос → страница → факт."), "", *route_md(lang), ""]
+    out += [T('<a href="docs/facts/inspira-x.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.svg"><img src="assets/reading/feature.svg" width="100%" alt="Which claims can I cite? Each Inspira-X record gives terms for external use."></picture></a>',
+              '<a href="docs/facts/inspira-x.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.ru.svg"><img src="assets/reading/feature.ru.svg" width="100%" alt="Что можно цитировать? В каждой записи об Inspira-X указаны условия внешнего использования."></picture></a>'), ""]
     out += [T("## Directions", "## Направления"), ""]
     for i in sorted(i for i, e in E.items() if e["kind"] == "direction"):
         e = E[i]

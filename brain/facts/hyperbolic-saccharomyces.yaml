@@ -125,31 +125,31 @@ facts:
   note: 'New version 2026-12-25: 2026-12-25: the wordings now name the result that cycle 1 contradicts (the CH17↑/CH21↓ density
     order), the metric (occupancy) and the report''s own caveat on the different imaging protocol.'
 - id: hyperbolic-saccharomyces.c20-prereg
-  claim: OSF_PREREGISTRATION.md was first committed 2026-06-10, after the data (dated photos 2026-04-19..04-22) and the 06-09
+  claim: OSF_PREREGISTRATION.md was first committed 2026-06-10, after the data (photo list dates 2026-04-19..04-22) and the 06-09
     report, and contains the obtained result; registration DOI 'TBD - pending'; the text of the OSF page is not in the repository,
     so what was registered there before the data cannot be settled from it; the earlier README (archived) says 'reproducible',
     the report 'not yet a reproducible effect'; the CH17+CH19 group is absent from data.
   status: proven
   source: sources/research-hub/studies/hyperbolic-saccharomyces/guide/EVIDENCE.md:31
   as_of: 2026-11-19
-  checked: '2026-12-25'
+  checked: '2027-01-01'
   external: ok
-  say_en: The preregistration file in the yeast study repository was first committed on 10 June 2026, after the dated photographs
+  say_en: The preregistration file in the yeast study repository was first committed on 10 June 2026, after the dates in the photo list
     (19 to 22 April 2026), and already contains a result, so this file is not a prospective preregistration. The text of the
     OSF page dated April 2026 is not in the repository, so the file does not show what was registered there before the data.
-  say_ru: Файл пререгистрации в репозитории исследования дрожжей впервые закоммичен 10 июня 2026 года, после датированных
+  say_ru: Файл пререгистрации в репозитории исследования дрожжей впервые закоммичен 10 июня 2026 года, позже дат в описи
     снимков (19–22 апреля 2026 года), и уже содержит результат, поэтому этот файл — не проспективная пререгистрация. Текста
     страницы OSF, датированной апрелем 2026 года, в репозитории нет, поэтому по файлу нельзя узнать, что было зарегистрировано
     там до получения данных.
   ledger: C20
-  supersedes: hyperbolic-saccharomyces.c20-prereg@2026-11-19
+  supersedes: hyperbolic-saccharomyces.c20-prereg@2026-12-25
   also:
   - sources/research-hub/studies/hyperbolic-saccharomyces/guide/EVIDENCE.md:48
   - sources/research-hub/studies/hyperbolic-saccharomyces/guide/EVIDENCE.md:28
   - sources/research-hub/studies/hyperbolic-saccharomyces/guide/EVIDENCE.md:32
   - sources/research-hub/studies/hyperbolic-saccharomyces/OSF_PREREGISTRATION.md:33
   verified_by: agent:relready-2026-12-25
-  note: 'New version 2026-12-25: Say_en and say_ru now limit the statement to the file in the repository and say that the
+  note: '2027-01-01: distinguish photo list dates from camera metadata. New version 2026-12-25: Say_en and say_ru now limit the statement to the file in the repository and say that the
     April 2026 OSF text is not there; "README" became "earlier README (archived)"; the reference to the whole EVIDENCE.md
     became lines 31, 48, 28, 32. On 2026-12-25 the OSF API answered 401 for vxkum, so the registered text could not be read
     there either.'
@@ -247,28 +247,28 @@ facts:
     with the English; line numbers and the README references added.'
 - id: hyperbolic-saccharomyces.s-sac-5
   claim: 'Claim: 11 hypotheses preregistered before data collection; RCT, double-blind, N=25-50, five groups. The repository
-    file OSF_PREREGISTRATION.md was first committed 2026-06-10, after the dated photographs (2026-04-19..22; 198 of 990 files
-    carry a date) and the report of 06-09, and contains the result; registration DOI ''TBD - pending''. The file names an
+    file OSF_PREREGISTRATION.md was first committed 2026-06-10, after the dates in the photo list (2026-04-19..22 for 198 of 990
+    entries) and the report of 06-09, and contains the result; registration DOI ''TBD - pending''. The file names an
     OSF registration of 2026-04-04 (osf.io/vxkum) whose text is not in the repository, so whether the channel hypotheses were
     on OSF before the data is not settled. Blinding only at scoring; the CH17+CH19 group is absent from data.'
   status: stated
   provenance: {"author": "unknown", "publisher": "unknown", "archive": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"}
   source: sources/research-hub/studies/hyperbolic-saccharomyces/guide/EVIDENCE.md:31
   as_of: 2026-11-19
-  checked: '2026-12-25'
+  checked: '2027-01-01'
   external: caveat
   say_en: In the yeast study, the preregistration file kept in the repository was first committed on 10 June 2026, after the
-    dated photographs (19–22 April 2026; 198 of 990 files carry a date) and the report of 9 June, and it already contains
+    dates in the photo list (19–22 April 2026 for 198 of 990 entries) and the report of 9 June, and it already contains
     a result, so this file does not show registration before the data. It names an OSF registration of 4 April 2026 whose
     text is not in the repository, so whether the hypotheses were registered before the data is not settled; the registration
     DOI is "TBD - pending". Only scoring was blind, and the data lack the CH17+CH19 group.
   say_ru: В исследовании дрожжей файл пререгистрации, который лежит в репозитории, впервые внесён 10 июня 2026 года, после
-    датированных снимков (19–22 апреля 2026 года; дата есть у 198 файлов из 990) и отчёта от 9 июня, и уже содержит результат,
+    дат из описи снимков (19–22 апреля 2026 года для 198 из 990 записей) и отчёта от 9 июня, и уже содержит результат,
     поэтому этот файл не доказывает регистрацию до сбора данных. В нём названа регистрация на OSF от 4 апреля 2026 года, но
     её текста в репозитории нет, поэтому были ли гипотезы зарегистрированы до данных, не установлено; DOI регистрации — «TBD
     - pending». Ослепление было только при оценке, группы CH17+CH19 в данных нет.
   ledger: S-SAC-5
-  supersedes: hyperbolic-saccharomyces.s-sac-5@2026-11-19
+  supersedes: hyperbolic-saccharomyces.s-sac-5@2026-12-25
   also:
   - sources/research-hub/studies/hyperbolic-saccharomyces/guide/EVIDENCE.md:32
   - sources/research-hub/studies/hyperbolic-saccharomyces/guide/EVIDENCE.md:36
@@ -278,7 +278,7 @@ facts:
   - sources/research-hub/studies/hyperbolic-saccharomyces/archive/README_2026-11-19_pre-showcase.md:109
   - sources/research-hub/studies/hyperbolic-saccharomyces/archive/README_2026-11-19_pre-showcase.md:187-190
   verified_by: agent:relready-2026-12-25
-  note: 'New version 2026-12-25: Pointer moved from the whole OSF_PREREGISTRATION.md to guide/EVIDENCE.md:31 with the supporting
+  note: '2027-01-01: distinguish photo list dates from camera metadata. New version 2026-12-25: Pointer moved from the whole OSF_PREREGISTRATION.md to guide/EVIDENCE.md:31 with the supporting
     lines; the negative is limited to the repository file, because the source leaves open what was on OSF before the data;
     the April dates are limited to the 198 dated files.'
 - id: hyperbolic-saccharomyces.s-sac-6

@@ -517,7 +517,7 @@ statements:
     note: 'New version 2026-12-25: 2026-12-25: the wordings now name the result that cycle 1 contradicts (the CH17↑/CH21↓
       density order), the metric (occupancy) and the report''s own caveat on the different imaging protocol.'
 - id: hyperbolic-saccharomyces.c20-prereg
-  revision: 82bef74e068f41b44a09bec4d35bddbeef7278ff85b871a5abe603fcc86c907d
+  revision: 38b6e49570241bbedd3d1657795b93df428b84f3cd1b73ce68172f395b2ac1ef
   order:
   - id
   - claim
@@ -534,58 +534,58 @@ statements:
   - verified_by
   - note
   assertion:
-    claim: OSF_PREREGISTRATION.md was first committed 2026-06-10, after the data (dated photos 2026-04-19..04-22) and the
-      06-09 report, and contains the obtained result; registration DOI 'TBD - pending'; the text of the OSF page is not in
-      the repository, so what was registered there before the data cannot be settled from it; the earlier README (archived)
+    claim: OSF_PREREGISTRATION.md was first committed 2026-06-10, after the data (photo list dates 2026-04-19..04-22) and
+      the 06-09 report, and contains the obtained result; registration DOI 'TBD - pending'; the text of the OSF page is not
+      in the repository, so what was registered there before the data cannot be settled from it; the earlier README (archived)
       says 'reproducible', the report 'not yet a reproducible effect'; the CH17+CH19 group is absent from data.
     status: proven
     external: ok
-    say_en: The preregistration file in the yeast study repository was first committed on 10 June 2026, after the dated photographs
-      (19 to 22 April 2026), and already contains a result, so this file is not a prospective preregistration. The text of
-      the OSF page dated April 2026 is not in the repository, so the file does not show what was registered there before the
-      data.
-    say_ru: Файл пререгистрации в репозитории исследования дрожжей впервые закоммичен 10 июня 2026 года, после датированных
+    say_en: The preregistration file in the yeast study repository was first committed on 10 June 2026, after the dates in
+      the photo list (19 to 22 April 2026), and already contains a result, so this file is not a prospective preregistration.
+      The text of the OSF page dated April 2026 is not in the repository, so the file does not show what was registered there
+      before the data.
+    say_ru: Файл пререгистрации в репозитории исследования дрожжей впервые закоммичен 10 июня 2026 года, позже дат в описи
       снимков (19–22 апреля 2026 года), и уже содержит результат, поэтому этот файл — не проспективная пререгистрация. Текста
       страницы OSF, датированной апрелем 2026 года, в репозитории нет, поэтому по файлу нельзя узнать, что было зарегистрировано
       там до получения данных.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-25'
+    checked: '2027-01-01'
   provenance:
-    supersedes: hyperbolic-saccharomyces.c20-prereg@2026-11-19
+    supersedes: hyperbolic-saccharomyces.c20-prereg@2026-12-25
   measurement: {}
   evidence:
     source:
       source_id: s-c4240bf942c01d20fca04ce8454159c55c4e9836ef3009a804f0f3530f425e6e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-49b628d70f0c606caa1c1cbdd1dfa8d7a8e101c3b3828f3094fe58060acb31bc
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-443911132b8de106d95df658ceef3760a9e5ef6e393702d9b89efd553a3b8501
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-e4c19634c09ce87c9bd3d637c03c62775a84dad86e7591e9a35c84236e033f19
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-be595302f02ad67c10188ff8a1ed5a5af4aa94f81817db03ce4cb374a3774826
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -593,10 +593,10 @@ statements:
   extensions:
     ledger: C20
     verified_by: agent:relready-2026-12-25
-    note: 'New version 2026-12-25: Say_en and say_ru now limit the statement to the file in the repository and say that the
-      April 2026 OSF text is not there; "README" became "earlier README (archived)"; the reference to the whole EVIDENCE.md
-      became lines 31, 48, 28, 32. On 2026-12-25 the OSF API answered 401 for vxkum, so the registered text could not be read
-      there either.'
+    note: '2027-01-01: distinguish photo list dates from camera metadata. New version 2026-12-25: Say_en and say_ru now limit
+      the statement to the file in the repository and say that the April 2026 OSF text is not there; "README" became "earlier
+      README (archived)"; the reference to the whole EVIDENCE.md became lines 31, 48, 28, 32. On 2026-12-25 the OSF API answered
+      401 for vxkum, so the registered text could not be read there either.'
 - id: hyperbolic-saccharomyces.s-sac-1
   revision: 1ad80cddf8cdfca39a721d0d1d6ad899680ff881399756a0252732a880838d7f
   order:
@@ -880,7 +880,7 @@ statements:
       blue whale research''); "not sourced anywhere" -> "no source in the study repository"; the Russian quote was brought
       in line with the English; line numbers and the README references added.'
 - id: hyperbolic-saccharomyces.s-sac-5
-  revision: 939eb0b7e6afec5d16b36cdb9efc077d154c91b22f50fd187c2be94a23720aee
+  revision: c89784c63994eb1da15d9c5817d734ace1762050a4cc42909d2f498838c2a653
   order:
   - id
   - claim
@@ -899,78 +899,78 @@ statements:
   - note
   assertion:
     claim: 'Claim: 11 hypotheses preregistered before data collection; RCT, double-blind, N=25-50, five groups. The repository
-      file OSF_PREREGISTRATION.md was first committed 2026-06-10, after the dated photographs (2026-04-19..22; 198 of 990
-      files carry a date) and the report of 06-09, and contains the result; registration DOI ''TBD - pending''. The file names
+      file OSF_PREREGISTRATION.md was first committed 2026-06-10, after the dates in the photo list (2026-04-19..22 for 198
+      of 990 entries) and the report of 06-09, and contains the result; registration DOI ''TBD - pending''. The file names
       an OSF registration of 2026-04-04 (osf.io/vxkum) whose text is not in the repository, so whether the channel hypotheses
       were on OSF before the data is not settled. Blinding only at scoring; the CH17+CH19 group is absent from data.'
     status: stated
     external: caveat
     say_en: In the yeast study, the preregistration file kept in the repository was first committed on 10 June 2026, after
-      the dated photographs (19–22 April 2026; 198 of 990 files carry a date) and the report of 9 June, and it already contains
+      the dates in the photo list (19–22 April 2026 for 198 of 990 entries) and the report of 9 June, and it already contains
       a result, so this file does not show registration before the data. It names an OSF registration of 4 April 2026 whose
       text is not in the repository, so whether the hypotheses were registered before the data is not settled; the registration
       DOI is "TBD - pending". Only scoring was blind, and the data lack the CH17+CH19 group.
     say_ru: В исследовании дрожжей файл пререгистрации, который лежит в репозитории, впервые внесён 10 июня 2026 года, после
-      датированных снимков (19–22 апреля 2026 года; дата есть у 198 файлов из 990) и отчёта от 9 июня, и уже содержит результат,
-      поэтому этот файл не доказывает регистрацию до сбора данных. В нём названа регистрация на OSF от 4 апреля 2026 года,
-      но её текста в репозитории нет, поэтому были ли гипотезы зарегистрированы до данных, не установлено; DOI регистрации
-      — «TBD - pending». Ослепление было только при оценке, группы CH17+CH19 в данных нет.
+      дат из описи снимков (19–22 апреля 2026 года для 198 из 990 записей) и отчёта от 9 июня, и уже содержит результат, поэтому
+      этот файл не доказывает регистрацию до сбора данных. В нём названа регистрация на OSF от 4 апреля 2026 года, но её текста
+      в репозитории нет, поэтому были ли гипотезы зарегистрированы до данных, не установлено; DOI регистрации — «TBD - pending».
+      Ослепление было только при оценке, группы CH17+CH19 в данных нет.
   qualifiers:
     as_of: 2026-11-19
-    checked: '2026-12-25'
+    checked: '2027-01-01'
   provenance:
-    supersedes: hyperbolic-saccharomyces.s-sac-5@2026-11-19
+    supersedes: hyperbolic-saccharomyces.s-sac-5@2026-12-25
   measurement: {}
   evidence:
     source:
       source_id: s-c4240bf942c01d20fca04ce8454159c55c4e9836ef3009a804f0f3530f425e6e
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     also:
     - source_id: s-e4c19634c09ce87c9bd3d637c03c62775a84dad86e7591e9a35c84236e033f19
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-94b5295a41f52b818e2359e5c7636b0f0a480caf9cc416adf443f83c04313c97
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-49b628d70f0c606caa1c1cbdd1dfa8d7a8e101c3b3828f3094fe58060acb31bc
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-77ea40221c747f85fbafb3ba5b446b7e338f540c1f3bbd3f65ab2aef731b8cda
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-be595302f02ad67c10188ff8a1ed5a5af4aa94f81817db03ce4cb374a3774826
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-cc489438027d6ee4449456180ad4fd7de0015cf5ed6a13c58e635ea5e683cdd0
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
     - source_id: s-16dbc819343f9a20a48fdc5160d607762d568a1b956deb60437becfecf7b31d1
       relation: cited
-      support: partial
-      availability: available
-      inferred: false
+      support: unknown
+      availability: unknown
+      inferred: null
       level: LEVEL_U
   rank: null
   repetitions: []
@@ -982,9 +982,9 @@ statements:
       archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
     ledger: S-SAC-5
     verified_by: agent:relready-2026-12-25
-    note: 'New version 2026-12-25: Pointer moved from the whole OSF_PREREGISTRATION.md to guide/EVIDENCE.md:31 with the supporting
-      lines; the negative is limited to the repository file, because the source leaves open what was on OSF before the data;
-      the April dates are limited to the 198 dated files.'
+    note: '2027-01-01: distinguish photo list dates from camera metadata. New version 2026-12-25: Pointer moved from the whole
+      OSF_PREREGISTRATION.md to guide/EVIDENCE.md:31 with the supporting lines; the negative is limited to the repository
+      file, because the source leaves open what was on OSF before the data; the April dates are limited to the 198 dated files.'
 - id: hyperbolic-saccharomyces.s-sac-6
   revision: bf112aebc5e5fb1aa2660e61da55c9761448964b8603341642a19a680933e815
   order:
@@ -3818,4 +3818,4 @@ statements:
     note: 'New version 2026-12-25: The claim adds that the irradiation and fermentation track is stated as ongoing (README.md:497,
       dated June 2026), and the say lines name the study and give "not yet reproducible" as its own wording. Pointers now
       lead to the status badge (README.md:19) and to the report''s date (report_en.md:5) and its wording on the effect (report_en.md:205).'
-checksum: 4d590fcd1b96619bb2b277ed1e0a67e6a9036cf0b58b9120d2ec8c4650a6e823
+checksum: ed98a7e6e4422e65ec998732e87470a3c83796ce0bf9dd66cbc7270c824e4224

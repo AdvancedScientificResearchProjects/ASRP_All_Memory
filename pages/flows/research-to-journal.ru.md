@@ -15,7 +15,7 @@ visibility: public
 
 [Карта памяти ASRP](../../README.ru.md) › [Потоки](README.ru.md) › **Поток: от исследований к статьям журнала**
 
-> Нейрон `research-to-journal` · вид `flow` · публичных фактов: 0 (0 задокументировано, 0 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-29 · файла публичных фактов пока нет · [Справки на русском](../../views/ru/catalog.md)
+> Нейрон `research-to-journal` · вид `flow` · публичных фактов: 0 (0 задокументировано, 0 заявлено, 0 открыто, 0 опровергнуто) · данные на 2027-01-01 · файла публичных фактов пока нет · [Справки на русском](../../views/ru/catalog.md)
 
 <!-- /build_public:nav -->
 
@@ -30,7 +30,7 @@ visibility: public
 
 ## Как это возникло
 
-Первые статьи с DOI появились в 2026 году [f:asrp-science.three-doi-articles](../../docs/facts/asrp-science.ru.md#asrp-science.three-doi-articles), хотя в заголовочной части статьи 001 стоит дата 13 сентября 2025 года [f:asrp-science.header-date-2025-09-13](../../docs/facts/asrp-science.ru.md#asrp-science.header-date-2025-09-13). В статье 003 описаны циклы опыта с дрожжами в апреле 2026 года [f:hyperbolic-saccharomyces.imaging-2026-04-19](../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.imaging-2026-04-19).
+Первые статьи с DOI появились в 2026 году [f:asrp-science.three-doi-articles](../../docs/facts/asrp-science.ru.md#asrp-science.three-doi-articles), хотя в заголовочной части статьи 001 стоит дата 13 сентября 2025 года [f:asrp-science.header-date-2025-09-13](../../docs/facts/asrp-science.ru.md#asrp-science.header-date-2025-09-13). В статье 003 описаны циклы опыта с дрожжами в апреле 2026 года. Даты в описи снимков расходятся с датами в метаданных камеры [f:hyperbolic-saccharomyces.imaging-2026-04-19](../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.imaging-2026-04-19).
 
 ## Основания
 

@@ -406,7 +406,7 @@
   weight: 0.35
   confidence: low
   why: The first documented 'DAAT' commerce is the 2020 artifact auction under the same name on a personal profile, with courses
-    priced in gold. The 2026 'DAAT crystal' sales claim reuses the name; no text links them, the owner says they are one line (curated link hyperbolic-daat-crystal to era-2020-school).
+    priced in gold. The 2026 'DAAT crystal' sales claim reuses the name. The owner linked the study to the earlier school project, without identifying the objects sold.
   evidence:
   - sources/knowledge/arcanum12th-documents/documents/what-covid-19-taught-me-or-how-magic-and-creating-courses-helped-me-survive-at-the-height-of-the-pandemic/content.en.md:134
   - sources/ecosystem-map/graph/MONEY_FLOW.md:32
