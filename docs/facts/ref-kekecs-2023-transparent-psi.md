@@ -19,4 +19,4 @@ Not for outside use (status: stated): A large registered 2023 replication found 
 - **Also / Также:** <https://pmc.ncbi.nlm.nih.gov/articles/PMC9890107/>
 - **Say (EN):** Not for outside use (status: stated): A large registered 2023 replication found guessing at chance level (49.89% against 50%).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Крупная зарегистрированная репликация 2023 года показала угадывание на уровне случайности (49,89% против 50%).
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-21
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-21

@@ -17,7 +17,7 @@ The abstract concludes that the Orch OR theory, "when based on the simplest vers
 - **Say (EN):** Derakhshani et al. (2022) set the Orch OR theory of consciousness against results of the search for spontaneous radiation and concluded that the theory, when based on the simplest version of gravity-related collapse, is "highly implausible in all the cases analyzed"; they name more realistic collapse models as future work.
 - **Говорить (RU):** Derakhshani и др. (2022) сопоставили теорию сознания Orch OR с результатами поиска спонтанного излучения и заключили, что теория, если она основана на простейшей версии динамического коллапса, связанного с гравитацией, «крайне неправдоподобна во всех рассмотренных случаях»; более реалистичные модели такого коллапса они относят к будущей работе.
 - **Replaces:** `ref-derakhshani-2022-orch-or-bounds.finding@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-derakhshani-2022-orch-or-bounds.record"></a>
 <a id="ref-derakhshani-2022-orch-or-bounds.record"></a>
@@ -31,4 +31,4 @@ Crossref and PubMed (PMID 35617922): Physics of Life Reviews 42:8-14, Sept 2022;
 - **Say (EN):** External reference: Derakhshani et al. 2022, Phys. Life Rev. 42:8.
 - **Говорить (RU):** Внешняя работа: Derakhshani и др., 2022, Phys. Life Rev. 42:8.
 - **Replaces:** `ref-derakhshani-2022-orch-or-bounds.record@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25

@@ -17,4 +17,4 @@ Original claim refuted. Correction — The UK entity was dissolved on 26 March 2
 - **Say (EN):** Original claim refuted. Correction — The UK entity was dissolved on 26 March 2019 (Companies House). The earlier statement that it is being reinstated is refuted.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Британская компания ликвидирована 26 марта 2019 года (Companies House). Прежнее заявление о том, что её восстанавливают, опровергнуто.
 - **Replaces:** `asrp-uk-entity.mf15-uk@2026-12-24`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

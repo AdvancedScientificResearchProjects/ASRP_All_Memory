@@ -477,3 +477,45 @@ facts:
     специалистом.
   supersedes: null
   origin: agent:2026-12-26
+- id: arcanum12th-education.oq-certified-operator-course
+  claim: 'Open question of 2026-12-29: which school course prepares the planned certified operator (the person who is to check
+    each DAAT crystal), Extrasensory Perception or Artifacts. The owner says it is not decided. The founder''s model of 1 December
+    2026 says only that these people are trained and certified by ASRP and that a buyer becomes one by taking a course; it
+    names no course.'
+  status: open
+  provenance:
+    author: Mykhailo Kapustin (CTO of ASRP)
+    publisher: unknown
+    archive: unknown
+  source: owner:2026-12-29
+  also:
+  - sources/ecosystem-map/docs/MONEY_ENGINE_TZ.ru.md:30-32
+  - sources/ecosystem-map/docs/MONEY_ENGINE_TZ.ru.md:41-46
+  as_of: '2026-12-29'
+  checked: '2026-12-29'
+  external: 'no'
+  say_en: It is not decided which school course prepares the planned certified operator. Nobody can take the role today.
+  say_ru: Какой курс школы готовит будущего сертифицированного оператора, не решено. Сегодня эту роль получить нельзя.
+  supersedes: null
+  origin: owner:2026-12-29
+- id: arcanum12th-education.oq-one-role-or-several
+  claim: 'Open question of 2026-12-29: whether the certified operator (the founder''s first word is "censor"), the ASRP.art
+    expert (the project page calls these people "certified censors") and the "consciousness specialist" of the ecosystem map
+    are one role or several. No source says.'
+  status: open
+  provenance:
+    author: Mykhailo Kapustin (CTO of ASRP)
+    publisher: unknown
+    archive: unknown
+  source: owner:2026-12-29
+  also:
+  - sources/ecosystem-map/docs/MONEY_ENGINE_TZ.ru.md:30-33
+  - sources/ecosystem-map/docs/ECOSYSTEM.ru.md:131
+  - https://asrp.tech/en/projects/asrp.art
+  as_of: '2026-12-29'
+  checked: '2026-12-29'
+  external: 'no'
+  say_en: It is not settled whether the certified operator, the ASRP.art expert and the consciousness specialist are one role.
+  say_ru: Не установлено, одна ли это роль — сертифицированный оператор, эксперт ASRP.art и специалист сознания.
+  supersedes: null
+  origin: owner:2026-12-29

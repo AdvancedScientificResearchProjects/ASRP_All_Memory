@@ -31,12 +31,12 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Neuron | Facts | By status |
 |---|--:|---|
 | Arcanum12th BOT<br>active | 3 | ■ 1 · □ 2 · ┄ 0 · ✕ 0 |
-| Arcanum12th.education<br>active | 21 | ■ 19 · □ 2 · ┄ 0 · ✕ 0 |
+| Arcanum12th.education<br>active | 23 | ■ 19 · □ 2 · ┄ 2 · ✕ 0 |
 | ASRP project portfolio<br>active | 9 | ■ 6 · □ 3 · ┄ 0 · ✕ 0 |
 | ASRP research hub<br>active | 25 | ■ 8 · □ 17 · ┄ 0 · ✕ 0 |
 | [ASRP.art](asrp-art.md)<br>active | 3 | ■ 0 · □ 3 · ┄ 0 · ✕ 0 |
 | [ASRP.drift (PlayOne)](asrp-drift.md)<br>planned | 2 | ■ 2 · □ 0 · ┄ 0 · ✕ 0 |
-| ASRP.exchange / ASRP Market<br>planned | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
+| ASRP.exchange / ASRP Market<br>planned | 2 | ■ 0 · □ 2 · ┄ 0 · ✕ 0 |
 | ASRP.fashion<br>planned | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | [ASRP.media](asrp-media.md)<br>dormant | 47 | ■ 8 · □ 38 · ┄ 1 · ✕ 0 |
 | [ASRP.science — ASRP's journal (ASRP's own imprint)](asrp-science-journal.md)<br>active | 15 | ■ 5 · □ 7 · ┄ 3 · ✕ 0 |
@@ -46,7 +46,7 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Body Food System<br>planned | 3 | ■ 2 · □ 1 · ┄ 0 · ✕ 0 |
 | DAAT Crystal<br>not established | 2 | ■ 0 · □ 1 · ┄ 1 · ✕ 0 |
 | GFS — Global Forecasting System (project)<br>planned | 8 | ■ 5 · □ 2 · ┄ 0 · ✕ 1 |
-| [Global Mental System](gms.md)<br>planned | 4 | ■ 1 · □ 3 · ┄ 0 · ✕ 0 |
+| [Global Mental System](gms.md)<br>planned | 6 | ■ 2 · □ 4 · ┄ 0 · ✕ 0 |
 | [Hyperbolic Field Agricultural Study](hyperbolic-agricultural.md)<br>planned | 41 | ■ 18 · □ 18 · ┄ 4 · ✕ 1 |
 | [Hyperbolic Field BloodPlasma Study](hyperbolic-blood-plasma.md)<br>active | 42 | ■ 18 · □ 17 · ┄ 6 · ✕ 1 |
 | [Hyperbolic Field DAAT Crystal Study](hyperbolic-daat-crystal.md)<br>not established | 3 | ■ 1 · □ 0 · ┄ 1 · ✕ 1 |
@@ -109,6 +109,6 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 
 ---
 
-**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-26**
+**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2027-01-01**
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

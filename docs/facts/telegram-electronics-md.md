@@ -19,4 +19,4 @@ On the public web page of the Telegram channel @electronics_MD, read on 2026-12-
 - **Say (EN):** On the public web page of the Telegram channel @electronics_MD, read on 24 December 2026, the last entry was dated 24 September 2026. The channel's own title there is Enigma.
 - **Говорить (RU):** На публичной странице Telegram-канала @electronics_MD, прочитанной 24 декабря 2026 года, последняя запись датирована 24 сентября 2026 года. Собственное название канала на ней — Enigma.
 - **Replaces:** `telegram-electronics-md.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23

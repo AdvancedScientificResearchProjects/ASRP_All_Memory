@@ -20,4 +20,4 @@ ASRP.fashion (living textiles) is a product idea: the ecosystem map lists it und
 - **Say (EN):** ASRP.fashion (living textiles) is a product idea that the ASRP ecosystem map lists under active development. The map also states that such textiles are produced but notes that their existence was not re-checked; as of 24 December 2026 neither the map nor the project page on asrp.tech documents a prototype or an experiment.
 - **Говорить (RU):** ASRP.fashion (живые ткани) — продуктовая идея, которую карта экосистемы ASRP относит к активной разработке. В карте также заявлено, что такие ткани производятся, но отмечено, что их существование не перепроверялось; на 24 декабря 2026 года ни в карте, ни на странице проекта на asrp.tech не задокументированы ни прототип, ни эксперимент.
 - **Replaces:** `asrp-fashion.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23

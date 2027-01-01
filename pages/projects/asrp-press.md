@@ -14,7 +14,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **ASRP press archive - pieces by other outlets and ASRP's own publications**
 
-> Neuron `asrp-press` · kind `work` · 42 public facts (3 documented, 39 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/asrp-press.yaml`](../../brain/facts/asrp-press.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `asrp-press` · kind `work` · 42 public facts (3 documented, 39 stated, 0 open, 0 refuted), as of 2027-01-01, in [`brain/facts/asrp-press.yaml`](../../brain/facts/asrp-press.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#asrp-press-archive--asrp-press)
 

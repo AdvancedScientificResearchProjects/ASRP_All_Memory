@@ -20,7 +20,7 @@
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L39
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L37> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L69>
 - **Заменяет:** `press-2024-06-10-economy-of-dreams.cocoa-shares-claim@2026-11-21`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -42,7 +42,7 @@ Not for outside use (status: stated): Risky: the 2024 interview says a share-pri
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L115
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/this-is-augmented-reality-ilya-sergeyevich-blokhin-talks-about-the-incredible-possibilities-that-studying-dreams-and-luc/content.en.md#L19>
 - **Заменяет:** `press-2024-06-10-economy-of-dreams.dual-use-and-personal@2024-06-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -63,7 +63,7 @@ Not for outside use (status: stated): Dual-use framing contradicts Blokhin&#x27;
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L15-L29
 - **Заменяет:** `press-2024-06-10-economy-of-dreams.four-countries@2024-06-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -84,7 +84,7 @@ Banchenko says the group tried to publish the market concept &quot;in four count
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L119
 - **Заменяет:** `press-2024-06-10-economy-of-dreams.padova-contact@2024-06-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -106,7 +106,7 @@ Not for outside use (status: stated): Contact with a University of Padova group 
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L83-L87
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L91>
 - **Заменяет:** `press-2024-06-10-economy-of-dreams.prophetic-dreambooks@2024-06-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -127,7 +127,7 @@ Not for outside use (status: stated): Prediction-accuracy and drug-free treatmen
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L113
 - **Заменяет:** `press-2024-06-10-economy-of-dreams.seven-person-sync@2024-06-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -148,7 +148,7 @@ Not for outside use (status: stated): In a 2024 interview Banchenko said AI iden
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L47
 - **Заменяет:** `press-2024-06-10-economy-of-dreams.stress-collab@2024-06-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -170,7 +170,7 @@ Not for outside use (status: stated): Stress-and-dreams result is announced in t
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.ru.md#L41
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L43> · <https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki>
 - **Заменяет:** `press-2024-06-10-economy-of-dreams.tdi-advertising@2026-12-24`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -189,7 +189,7 @@ The interview cites an essay by sleep scientists from MIT, Harvard and the Unive
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/meta.yaml#L3-L11
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/economy-of-dreams-how-do-our-dreams-affect-the-global-markets/article.en.md#L7-L9>
 - **Заменяет:** `press-2024-06-10-economy-of-dreams.what@2026-07-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

@@ -16,7 +16,7 @@ The article says "chakras are similar to computer ports, from power ports to var
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L129> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L133>
 - **Say (EN):** A 2020 school text compares chakras to ports on a computer.
 - **Говорить (RU):** Текст школы 2020 года сравнивает чакры с портами компьютера.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-sixth-channel-tarot-spread-article-2020.magic-over-science"></a>
 <a id="sixth-channel-tarot-spread-article-2020.magic-over-science"></a>
@@ -31,7 +31,7 @@ Not for outside use (status: documented): The 2020 text calls science a special 
 - **Say (EN):** Not for outside use (status: documented): The 2020 text calls science a special case of magic and the Gaia hypothesis an "axiom" for magic; this framing is not used outside.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Текст 2020 года называет науку частным случаем магии, а гипотезу Гайи - «аксиомой» для магии; наружу эта рамка не используется.
 - **Replaces:** `sixth-channel-tarot-spread-article-2020.magic-over-science@2026-11-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim"></a>
 <a id="sixth-channel-tarot-spread-article-2020.mendeleev-ether-claim"></a>
@@ -48,7 +48,7 @@ Not for outside use (status: stated): The ether and "falsified table" passage is
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L183> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/the-power-of-attraction-or-the-6th-systemic-channel-of-the-genius-of-planet-earth-and-the-layout-in-the-tarot-/content.en.md#L205>
 - **Say (EN):** Not for outside use (status: stated): The ether and "falsified table" passage is a conspiracy claim and must stay out of campaigns.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Фрагмент об эфире и «фальсификации таблицы» - конспирологическое утверждение, в кампании не выносить.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-sixth-channel-tarot-spread-article-2020.service-price-line"></a>
 <a id="sixth-channel-tarot-spread-article-2020.service-price-line"></a>
@@ -62,7 +62,7 @@ Not for outside use (status: documented): In 2020 the article stated a price, in
 - **Say (EN):** Not for outside use (status: documented): In 2020 the article stated a price, in gold units, for a tarot reading of this spread; no sale is documented.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): В 2020 году статья называла цену расклада таро в золотых единицах; о продажах документов нет.
 - **Replaces:** `sixth-channel-tarot-spread-article-2020.service-price-line@2026-11-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel"></a>
 <a id="sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel"></a>
@@ -77,7 +77,7 @@ The article places the 6th Major Arcanum, which describes the 6th system channel
 - **Say (EN):** A 2020 article of the school teaches attraction (6th arcanum) and full interaction (15th arcanum) as two different stages.
 - **Говорить (RU):** В статье школы 2020 года притяжение (6-й аркан) и полноценное взаимодействие (15-й аркан) описаны как две разные стадии.
 - **Replaces:** `sixth-channel-tarot-spread-article-2020.sixth-vs-fifteenth-channel@2020-09-23`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-sixth-channel-tarot-spread-article-2020.spread-purpose"></a>
 <a id="sixth-channel-tarot-spread-article-2020.spread-purpose"></a>
@@ -92,7 +92,7 @@ The spread of the 6th Major Arcanum is "intended for the exploration of newly st
 - **Say (EN):** In the school's method the 6th-arcanum spread is for beginnings - a new acquaintance or a deal not yet signed; the 15th is for deals already completed and how durable they are.
 - **Говорить (RU):** В методе школы расклад 6-го аркана - для начал: нового знакомства или ещё не подписанной сделки; 15-й - для уже совершённых сделок и их прочности.
 - **Replaces:** `sixth-channel-tarot-spread-article-2020.spread-purpose@2020-09-23`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-sixth-channel-tarot-spread-article-2020.spread-rule"></a>
 <a id="sixth-channel-tarot-spread-article-2020.spread-rule"></a>
@@ -107,7 +107,7 @@ Reading rule: the layout scheme is taken from the picture of card VI of the Ride
 - **Say (EN):** In a 2020 article of the Arcanum12th school the Tarot spread for the 6th Major Arcanum follows the scheme on card VI of the Rider-Waite deck: the cards on the left describe one side of the relationship, the cards on the right the other.
 - **Говорить (RU):** В статье школы Arcanum12th 2020 года расклад Таро по 6-му Великому Аркану строится по схеме карты VI колоды Райдера-Уэйта: карты слева описывают одну сторону отношений, карты справа — другую.
 - **Replaces:** `sixth-channel-tarot-spread-article-2020.spread-rule@2020-09-23`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-sixth-channel-tarot-spread-article-2020.thesis"></a>
 <a id="sixth-channel-tarot-spread-article-2020.thesis"></a>
@@ -125,7 +125,7 @@ Not for outside use (status: stated): The article says attraction between people
 - **Say (EN):** Not for outside use (status: stated): The article says attraction between people is the action of gravitational forces between "subtle bodies" and can be calculated with the formulas of gravity; it is the author's doctrine without measurement and can be presented outside only as a metaphor of the school.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В статье сказано, что влечение между людьми - это действие гравитационных сил между «тонкими телами», которое можно считать по формулам гравитации; это учение автора без измерений, наружу его можно подавать только как метафору школы.
 - **Replaces:** `sixth-channel-tarot-spread-article-2020.thesis@2026-11-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-sixth-channel-tarot-spread-article-2020.tree-time-columns"></a>
 <a id="sixth-channel-tarot-spread-article-2020.tree-time-columns"></a>
@@ -140,7 +140,7 @@ The article divides the Tree of Sephiroth into three columns by time: Hod, Gebur
 - **Say (EN):** In the school's map the dream state has its own place on the Tree, in the column of the future.
 - **Говорить (RU):** На карте школы у состояния сна своё место на Древе - в столбце будущего.
 - **Replaces:** `sixth-channel-tarot-spread-article-2020.tree-time-columns@2020-09-23`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-sixth-channel-tarot-spread-article-2020.what-it-is"></a>
 <a id="sixth-channel-tarot-spread-article-2020.what-it-is"></a>
@@ -155,4 +155,4 @@ A lesson of the school's tarot course (course id a20f38d9-...), hub date 2020-09
 - **Say (EN):** In 2020 the school published a description of one tarot spread, the spread of the 6th Major Arcanum: its purpose and how to read the left and right cards; the picture of the spread is missing on the hub.
 - **Говорить (RU):** В 2020 году школа опубликовала описание одного расклада таро - расклада 6-го Старшего аркана: его назначение и то, как читать карты слева и справа; рисунка самого расклада на хабе нет.
 - **Replaces:** `sixth-channel-tarot-spread-article-2020.what-it-is@2020-09-23`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

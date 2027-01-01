@@ -29,7 +29,7 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Arecibo reply claim<br>not established | 5 | ■ 0 · □ 5 · ┄ 0 · ✕ 0 |
 | [Banchenko Algorithm](../projects/banchenko-dream-research.md)<br>not established | 1 | ■ 1 · □ 0 · ┄ 0 · ✕ 0 |
 | Blokhin's Dreaming Cell Concept<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
-| Channel-19 / Channel-21 taxonomy<br>not established | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
+| Channel-19 / Channel-21 taxonomy<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Grivtsova stress diagnosis and correction method<br>not established | 1 | ■ 0 · □ 1 · ┄ 0 · ✕ 0 |
 | Hyperbolic field theory<br>not established | 2 | ■ 1 · □ 1 · ┄ 0 · ✕ 0 |
 | Hypothesis "brain as an antenna of the H-field"<br>active | 0 | ■ 0 · □ 0 · ┄ 0 · ✕ 0 |
@@ -68,6 +68,6 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 
 ---
 
-**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-26**
+**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2027-01-01**
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

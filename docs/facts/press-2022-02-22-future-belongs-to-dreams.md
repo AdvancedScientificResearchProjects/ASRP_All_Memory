@@ -20,7 +20,7 @@ Not for outside use (status: stated): An AiF Samara item of 18 January 2022 says
 - **Say (EN):** Not for outside use (status: stated): An AiF Samara item of 18 January 2022 says a RAS institute laboratory head and Banchenko agreed on a joint experiment and that Banchenko would fund it. The outcome is not documented; the URL in the archive card leads to a different article, and the original page was found on 25 December 2026.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): В заметке «АиФ — Самара» от 18.01.2022 сказано, что заведующий лабораторией института РАН и Банченко договорились о совместном эксперименте и что Банченко выделит на него средства. Результат не задокументирован; адрес в карточке архива ведёт на другую статью, исходная страница найдена 25.12.2026.
 - **Replaces:** `press-2022-02-22-future-belongs-to-dreams.announcement-2022-01-18@2022-01-18`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-2022-02-22-future-belongs-to-dreams.what"></a>
 <a id="press-2022-02-22-future-belongs-to-dreams.what"></a>
@@ -34,4 +34,4 @@ AiF Samara article "The Future Belongs to Dreams: Why the World's Intelligence S
 - **Say (EN):** Archive metadata lists a 22 February 2022 AiF Samara article on dreams co-authored by Denis Banchenko. The archive lacks the full text.
 - **Говорить (RU):** По метаданным архива, 22.02.2022 в «АиФ-Самара» вышла статья о снах в соавторстве с Денисом Банченко. Полного текста в архиве нет.
 - **Replaces:** `press-2022-02-22-future-belongs-to-dreams.what@2026-07-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

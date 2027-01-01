@@ -18,7 +18,7 @@
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/aaro2024.md#L5> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/aaro2024.md#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/aaro2024.md#L27> · <https://upload.wikimedia.org/wikipedia/commons/1/11/AARO_Historical_Record_Report_Volume_1_2024.pdf>
 - **Состояние источника** https://upload.wikimedia.org/wikipedia/commons/1/11/AARO_Historical_Record_Report_Volume_1_2024.pdf: Автоматическая проверка не выполнена (последняя проверка 2026-12-26)
 - **Заменяет:** `uap-literature-base.aaro-quote-unchecked@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -37,7 +37,7 @@ Not for outside use (status: open): The UAP study prints a sentence in quotation
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/graph/REFERENCES-LAYER.md#L31
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/graph/REFERENCES-LAYER.md#L54> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/graph/REFERENCES-LAYER.md#L11>
 - **Заменяет:** `uap-literature-base.graph-layer@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -56,7 +56,7 @@ Not for outside use (status: documented): The UAP study graph has a separate lay
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/karol2016.md#L25
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/jinr-facts-and-history.md#L93> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/karol2016.md#L8> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/karol2016.md#L16> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/karol2016.md#L27>
 - **Заменяет:** `uap-literature-base.gsi-cause-overstated@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -75,7 +75,7 @@ Not for outside use (status: open): The UAP study writes that the International 
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/MASTER_claims.md#L65
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/nubase2020.md#L18> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/nubase2020.md#L32> · <https://www-nds.iaea.org/amdc/ame2020/nubase_4.mas20.txt>
 - **Заменяет:** `uap-literature-base.half-life-range-sentence@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -94,7 +94,7 @@ Original claim refuted. Correction — The study&#x27;s sentence that no isotope
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/MASTER_claims.md#L44
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/iupac2015.md#L14> · <https://iupac.org/discovery-and-assignment-of-elements-with-atomic-numbers-113-115-117-and-118/>
 - **Заменяет:** `uap-literature-base.iupac-credit-sentence@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -113,7 +113,7 @@ Original claim refuted. Correction — IUPAC recognised element 115 on 30 Decemb
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/README.md#L54
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/README.md#L48> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/README.md#L52> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/nubase2020.md#L17> · <https://doi.org/10.1088/1674-1137/abddae>
 - **Заменяет:** `uap-literature-base.moscovium-half-lives@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -132,7 +132,7 @@ NASA, 2023: «На данный момент нет оснований закл�
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/nasa2023.md#L16
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/nasa2023.md#L14> · <https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf>
 - **Заменяет:** `uap-literature-base.nasa-2023-no-et-source@2023-09-14`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -151,7 +151,7 @@ NASA&#x27;s UAP Independent Study Team report (14 Sep 2023) states: &quot;At thi
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/lazar-dubna-connection.md#L55
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/giuliani2019.md#L14> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/giuliani2019.md#L28> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/lazar-dubna-connection.md#L44> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/dubna-element-115-analysis/analysis/lazar-dubna-connection.md#L45>
 - **Заменяет:** `uap-literature-base.non-trivial-prediction-sentence@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -170,7 +170,7 @@ Original claim refuted. Correction — The ASRP study text calls Bob Lazar&#x27;
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/odni2021.md#L15
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/odni2022.md#L14> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/odni2022.md#L15>
 - **Заменяет:** `uap-literature-base.odni-report-counts@2023-01-12`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -199,7 +199,7 @@ ODNI&#x27;s preliminary assessment (25 Jun 2021) covered 144 reports from US gov
   </details>
 
 - **Заменяет:** `uap-literature-base.track9-card-errors@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -218,7 +218,7 @@ Not for outside use (status: documented): Several catalogue cards of the UAP stu
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/powell2022.md#L15
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/powell2022.md#L10> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/powell2022.md#L16> · <https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study/blob/2d3d5a33b188a50bde11f96e59ecb9ccbfc0c9a3/references/notes/powell2022.md#L17> · <https://doi.org/10.31275/20222415> · <https://journalofscientificexploration.org/index.php/jse/article/download/2415/1565>
 - **Заменяет:** `uap-literature-base.ubatuba-precedent@2022-03-01`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -248,7 +248,7 @@ The one published precedent of a laboratory test of an alleged UAP fragment that
   </details>
 
 - **Заменяет:** `uap-literature-base.verdict-totals@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

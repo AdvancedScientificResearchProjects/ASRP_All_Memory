@@ -19,7 +19,7 @@
 - **Архив:** не указан
 - **Источник:** https://asrp.tech/en/about
 - **Заменяет:** `asrp-tech.about-podcast-embed-2026-11-21@2026-11-21`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -41,7 +41,7 @@ The live asrp.tech about page (2026-11-21) carries an embedded audio player titl
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PARTNERSHIPS_AND_TERMS.md#L63
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PARTNERSHIPS_AND_TERMS.md#L50> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/PARTNERSHIPS_AND_TERMS.md#L62>
 - **Заменяет:** `asrp-tech.contacts-address-404-2026-12-24@2026-12-24`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -61,7 +61,7 @@ The contact address asrp.tech/contacts, given in the ASRP ecosystem map, does no
 - **Издатель:** asrp.tech
 - **Архив:** не указан
 - **Источник:** https://asrp.tech/en/projects
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -80,7 +80,7 @@ The site is online; its project page opened at the check.
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://web.archive.org/web/20260712081219/https://asrp.tech/en/events> · <https://asrp.tech/en/events> · <https://www.youtube.com/watch?v=8ubUtSxpi-g>
 - **Заменяет:** `asrp-tech.events-page-gfs-hackathon-demonstration@2026-07-09`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -99,7 +99,7 @@ The asrp.tech events page lists &#x27;Showcasing GFS at the Hackathon&#x27;, Ber
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://asrp.tech/en/collaborations> · <https://web.archive.org/web/20260807114259/https://asrp.tech/en/collaborations>
 - **Заменяет:** `asrp-tech.public-partner-count@2026-07-14`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -118,7 +118,7 @@ The asrp.tech collaborations page has nine entries (read 2026-12-25; the same ni
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://web.archive.org/web/20260712081857/https://asrp.tech/en/about> · <https://asrp.tech/en/about>
 - **Заменяет:** `asrp-tech.site-about-scope@2026-07-09`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -148,7 +148,7 @@ The asrp.tech about page says &quot;We unite alternative media, research institu
   </details>
 
 - **Заменяет:** `asrp-tech.site-collaborations-listed@2026-07-09`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -167,7 +167,7 @@ Not for outside use (status: stated): Partner list on asrp.tech is the site&#x27
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://asrp.tech/en/events> · <https://web.archive.org/web/20260712081219/https://asrp.tech/en/events> · <https://www.youtube.com/watch?v=8ubUtSxpi-g> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/innovating-at-blockjam-2025-an-interview-with-chang-cao/content.en.md#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/innovating-at-blockjam-2025-an-interview-with-siamon-piazolo/content.en.md#L3>
 - **Заменяет:** `asrp-tech.site-events-2025-2026@2026-07-09`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -185,7 +185,7 @@ Events page (crawl 2026-07-09): GFS shown at a hackathon in Berlin, 2025-09-11 (
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично, проверено не полностью · **дата факта:** 9 июля 2026 г. · **проверено:** 21 ноября 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://asrp.tech/en/projects> · <https://asrp.tech/en/patents>
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -203,7 +203,7 @@ Not for outside use (status: documented): Page correction: the site gives two un
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 9 июля 2026 г. · **проверено:** 21 ноября 2026 г. · **внешнее использование:** не разрешено
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://asrp.tech/en/projects>
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

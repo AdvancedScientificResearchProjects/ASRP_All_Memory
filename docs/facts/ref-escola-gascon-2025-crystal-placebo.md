@@ -16,7 +16,7 @@ The abstract reports a randomised controlled study of 138 adults, classified as 
 - **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/40855750/>
 - **Say (EN):** In a 14-day randomised study of 138 adults, people who believed in crystals felt less anxious whether they held rose quartz or a look-alike placebo; non-believers did not improve (Escolà-Gascón et al., 2025).
 - **Говорить (RU):** В рандомизированном 14-дневном исследовании (138 взрослых) тревога снижалась только у верящих в кристаллы и одинаково с розовым кварцем и с плацебо-кристаллом (Escolà-Gascón и др., 2025).
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-escola-gascon-2025-crystal-placebo.not-described-blinded"></a>
 <a id="ref-escola-gascon-2025-crystal-placebo.not-described-blinded"></a>
@@ -29,7 +29,7 @@ Full-text reading (2026-11-20): the article does not call itself blinded. Design
 - **Source:** https://doi.org/10.1017/S1092852925100515
 - **Say (EN):** A 2025 randomised study of 138 adults: anxiety fell only in people who believed in crystals, with real and fake stones alike.
 - **Говорить (RU):** Рандомизированное исследование 2025 года, 138 взрослых: тревога снизилась только у веривших в кристаллы, одинаково с настоящим и поддельным камнем.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-escola-gascon-2025-crystal-placebo.record"></a>
 <a id="ref-escola-gascon-2025-crystal-placebo.record"></a>
@@ -44,7 +44,7 @@ Crossref and PubMed (PMID 40855750) show the paper: Escolà-Gascón, Dagnall, Dr
 - **Say (EN):** External reference: Escolà-Gascón et al. 2025, CNS Spectrums 30(1):e70, DOI 10.1017/S1092852925100515.
 - **Говорить (RU):** Внешняя работа: Escolà-Gascón и др., 2025, CNS Spectrums 30(1):e70, DOI 10.1017/S1092852925100515.
 - **Replaces:** `ref-escola-gascon-2025-crystal-placebo.record@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-escola-gascon-2025-crystal-placebo.status"></a>
 <a id="ref-escola-gascon-2025-crystal-placebo.status"></a>
@@ -59,4 +59,4 @@ Single study, published August 2025; no independent replication found (Crossref 
 - **Say (EN):** The 2025 randomised trial by Escolà-Gascón and co-authors tested rose quartz and anxiety scales, not the copper-sulfate DAAT crystal and not physiological measures, so it does not test DAAT directly. As of 20 November 2026 no independent replication had been found; Crossref listed one citing work.
 - **Говорить (RU):** Рандомизированное исследование Escolà-Gascón и соавторов (2025) проверяло розовый кварц и шкалы тревоги, а не кристалл DAAT из медного купороса и не физиологические показатели, поэтому DAAT напрямую оно не проверяет. На 20 ноября 2026 года независимых повторов не найдено; в Crossref значилась одна цитирующая работа.
 - **Replaces:** `ref-escola-gascon-2025-crystal-placebo.status@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23

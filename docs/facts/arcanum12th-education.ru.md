@@ -16,7 +16,7 @@
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 9 июля 2026 г. · **проверено:** 21 ноября 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://arcanum12th.education/en/about> · <https://arcanum12th.education/en>
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -33,7 +33,7 @@ The About page describes Arcanum12th as integrating &quot;cutting-edge scientifi
 
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 21 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/docs/courses/breathing-practices.md#L11-L12
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -51,7 +51,7 @@ According to the catalogue, the breathing course has its own safety file. It war
 - **Статус:** задокументировано · **поддержка источников:** не проверено · **дата факта:** 9 июля 2026 г. · **проверено:** 24 декабря 2026 г. · **внешнее использование:** разрешено
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Заменяет:** `arcanum12th-education.catalogue-14-courses@2026-07-09`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -69,7 +69,7 @@ The live catalogue of arcanum12th.education returned exactly 14 courses at the 2
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 9 июля 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Заменяет:** `arcanum12th-education.catalogue-lessons-62-of-14@2026-07-09`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -87,7 +87,7 @@ The 14 public catalogue cards (crawl 2026-07-09) showed 62 lessons in total: luc
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 21 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L21-L24
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L31-L34>
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -105,7 +105,7 @@ Version 1.1.1 of the course catalogue, dated 21 December 2026, replaced the draf
 - **Статус:** задокументировано · **поддержка источников:** подтверждает частично · **дата факта:** 21 декабря 2026 г. · **проверено:** 26 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/README.md#L94-L102
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/docs/courses/robotics.md#L40-L61>
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -125,7 +125,7 @@ In the 21 December 2026 check, the course catalogue recorded 52 advertised lesso
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L20
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L21> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L22> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/CHANGELOG.md#L31-L36> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/uap-reverse-engineering.yaml#L6> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/data/courses/uap-reverse-engineering.yaml#L14>
 - **Заменяет:** `arcanum12th-education.courses-catalog-15-courses-2026-12-21@2026-12-21`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -153,7 +153,7 @@ ASRP_Courses_Catalog describes 15 courses: 14 on sale on the Arcanum12th school 
   </details>
 
 - **Заменяет:** `arcanum12th-education.courses-catalog-editorial-rules@2026-12-21`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -172,7 +172,7 @@ The catalog&#x27;s rules: no prices, currency, student counts, reviews, ratings 
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L77
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L82> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L86> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L92> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/AGENTS.md#L36>
 - **Заменяет:** `arcanum12th-education.courses-catalog-frames@2026-12-21`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -198,7 +198,7 @@ Every catalog card carries a frame under its title: esoteric = practice, traditi
 
   </details>
 
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -225,7 +225,7 @@ Release 1.0.0 of ASRP_Courses_Catalog (2026-12-19) turned the internal course hu
 
   </details>
 
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -244,7 +244,7 @@ The catalog groups the 15 courses into six groups: engineering stack 6 (microele
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/NOTICE#L8
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/NOTICE#L3> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/NOTICE#L10> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/NOTICE#L17-L19> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L41> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L46-L47>
 - **Заменяет:** `arcanum12th-education.courses-catalog-licence@2026-12-21`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -264,7 +264,7 @@ ASRP_Courses_Catalog licenses its own text, data and figures under CC BY 4.0 and
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L24
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L25> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L28> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L26> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/d08cf1813d0cb53a2ed9f05a3de4d47fc77dbc84/metadata.yaml#L27>
 - **Заменяет:** `arcanum12th-education.courses-catalog-open-gaps@2026-12-21`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -294,7 +294,7 @@ ASRP публикует на GitHub открытый каталог курсов
   </details>
 
 - **Заменяет:** `arcanum12th-education.courses-catalog-repo-public@2026-12-21`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -315,7 +315,7 @@ The public repository AdvancedScientificResearchProjects/ASRP_Courses_Catalog is
 - **Архив:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/content.ru.md#L51
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/my-personal-exam-how-i-built-an-mvp-llm-agent-on-google-adk/meta.yaml#L5>
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -335,7 +335,7 @@ In an article of 1 September 2025 ASRP&#x27;s CTO says that LLM agents already h
 - **Издатель:** arcanum12th.education
 - **Архив:** не указан
 - **Источник:** https://arcanum12th.education/en/courses
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -362,7 +362,7 @@ The school site is online; its course page counts 14 courses, and three of the f
   </details>
 
 - **Заменяет:** `arcanum12th-education.hub-article-counts-disagree@2026-12-19`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -381,7 +381,7 @@ The school archive metadata dated 2026-12-19 lists 68 articles. The summary in d
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/README.md#L37
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/topics/README.md#L7-L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/knowledge/hub.md#L35-L43> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/totem-or-magical-animal-of-power/metadata.yaml#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/magical-technologies-part-one/metadata.yaml#L13> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-eight/content.en.md#L21>
 - **Заменяет:** `arcanum12th-education.hub-layers@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -399,7 +399,7 @@ By content the 68 hub articles fall into five layers: course lessons and fragmen
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 20 ноября 2026 г. · **проверено:** 20 ноября 2026 г. · **внешнее использование:** разрешено
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://arcanum12th.education/en>
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -417,11 +417,53 @@ The school landing links to ASRP.media (&#x27;experts worldwide&#x27;, &#x27;rea
 - **Статус:** задокументировано · **поддержка источников:** подтверждает · **дата факта:** 9 июля 2026 г. · **проверено:** 25 декабря 2026 г. · **внешнее использование:** с оговоркой
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Заменяет:** `arcanum12th-education.lessons-zero-8-of-14@2026-07-09`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
 In the crawl of 9 July 2026, 8 of the 14 catalogue courses show lessonsCount 0; 6 show 1 to 33 lessons (public catalogue of arcanum12th.education).
+
+</details>
+
+<a id="f-arcanum12th-education.oq-certified-operator-course"></a>
+<a id="arcanum12th-education.oq-certified-operator-course"></a>
+
+### `arcanum12th-education.oq-certified-operator-course`
+
+Не для внешнего использования (статус: открыто): Какой курс школы готовит будущего сертифицированного оператора, не решено. Сегодня эту роль получить нельзя.
+
+- **Статус:** открыто · **поддержка источников:** не проверено · **дата факта:** 29 декабря 2026 г. · **проверено:** 29 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Автор:** Mykhailo Kapustin (CTO of ASRP)
+- **Издатель:** не указан
+- **Архив:** не указан
+- **Источник:** решение владельца от 29 декабря 2026 г.
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MONEY_ENGINE_TZ.ru.md#L30-L32> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MONEY_ENGINE_TZ.ru.md#L41-L46>
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
+
+<details><summary>Формулировка записи (на английском)</summary>
+
+Not for outside use (status: open): It is not decided which school course prepares the planned certified operator. Nobody can take the role today.
+
+</details>
+
+<a id="f-arcanum12th-education.oq-one-role-or-several"></a>
+<a id="arcanum12th-education.oq-one-role-or-several"></a>
+
+### `arcanum12th-education.oq-one-role-or-several`
+
+Не для внешнего использования (статус: открыто): Не установлено, одна ли это роль — сертифицированный оператор, эксперт ASRP.art и специалист сознания.
+
+- **Статус:** открыто · **поддержка источников:** не проверено · **дата факта:** 29 декабря 2026 г. · **проверено:** 29 декабря 2026 г. · **внешнее использование:** не разрешено
+- **Автор:** Mykhailo Kapustin (CTO of ASRP)
+- **Издатель:** не указан
+- **Архив:** не указан
+- **Источник:** решение владельца от 29 декабря 2026 г.
+- **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/MONEY_ENGINE_TZ.ru.md#L30-L33> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/docs/ECOSYSTEM.ru.md#L131> · <https://asrp.tech/en/projects/asrp.art>
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
+
+<details><summary>Формулировка записи (на английском)</summary>
+
+Not for outside use (status: open): It is not settled whether the certified operator, the ASRP.art expert and the consciousness specialist are one role.
 
 </details>
 
@@ -436,7 +478,7 @@ In the crawl of 9 July 2026, 8 of the 14 catalogue courses show lessonsCount 0; 
 - **Источник:** источник хранится в закрытом репозитории ASRP
 - **Также:** <https://arcanum12th.education/en/courses/aac1c47f-fa92-4661-9a78-009bde2cb3ba> · <https://arcanum12th.education/en/courses/a20f38d9-61b8-44ea-a06f-b767384d1cba> · <https://arcanum12th.education/en/courses/c5273db3-e078-4485-8e0d-6795bf8dab1f>
 - **Заменяет:** `arcanum12th-education.site-course-cards-dream-tarot-artifacts@2026-07-09`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

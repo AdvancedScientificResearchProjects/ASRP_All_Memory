@@ -20,4 +20,4 @@ Not for outside use (status: stated): ASRP's plan is to turn each source asset i
 - **Say (EN):** Not for outside use (status: stated): ASRP's plan is to turn each source asset into about 11 social posts automatically; the public map shows a target, not a running system.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): По плану ASRP каждый исходный материал автоматически превращается примерно в 11 публикаций; открытая карта показывает цель, а не работающую систему.
 - **Replaces:** `vidrush.derivative-fanout@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

@@ -18,7 +18,7 @@
 - **Подтверждение поправки:** https://find-and-update.company-information.service.gov.uk/company/11022831
 - **Также:** <https://find-and-update.company-information.service.gov.uk/company/11022831> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/graph/MONEY_FLOW.md#L23>
 - **Заменяет:** `asrp-uk-entity.mf15-uk@2026-12-24`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

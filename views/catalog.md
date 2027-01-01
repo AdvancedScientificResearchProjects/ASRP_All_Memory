@@ -112,7 +112,7 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `arecibo-response-claim` | Arecibo reply claim (Chilbolton 2001, as presented in the series) | 5 | unknown |
 | `banchenko-algorithm` | [Banchenko Algorithm](../pages/projects/banchenko-dream-research.md) | 1 | unknown |
 | `blokhin-dreaming-cell` | Blokhin's Dreaming Cell Concept | 1 | unknown |
-| `channel-19-21-taxonomy` | Channel-19 / Channel-21 taxonomy | 0 | unknown |
+| `channel-19-21-taxonomy` | Channel-19 / Channel-21 taxonomy | 1 | unknown |
 | `grivtsova-method` | Grivtsova stress diagnosis and correction method | 1 | unknown |
 | `hyperbolic-field-theory` | Hyperbolic field theory (H-field) | 2 | unknown |
 | `brain-h-field-antenna` | Hypothesis "brain as an antenna of the H-field" | 0 | active |
@@ -199,13 +199,13 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 
 | id | name | facts | status |
 |---|---|---|---|
-| `arcanum12th-education` | Arcanum12th.education | 21 | active |
+| `arcanum12th-education` | Arcanum12th.education | 23 | active |
 | `arcanum12th-bot` | Arcanum12th_BOT | 3 | active |
-| `portfolio` | ASRP project portfolio (the 18 projects on asrp.tech/projects) | 9 | active |
+| `portfolio` | ASRP project portfolio (the projects listed on asrp.tech/projects) | 9 | active |
 | `research-hub` | ASRP research hub (studies + reports) | 25 | active |
 | `asrp-art` | [ASRP.art](../pages/projects/asrp-art.md) | 3 | active |
 | `asrp-drift` | [ASRP.drift (PlayOne)](../pages/projects/asrp-drift.md) | 2 | planned |
-| `asrp-exchange` | ASRP.exchange / ASRP Market | 1 | planned |
+| `asrp-exchange` | ASRP.exchange / ASRP Market | 2 | planned |
 | `asrp-fashion` | ASRP.fashion | 1 | planned |
 | `asrp-media` | [ASRP.media](../pages/projects/asrp-media.md) | 47 | dormant |
 | `asrp-science` | [ASRP.science — ASRP's journal (self-published; peer review not documented)](../pages/projects/asrp-science-journal.md) | 15 | active |
@@ -215,7 +215,7 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `body-food-system` | Body Food System | 3 | planned |
 | `daat-crystal` | DAAT Crystal | 2 | unknown |
 | `gfs` | GFS — Global Forecasting System | 8 | planned |
-| `gms` | [Global Mental System (GMS)](../pages/projects/gms.md) | 4 | planned |
+| `gms` | [Global Mental System (GMS)](../pages/projects/gms.md) | 6 | planned |
 | `hyperbolic-fish-caviar` | [Hyperbolic Field Fish Caviar Study](../pages/projects/hyperbolic-fish-caviar.md) | 3 | planned |
 | `hyperbolic-plants` | [Hyperbolic Field Plants Study](../pages/projects/hyperbolic-plants.md) | 3 | planned |
 | `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study](../pages/projects/hyperbolic-agricultural.md) | 41 | planned |
@@ -248,7 +248,7 @@ A neuron is one record of this memory for one thing: a project, a person, a pape
 | `arcanum12th-documents` | [Arcanum12th school documents (texts of the school; knowledge corner)](../pages/projects/arcanum12th-documents.md) | 39 | active |
 | `artifacts` | Artifacts as high-tech devices: amulets, talismans, magic machines (school course; 2020 lectures and 2026 repo artifacts-course) | 18 | active |
 | `ref-aspy-2020-ildis` | Aspy (record name: Adventure-Heart), "Findings From the International Lucid Dream Induction Study", Front. Psychol. 11:1746, 2020 | 3 | active |
-| `asrp-ecosystem-map` | ASRP Ecosystem map (self-portrait repository) | 54 | active |
+| `asrp-ecosystem-map` | ASRP Ecosystem map (self-portrait repository) | 55 | active |
 | `engineering-portfolio` | ASRP Engineering Portfolio (anonymized cases of delivered software; knowledge corner `portfolio`) | 11 | active |
 | `asrp-press` | [ASRP press archive (asrp.press: pieces by other outlets and ASRP's own publications, 2021-2026; knowledge corner `press`)](../pages/projects/asrp-press.md) | 42 | active |
 | `asrp-media-blockjam-interviews-2025` | ASRP.media "Innovating at BlockJam 2025" interviews with two THETA EuroCon organisers (2025-09-10 and 2025-10-07) | 2 | active |

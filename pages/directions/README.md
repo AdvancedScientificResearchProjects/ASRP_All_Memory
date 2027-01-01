@@ -27,11 +27,11 @@ generated: tools/build_public.py
 
 ## Facts by direction tag
 
-<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="../../docs/assets/visuals/evidence-strip.en.svg" width="100%" alt="Status of 1274 facts by direction: 462 documented, 698 stated, 88 open, 26 refuted; 2026-12-26"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="../../docs/assets/visuals/evidence-strip.en.svg" width="100%" alt="Status of 1281 facts by direction: 463 documented, 702 stated, 90 open, 26 refuted; 2027-01-01"></picture>
 
 <details><summary>Figure description</summary>
 
-1274 public facts by status, per direction and tag. documented = a document says so (path:line); it is not a verdict that the claim is true. stated = someone says so. Bars are 100 % of each row; every count is printed. All facts: 462 documented · 698 stated · 88 open · 26 refuted; Direction neurons (facts of the neurons tagged with the direction): Consciousness and dreams direction: 16 documented · 71 stated · 0 open · 0 refuted; Hyperbolic field: 11 documented · 8 stated · 1 open · 2 refuted; School, media and journal direction: 21 documented · 147 stated · 36 open · 6 refuted; UAP direction: 7 documented · 0 stated · 2 open · 3 refuted; Other direction tags (no direction neuron of their own): tag: business-ip: 2 documented · 53 stated · 1 open · 1 refuted; tag: commerce: 4 documented · 11 stated · 0 open · 0 refuted; tag: consciousness: 5 documented · 11 stated · 1 open · 0 refuted; tag: education: 97 documented · 37 stated · 2 open · 1 refuted; tag: media: 15 documented · 63 stated · 6 open · 0 refuted; tag: rnd: 114 documented · 128 stated · 26 open · 8 refuted; tag: science: 27 documented · 30 stated · 4 open · 1 refuted; no direction tag: 143 documented · 139 stated · 9 open · 4 refuted.
+1281 public facts by status, per direction and tag. documented = a document says so (path:line); it is not a verdict that the claim is true. stated = someone says so. Bars are 100 % of each row; every count is printed. All facts: 463 documented · 702 stated · 90 open · 26 refuted; Direction neurons (facts of the neurons tagged with the direction): Consciousness and dreams direction: 16 documented · 71 stated · 0 open · 0 refuted; Hyperbolic field: 11 documented · 8 stated · 1 open · 2 refuted; School, media and journal direction: 21 documented · 147 stated · 36 open · 6 refuted; UAP direction: 7 documented · 0 stated · 2 open · 3 refuted; Other direction tags (no direction neuron of their own): tag: business-ip: 2 documented · 54 stated · 1 open · 1 refuted; tag: commerce: 4 documented · 12 stated · 0 open · 0 refuted; tag: consciousness: 6 documented · 12 stated · 1 open · 0 refuted; tag: education: 97 documented · 37 stated · 4 open · 1 refuted; tag: media: 15 documented · 63 stated · 6 open · 0 refuted; tag: rnd: 114 documented · 129 stated · 26 open · 8 refuted; tag: science: 27 documented · 30 stated · 4 open · 1 refuted; no direction tag: 143 documented · 139 stated · 9 open · 4 refuted.
 
 </details>
 
@@ -43,12 +43,12 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 | Hyperbolic field | 8 | ■ 11 · □ 8 · ┄ 1 · ✕ 2 |
 | School, media and journal direction | 14 | ■ 21 · □ 147 · ┄ 36 · ✕ 6 |
 | UAP direction | 1 | ■ 7 · □ 0 · ┄ 2 · ✕ 3 |
-| tag: business-ip | 2 | ■ 2 · □ 53 · ┄ 1 · ✕ 1 |
-| tag: commerce | 10 | ■ 4 · □ 11 · ┄ 0 · ✕ 0 |
-| tag: consciousness | 9 | ■ 5 · □ 11 · ┄ 1 · ✕ 0 |
-| tag: education | 31 | ■ 97 · □ 37 · ┄ 2 · ✕ 1 |
+| tag: business-ip | 2 | ■ 2 · □ 54 · ┄ 1 · ✕ 1 |
+| tag: commerce | 10 | ■ 4 · □ 12 · ┄ 0 · ✕ 0 |
+| tag: consciousness | 9 | ■ 6 · □ 12 · ┄ 1 · ✕ 0 |
+| tag: education | 31 | ■ 97 · □ 37 · ┄ 4 · ✕ 1 |
 | tag: media | 21 | ■ 15 · □ 63 · ┄ 6 · ✕ 0 |
-| tag: rnd | 33 | ■ 114 · □ 128 · ┄ 26 · ✕ 8 |
+| tag: rnd | 33 | ■ 114 · □ 129 · ┄ 26 · ✕ 8 |
 | tag: science | 15 | ■ 27 · □ 30 · ┄ 4 · ✕ 1 |
 | no direction tag | 82 | ■ 143 · □ 139 · ┄ 9 · ✕ 4 |
 
@@ -67,6 +67,6 @@ Statuses: ■ documented · □ stated · ┄ open · ✕ refuted.
 
 ---
 
-**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2026-12-26**
+**License:** CC BY 4.0 for texts and data, MIT for code ([`LICENSE`](../../LICENSE), [`LICENSE-CODE`](../../LICENSE-CODE)) · **Cite:** [`CITATION.cff`](../../CITATION.cff) · **ASRP ecosystem:** [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing) · [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents) · [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · **Contact:** info@asrp.tech · **Last updated: 2027-01-01**
 
 **Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

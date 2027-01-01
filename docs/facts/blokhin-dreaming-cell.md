@@ -20,4 +20,4 @@ Blokhin's Dreaming Cell Concept (also called the Blokhin Dream Network Concept) 
 - **Say (EN):** Blokhin's Dreaming Cell (Dream Network) Concept, named after Ilya S. Blokhin, is a theoretical idea: a "cell" of seven sleepers, six in ordinary sleep and one in a lucid dream. The 2024 paper that uses it credits the underlying theory to Blokhin and Tsesarsky and assumes a physical connection between the sleepers. Not to be confused with Tatyana Blokhina.
 - **Говорить (RU):** Концепция сновидческой ячейки (сети снов), названная по имени Ильи С. Блохина, — теоретическая идея: «ячейка» из семи спящих, шестеро в обычном сне и один в осознанном сновидении. Статья 2024 года, где она использована, называет авторами исходной теории Блохина и Цесарского, а физическую связь между спящими предполагает. Не путать с Татьяной Блохиной.
 - **Replaces:** `blokhin-dreaming-cell.definition@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

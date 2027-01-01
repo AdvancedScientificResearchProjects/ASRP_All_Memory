@@ -15,6 +15,7 @@ sources:
   s-875eabf9209e81a885d50abbc6ced92e11fc7426f2e4bc7adb1585c66423ba93: sources/ecosystem-map/README.md:312
   s-f96e9c2795463fd94d986e89531a200e27abcb78a18e0d05b57837235d39ae2f: sources/ecosystem-map/README.md:293
   s-17edfe4de05185861b76bc2202f83977120fdb51e785d38edfafbef3da38f513: sources/ecosystem-map/README.md:278-279
+  s-c176f9ed4b85142ae203c8a479890047fa8376bbdbef42008d7a94f688467b55: owner:2026-12-29
 statements:
 - id: asrp-exchange.current-status
   revision: 3a944cc3502af192028a144057a2f000b6299b26a6f3547decf4f7869d341a18
@@ -109,4 +110,62 @@ statements:
     note: 'New version 2026-12-25: The list is dated 2026-Q2 by its own page and the quotes gave it as undated and did not
       name ASRP.exchange; "no working exchange is documented" → the source''s own words "no exchange is live"; the line with
       the date of the list is added.'
-checksum: 08a0ad79934edd6f155689434466237dd75398464d86401aa6f64c9cf8f47428
+- id: asrp-exchange.tarot-category
+  revision: 969e7cdc1a9e32d819f83e4a546c798c3821808c163d505bf4eba52f2ba71101
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  - note
+  assertion:
+    claim: Tarot readings are a category of the planned ASRP.exchange (owner statement of 2026-12-29). The project page on
+      asrp.tech places predictions obtained with Tarot cards in the category "Predictive Content". The exchange is not built.
+    status: stated
+    external: caveat
+    say_en: In ASRP's concept of the planned ASRP.exchange, Tarot readings are one of the content categories. No exchange
+      is live, and a reading is not a way to know the future.
+    say_ru: В концепции планируемой ASRP.exchange расклады Таро — одна из категорий содержания. Действующей биржи нет, а расклад
+      не является способом узнать будущее.
+  qualifiers:
+    as_of: '2026-12-29'
+    checked: '2026-12-29'
+  provenance:
+    origin: owner:2026-12-29
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-c176f9ed4b85142ae203c8a479890047fa8376bbdbef42008d7a94f688467b55
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-f2fddc280b8f6943efb84131f6d9f7e9ff38bd4b1e1dbba0e595077b3a055b64
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: Mykhailo Kapustin (CTO of ASRP)
+      publisher: unknown
+      archive: unknown
+    note: 'The site text also says such predictions "can be useful for strategic decisions"; that wording is not repeated
+      outside: article 002 makes no claim of predictive power for Tarot (pub-reincarnation.tarot-section-no-predictive-claim).'
+checksum: 3d9b8df1263c2631e30c75ae7d2a1d7133efe6237c2b071cf9b4394bc6360444

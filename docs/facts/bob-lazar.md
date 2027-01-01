@@ -20,7 +20,7 @@ The series dates Lazar's public appearance to an interview with journalist Georg
 - **Say (EN):** According to the article series "How I found my way home or events that change us forever", Bob Lazar went public in 1989 through journalist George Knapp on the Las Vegas TV channel KLAS; the series names November 1989 in one place and both May and November 1989 in another.
 - **Говорить (RU):** Согласно циклу статей «Как я нашёл дорогу домой или события, которые меняют нас навсегда», Боб Лазар выступил публично в 1989 году у журналиста Джорджа Кнаппа на телеканале KLAS в Лас-Вегасе; в одном месте цикла назван ноябрь 1989 года, в другом — май и ноябрь 1989 года.
 - **Replaces:** `bob-lazar.1989-interview@2021-06-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-bob-lazar.author-confirmation-argument"></a>
 <a id="bob-lazar.author-confirmation-argument"></a>
@@ -38,7 +38,7 @@ Not for outside use (status: stated): The author says element 115 supports Lazar
 - **Say (EN):** Not for outside use (status: stated): The author says element 115 supports Lazar; this is his argument.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Автор считает элемент 115 подтверждением Лазара; это его аргумент.
 - **Replaces:** `bob-lazar.author-confirmation-argument@2021-06-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-bob-lazar.author-turning-point"></a>
 <a id="bob-lazar.author-turning-point"></a>
@@ -55,7 +55,7 @@ The author says Lazar changed the view that Area 51 had nothing to do with extra
 - **Say (EN):** An Arcanum12th school text published on 20 June 2021 says that for a long time no one could even think Area 51 might be connected with extraterrestrial civilizations or ancient advanced civilizations of Earth, and that “everything changed” with Bob Lazar.
 - **Говорить (RU):** В тексте школы Arcanum12th от 20 июня 2021 года сказано, что долгое время никто и подумать не мог о связи Зоны 51 с внеземными цивилизациями или с древними высокоразвитыми цивилизациями Земли и что «всё изменил» Боб Лазар.
 - **Replaces:** `bob-lazar.author-turning-point@2021-06-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-bob-lazar.series-account"></a>
 <a id="bob-lazar.series-account"></a>
@@ -72,7 +72,7 @@ Not for outside use (status: stated): Parts six and seven repeat Lazar's claims.
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L17> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L29> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L53> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/3b479e351127f5179bd2dee857978bc39ce19cc4/documents/how-i-found-my-way-home-or-events-that-change-us-forever-part-seven/content.en.md#L41>
 - **Say (EN):** Not for outside use (status: stated): Parts six and seven repeat Lazar's claims.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Шестая и седьмая части пересказывают заявления Лазара.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-bob-lazar.stable-115-claim"></a>
 <a id="bob-lazar.stable-115-claim"></a>
@@ -97,4 +97,4 @@ Original claim refuted. Correction — Bob Lazar's claim that a stable element 1
 - **Say (EN):** Original claim refuted. Correction — Bob Lazar's claim that a stable element 115 was used as fuel rests on testimony and is contradicted by every measurement so far: each isotope of element 115 measured to date decays in under about one second, and no stable one has been observed.
 - **Говорить (RU):** Исходное утверждение опровергнуто. Поправка — Утверждение Боба Лазара, что топливом служил стабильный 115-й элемент, опирается на устные свидетельства, и ему противоречат все измерения на сегодня: каждый измеренный изотоп 115-го элемента распадается менее чем примерно за секунду, стабильного не наблюдали.
 - **Replaces:** `bob-lazar.stable-115-claim@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

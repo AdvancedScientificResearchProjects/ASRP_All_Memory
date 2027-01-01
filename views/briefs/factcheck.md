@@ -213,7 +213,7 @@ Every line links to its fact card. A line marked (caveat) may be quoted only tog
 </details>
 
 
-## Facts that mention a difference (20)
+## Facts that mention a difference (21)
 
 Picked by wording, so some lines are not contradictions between sources. The checked list, with both sides and the resolution, is the [conflict registry](../conflicts.md); public claims and what documents show are in [Claims vs documents](../claims.md).
 
@@ -272,12 +272,13 @@ Picked by wording, so some lines are not contradictions between sources. The che
 
 </details>
 
-<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (4)</summary>
+<details><summary><b>Hyperbolic Field SaccharomycesCerevisiae Study</b> (5)</summary>
 
 - One of three yeast cycles contradicts the reported density order (channel 17 highest, channel 21 lowest): in cycle 1, channel 21 was the densest by share of the image covered by cells. That cycle was imaged under a different protocol, so the comparison is limited. <sub>[hyperbolic-saccharomyces.c20-flip](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.c20-flip)</sub>
 - In the yeast study at 100×, mean cell counts per field for channel 17 and control were 226 and 95 in cycle 2, and 191 and 128 in cycle 3. These counts cover two cycles only. Cycle 1 has no 100× counts, and by another measure (share of the image covered by cells) channel 21, not channel 17, came out highest there, which contradicts the ordering of cycles 2 and 3. The report calls the signal preliminary. (caveat) <sub>[hyperbolic-saccharomyces.counts-per-cycle](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.counts-per-cycle)</sub>
 - In cycle 1 of the yeast study CH21 had the highest mean texture occupancy (0.246 over 48 photos, against 0.141 over 24 control photos); the report gives only these two means, and the other figures were recomputed by an ASRP agent from the study's data table. By that recount CH17 was slightly above CH21 in neutral medium (0.196 against 0.187). This contradicts the other two cycles, where CH17 was the highest and CH21 the lowest; cycle 1 used a different imaging protocol, so the comparison is limited. (caveat) <sub>[hyperbolic-saccharomyces.cycle1-occupancy-recomputed](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.cycle1-occupancy-recomputed)</sub>
 - In the yeast study cycle 1 reversed the ranking: occupancy was 0.246 for CH21 versus 0.141 for control. This contradicts cycles 2-3, so the yeast effect is not established. At least five cycles under one imaging protocol are needed. <sub>[hyperbolic-saccharomyces.s-sac-2](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-2)</sub>
+- The yeast photo list dates 198 of its 990 files. <sub>[hyperbolic-saccharomyces.s-sac-7](../../docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.s-sac-7)</sub>
 
 </details>
 

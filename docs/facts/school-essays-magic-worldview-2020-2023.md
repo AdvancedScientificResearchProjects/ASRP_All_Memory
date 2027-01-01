@@ -31,7 +31,7 @@ Not for outside use (status: stated): The caste doctrine of the 2020 essays rank
 - **Say (EN):** Not for outside use (status: stated): The caste doctrine of the 2020 essays ranks people and must not appear in any campaign.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Доктрина каст из эссе 2020 года ранжирует людей и не должна появляться ни в одной кампании.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.caste-series-2020@2020-11-03`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-school-essays-magic-worldview-2020-2023.covid-essay-2020"></a>
 <a id="school-essays-magic-worldview-2020-2023.covid-essay-2020"></a>
@@ -46,7 +46,7 @@ Not for outside use (status: documented): The 2020 Covid essay is the author's o
 - **Say (EN):** Not for outside use (status: documented): The 2020 Covid essay is the author's own account of two illnesses and of health effects he attributes to a crystal artifact and breathing practices; none of it may be used in the crystals campaign and it is not medical advice.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Эссе о ковиде 2020 года - личный рассказ автора о двух болезнях и об эффектах для здоровья, которые он приписывает кристаллу-артефакту и дыхательным практикам; в кампании кристаллов использовать это нельзя; это не медицинская рекомендация.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.covid-essay-2020@2026-11-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-school-essays-magic-worldview-2020-2023.does-magic-exist-2023"></a>
 <a id="school-essays-magic-worldview-2020-2023.does-magic-exist-2023"></a>
@@ -75,7 +75,7 @@ Not for outside use (status: documented): The 2020 Covid essay is the author's o
 - **Say (EN):** The founder wrote in 2023 that esoteric practice needs instruments the way microbiology needed the microscope.
 - **Говорить (RU):** Основатель писал в 2023 году, что эзотерической практике нужны приборы так же, как микробиологии был нужен микроскоп.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.does-magic-exist-2023@2023-02-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-school-essays-magic-worldview-2020-2023.evp-2020"></a>
 <a id="school-essays-magic-worldview-2020-2023.evp-2020"></a>
@@ -107,7 +107,7 @@ Not for outside use (status: stated): Two 2020-2021 essays survey fringe "techno
 - **Say (EN):** Not for outside use (status: stated): Two 2020-2021 essays survey fringe "technologies" (electronic voices, towers said to influence people's states); they are archive only.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Два эссе 2020-2021 годов описывают маргинальные «технологии» (электронные голоса, башни, якобы влияющие на состояние людей); это только архив.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.evp-2020@2020-11-03`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-school-essays-magic-worldview-2020-2023.memoir-pieces"></a>
 <a id="school-essays-magic-worldview-2020-2023.memoir-pieces"></a>
@@ -131,7 +131,7 @@ Memoir texts: "When everything fell into place" (2021-05-04, RU) tells how one n
 - **Say (EN):** The founder recalls that one night of reading Castaneda's "The Art of Dreaming" brought a new understanding; experiments in a group in Baikonur came later.
 - **Говорить (RU):** Основатель вспоминает, что ночь за чтением «Искусства сновидения» Кастанеды дала новое понимание; опыты в группе в Байконуре были позже.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.memoir-pieces@2023-06-30`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-school-essays-magic-worldview-2020-2023.psychokinesis-2021"></a>
 <a id="school-essays-magic-worldview-2020-2023.psychokinesis-2021"></a>
@@ -159,7 +159,7 @@ Not for outside use (status: stated): The "single network of sleepers" idea is r
 - **Say (EN):** Not for outside use (status: stated): The "single network of sleepers" idea is restated in a 2021 essay; it remains an untested claim.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Идея «единой сети спящих» повторена в эссе 2021 года; она остаётся непроверенным утверждением.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.psychokinesis-2021@2021-10-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-school-essays-magic-worldview-2020-2023.reincarnation-vision-essays"></a>
 <a id="school-essays-magic-worldview-2020-2023.reincarnation-vision-essays"></a>
@@ -185,7 +185,7 @@ Not for outside use (status: stated): Two 2020 essays on reincarnation and "visi
 - **Say (EN):** Not for outside use (status: stated): Two 2020 essays on reincarnation and "vision" are mythology of the school era.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Два эссе 2020 года о реинкарнации и «видении» - мифология школьной эпохи.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.reincarnation-vision-essays@2020-12-03`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-school-essays-magic-worldview-2020-2023.secret-spell-dream-diary"></a>
 <a id="school-essays-magic-worldview-2020-2023.secret-spell-dream-diary"></a>
@@ -200,7 +200,7 @@ Not for outside use (status: stated): Two 2020 essays on reincarnation and "visi
 - **Say (EN):** A 2021 essay of the school says that dreams recorded in a diary "in a special way", when reread, shift the "assemblage point" to the position it had in that dream, or at least closer to it.
 - **Говорить (RU):** В эссе школы 2021 года говорится, что сны, записанные в дневник «особым образом», при перечитывании сдвигают «точку сборки» в то положение, которое она занимала в этом сне, или хотя бы приближают к нему.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.secret-spell-dream-diary@2021-04-30`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-school-essays-magic-worldview-2020-2023.service-and-donation-texts"></a>
 <a id="school-essays-magic-worldview-2020-2023.service-and-donation-texts"></a>
@@ -224,7 +224,7 @@ Not for outside use (status: documented): Two texts of the Arcanum12th Documents
 - **Say (EN):** Not for outside use (status: documented): Two texts of the Arcanum12th Documents Hub, both of January 2021, are service or payment pages: one describes a paid service, the other explains donations and lists ways to donate.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Два текста хаба документов Arcanum12th, оба за январь 2021 года, — страницы услуги или оплаты: один описывает платную услугу, другой объясняет пожертвования и перечисляет способы их внести.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.service-and-donation-texts@2021-01-22`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact"></a>
 <a id="school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact"></a>
@@ -239,7 +239,7 @@ Not for outside use (status: documented): Two texts of the Arcanum12th Documents
 - **Say (EN):** The Arcanum12th school’s essay “Know Your Caste” says that each tarot card has a subtle structure that links the physical card to one of the “system channels of Gaia”.
 - **Говорить (RU):** В эссе школы Arcanum12th «Знай свою Касту» говорится, что у каждой карты таро есть тонкоматериальная структура, которая связывает физическую карту с одним из «системных каналов Геи».
 - **Replaces:** `school-essays-magic-worldview-2020-2023.tarot-deck-as-artifact@2020-11-03`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-school-essays-magic-worldview-2020-2023.totem-2021"></a>
 <a id="school-essays-magic-worldview-2020-2023.totem-2021"></a>
@@ -268,7 +268,7 @@ Not for outside use (status: documented): Two texts of the Arcanum12th Documents
 - **Say (EN):** A 2021 lesson of the Arcanum12th school says that "magical civilizations" made idols or animal figurines of a specific material that served as an "access terminal" to an animal "totem", which it describes as a shared super-consciousness of a species.
 - **Говорить (RU):** В уроке школы Arcanum12th 2021 года сказано, что «магические цивилизации» делали идолов или фигурки животных из определённого материала и те служили «терминалом доступа» к «тотему» животных, который урок описывает как общее сверхсознание вида.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.totem-2021@2021-03-13`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-school-essays-magic-worldview-2020-2023.what-it-is"></a>
 <a id="school-essays-magic-worldview-2020-2023.what-it-is"></a>
@@ -286,4 +286,4 @@ A collection neuron for the essays of the 2020-2023 school layer on the hub that
 - **Say (EN):** About twenty essays from the 2020-2023 school years are kept in the public documents repository of the Arcanum12th school.
 - **Говорить (RU):** Около двадцати эссе школьных лет 2020-2023 хранятся в публичном репозитории документов школы Arcanum12th.
 - **Replaces:** `school-essays-magic-worldview-2020-2023.what-it-is@2023-06-30`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

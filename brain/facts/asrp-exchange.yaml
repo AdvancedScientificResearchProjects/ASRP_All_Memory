@@ -31,3 +31,25 @@ facts:
   note: 'New version 2026-12-25: The list is dated 2026-Q2 by its own page and the quotes gave it as undated and did not name
     ASRP.exchange; "no working exchange is documented" → the source''s own words "no exchange is live"; the line with the
     date of the list is added.'
+- id: asrp-exchange.tarot-category
+  claim: 'Tarot readings are a category of the planned ASRP.exchange (owner statement of 2026-12-29). The project page on asrp.tech
+    places predictions obtained with Tarot cards in the category "Predictive Content". The exchange is not built.'
+  status: stated
+  provenance:
+    author: Mykhailo Kapustin (CTO of ASRP)
+    publisher: unknown
+    archive: unknown
+  source: owner:2026-12-29
+  also:
+  - https://asrp.tech/en/projects/asrp.exchange
+  as_of: '2026-12-29'
+  checked: '2026-12-29'
+  external: caveat
+  say_en: In ASRP's concept of the planned ASRP.exchange, Tarot readings are one of the content categories. No exchange is live,
+    and a reading is not a way to know the future.
+  say_ru: В концепции планируемой ASRP.exchange расклады Таро — одна из категорий содержания. Действующей биржи нет, а расклад
+    не является способом узнать будущее.
+  supersedes: null
+  origin: owner:2026-12-29
+  note: 'The site text also says such predictions "can be useful for strategic decisions"; that wording is not repeated outside:
+    article 002 makes no claim of predictive power for Tarot (pub-reincarnation.tarot-section-no-predictive-claim).'

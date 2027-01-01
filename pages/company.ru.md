@@ -15,7 +15,7 @@ lang: ru
 
 [Карта памяти ASRP](../README.ru.md) › **ASRP — о компании**
 
-> Нейрон `asrp` · вид `company` · публичных фактов: 6 (0 задокументировано, 5 заявлено, 1 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../docs/facts/asrp.ru.md) · [Справки на русском](../views/ru/catalog.md)
+> Нейрон `asrp` · вид `company` · публичных фактов: 6 (0 задокументировано, 5 заявлено, 1 открыто, 0 опровергнуто) · данные на 2027-01-01 · [карточка фактов](../docs/facts/asrp.ru.md) · [Справки на русском](../views/ru/catalog.md)
 
 > См. также: [определение](definitions.ru.md#asrp--asrp)
 
@@ -105,7 +105,7 @@ ASRP (Advanced Scientific Research Projects) — небольшая исслед
   4. Платформа гиперболического поля и заявка ФБСГП лежат в основе исследований (плазма, дрожжи, сельское хозяйство) и продуктов (кристалл DAAT, ASRP.fashion и продукт под названием HFAS). Задокументировано: исследования небольшие и предварительные [f:hyperbolic-field.no-independent-replication](../docs/facts/hyperbolic-field.ru.md#hyperbolic-field.no-independent-replication). Запланированное рандомизированное исследование в сельском хозяйстве не имеет результатов, его пилотные данные предварительные [f:hyperbolic-agricultural.current-status](../docs/facts/hyperbolic-agricultural.ru.md#hyperbolic-agricultural.current-status). HFAS в исследовании не упоминается [f:hyperbolic-agricultural.c21-no-results](../docs/facts/hyperbolic-agricultural.ru.md#hyperbolic-agricultural.c21-no-results).
   5. Inspira-X — респираторный биосенсор в связке компонентов DAAT [f:asrp-ecosystem-map.inspira-in-daat-stack](../docs/facts/asrp-ecosystem-map.ru.md#asrp-ecosystem-map.inspira-in-daat-stack).
   6. Журнал и публикации должны придавать работам вес, а медиа — рассказывать о них. Медиа указывает журнал как один из каналов [f:asrp-media.journal-listed-as-channel](../docs/facts/asrp-media.ru.md#asrp-media.journal-listed-as-channel). Журнальные статьи ссылаются на интервью медиа [f:asrp-media.journal-cites-media](../docs/facts/asrp-media.ru.md#asrp-media.journal-cites-media). ASRP издаёт журнал самостоятельно. Рецензирование заявлено, но не задокументировано [f:asrp-science.self-published-journal](../docs/facts/asrp-science.ru.md#asrp-science.self-published-journal).
-- **Объединяющая роль GMS.** Карта связывает GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money в одну «экономику сознания» [f:asrp-ecosystem-map.gms-meta-cluster](../docs/facts/asrp-ecosystem-map.ru.md#asrp-ecosystem-map.gms-meta-cluster). Сама GMS — концепция [f:gms.definition](../docs/facts/gms.ru.md#gms.definition).
+- **Объединяющая роль GMS.** Карта связывает GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money в одну «экономику сознания» [f:asrp-ecosystem-map.gms-meta-cluster](../docs/facts/asrp-ecosystem-map.ru.md#asrp-ecosystem-map.gms-meta-cluster). Сама GMS — концепция [f:gms.definition](../docs/facts/gms.ru.md#gms.definition), а GFS — один из её подпроектов [f:gms.umbrella-over-gfs-owner-2026-12-29](../docs/facts/gms.ru.md#gms.umbrella-over-gfs-owner-2026-12-29).
 - Как читать карту: связи **запланированы или заявлены**. **Как действующие задокументированы** каталог школы, архив медиа, сайт журнала, код бота, баланс баллов и небольшие наборы данных исследований.
 
 ## Направления

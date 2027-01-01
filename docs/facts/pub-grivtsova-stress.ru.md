@@ -24,7 +24,7 @@
 
   </details>
 
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 26 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 26 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -43,7 +43,7 @@ The article reports 25 participants at the Strategy centre. The text gives ages 
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Также:** <https://ajmcrr.com/index.php/pub/article/view/229> · <https://api.crossref.org/works/10.58372/2835-6276.1206>
 - **Заменяет:** `pub-grivtsova-stress.dates-and-pages@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -65,7 +65,7 @@ American Journal of Medical and Clinical Research &amp; Reviews (ISSN 2835-6276)
 - **Источник:** https://doi.org/10.58372/2835-6276.1206
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://api.osf.io/v2/registrations/jgubd/> · <https://api.datacite.org/dois/10.17605/osf.io/jgubd> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L531> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/metadata.yaml#L533>
 - **Заменяет:** `pub-grivtsova-stress.doi@2026-07-14`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -84,7 +84,7 @@ Grivtsova stress diagnostics DOI is 10.58372/2835-6276.1206 (AJMCRR, live); live
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf>
 - **Заменяет:** `pub-grivtsova-stress.no-group-statistics@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -104,7 +104,7 @@ Not for outside use (status: documented): The paper charts EEG readings of selec
 - **Также:** <https://api.osf.io/v2/preprints/trbq5/> · <https://doi.org/10.31219/osf.io/trbq5_v1> · <https://doi.org/10.31219/osf.io/trbq5>
 - **Состояние источника** https://doi.org/10.31219/osf.io/trbq5: Источник больше не открывается (проверено 2026-12-24)
 - **Заменяет:** `pub-grivtsova-stress.osf-trbq5-dead@2026-12-21`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 24 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 24 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -126,7 +126,7 @@ Original claim refuted. Correction — The preprint is online at https://osf.io/
 - **Источник:** https://doi.org/10.58372/2835-6276.1206
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/metadata.yaml#L35>
 - **Заменяет:** `pub-grivtsova-stress.published-2024@2024`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -145,7 +145,7 @@ Publication #4 (Grivtsova stress diagnostics), DOI 10.58372/2835-6276.1206, 2024
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf>
 - **Заменяет:** `pub-grivtsova-stress.state-transfer-not-tested@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 25 декабря 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -164,7 +164,7 @@ Not for outside use (status: documented): The paper proposes, but does not test,
 - **Источник:** https://doi.org/10.58372/2835-6276.1206
 - **Также:** <https://api.crossref.org/works/10.58372/2835-6276.1206> · <https://ajmcrr.com/> · <https://portal.issn.org/resource/ISSN/2835-6276> · <https://api.openalex.org/sources/issn:2835-6276>
 - **Заменяет:** `pub-grivtsova-stress.venue-status-2026-11-20@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
+- **График проверки** (на 1 января 2027 г.): срок не истёк · **следующая проверка:** 22 июня 2027 г.
 
 <details><summary>Формулировка записи (на английском)</summary>
 

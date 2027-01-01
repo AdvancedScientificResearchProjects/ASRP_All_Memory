@@ -18,7 +18,7 @@ The density-analysis report of the yeast study (2026-06-09) calls its CH19 predi
 - **Say (EN):** The ASRP yeast report of June 2026 calls faster division giving smaller cells "biologically coherent" in budding yeast, citing Jorgensen & Tyers (2004) and Di Talia et al. (2007). This is a prediction, not a result: the report says its own data do not support accelerated division and that a proper test is still needed.
 - **Говорить (RU):** Отчёт ASRP по дрожжам (июнь 2026) называет ускоренное деление с более мелкими клетками биологически связным предположением для почкующихся дрожжей и ссылается на Jorgensen & Tyers (2004) и Di Talia et al. (2007). Это предсказание, а не результат: по словам отчёта, его собственные данные не подтверждают ускоренного деления и нужна надлежащая проверка.
 - **Replaces:** `ref-jorgensen-tyers-2004-growth-division.asrp-use@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-jorgensen-tyers-2004-growth-division.record"></a>
 <a id="ref-jorgensen-tyers-2004-growth-division.record"></a>
@@ -33,4 +33,4 @@ Crossref: Current Biology 14(23):R1014-R1027, Dec 2004; PubMed (PMID 15589139) l
 - **Say (EN):** External reference: Jorgensen & Tyers 2004, Curr. Biol. 14:R1014.
 - **Говорить (RU):** Внешняя работа: Jorgensen & Tyers, 2004, Curr. Biol. 14:R1014.
 - **Replaces:** `ref-jorgensen-tyers-2004-growth-division.record@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25

@@ -27,4 +27,4 @@ ASRP_Courses_Catalog lists the course "Lucid Dreams (full title on the school si
 - **Say (EN):** As of 21 Dec 2026 the Lucid Dreams course is on sale on the Arcanum12th school website (10 modules); details and purchase on the school site. The ASRP course catalog describes it as practice, tradition and the author's approach of the school, not a scientifically confirmed method, and as educational content, not medical advice.
 - **Говорить (RU):** На 21.12.2026 курс «Осознанные сновидения» продаётся на сайте школы Arcanum12th (10 модулей); подробности и покупка - на сайте школы. Каталог курсов ASRP описывает его как практику, традицию и авторский подход школы, а не научно подтверждённый метод, и как образовательный материал, а не медицинскую рекомендацию.
 - **Replaces:** `lucid-dreams.public-catalog-entry-2026-12-21@2026-12-21`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

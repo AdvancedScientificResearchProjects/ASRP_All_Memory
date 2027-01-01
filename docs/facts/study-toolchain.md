@@ -17,7 +17,7 @@ Agricultural run_blind_panel.py defines a blind LLM photo protocol: neutral file
 - **Say (EN):** Of the agricultural and yeast blind photo tests, only the agricultural one flips images to control position bias.
 - **Говорить (RU):** Из слепых тестов по фото растений и дрожжей только в растительном есть зеркальное отражение кадра для контроля позиционного смещения.
 - **Replaces:** `study-toolchain.blind-photo-protocol@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-study-toolchain.provider-layer-lineage"></a>
 <a id="study-toolchain.provider-layer-lineage"></a>
@@ -32,4 +32,4 @@ The multi-provider vision-LLM layer of the blood-plasma study was adapted from t
 - **Say (EN):** The image-scoring code of the yeast study was modelled on the plasma study's code.
 - **Говорить (RU):** Код оценки изображений в исследовании дрожжей построен по образцу кода исследования плазмы.
 - **Replaces:** `study-toolchain.provider-layer-lineage@2026-11-19`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

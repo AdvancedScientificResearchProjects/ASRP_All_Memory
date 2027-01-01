@@ -19,7 +19,7 @@ The ecosystem map lists the bot among services that are live, and its Telegram p
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/60125a85baaf73368d486ec0436165eea26b9d10/README.md#L284>
 - **Say (EN):** The ecosystem map lists the bot among services that are live, and its Telegram page opened at the check; whether the bot answers was not tested.
 - **Говорить (RU):** Карта экосистемы называет бота действующим сервисом, его страница в Telegram при проверке открылась; отвечает ли бот, не проверялось.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-22
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-22
 
 <a id="f-arcanum12th-bot.media-chain"></a>
 <a id="arcanum12th-bot.media-chain"></a>
@@ -34,7 +34,7 @@ Media chain research to article to bot: the Banchenko-algorithm article refers r
 - **Say (EN):** ASRP media articles on the dream research lead readers to the Arcanum12th bot.
 - **Говорить (RU):** Статьи медиа ASRP об исследовании сновидений ведут читателя к боту Arcanum12th.
 - **Replaces:** `arcanum12th-bot.media-chain@2023`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-arcanum12th-bot.origin-2023-media"></a>
 <a id="arcanum12th-bot.origin-2023-media"></a>
@@ -50,4 +50,4 @@ Media article states: in 2023 ASRP released the Arcanum12thBot Telegram bot, dev
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/gadgets-for-lucid-dreaming-new-horizons-of-consciousness/content.en.md#L69
 - **Say (EN):** The Arcanum12th bot appeared in 2023 as a dream journal built on the dream research of Denis Banchenko (per ASRP media).
 - **Говорить (RU):** Бот Arcanum12th появился в 2023 году как дневник снов на основе исследований Дениса Банченко (по материалам медиа ASRP).
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

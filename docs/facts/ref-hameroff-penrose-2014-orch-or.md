@@ -16,7 +16,7 @@ Crossref rechecked on 2026-11-20 (Phys. Life Rev. 11(1):39-78; 862 citing works)
 - **Also / Также:** <https://pubmed.ncbi.nlm.nih.gov/35617922/>
 - **Say (EN):** Orch OR is a published but contested theory of consciousness; several physics papers argue against it.
 - **Говорить (RU):** Orch OR — опубликованная, но оспариваемая теория сознания; несколько работ физиков возражают против неё.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-21
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-11-21
 
 <a id="f-ref-hameroff-penrose-2014-orch-or.doi"></a>
 <a id="ref-hameroff-penrose-2014-orch-or.doi"></a>
@@ -29,4 +29,4 @@ Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life
 - **Source:** https://doi.org/10.1016/j.plrev.2013.08.002
 - **Say (EN):** External reference: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014, DOI 10.1016/j.plrev.2013.08.002.
 - **Говорить (RU):** Внешняя работа: Hameroff & Penrose, "Consciousness in the universe" (Orch OR review), Phys. Life Rev. 11(1), 2014, DOI 10.1016/j.plrev.2013.08.002.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-11-20
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-11-20

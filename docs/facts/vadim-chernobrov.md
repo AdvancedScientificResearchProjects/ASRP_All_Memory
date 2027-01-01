@@ -17,4 +17,4 @@ RU patent application 2003110067, which names A. V. Frolov and V. A. Chernobrov 
 - **Say (EN):** According to the archive, proceedings on RU application 2003110067, which names Frolov and Chernobrov as inventors, ended in 2005 without a grant.
 - **Говорить (RU):** По архиву, делопроизводство по заявке RU 2003110067, где изобретателями указаны Фролов и Чернобров, прекращено в 2005 году, патент не выдан.
 - **Replaces:** `vadim-chernobrov.ru-patent-2003110067@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

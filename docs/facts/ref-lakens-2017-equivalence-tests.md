@@ -19,7 +19,7 @@ The paper, a practical primer, explains the two one-sided tests (TOST) procedure
 - **Say (EN):** Equivalence tests (Lakens, 2017) let a study support the absence of a meaningful effect by a separate test against bounds based on the smallest effect size of interest; a nonsignificant result alone does not show that there is no effect.
 - **Говорить (RU):** Тесты эквивалентности (Lakens, 2017) позволяют обосновать отсутствие значимого по величине эффекта отдельной проверкой относительно границ, заданных по наименьшему эффекту, представляющему интерес; сам по себе статистически незначимый результат не доказывает, что эффекта нет.
 - **Replaces:** `ref-lakens-2017-equivalence-tests.reading@2026-12-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-lakens-2017-equivalence-tests.record"></a>
 <a id="ref-lakens-2017-equivalence-tests.record"></a>
@@ -33,4 +33,4 @@ Crossref: Social Psychological and Personality Science 8(4):355-362, May 2017; 2
 - **Say (EN):** External reference: Lakens 2017, Soc. Psychol. Personal. Sci. 8:355.
 - **Говорить (RU):** Внешняя работа: Lakens, 2017, Soc. Psychol. Personal. Sci. 8:355.
 - **Replaces:** `ref-lakens-2017-equivalence-tests.record@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25

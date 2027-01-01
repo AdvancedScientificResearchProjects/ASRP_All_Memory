@@ -116,7 +116,7 @@
 | `arecibo-response-claim` | Версия «ответа на Аресибо» (Чилболтон 2001, как в серии) | 5 | не установлено |
 | `brain-h-field-antenna` | Гипотеза «мозг как антенна H-поля» | 0 | действует |
 | `temporal-desynchronization` | Гипотеза временной десинхронизации | 1 | не установлено |
-| `channel-19-21-taxonomy` | Классификация каналов 19 и 21 | 0 | не установлено |
+| `channel-19-21-taxonomy` | Классификация каналов 19 и 21 | 1 | не установлено |
 | `blokhin-dreaming-cell` | Концепция «ячейки сновидений» Блохина | 1 | не установлено |
 | `mental-object` | Ментальный объект (Mental Object) | 3 | не установлено |
 | `grivtsova-method` | Метод диагностики и коррекции стресса Гривцовой | 1 | не установлено |
@@ -199,11 +199,11 @@
 
 | id | имя | фактов | статус |
 |---|---|---|---|
-| `arcanum12th-education` | Arcanum12th.education — образовательная платформа | 21 | действует |
+| `arcanum12th-education` | Arcanum12th.education — образовательная платформа | 23 | действует |
 | `arcanum12th-bot` | Arcanum12th_BOT — дневник снов | 3 | действует |
 | `asrp-art` | [ASRP.art — нейрофизиологическая оценка искусства](../../pages/projects/asrp-art.ru.md) | 3 | действует |
 | `asrp-drift` | [ASRP.drift (PlayOne) — нейроинтеграция](../../pages/projects/asrp-drift.ru.md) | 2 | запланировано |
-| `asrp-exchange` | ASRP.exchange / ASRP Market — биржа состояний сознания | 1 | запланировано |
+| `asrp-exchange` | ASRP.exchange / ASRP Market — биржа состояний сознания | 2 | запланировано |
 | `asrp-fashion` | ASRP.fashion | 1 | запланировано |
 | `asrp-media` | [ASRP.media — официальное СМИ](../../pages/projects/asrp-media.ru.md) | 47 | затихло |
 | `asrp-science` | [ASRP.science — собственный журнал ASRP (издаёт сама ASRP; рецензирование не задокументировано)](../../pages/projects/asrp-science-journal.ru.md) | 15 | действует |
@@ -213,7 +213,7 @@
 | `body-food-system` | Body Food System — персональное питание по генетике | 3 | запланировано |
 | `daat-crystal` | DAAT Crystal — кристалл (название продукта) | 2 | не установлено |
 | `gfs` | GFS — Глобальная система прогнозирования | 8 | запланировано |
-| `gms` | [Global Mental System (GMS) — мета-кластер](../../pages/projects/gms.ru.md) | 4 | запланировано |
+| `gms` | [Global Mental System (GMS) — мета-кластер](../../pages/projects/gms.ru.md) | 6 | запланировано |
 | `hyperbolic-fish-caviar` | [Hyperbolic Field Fish Caviar Study — икра рыбы](../../pages/projects/hyperbolic-fish-caviar.ru.md) | 3 | запланировано |
 | `hyperbolic-plants` | [Hyperbolic Field Plants Study — растения](../../pages/projects/hyperbolic-plants.ru.md) | 3 | запланировано |
 | `hyperbolic-agricultural` | [Hyperbolic_Field_Agricultural_Study — агро-исследование: план рандомизированного опыта и предварительные пилотные данные](../../pages/projects/hyperbolic-agricultural.ru.md) | 41 | запланировано |
@@ -224,7 +224,7 @@
 | `kapusta-money` | Kapusta.money — субстрат рейтинговой системы | 2 | запланировано |
 | `qtdsa` | [QTDSA (Quantum-Grade Time Deviation Sensor Array) — массив датчиков отклонения времени](../../pages/projects/qtdsa.ru.md) | 26 | запланировано |
 | `uap-reverse-engineering` | [UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом](../../pages/projects/uap-reverse-engineering.ru.md) | 35 | действует |
-| `portfolio` | Портфолио проектов ASRP (18 проектов на asrp.tech/projects) | 9 | действует |
+| `portfolio` | Портфолио проектов ASRP (проекты, перечисленные на asrp.tech/projects) | 9 | действует |
 | `research-hub` | Хаб исследований ASRP (исследования + отчёты) | 25 | действует |
 
 ## Исследования (2)
@@ -320,7 +320,7 @@
 | `asrpart-interview-2024-12` | Интервью ASRPART, 2024-12-18 | 0 | действует |
 | `way-home-series` | Как я нашёл дорогу домой | 13 | затихло |
 | `press-2023-06-16-tproger-ai-lucid-dreams` | Капустин, «Как ИИ помогает изучать осознанные сновидения», tproger.ru, 2023-06-16 | 4 | действует |
-| `asrp-ecosystem-map` | Карта экосистемы ASRP | 54 | действует |
+| `asrp-ecosystem-map` | Карта экосистемы ASRP | 55 | действует |
 | `kokarev-pavlov-book` | Кокарев С.С., Павлов Д.Г. - Геометрия и физика двумерных алгебр (2022-2024) | 0 | действует |
 | `art-of-dreaming-first-gates-2020` | Курс «Искусство сновиденья — Первые врата» (2020-06-27 — 2020-08-08) и фрагменты его лекций | 21 | закрыто |
 | `tarot` | Курс по Таро (школа Arcanum12th; курс на платформе и репозиторий tarot-course) | 2 | действует |

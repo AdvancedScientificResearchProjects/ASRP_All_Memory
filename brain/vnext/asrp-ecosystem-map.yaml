@@ -63,6 +63,8 @@ sources:
   s-583d89b1cde154753d0248a5ba5a8e549cc92f5eb1700ac0d8db753ccc4b0956: sources/ecosystem-map/docs/ECOSYSTEM.md:116
   s-2f7c8cc35ba937ba716a4e47f61caf2bbbd9d310c5a01120f8cac48bb7256d54: sources/ecosystem-map/docs/ECOSYSTEM.md:123
   s-caee1f4957c0cc02c8c00d46560cb502f8e2fa6839e5caf819ff5e9ba6bee081: sources/ecosystem-map/docs/ECOSYSTEM.md:11
+  s-0e43ccc1f6e0f806001ddf079523418408c40d8956aab40747d5b2451ca1e915: sources/ecosystem-map/whitepaper/README.md:162
+  s-cc18f4df7ba21efafcb16a292fcf2144d01fad1f4b702cfe01c6e54f797a5c63: sources/ecosystem-map/whitepaper/README.md:142-144
   s-5a6b9f4641f1d6c6de645d88a8f558fb3aead3a421c7f2a3556fd3e0021e7e99: sources/ecosystem-map/docs/ECOSYSTEM.md:19
   s-ecfa7bbb155e9eb5c84b69d89820cbf4d572dc744625e9605e69ace0436089e0: sources/ecosystem-map/docs/ECOSYSTEM.md:159
   s-01af021cddf59254d95a72912c883d495e2788aa8683ee2d7454886c74140e5f: sources/ecosystem-map/knowledge/README.md:10
@@ -1120,6 +1122,62 @@ statements:
     note: 'New version 2026-12-25: "On paper" / «на бумаге» removed (the page does not say it) and replaced by the page''s
       own reservation; GMS spelled out and the five projects named; ECOSYSTEM.md:116 added, the line that names the Mental
       Objects DB, and :11 for the reservation.'
+- id: asrp-ecosystem-map.vision-gfs-contact-forecast
+  revision: a51f887b8cb4fbc3e3a82acc7c1f8350b4c5d739c99b1d9a3f7ccdab13fbe36a
+  order:
+  - id
+  - claim
+  - status
+  - provenance
+  - source
+  - also
+  - as_of
+  - checked
+  - external
+  - say_en
+  - say_ru
+  - supersedes
+  - origin
+  assertion:
+    claim: The whitepaper page of the ecosystem map has a section "Long-term civilizational vision" in which GFS "carries
+      the forecast of humanity's contact with higher / extraterrestrial civilisations". The page keeps the section out of
+      commercial documents. It is the only stated tie between GFS and the UAP theme located in this memory; no shared data
+      or method is documented.
+    status: stated
+    external: 'no'
+    say_en: Long-term vision only; no forecast, data or product connects GFS with UAP research.
+    say_ru: Только долгосрочное видение; ни прогноза, ни данных, ни продукта, которые связывали бы GFS с исследованием UAP,
+      нет.
+  qualifiers:
+    as_of: '2026-12-24'
+    checked: '2026-12-29'
+  provenance:
+    origin: agent:2026-12-29
+    supersedes: null
+  measurement: {}
+  evidence:
+    source:
+      source_id: s-0e43ccc1f6e0f806001ddf079523418408c40d8956aab40747d5b2451ca1e915
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+    also:
+    - source_id: s-cc18f4df7ba21efafcb16a292fcf2144d01fad1f4b702cfe01c6e54f797a5c63
+      relation: cited
+      support: unknown
+      availability: unknown
+      inferred: null
+      level: LEVEL_U
+  rank: null
+  repetitions: []
+  disputes: []
+  extensions:
+    provenance:
+      author: ASRP
+      publisher: ASRP
+      archive: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing
 - id: asrp-ecosystem-map.one-account-claim
   revision: a4e41dfa901e052e30a678a056bd82d8a0e926629cca2bf27c0642f152d25ba9
   order:
@@ -4222,4 +4280,4 @@ statements:
     note: 'New version 2026-12-25: The amount and conditions are unchanged; the quotes now say that $10-22M is the aggregate
       for the whole ecosystem and comes from the project''s own page, and the lines with the MODEL grade (495) and the "not
       a transaction price" sentence (40) are added.'
-checksum: 8da687ad491e85a8747123040221c559c070c3e9dca8aed4ca1f232ec2adc1f9
+checksum: d13ba82f44605c0222feb82acee38fdaf0bba92792e556448c1bdb7ed286482d

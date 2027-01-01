@@ -131,7 +131,7 @@
 
 </details>
 
-<details><summary><b>Портфолио проектов ASRP (18 проектов на asrp.tech/projects)</b> (9)</summary>
+<details><summary><b>Портфолио проектов ASRP (проекты, перечисленные на asrp.tech/projects)</b> (9)</summary>
 
 - Страница проектов asrp.tech открылась при проверке 25 декабря 2026 года; на ней перечислены проекты с краткими описаниями, состояние каждого не указано. (с оговоркой) <sub>[portfolio.current-status](../../../docs/facts/portfolio.ru.md#portfolio.current-status)</sub>
 - В списке проектов на asrp.tech (на 25 декабря 2026 года) DAAT Crystal представлен только исследованием, отдельной строки для продукта нет. (с оговоркой) <sub>[portfolio.daat-product-not-a-row](../../../docs/facts/portfolio.ru.md#portfolio.daat-product-not-a-row)</sub>
@@ -353,11 +353,13 @@
 
 </details>
 
-<details><summary><b>Global Mental System (GMS) — мета-кластер</b> (3)</summary>
+<details><summary><b>Global Mental System (GMS) — мета-кластер</b> (5)</summary>
 
 - Карта экосистемы рисует путь от GMS к планируемому Banchenko-Market как восемь шагов (на второй квартал 2026 года) и пишет, что сегодня работает только вход — пользователь в боте Arcanum12th. Сбор снов через бота заявлен проектом; дальнейшие шаги помечены как концепция, разработка, план или цель. В другом месте тот же документ говорит, что все пять компонентов GMS работают или активно разрабатываются; это не перепроверяли. (с оговоркой) <sub>[gms.concept-flow-only-entry-runs](../../../docs/facts/gms.ru.md#gms.concept-flow-only-entry-runs)</sub>
 - Research Hub описывает GMS как предложенную концепцию, не развёрнутую и без заявленных результатов; сайт ставит метку Development. (с оговоркой) <sub>[gms.current-status](../../../docs/facts/gms.ru.md#gms.current-status)</sub>
 - GMS (Global Mental System) — проект ASRP; публичная карта экосистемы ASRP называет его фокусом синхронизацию когнитивных процессов. (с оговоркой) <sub>[gms.definition](../../../docs/facts/gms.ru.md#gms.definition)</sub>
+- В статье ASRP от января 2025 года Global Mental System (GMS) описана как глобальная сеть участников, а Global Forecasting System (GFS) названа одним из её подпроектов. Это описание концепции, а не работающей системы. (с оговоркой) <sub>[gms.paper-2025-network-with-subprojects](../../../docs/facts/gms.ru.md#gms.paper-2025-network-with-subprojects)</sub>
+- По определению самой ASRP, Global Mental System (GMS) — общая концепция, а Global Forecasting System (GFS) — один из её подпроектов. Ни одна из систем не развёрнута. (с оговоркой) <sub>[gms.umbrella-over-gfs-owner-2026-12-29](../../../docs/facts/gms.ru.md#gms.umbrella-over-gfs-owner-2026-12-29)</sub>
 
 </details>
 
@@ -500,7 +502,7 @@
 - На 19 ноября 2026 года в репозитории исследования дрожжей 990 микроскопических снимков проанализированной партии (972 через окуляр и 18 кадров цифровой микроскопии) и пять графиков отчёта; фото излучателя или чашек во время облучения в нём нет. (с оговоркой) <sub>[hyperbolic-saccharomyces.asset-inventory-2026-11-20](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.asset-inventory-2026-11-20)</sub>
 - Один из трёх циклов по дрожжам противоречит заявленному порядку плотности (канал 17 выше всех, канал 21 ниже всех): в цикле 1 самым плотным по доле снимка, занятой клетками, был канал 21. Этот цикл снимали по другому протоколу, поэтому сравнение ограничено. <sub>[hyperbolic-saccharomyces.c20-flip](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.c20-flip)</sub>
 - В пилоте ASRP с дрожжами +83 % у канала CH17 — это отличие от контроля по среднему числу клеток на поле снимка 100×, только по двум циклам (2 и 3). В цикле 1 подсчёта клеток нет, а по заполнению кадра самым плотным там был канал CH21, а не CH17. <sub>[hyperbolic-saccharomyces.c20-n2](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.c20-n2)</sub>
-- Файл пререгистрации в репозитории исследования дрожжей впервые закоммичен 10 июня 2026 года, после датированных снимков (19–22 апреля 2026 года), и уже содержит результат, поэтому этот файл — не проспективная пререгистрация. Текста страницы OSF, датированной апрелем 2026 года, в репозитории нет, поэтому по файлу нельзя узнать, что было зарегистрировано там до получения данных. <sub>[hyperbolic-saccharomyces.c20-prereg](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.c20-prereg)</sub>
+- Файл пререгистрации в репозитории исследования дрожжей впервые закоммичен 10 июня 2026 года, позже дат в описи снимков (19–22 апреля 2026 года), и уже содержит результат, поэтому этот файл — не проспективная пререгистрация. Текста страницы OSF, датированной апрелем 2026 года, в репозитории нет, поэтому по файлу нельзя узнать, что было зарегистрировано там до получения данных. <sub>[hyperbolic-saccharomyces.c20-prereg](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.c20-prereg)</sub>
 - В опыте с дрожжами при 100× среднее число клеток на поле для канала 17 и контроля составило 226 и 95 во втором цикле, 191 и 128 в третьем. Этот счёт есть только для двух циклов. Для первого цикла счёта при 100× нет, а по другой мере (доля снимка, занятая клетками) самым плотным в нём оказался канал 21, а не 17, что противоречит порядку каналов во втором и третьем циклах. Отчёт называет сигнал предварительным. (с оговоркой) <sub>[hyperbolic-saccharomyces.counts-per-cycle](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.counts-per-cycle)</sub>
 - Исследование ASRP о действии гиперболического поля на дрожжи называет свои результаты предварительными, а работу по облучению и брожению — продолжающейся (строка статуса в README за июнь 2026 года). Плотность клеток проанализирована (отчёт от 9 июня 2026 года), брожение и жизнеспособность не показаны, а сам эффект исследование пока не считает воспроизводимым. (с оговоркой) <sub>[hyperbolic-saccharomyces.current-status](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.current-status)</sub>
 - В цикле 1 исследования дрожжей средняя текстурная заполненность была наибольшей у CH21 (0,246 по 48 снимкам против 0,141 по 24 контрольным); в отчёте есть только эти два средних, остальные числа пересчитал агент ASRP по таблице данных исследования. По этому пересчёту в нейтральной среде CH17 немного опережал CH21 (0,196 против 0,187). Это противоречит двум другим циклам, где наибольший показатель был у CH17, а наименьший у CH21; цикл 1 снимали по другому протоколу, поэтому сравнение ограничено. (с оговоркой) <sub>[hyperbolic-saccharomyces.cycle1-occupancy-recomputed](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.cycle1-occupancy-recomputed)</sub>
@@ -508,7 +510,7 @@
 - В журнале опыта с дрожжами 48 разных чашек, включая один пролитый контрольный образец во втором цикле. (с оговоркой) <sub>[hyperbolic-saccharomyces.dishes-48](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.dishes-48)</sub>
 - В исследовании дрожжей программа подсчитала клетки на 398 из 972 снимков через окуляр: только на снимках при увеличении 100x, все из циклов 2 и 3. Заполненность рассчитана для всех 972 снимков, а языковая модель вслепую оценила 920. (с оговоркой) <sub>[hyperbolic-saccharomyces.field-counts-by-measure](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.field-counts-by-measure)</sub>
 - В анализе снимков дрожжевого исследования ASRP (июнь 2026 года) на фото образцов канала 17 в среднем на 83 % больше клеток на снимок 100×, чем на контрольных (205 против 112): это циклы 2 и 3, обе среды вместе. Результат предварительный: по более позднему пересчёту превышение почти целиком приходится на нейтральную среду (279 против 124), в питательной оно мало (102 против 92). В цикле 1 счёта клеток нет, а по доле площади снимка, занятой клетками, самым плотным там был канал 21, а не 17. (с оговоркой) <sub>[hyperbolic-saccharomyces.group2-correction](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.group2-correction)</sub>
-- У 198 из 990 снимков дрожжей дата 19–22.04.2026. <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
+- В описи снимков исследования дрожжей датированы 198 из 990 изображений, 19–22 апреля 2026 года; по данным камеры съёмка шла 8–9 апреля, и исследование это расхождение не объясняет. (с оговоркой) <sub>[hyperbolic-saccharomyces.imaging-2026-04-19](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.imaging-2026-04-19)</sub>
 - Пилот с дрожжами почти не ссылался на литературу; базу литературы собрали позже. (с оговоркой) <sub>[hyperbolic-saccharomyces.literature-base-40](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.literature-base-40)</sub>
 - Репозиторий исследования дрожжей открыт на GitHub (на 21.12.2026). (с оговоркой) <sub>[hyperbolic-saccharomyces.live-repo-2026-11-20](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.live-repo-2026-11-20)</sub>
 - В исследовании дрожжей автоматический подсчёт клеток и слепая оценка ИИ-модели расположили 376 снятых полей при 100× в сходном порядке (корреляция Спирмена 0,81 по полям). Оба метода использовали одни и те же снимки, поэтому влияние условий съёмки не исключено. (с оговоркой) <sub>[hyperbolic-saccharomyces.llm-median-crosscheck](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.llm-median-crosscheck)</sub>
@@ -528,9 +530,9 @@
 - В опыте с дрожжами первый цикл дал обратный порядок: заполненность 0,246 для CH21 против 0,141 в контроле. Это противоречит циклам 2–3, поэтому эффект у дрожжей не установлен. Нужно минимум пять циклов с единым протоколом съёмки. <sub>[hyperbolic-saccharomyces.s-sac-2](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.s-sac-2)</sub>
 - По состоянию на 19 ноября 2026 года в репозитории исследования дрожжей ASRP нет данных о ферментации, газе, оптической плотности (OD600) и кинетике. Запланированный анализ линейной моделью со смешанными эффектами (LME) не проводился, потому что данных оптической плотности нет. (с оговоркой) <sub>[hyperbolic-saccharomyces.s-sac-3](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.s-sac-3)</sub>
 - Собственный отчёт исследования дрожжей ASRP называет результат по плотности клеток «ещё не воспроизводимым эффектом». Предсказанное ускорение деления на канале CH19 на изученном наборе снимков не подтвердилось, а для слов о том, что канал CH17 «найден в исследовании голубых китов», источника в репозитории исследования нет. (с оговоркой) <sub>[hyperbolic-saccharomyces.s-sac-4](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.s-sac-4)</sub>
-- В исследовании дрожжей файл пререгистрации, который лежит в репозитории, впервые внесён 10 июня 2026 года, после датированных снимков (19–22 апреля 2026 года; дата есть у 198 файлов из 990) и отчёта от 9 июня, и уже содержит результат, поэтому этот файл не доказывает регистрацию до сбора данных. В нём названа регистрация на OSF от 4 апреля 2026 года, но её текста в репозитории нет, поэтому были ли гипотезы зарегистрированы до данных, не установлено; DOI регистрации — «TBD - pending». Ослепление было только при оценке, группы CH17+CH19 в данных нет. (с оговоркой) <sub>[hyperbolic-saccharomyces.s-sac-5](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.s-sac-5)</sub>
+- В исследовании дрожжей файл пререгистрации, который лежит в репозитории, впервые внесён 10 июня 2026 года, после дат из описи снимков (19–22 апреля 2026 года для 198 из 990 записей) и отчёта от 9 июня, и уже содержит результат, поэтому этот файл не доказывает регистрацию до сбора данных. В нём названа регистрация на OSF от 4 апреля 2026 года, но её текста в репозитории нет, поэтому были ли гипотезы зарегистрированы до данных, не установлено; DOI регистрации — «TBD - pending». Ослепление было только при оценке, группы CH17+CH19 в данных нет. (с оговоркой) <sub>[hyperbolic-saccharomyces.s-sac-5](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.s-sac-5)</sub>
 - Первая проанализированная партия микроскопических снимков дрожжей (отчёт от 9 июня 2026 года) сделана без окраски, это подтвердил исследователь; поэтому данные показывают плотность клеток, а не их жизнеспособность. (с оговоркой) <sub>[hyperbolic-saccharomyces.s-sac-6](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.s-sac-6)</sub>
-- В наборе изображений дрожжей 990 файлов, из них датированы только 198. <sub>[hyperbolic-saccharomyces.s-sac-7](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.s-sac-7)</sub>
+- В описи снимков дрожжей дата есть у 198 из 990. <sub>[hyperbolic-saccharomyces.s-sac-7](../../../docs/facts/hyperbolic-saccharomyces.ru.md#hyperbolic-saccharomyces.s-sac-7)</sub>
 
 </details>
 
@@ -602,6 +604,12 @@
 <details><summary><b>Исследование платформы гиперболических полей</b> (1)</summary>
 
 - На 24 декабря 2026 г. Research Hub ASRP числит «Hyperbolic Field — платформа» запланированной теоретической рамкой над исследованиями Hyperbolic Field; результаты не заявлены. (с оговоркой) <sub>[hyperbolic-platform.current-status](../../../docs/facts/hyperbolic-platform.ru.md#hyperbolic-platform.current-status)</sub>
+
+</details>
+
+<details><summary><b>Классификация каналов 19 и 21</b> (1)</summary>
+
+- По словам ASRP, номера каналов излучателя 17, 19 и 21 взяты из пронумерованных каналов Древа жизни, описанных в её статье 002. Это собственная схема названий ASRP, а не физическое свойство каналов. (с оговоркой) <sub>[channel-19-21-taxonomy.tree-of-life-numbers-owner-2026-12-29](../../../docs/facts/channel-19-21-taxonomy.ru.md#channel-19-21-taxonomy.tree-of-life-numbers-owner-2026-12-29)</sub>
 
 </details>
 
@@ -1078,9 +1086,10 @@
 
 ## Коммерция
 
-<details><summary><b>ASRP.exchange / ASRP Market — биржа состояний сознания</b> (1)</summary>
+<details><summary><b>ASRP.exchange / ASRP Market — биржа состояний сознания</b> (2)</summary>
 
 - В собственном списке компонентов проекта (II квартал 2026 года) ASRP.exchange стоит в активной разработке, а её база /stock — в планах, технический запуск впереди; на странице оценки проекта (на 24 декабря 2026 года) сказано, что действующей биржи нет. (с оговоркой) <sub>[asrp-exchange.current-status](../../../docs/facts/asrp-exchange.ru.md#asrp-exchange.current-status)</sub>
+- В концепции планируемой ASRP.exchange расклады Таро — одна из категорий содержания. Действующей биржи нет, а расклад не является способом узнать будущее. (с оговоркой) <sub>[asrp-exchange.tarot-category](../../../docs/facts/asrp-exchange.ru.md#asrp-exchange.tarot-category)</sub>
 
 </details>
 

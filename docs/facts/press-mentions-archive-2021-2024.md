@@ -17,7 +17,7 @@ AiF Samara, 2021-09-21, "Is the Moon Not Ours? Yenisei Rocket Development Paused
 - **Say (EN):** Denis Banchenko was one of the experts quoted by AiF Samara on the Russian lunar programme (September 2021).
 - **Говорить (RU):** Денис Банченко — один из экспертов, которых «АиФ-Самара» процитировала о российской лунной программе (сентябрь 2021).
 - **Replaces:** `press-mentions-archive-2021-2024.2021-09-21-aif-yenisei@2026-07-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2021-10-02-digital-report-havana"></a>
 <a id="press-mentions-archive-2021-2024.2021-10-02-digital-report-havana"></a>
@@ -32,7 +32,7 @@ digital-report.ru, 2021-10-02, "'Havana Syndrome' or the Dark Side of Technology
 - **Say (EN):** Denis Banchenko wrote an opinion column on "Havana syndrome" for digital-report.ru (October 2021); it retells published reports and is not ASRP research.
 - **Говорить (RU):** Денис Банченко написал авторскую колонку о «гаванском синдроме» для digital-report.ru (октябрь 2021); это пересказ опубликованных сообщений, а не исследование ASRP.
 - **Replaces:** `press-mentions-archive-2021-2024.2021-10-02-digital-report-havana@2026-07-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2021-10-14-kp-ritual"></a>
 <a id="press-mentions-archive-2021-2024.2021-10-14-kp-ritual"></a>
@@ -45,7 +45,7 @@ Not for outside use (status: documented): Not for citing: a crime-report sidebar
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/a-living-person-is-needed-for-the-ritual-teenager-murder-in-ryazan-region/meta.yaml#L3-L12
 - **Say (EN):** Not for outside use (status: documented): Not for citing: a crime-report sidebar quoting him as "mystic, psychokinetic".
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не для цитирования: врезка в криминальной заметке, где он назван «мистиком, психокинетиком».
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2021-10-27-argumenti-postpartum"></a>
 <a id="press-mentions-archive-2021-2024.2021-10-27-argumenti-postpartum"></a>
@@ -59,7 +59,7 @@ Not for outside use (status: documented): Not for citing: a one-paragraph commen
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/postpartum-depression-is-not-fiction-how-mothers-kill-their-newborns-and-why-they-need-help/meta.yaml#L3-L7>
 - **Say (EN):** Not for outside use (status: documented): Not for citing: a one-paragraph comment in a medical-topic article outside his field.
 - **Говорить (RU):** Не для внешнего использования (статус: задокументировано): Не для цитирования: один абзац комментария в медицинской статье вне его области.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld"></a>
 <a id="press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld"></a>
@@ -77,7 +77,7 @@ Interview "How to Learn Lucid Dreaming", published by Pravda.Ru on 2022-01-24 un
 - **Say (EN):** In a Pravda.Ru interview of 24 January 2022 a specialist of a Russian Academy of Sciences sleep laboratory gives beginners advice on lucid dreaming: a dream journal, reality checks, a dream plan, and sleep interruption only rarely.
 - **Говорить (RU):** В интервью Pravda.Ru от 24 января 2022 года специалист лаборатории сна РАН даёт новичкам советы по осознанным сновидениям: дневник снов, проверки реальности, план сна, прерывание сна — лишь изредка.
 - **Replaces:** `press-mentions-archive-2021-2024.2022-01-24-how-to-learn-ld@2022-01-24`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2022-03-22-rzd-partner-facepay"></a>
 <a id="press-mentions-archive-2021-2024.2022-03-22-rzd-partner-facepay"></a>
@@ -92,7 +92,7 @@ RZD-Partner (rzd-partner.ru), 2022-03-22, "Chipping Postponed: Moscow Metro Swit
 - **Say (EN):** RZD-Partner quoted Denis Banchenko as a high-tech expert on Moscow metro card chips and the FacePay face-recognition payment system (March 2022).
 - **Говорить (RU):** «РЖД-Партнёр» процитировал Дениса Банченко как эксперта в области высоких технологий: о чипах для карт московского метро и системе оплаты по лицу FacePay (март 2022).
 - **Replaces:** `press-mentions-archive-2021-2024.2022-03-22-rzd-partner-facepay@2026-07-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2022-09-23-btc-nft"></a>
 <a id="press-mentions-archive-2021-2024.2022-09-23-btc-nft"></a>
@@ -110,7 +110,7 @@ Not for outside use (status: stated): Not for citing: crypto commentary, includi
 - **Say (EN):** Not for outside use (status: stated): Not for citing: crypto commentary, including a remark on tax visibility.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не для цитирования: комментарий о криптовалютах, включая реплику о налоговой видимости.
 - **Replaces:** `press-mentions-archive-2021-2024.2022-09-23-btc-nft@2022-09-23`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god"></a>
 <a id="press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god"></a>
@@ -125,7 +125,7 @@ AiF Samara, 2023-02-08, "The Word of God on a Smartphone. Will IT Help Believers
 - **Say (EN):** AiF Samara quoted Denis Banchenko as a researcher testing ChatGPT, in an article on technology and religion (February 2023).
 - **Говорить (RU):** «АиФ-Самара» процитировала Дениса Банченко как исследователя, тестирующего ChatGPT, в статье о технологиях и религии (февраль 2023).
 - **Replaces:** `press-mentions-archive-2021-2024.2023-02-08-aif-word-of-god@2026-07-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2023-02-28-insomnia-not-found"></a>
 <a id="press-mentions-archive-2021-2024.2023-02-28-insomnia-not-found"></a>
@@ -139,7 +139,7 @@ Not for outside use (status: open): Do not cite the 2023 insomnia piece; its out
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/e4d10bb58c554a5dde32d6983e0c940c5c49f9a6/press-mentions/al-arq-leys-hkma-madha-tf-al-lm-tstae-al-nwm/meta.yaml#L11>
 - **Say (EN):** Not for outside use (status: open): Do not cite the 2023 insomnia piece; its outlet is not found.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не ссылаться на материал 2023 года о бессоннице: издание не найдено.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day"></a>
 <a id="press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day"></a>
@@ -157,7 +157,7 @@ SeverPost (severpost.ru), 2023-04-27, "Expert Reveals What Helps to Fall Asleep 
 - **Say (EN):** In April 2023 SeverPost quoted Denis Banchenko, head of the research group Advanced Scientific Research Projects, on sleeping during the polar day: he recommended red lamps to imitate sunset. The item cites no study for this.
 - **Говорить (RU):** В апреле 2023 года «СеверПост» процитировал Дениса Банченко, руководителя научно-исследовательской группы Advanced Scientific Research Projects, о сне в полярный день: он советовал красные лампы, чтобы имитировать закат. На исследования заметка при этом не ссылается.
 - **Replaces:** `press-mentions-archive-2021-2024.2023-04-27-severpost-polar-day@2023-04-27`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2023-05-17-mospravda-iq"></a>
 <a id="press-mentions-archive-2021-2024.2023-05-17-mospravda-iq"></a>
@@ -175,7 +175,7 @@ Not for outside use (status: stated): Not for citing: popular IQ-decline figures
 - **Say (EN):** Not for outside use (status: stated): Not for citing: popular IQ-decline figures that the article attributes to scientists without naming a publication.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не для цитирования: популярные цифры о падении IQ, которые статья приписывает учёным, не называя публикаций.
 - **Replaces:** `press-mentions-archive-2021-2024.2023-05-17-mospravda-iq@2023-05-17`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2023-07-18-prime-exchange"></a>
 <a id="press-mentions-archive-2021-2024.2023-07-18-prime-exchange"></a>
@@ -194,7 +194,7 @@ PRIME / RIA Novosti (1prime.ru), 2023-07-18 (archive date 2023-08-18), explainer
 - **Say (EN):** Denis Banchenko was quoted by the PRIME business agency in July 2023 as head of the ASRP research group in a general explainer on exchanges.
 - **Говорить (RU):** Денис Банченко процитирован агентством «Прайм» в июле 2023 года как руководитель исследовательской группы ASRP в общем материале о биржах.
 - **Replaces:** `press-mentions-archive-2021-2024.2023-07-18-prime-exchange@2023-07-18`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2023-07-31-prime-investor"></a>
 <a id="press-mentions-archive-2021-2024.2023-07-31-prime-investor"></a>
@@ -212,7 +212,7 @@ PRIME / RIA Novosti (1prime.ru), 2023-07-31 (archive date 2023-10-01), explainer
 - **Say (EN):** In July 2023 the PRIME business agency quoted Denis Banchenko in a general explainer on investing: "there is no guarantee of profit" (translated from Russian).
 - **Говорить (RU):** В июле 2023 года агентство «Прайм» процитировало Дениса Банченко в общем материале об инвестициях: «нет гарантии получения прибыли».
 - **Replaces:** `press-mentions-archive-2021-2024.2023-07-31-prime-investor@2023-07-31`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market"></a>
 <a id="press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market"></a>
@@ -238,7 +238,7 @@ Not for outside use (status: stated): The market-overview digest lists drugs, he
 - **Say (EN):** Not for outside use (status: stated): The market-overview digest lists drugs, herbs, essential oils and diet items said to help lucidity, dream recall or sleep and carries its own medical disclaimer; never present them as advice.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Дайджест обзора рынка перечисляет лекарства, травы, эфирные масла и продукты питания, которые якобы помогают осознанности, запоминанию снов или сну, и сам содержит медицинскую оговорку; не подавать как совет.
 - **Replaces:** `press-mentions-archive-2021-2024.2023-08-phasetoday-ld-market@2023-09-22`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code"></a>
 <a id="press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code"></a>
@@ -256,7 +256,7 @@ Not for outside use (status: stated): A 2023 guest article says programmers were
 - **Say (EN):** Not for outside use (status: stated): A 2023 guest article says programmers were among the leaders by profession in the lucid-dream induction study; no result by profession was found in the paper's text (checked 2026-12-25).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Гостевая статья 2023 года говорит, что программисты оказались среди лидеров по профессиям в исследовании индукции осознанных снов; в тексте самой научной статьи результатов по профессиям не найдено (проверено 25.12.2026).
 - **Replaces:** `press-mentions-archive-2021-2024.2023-09-02-tproger-dream-and-code@2023-10-02`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2023-09-03-tproger-4-technologies"></a>
 <a id="press-mentions-archive-2021-2024.2023-09-03-tproger-4-technologies"></a>
@@ -274,7 +274,7 @@ Not for outside use (status: stated): Not for citing: a neurologist quoted in th
 - **Say (EN):** Not for outside use (status: stated): Not for citing: a neurologist quoted in the article calls the induction paper proof of lifelong neuroplasticity, but the paper reports no test of neuroplasticity: the word is not in its text, and new connections in the brain appear there only as a hypothesis about walking backwards (checked 2026-12-25).
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Не для цитирования: невролог, которого цитирует статья, называет работу об индукции доказательством нейропластичности на протяжении всей жизни, но проверки нейропластичности в самой работе нет: этого слова в её тексте нет, а новые связи в мозге упомянуты только как гипотеза о ходьбе спиной вперёд (проверено 25.12.2026).
 - **Replaces:** `press-mentions-archive-2021-2024.2023-09-03-tproger-4-technologies@2023-09-03`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project"></a>
 <a id="press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project"></a>
@@ -292,7 +292,7 @@ Not for outside use (status: stated): The 2023 guest article states the synchron
 - **Say (EN):** Not for outside use (status: stated): The 2023 guest article states the synchronisation hypotheses as confirmed; a later digest notes lucid dreams did not increase and nothing was peer reviewed. Use the cautious wording.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Гостевая статья 2023 года подаёт гипотезы синхронизации как подтверждённые; более поздний дайджест отмечает, что осознанных снов больше не стало и рецензирования не было. Использовать осторожную формулировку.
 - **Replaces:** `press-mentions-archive-2021-2024.2023-09-05-tproger-pet-project@2023-09-05`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases"></a>
 <a id="press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases"></a>
@@ -310,7 +310,7 @@ Not for outside use (status: stated): A 2023 guest article openly tells two fail
 - **Say (EN):** Not for outside use (status: stated): A 2023 guest article openly tells two failed fundraising attempts for the nutrition project; money and statements about third parties stay internal.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Гостевая статья 2023 года открыто рассказывает о двух неудачных попытках найти инвестиции для проекта питания; деньги и слова о третьих лицах — внутреннее.
 - **Replaces:** `press-mentions-archive-2021-2024.2023-09-15-get-investor-two-cases@2023-09-15`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2024-01-10-postnews-sleep"></a>
 <a id="press-mentions-archive-2021-2024.2024-01-10-postnews-sleep"></a>
@@ -328,7 +328,7 @@ Not for outside use (status: stated): The 153-volunteer cold study is Cohen et a
 - **Say (EN):** Not for outside use (status: stated): The 153-volunteer cold study is Cohen et al. 2009 (third party), not an ASRP study; the article cites it as other research.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Исследование 153 добровольцев о простуде — это Cohen et al. 2009 (стороннее), а не исследование ASRP; статья приводит его как другое исследование.
 - **Replaces:** `press-mentions-archive-2021-2024.2024-01-10-postnews-sleep@2024-01-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest"></a>
 <a id="press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest"></a>
@@ -346,7 +346,7 @@ Digest "Will synchronizing brain biorhythms allow for entering a shared dream?",
 - **Say (EN):** A digest published on 18 January 2024 by Phase Today (phasetoday.com), a news site about lucid dreams, retells a preprint on shared dreams: according to the authors, daytime topics showed up in dreams and the number of dreams involving group members rose 2.5 times, while the number of lucid dreams did not increase. The digest says that the article had not been peer reviewed.
 - **Говорить (RU):** Дайджест новостного сайта об осознанных снах Phase Today (phasetoday.com) от 18 января 2024 года пересказывает препринт о совместных снах: по словам авторов, дневные темы появлялись во снах, а снов с участием членов группы стало в 2,5 раза больше; число осознанных снов не увеличилось. В дайджесте сказано, что статья не проходила рецензирования.
 - **Replaces:** `press-mentions-archive-2021-2024.2024-01-18-shared-dream-digest@2024-01-18`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.live-count-by-reading"></a>
 <a id="press-mentions-archive-2021-2024.live-count-by-reading"></a>
@@ -373,7 +373,7 @@ Of the 29 items of the original press archive (2021–2024), 24 are marked live 
 - **Say (EN):** Of the 29 items of the original press archive, 24 were marked as having a live outside URL in July 2026; re-check each link before citing it on a page.
 - **Говорить (RU):** Из 29 материалов исходного архива прессы 24 были отмечены как имеющие живую внешнюю ссылку в июле 2026 года; перед цитированием каждую ссылку проверить заново.
 - **Replaces:** `press-mentions-archive-2021-2024.live-count-by-reading@2026-07-10`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-press-mentions-archive-2021-2024.typology"></a>
 <a id="press-mentions-archive-2021-2024.typology"></a>
@@ -412,4 +412,4 @@ By the item records and saved texts of the 29 items the press archive held on 20
 - **Say (EN):** Of the 29 items ASRP's press archive held on 10 July 2026, ASRP contributors wrote or co-wrote at least ten: eight in outside outlets and two with no outside original found. Interviews, comments and announcements predominate among the rest. Say "published in" or "quoted by", not "covered by".
 - **Говорить (RU):** Из 29 материалов, которые были в пресс-архиве ASRP на 10.07.2026, не менее десяти написаны авторами ASRP или при их участии: восемь вышли в сторонних изданиях, у двух внешний оригинал не найден. В остальных преобладают интервью, комментарии и объявления. Говорить «опубликовано в» или «процитирован», а не «о нас писали».
 - **Replaces:** `press-mentions-archive-2021-2024.typology@2026-12-25`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

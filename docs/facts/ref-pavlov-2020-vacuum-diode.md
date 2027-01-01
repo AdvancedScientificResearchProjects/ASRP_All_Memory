@@ -18,7 +18,7 @@ The publisher page abstract says the article describes experiments on the high-c
 - **Say (EN):** The authors of a 2020 paper on experiments at the Terek-2 electron accelerator report, on the destroyed anodes, chemical elements that were not found in the original anode material, and call this finding preliminary. They leave the question of the mechanism open and report no detection of a hyperbolic field. The Proton-21 results, which they say they reproduced, were not independently checked in this review.
 - **Говорить (RU):** Авторы статьи 2020 года об опытах на ускорителе электронов «Терек-2» сообщают, что на разрушенных анодах найдены химические элементы, которых не обнаружили в исходном материале анода, и называют этот результат предварительным. Вопрос о механизме они оставляют открытым, об обнаружении гиперболического поля не сообщают. Результаты «Протон-21», которые они, по их словам, воспроизвели, в этом обзоре независимо не проверяли.
 - **Replaces:** `ref-pavlov-2020-vacuum-diode.finding@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-pavlov-2020-vacuum-diode.reading"></a>
 <a id="ref-pavlov-2020-vacuum-diode.reading"></a>
@@ -36,7 +36,7 @@ The article, in the journal Metafizika of the Peoples' Friendship University of 
 - **Say (EN):** Pavlov et al. 2020 is an exploratory experiment, not confirmation of a hyperbolic field.
 - **Говорить (RU):** Павлов и др., 2020 — поисковый эксперимент, а не подтверждение гиперболического поля.
 - **Replaces:** `ref-pavlov-2020-vacuum-diode.reading@2026-12-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25
 
 <a id="f-ref-pavlov-2020-vacuum-diode.record"></a>
 <a id="ref-pavlov-2020-vacuum-diode.record"></a>
@@ -51,4 +51,4 @@ Crossref shows the paper in Metafizika (Metaphysics, RUDN University, ISSN 2224-
 - **Say (EN):** External reference: Pavlov et al. 2020, Metafizika No. 4, pp. 115-125, DOI 10.22363/2224-7580-2020-4-115-125.
 - **Говорить (RU):** Внешняя работа: Павлов и др., 2020, «Метафизика» № 4, с. 115-125, DOI 10.22363/2224-7580-2020-4-115-125.
 - **Replaces:** `ref-pavlov-2020-vacuum-diode.record@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-12-25
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-12-25

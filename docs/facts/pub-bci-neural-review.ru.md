@@ -19,7 +19,7 @@
 - **Архив:** не указан
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/metadata.yaml#L10
 - **Заменяет:** `pub-bci-neural-review.dated-2025-10@2025-10`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -40,7 +40,7 @@ BCI report is dated 2025-10 in the hub record of the report.
 - **Архив:** не указан
 - **Источник:** https://www.researchgate.net/publication/396126506
 - **Состояние источника** https://www.researchgate.net/publication/396126506: Автоматическая проверка не выполнена
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -59,7 +59,7 @@ The BCI / Neural Interfaces review is a technical report with no DOI; ResearchGa
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf>
 - **Заменяет:** `pub-bci-neural-review.no-own-experiment@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 
@@ -78,7 +78,7 @@ Not for outside use (status: documented): The BCI review is a technology overvie
 - **Источник:** https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf
 - **Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf> · <https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/eabbbc23412bdc5b3f68755863875e5e0ec2f81e/reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf>
 - **Заменяет:** `pub-bci-neural-review.what-it-is@2026-11-20`
-- **График проверки** (на 26 декабря 2026 г.): срок не определён · **следующая проверка:** —
+- **График проверки** (на 1 января 2027 г.): срок не определён · **следующая проверка:** —
 
 <details><summary>Формулировка записи (на английском)</summary>
 

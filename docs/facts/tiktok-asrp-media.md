@@ -19,4 +19,4 @@ The account shows 10 videos; the newest is from 2025-08-13 (date derived from th
 - **Say (EN):** The TikTok account @asrp.media shows 10 videos (as of 2026-12-24); the newest is from 2025-08-13 (date derived from the video ID), more than a year before the check.
 - **Говорить (RU):** В TikTok-аккаунте @asrp.media 10 видео (на 24.12.2026); самое новое — от 13.08.2025 (дата получена из ID видео), больше чем за год до проверки.
 - **Replaces:** `tiktok-asrp-media.current-status@2026-12-24`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): current · next 2027-06-23
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): current · next 2027-06-23

@@ -16,7 +16,7 @@ Not for outside use (status: open): Not confirmed: the ecosystem map says that A
 - **Say (EN):** Not for outside use (status: open): Not confirmed: the ecosystem map says that Arcanum12th courses collect biological data from students for publications and forecasts, and itself marks this as not verified. Do not claim that this happens.
 - **Говорить (RU):** Не для внешнего использования (статус: открыто): Не подтверждено: карта экосистемы говорит, что курсы Arcanum12th собирают у учеников биологические данные для публикаций и прогнозов, и сама помечает это как непроверенное. Не утверждать, что это происходит.
 - **Replaces:** `school-to-research-participants.biodata-claim-not-verified@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-school-to-research-participants.user-funnel-claim"></a>
 <a id="school-to-research-participants.user-funnel-claim"></a>
@@ -34,7 +34,7 @@ Not for outside use (status: stated): This is the page's own statement of the fu
 - **Say (EN):** Not for outside use (status: stated): This is the page's own statement of the funnel; the same page marks the biosensor dataset as "stated, not verified".
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Это описание воронки со слов самой страницы; набор данных биосенсоров на той же странице помечен как заявленный, но не проверенный («stated, not verified»).
 - **Replaces:** `school-to-research-participants.user-funnel-claim@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-school-to-research-participants.yeast-cohort-at-school"></a>
 <a id="school-to-research-participants.yeast-cohort-at-school"></a>
@@ -52,4 +52,4 @@ Article 003 describes the yeast work as a laboratory study at arcanum12th.educat
 - **Say (EN):** Article 003 describes the yeast work as a laboratory study at arcanum12th.education, the April 2026 cohort.
 - **Говорить (RU):** Статья 003 описывает работу с дрожжами как лабораторное исследование arcanum12th.education, когорта апреля 2026 года.
 - **Replaces:** `school-to-research-participants.yeast-cohort-at-school@2026-11-20`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —

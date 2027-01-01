@@ -14,7 +14,7 @@ visibility: public
 
 [ASRP memory map](../../README.md) › [Projects](README.md) › **Global Mental System (GMS)**
 
-> Neuron `gms` · kind `project` · 4 public facts (1 documented, 3 stated, 0 open, 0 refuted), as of 2026-12-26, in [`brain/facts/gms.yaml`](../../brain/facts/gms.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
+> Neuron `gms` · kind `project` · 6 public facts (2 documented, 4 stated, 0 open, 0 refuted), as of 2027-01-01, in [`brain/facts/gms.yaml`](../../brain/facts/gms.yaml) · Russian views: [`views/ru/`](../../views/ru/catalog.md)
 
 > Also: [definition](../definitions.md#global-mental-system-gms--gms) · research context: [Global Mental System and Mental Object concepts](../context/global-mind-mental-object.md)
 
@@ -25,7 +25,7 @@ visibility: public
 # Global Mental System (GMS)
 
 ## What it is
-GMS (Global Mental System) is ASRP's concept for synchronising cognitive processes across people [f:gms.definition](../../docs/facts/gms.md#gms.definition). The ASRP ecosystem map describes it as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money, and lists a Mental Objects database as a planned /stock subdomain [f:asrp-ecosystem-map.gms-meta-cluster](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.gms-meta-cluster). The published material is the 2025 GMS/GFS whitepaper [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01).
+GMS (Global Mental System) is ASRP's umbrella concept, focused on the synchronisation of cognitive processes [f:gms.definition](../../docs/facts/gms.md#gms.definition). ASRP's January 2025 paper calls it a global network of participants and names GFS among its subprojects [f:gms.paper-2025-network-with-subprojects](../../docs/facts/gms.md#gms.paper-2025-network-with-subprojects); the owner confirmed this reading on 2026-12-29, against an earlier design note that put GMS beneath the other projects [f:gms.umbrella-over-gfs-owner-2026-12-29](../../docs/facts/gms.md#gms.umbrella-over-gfs-owner-2026-12-29). The ASRP ecosystem map describes it as a meta-cluster binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money, and lists a Mental Objects database as a planned /stock subdomain [f:asrp-ecosystem-map.gms-meta-cluster](../../docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.gms-meta-cluster). The published material is the 2025 GMS/GFS whitepaper [f:pub-gms-gfs-whitepaper.published-2025-01](../../docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01).
 
 ## Study card
 | Field | Value |
@@ -64,4 +64,5 @@ GMS (Global Mental System) is ASRP's concept for synchronising cognitive process
 - [[consciousness-dreams]], [[mental-object]]
 
 ## Leads to
+- [[gfs]], [[asrp-exchange]], [[asrp-art]], [[kapusta-money]], [[arcanum12th-education]]
 - [[asrp-media-you-have-match-interview-2024]]

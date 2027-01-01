@@ -15,7 +15,7 @@ visibility: public
 
 [Карта памяти ASRP](../../README.ru.md) › [Проекты](README.ru.md) › **Документы ASRP.media: статьи и интервью как раздел базы знаний**
 
-> Нейрон `media-documents` · вид `work` · публичных фактов: 35 (2 задокументировано, 33 заявлено, 0 открыто, 0 опровергнуто) · данные на 2026-12-26 · [карточка фактов](../../docs/facts/media-documents.ru.md) · [Справки на русском](../../views/ru/catalog.md)
+> Нейрон `media-documents` · вид `work` · публичных фактов: 35 (2 задокументировано, 33 заявлено, 0 открыто, 0 опровергнуто) · данные на 2027-01-01 · [карточка фактов](../../docs/facts/media-documents.ru.md) · [Справки на русском](../../views/ru/catalog.md)
 
 > См. также: [определение](../definitions.ru.md#документы-asrpmedia--media-documents)
 

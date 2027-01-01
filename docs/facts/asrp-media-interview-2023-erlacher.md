@@ -20,7 +20,7 @@ Erlacher on the Japan comparison: Japanese respondents reported fewer lucid drea
 - **Say (EN):** Erlacher: talking about dreams, for example at breakfast, is common ground for everyone, "because everyone has dreams". Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Эрлахер: разговор о снах, например за завтраком, — общая почва для всех, «потому что все видят сны». Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 - **Replaces:** `asrp-media-interview-2023-erlacher.dreams-common-ground@2023-11-06`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-erlacher.learning-languages"></a>
 <a id="asrp-media-interview-2023-erlacher.learning-languages"></a>
@@ -37,7 +37,7 @@ Asked about learning languages in lucid dreams, Erlacher says the same mechanism
 - **Say (EN):** Asked about learning languages in lucid dreams, Erlacher told ASRP.media that it should in principle be possible, but only as rehearsal of what was first studied while awake; he adds that he studies athletes and is not a psychologist. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** На вопрос об изучении языков в осознанных снах Эрлахер ответил ASRP.media, что в принципе это должно быть возможно, но только как повторение того, что сначала изучено наяву; он оговаривает, что изучает спортсменов и не является психологом. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 - **Replaces:** `asrp-media-interview-2023-erlacher.learning-languages@2023-11-06`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-erlacher.motor-learning"></a>
 <a id="asrp-media-interview-2023-erlacher.motor-learning"></a>
@@ -53,7 +53,7 @@ Erlacher: "we conducted several studies on this topic and were able to demonstra
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md#L17
 - **Say (EN):** Erlacher told ASRP.media that his studies showed practice in lucid dreams can improve simple movements such as finger tapping. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Эрлахер сказал ASRP.media, что его исследования показали: практика в осознанном сне может улучшать простые движения, например постукивание пальцами. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-erlacher.natural-ability-doubt"></a>
 <a id="asrp-media-interview-2023-erlacher.natural-ability-doubt"></a>
@@ -69,7 +69,7 @@ Not for outside use (status: stated): Do not attribute "lucid dreaming is a natu
 - **Source:** https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md#L27-L35
 - **Say (EN):** Not for outside use (status: stated): Do not attribute "lucid dreaming is a natural ability lost to industrialisation" to Erlacher: the heading says it, his answer does not.
 - **Говорить (RU):** Не для внешнего использования (статус: заявлено): Тезис «осознанные сны — утраченная природная способность» нельзя приписывать Эрлахеру: это заголовок, а не его ответ.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-erlacher.no-perfect-device"></a>
 <a id="asrp-media-interview-2023-erlacher.no-perfect-device"></a>
@@ -87,7 +87,7 @@ Erlacher: cue devices face the threshold problem (strong enough to enter the dre
 - **Say (EN):** Erlacher told ASRP.media in 2023 that no cue device guarantees a lucid dream and that there is still no easy way in. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Эрлахер сказал ASRP.media в 2023 году, что ни одно устройство с сигналами-подсказками не гарантирует осознанный сон и простого способа попасть в него пока нет. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 - **Replaces:** `asrp-media-interview-2023-erlacher.no-perfect-device@2023-11-06`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-erlacher.practice-drops"></a>
 <a id="asrp-media-interview-2023-erlacher.practice-drops"></a>
@@ -104,7 +104,7 @@ Erlacher on his own experience: with regular reality checks "you get more lucid 
 - **Say (EN):** Erlacher told ASRP.media that, in his own experience, lucid dreams become more frequent with regular reality checks and less frequent after stopping. Campaign quotations require permission. The interview implies no endorsement.
 - **Говорить (RU):** Эрлахер сказал ASRP.media, что, по его собственному опыту, при регулярных проверках реальности осознанные сны учащаются, а после прекращения практики становятся реже. Для цитирования в кампании нужно разрешение, интервью не означает поддержки.
 - **Replaces:** `asrp-media-interview-2023-erlacher.practice-drops@2023-11-06`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-erlacher.uses-80-fun"></a>
 <a id="asrp-media-interview-2023-erlacher.uses-80-fun"></a>
@@ -121,7 +121,7 @@ Erlacher: asked what lucid dreamers use the state for, "in 80% of cases they use
 - **Say (EN):** Erlacher told ASRP.media that when lucid dreamers were asked what they usually use the state for, "in 80% of cases" it was entertainment; skill training came fourth or fifth. Reuse of the interviewee's words on a campaign page needs the interviewee's permission; cite as an ASRP.media interview, never as an endorsement.
 - **Говорить (RU):** Эрлахер сказал ASRP.media, что, когда людей, видящих осознанные сны, спросили, для чего они обычно используют это состояние, «в 80% случаев» это было развлечение; тренировка навыков — на четвёртом-пятом месте. Цитировать на странице кампании только с разрешения собеседника; это интервью ASRP.media, а не поддержка проекта.
 - **Replaces:** `asrp-media-interview-2023-erlacher.uses-80-fun@2023-11-06`
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
 
 <a id="f-asrp-media-interview-2023-erlacher.what"></a>
 <a id="asrp-media-interview-2023-erlacher.what"></a>
@@ -135,4 +135,4 @@ Long spoken interview (transcribed, 15 exchanges) with sport scientist Daniel Er
 - **Also / Также:** <https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/f07cdce849201f0a1e7722954b3446cec467693b/documents/training-athletes-in-their-sleep-lucid-dream-induction-vr-and-new-research-in-an-interview-with-professor-dr-daniel-erla/content.en.md#L35>
 - **Say (EN):** In November 2023 ASRP.media published an interview with sport scientist Daniel Erlacher on practising motor skills in lucid dreams.
 - **Говорить (RU):** В ноябре 2023 года ASRP.media опубликовало интервью со спортивным учёным Даниэлем Эрлахером о тренировке движений в осознанных снах.
-- **Review schedule** (snapshot 2026-12-26; not a date of the fact): unverifiable · next —
+- **Review schedule** (snapshot 2027-01-01; not a date of the fact): unverifiable · next —
